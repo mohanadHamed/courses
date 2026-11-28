@@ -14,7 +14,7 @@ format: lesson-pptx
 ::: {.column width="50%"}
 - A translation adds the same vector to every vertex of a shape.
 - The shape keeps its size and its direction, and only its place changes.
-- A 2 × 2 matrix cannot translate, because it keeps (0, 0) at (0, 0).
+- A 2 × 2 matrix cannot translate: M × (0, 0) gives a × 0 + b × 0 = 0 in each part, so (0, 0) never moves.
 - **Do it:** Where does the corner (2, 2) go with the move (−3, 1)?
 
 ::: {.reveal}
@@ -25,6 +25,18 @@ format: lesson-pptx
 ![](images/translate.png)
 :::
 ::::
+
+## Example · Why a matrix cannot translate
+
+The move (5, 2) takes (1, 0) to (6, 2) and (0, 1) to (5, 3).
+**Can the matrix with the rows (6, 0) and (2, 1) do this move?**
+
+::: {.reveal}
+1. (1, 0) → (6 × 1 + 0 × 0, 2 × 1 + 1 × 0) = (6, 2), which is right.
+2. (0, 1) → (6 × 0 + 0 × 1, 2 × 0 + 1 × 1) = (0, 1), not (5, 3).
+3. (0, 0) → (0, 0), not (5, 2): every product with 0 is 0.
+4. No 2 × 2 matrix can translate, and Lecture 7 solves this.
+:::
 
 ## Example · Which move?
 

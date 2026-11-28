@@ -23,8 +23,8 @@ and exercises are in the lesson notes (PDF).
   (6, 5).
 - To move a corner from (1, 1) to (5, 4), the move is the difference:
   **(4, 3)**.
-- A 2 × 2 matrix cannot translate: M × (0, 0) is always (0, 0). (Lecture 7
-  solves this.)
+- A 2 × 2 matrix cannot do this move. The next part shows why, with
+  numbers.
 
 ![Translation: every vertex moves by the same vector.](images/translate.png){width=92%}
 
@@ -45,6 +45,28 @@ Where does the corner (2, 2) go? Type (x, y).
 Why: (2 − 3, 2 + 1) = (−1, 3), the same as the lab.
 :::
 :::
+
+### Why a 2 × 2 matrix cannot translate
+
+- Each part of M × (x, y) is (a number × x) + (a number × y).
+- At the origin x = 0 and y = 0, so every product is 0.
+
+| Matrix (its two rows) | × (0, 0) | Result |
+|---|---|---|
+| (1, 0) and (0, 1) | 1 × 0 + 0 × 0 and 0 × 0 + 1 × 0 | (0, 0) |
+| (2, 1) and (3, 4) | 2 × 0 + 1 × 0 and 3 × 0 + 4 × 0 | (0, 0) |
+| (−5, 7) and (9, 3) | −5 × 0 + 7 × 0 and 9 × 0 + 3 × 0 | (0, 0) |
+
+: Three matrices, one result: (0, 0) stays at (0, 0).
+
+- The move (5, 2) must take (0, 0) to **(5, 2)**. No 2 × 2 matrix does it.
+- A matrix can fit one corner, but not the shape. The move (5, 2) takes
+  (1, 0) to (6, 2) and (0, 1) to (5, 3).
+- The rows (6, 0) and (2, 1): (1, 0) → (6 × 1 + 0 × 0, 2 × 1 + 1 × 0) =
+  **(6, 2)**. Right!
+- The same matrix: (0, 1) → (6 × 0 + 0 × 1, 2 × 0 + 1 × 1) = **(0, 1)**,
+  not (5, 3). Wrong.
+- Lecture 7 solves this with a third coordinate.
 
 ::: {.callout-tip title="Try it 1 · Translation"}
 Choose the right answer.

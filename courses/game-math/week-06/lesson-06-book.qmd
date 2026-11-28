@@ -11,7 +11,7 @@ A level designer builds a level from a few pieces: a platform, a crate, a
 drawbridge. Every piece is the same small shape, placed somewhere, made
 bigger or smaller, or turned. The game does not store a new drawing for each
 copy. It stores one shape and a **transformation** for each copy. In Lecture
-8 you multiplied a matrix by a point. In this lesson you use three
+5 you multiplied a matrix by a point. In this lesson you use three
 transformations: the **translation**, which moves a shape, the **scaling**,
 which changes its size, and the **rotation**, which turns it. You also
 choose the point that stays still: the **pivot**. Every section ends with a
@@ -37,9 +37,22 @@ The shape keeps its size and its direction; only its place changes.
 
 ![The house moves by (5, 2). Every vertex moves by the same arrow.](images/translate.png){#fig-move width=96%}
 
-A translation is the vector addition of Lecture 2, done for every vertex. A
-2 × 2 matrix **cannot** translate: $M \times (0, 0)$ is always $(0, 0)$, so
-the origin never moves. Lecture 7 solves this with one more coordinate.
+A translation is the vector addition of Lecture 2, done for every vertex.
+Can a 2 × 2 matrix do it? No. Each part of $M \times (x, y)$ is a sum:
+(a number × x) + (a number × y). At the origin, x = 0 and y = 0, so every
+product is 0. For example:
+$$\begin{bmatrix} 2 & 1 \\ 3 & 4 \end{bmatrix} \begin{bmatrix} 0 \\ 0 \end{bmatrix} = \begin{bmatrix} 2 \times 0 + 1 \times 0 \\ 3 \times 0 + 4 \times 0 \end{bmatrix} = \begin{bmatrix} 0 \\ 0 \end{bmatrix}.$$
+Other numbers give the same result. The identity, with the rows (1, 0) and
+(0, 1), gives (0, 0); the rows (−5, 7) and (9, 3) give
+(−5 × 0 + 7 × 0, 9 × 0 + 3 × 0) = (0, 0). The origin never moves. But a
+translation by (5, 2) must move the origin to (5, 2).
+
+A matrix can fit one corner, but not the whole shape. The move (5, 2) takes
+(1, 0) to (6, 2) and (0, 1) to (5, 3). The matrix with the rows (6, 0) and
+(2, 1) takes (1, 0) to (6 × 1 + 0 × 0, 2 × 1 + 1 × 0) = (6, 2): right. But
+it takes (0, 1) to (6 × 0 + 0 × 1, 2 × 0 + 1 × 1) = (0, 1), not (5, 3), and
+(0, 0) to (0, 0), not (5, 2). So a 2 × 2 matrix **cannot** translate.
+Lecture 7 solves this with one more coordinate.
 
 ::: {.callout-note title="Example 6.1 — The house moves by (5, 2)"}
 1. (0, 0) → (0 + 5, 0 + 2) = (5, 2).

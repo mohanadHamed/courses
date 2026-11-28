@@ -14,7 +14,6 @@ format: lesson-pptx
 ::: {.column width="50%"}
 - A translation adds the same vector to every vertex of a shape.
 - The shape keeps its size and its direction, and only its place changes.
-- A 2 × 2 matrix cannot translate, because it only multiplies (a × x + b × y) and cannot add the fixed + 5 of a move.
 - **Do it:** Where does the corner (2, 2) go with the move (−3, 1)?
 
 ::: {.reveal}
@@ -25,18 +24,6 @@ format: lesson-pptx
 ![](images/translate.png)
 :::
 ::::
-
-## Example · Why a matrix cannot translate
-
-The move (5, 2) adds 5 to every x. On the corners (1, 0), (2, 0) and (0, 0), y = 0, so a matrix gives a × x.
-**Can a × x equal x + 5 on every corner?**
-
-::: {.reveal}
-1. With a = 6, the corner (1, 0) gives 6 × 1 = 6, and 1 + 5 = 6: right.
-2. The corner (2, 0) gives 6 × 2 = 12, but 2 + 5 = 7: wrong.
-3. The corner (0, 0) gives 6 × 0 = 0, but 0 + 5 = 5: wrong.
-4. Multiplying scales and cannot add 5, so Lecture 7 adds a coordinate 1.
-:::
 
 ## Example · Which move?
 
@@ -57,12 +44,10 @@ A platform has its corner at (1, 1), and the corner must be at (5, 4).
 
 a) What is (3, −1) translated by (−2, 4)?
 b) A corner must go from (2, 5) to (7, 1). What is the move?
-c) Why can a 2 × 2 matrix not translate a shape?
 
 ::: {.answer}
 a) (1, 3)
 b) (5, −4)
-c) It only multiplies, so it cannot add a fixed number.
 :::
 
 ## 6.2 Bigger and smaller: scaling

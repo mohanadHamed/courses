@@ -37,21 +37,7 @@ The shape keeps its size and its direction; only its place changes.
 
 ![The house moves by (5, 2). Every vertex moves by the same arrow.](images/translate.png){#fig-move width=96%}
 
-A translation is the vector addition of Lecture 2, done for every vertex: it
-**adds** fixed numbers, x + 5 and y + 2. Can a 2 × 2 matrix do it? No. A
-matrix only **multiplies**, then adds the products:
-$$\begin{bmatrix} a & b \\ c & d \end{bmatrix} \begin{bmatrix} x \\ y \end{bmatrix} = \begin{bmatrix} a x + b y \\ c x + d y \end{bmatrix}.$$
-Every term has x or y in it, so there is no fixed number to add.
-Multiplying **scales** a number; adding **shifts** it.
-
-Look at the move (5, 2) on the corners (1, 0), (2, 0) and (0, 0). There
-y = 0, so the first part of the matrix result is a × x. The translation
-gives x + 5 = 6, 7 and 5. The matrix with a = 6 gives 6 × 1 = 6, which is
-right, but 6 × 2 = 12 instead of 7, and 6 × 0 = 0 instead of 5. No number
-a gives x + 5 for every x. The origin shows it best: any number × 0 is 0,
-so a matrix leaves (0, 0) where it is, but the move must shift it to
-(5, 2). So a 2 × 2 matrix **cannot** translate. Lecture 7 adds a third
-coordinate, always 1, so that a matrix can add a fixed number: 5 × 1 = 5.
+A translation is the vector addition of Lecture 2, done for every vertex.
 
 ::: {.callout-note title="Example 6.1 — The house moves by (5, 2)"}
 1. (0, 0) → (0 + 5, 0 + 2) = (5, 2).
@@ -331,7 +317,7 @@ in 2D, and the order of combined transformations.
 
 1. Translate (3, −1) by (−2, 4).
 2. A corner must go from (2, 5) to (7, 1). What is the translation?
-3. Why can a 2 × 2 matrix not translate a shape?
+3. The house of @fig-move moved by (5, 2). Which translation moves it back?
 4. Write the scaling matrix with $s_x = 3$, $s_y = 0.5$. Where does (2, 4)
    go?
 5. Is the scaling (2, 2) uniform? Is (2, 1)?
@@ -352,8 +338,7 @@ in 2D, and the order of combined transformations.
 ::: {.answers}
 1. (1, 3).
 2. (5, −4).
-3. A matrix only multiplies (a × x + b × y); a translation adds a fixed
-   number (x + 5). Multiplying cannot add, so (0, 0) stays at (0, 0).
+3. (−5, −2): the roof (6, 5) goes back to (6 − 5, 5 − 2) = (1, 3).
 4. Rows (3, 0) and (0, 0.5); (6, 2).
 5. (2, 2) yes; (2, 1) no, it stretches x only.
 6. (5, 5) − (3, 3) = (2, 2); × 2 = (4, 4); + (3, 3) = (7, 7).

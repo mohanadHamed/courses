@@ -23,13 +23,11 @@ y-axis. Every section ends with a short task.
 
 ## 7.1 Why a 2 × 2 matrix cannot move a shape
 
-A 2 × 2 matrix only multiplies: each part of the result is a × x + b × y,
-with no fixed number to add. So it can scale and turn a shape around the
-origin, but it can never shift it. The origin shows it best:
-$\begin{bmatrix} a & b \\ c & d \end{bmatrix}\begin{bmatrix} 0 \\ 0 \end{bmatrix} = \begin{bmatrix} 0 \\ 0 \end{bmatrix}$
-(@fig-homog). In Lecture 6 we moved shapes with an addition instead. To
-make the move a matrix too, we add one coordinate, always 1: then a matrix
-can add a fixed number, because 5 × 1 = 5.
+Every 2 × 2 matrix sends the origin to the origin:
+$\begin{bmatrix} a & b \\ c & d \end{bmatrix}\begin{bmatrix} 0 \\ 0 \end{bmatrix} = \begin{bmatrix} 0 \\ 0 \end{bmatrix}$.
+So a 2 × 2 matrix can scale and turn a shape around the origin, but it can
+never move it (@fig-homog). In Lecture 6 we moved shapes with an addition
+instead. To make the move a matrix too, we add one coordinate.
 
 ::: {.callout-important title="Definition 7.1 — Homogeneous coordinates"}
 In **homogeneous coordinates**, the 2D point (x, y) is written with a third
@@ -61,8 +59,7 @@ needs w = 1.
 
 ::: {.check}
 (4, −2, 1), (0, 3, 1) and (0, 0, 1). Any 2 × 2 matrix times (0, 0) gives
-(0, 0): a matrix only multiplies, so it cannot add the fixed numbers of a
-move, and a 2 × 2 matrix cannot translate.
+(0, 0): the origin never moves, so a 2 × 2 matrix cannot translate.
 :::
 :::
 

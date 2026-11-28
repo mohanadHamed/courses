@@ -1,6 +1,6 @@
 ---
 title: "Homogeneous Coordinates and 3D Transformations"
-description: "Why a 2 × 2 matrix cannot move a shape, the third coordinate, the translation matrix, one matrix M = T × R × S, moving and scaling in 3D, and turning around the y-axis."
+description: "A third coordinate that makes every step a matrix, the translation matrix, one matrix M = T × R × S, moving and scaling in 3D, and turning around the y-axis."
 lesson: 7
 ilos: [C1]
 format: lesson-html
@@ -14,24 +14,24 @@ and exercises are in the lesson notes (PDF).
 
 {{< glossary homogeneous-coordinates translation-matrix transformation-matrix composite-transformation trs-matrix 3d scaling rotation-axis rotation-matrix forward-vector >}}
 
-## 7.1 Why a 2 × 2 matrix cannot move a shape
+## 7.1 A third coordinate: every step a matrix
 
-- Every 2 × 2 matrix sends (0, 0) to (0, 0): it can scale and turn, but
-  never move.
+- In Lecture 6 a **move** was an addition: (x, y) + (5, 2).
+- A **scale** and a **turn** were matrices: S × (x, y) and R × (x, y).
+- An engine wants every step as a matrix, to join them into one (7.3).
 - **Homogeneous coordinates:** the point (x, y) becomes **(x, y, 1)**.
-- Transformations then become 3 × 3 matrices; their last row is always
-  (0, 0, 1).
+- Then move, scale and turn are all 3 × 3 matrices. Their last row is
+  always (0, 0, 1).
 - To read the point again, drop the last 1: (7, 3, 1) is (7, 3).
 
-![A 3 × 3 matrix can move the origin.](images/homogeneous.png){width=92%}
+![Lecture 6: an addition and two matrices. Lecture 7: three matrices.](images/homogeneous.png){width=92%}
 
 ::: {.callout-warning title="Watch out!"}
 A point needs w = 1, not 0. With w = 0 the move is lost.
 :::
 
 ::: {.callout-note title="Do it · Add the third coordinate"}
-Write (4, −2), (0, 3) and (0, 0) in homogeneous coordinates. Then multiply
-any 2 × 2 matrix by (0, 0).
+Write (4, −2), (0, 3) and (0, 0) in homogeneous coordinates.
 
 ::: {.fill answer="(4, −2, 1)" hint="Add a third coordinate: w = 1 for a point."}
 What is (4, −2) in homogeneous coordinates? Type (x, y, w).
@@ -40,19 +40,19 @@ Why: A point gets the third coordinate 1: (4, −2, 1).
 :::
 
 ::: {.choice}
-What does any 2 × 2 matrix give for (0, 0)?
+Why does a point get the third coordinate 1?
 
-- [x] always (0, 0)
+- [x] so a move is a matrix too, like a scale and a turn
 
-  Why: Every row times (0, 0) is 0, so a 2 × 2 matrix cannot move the origin.
+  Why: With (x, y, 1), move, scale and turn are all 3 × 3 matrices.
 
-- [ ] (1, 1)
+- [ ] to make it a 3D point
 
-  Why: There are no 1s to add: every product with 0 is 0.
+  Why: It is still a 2D point: drop the 1 to read it.
 
-- [ ] it depends on the matrix
+- [ ] to move the point by 1
 
-  Why: Whatever its entries, a 2 × 2 matrix keeps (0, 0) still.
+  Why: The 1 moves nothing: (4, −2, 1) is still the point (4, −2).
 :::
 :::
 

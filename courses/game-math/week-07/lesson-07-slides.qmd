@@ -8,13 +8,13 @@ format: lesson-pptx
 
 {{< glossary homogeneous-coordinates translation-matrix trs-matrix 3d scaling rotation-axis rotation-matrix forward-vector >}}
 
-## 7.1 Why a 2 × 2 matrix cannot move
+## 7.1 A third coordinate: every step a matrix
 
 :::: {.columns}
 ::: {.column width="50%"}
-- Every 2 × 2 matrix sends the origin (0, 0) to the origin.
-- So a 2 × 2 matrix can scale and turn a shape, but it can never move it.
+- In Lecture 6, a move was an addition, but a scale and a turn were matrices.
 - In homogeneous coordinates, the point (x, y) becomes (x, y, 1).
+- Then a move, a scale and a turn are all 3 × 3 matrices.
 - **Do it:** Write (4, −2), (0, 3) and (0, 0) with three coordinates.
 
 ::: {.reveal}
@@ -40,12 +40,12 @@ The cannon of a ship is at (2, 1), and a point on the map is (7, 3, 1).
 ## Try it 1 · Three coordinates
 
 a) How do you write the point (2, 1) in homogeneous coordinates?
-b) What does any 2 × 2 matrix do to the point (0, 0)?
+b) Which step of Lecture 6 was an addition, not a matrix?
 c) What is the last row of a 3 × 3 transformation matrix?
 
 ::: {.answer}
 a) (2, 1, 1)
-b) It keeps it at (0, 0).
+b) The move (the translation).
 c) (0, 0, 1)
 :::
 

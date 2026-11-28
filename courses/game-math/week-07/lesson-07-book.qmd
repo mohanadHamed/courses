@@ -1,6 +1,6 @@
 ---
 title: "Homogeneous Coordinates and 3D Transformations"
-description: "Lesson notes · Why a 2 × 2 matrix cannot move a shape, the third coordinate, the translation matrix, one matrix M = T × R × S, moving and scaling in 3D with 4 × 4 matrices, and turning around the y-axis."
+description: "Lesson notes · A third coordinate that makes every step a matrix, the translation matrix, one matrix M = T × R × S, moving and scaling in 3D with 4 × 4 matrices, and turning around the y-axis."
 lesson: 7
 ilos: [C1]
 format: lesson-typst
@@ -21,13 +21,14 @@ y-axis. Every section ends with a short task.
 
 {{< glossary homogeneous-coordinates translation-matrix transformation-matrix composite-transformation trs-matrix 3d scaling rotation-axis rotation-matrix forward-vector >}}
 
-## 7.1 Why a 2 × 2 matrix cannot move a shape
+## 7.1 A third coordinate: every step a matrix
 
-Every 2 × 2 matrix sends the origin to the origin:
-$\begin{bmatrix} a & b \\ c & d \end{bmatrix}\begin{bmatrix} 0 \\ 0 \end{bmatrix} = \begin{bmatrix} 0 \\ 0 \end{bmatrix}$.
-So a 2 × 2 matrix can scale and turn a shape around the origin, but it can
-never move it (@fig-homog). In Lecture 6 we moved shapes with an addition
-instead. To make the move a matrix too, we add one coordinate.
+In Lecture 6 the three steps were not the same kind. The move was an
+addition, (x, y) + (5, 2). The scale and the turn were matrices,
+S × (x, y) and R × (x, y). A game engine wants every step as a matrix:
+then it can join a scale, a turn and a move into one matrix (Section 7.3)
+and use that one matrix for every vertex. The trick is one more
+coordinate, always 1 (@fig-homog).
 
 ::: {.callout-important title="Definition 7.1 — Homogeneous coordinates"}
 In **homogeneous coordinates**, the 2D point (x, y) is written with a third
@@ -37,7 +38,7 @@ Transformations of 2D points then become 3 × 3 matrices. The last row of
 these matrices is always (0, 0, 1), so w stays 1.
 :::
 
-![A 2 × 2 matrix keeps the origin in place. With the extra 1, a 3 × 3 matrix can move the origin to (5, 2).](images/homogeneous.png){#fig-homog width=96%}
+![In Lecture 6 a move is an addition, and a scale and a turn are matrices. With the extra 1, all three are 3 × 3 matrices.](images/homogeneous.png){#fig-homog width=96%}
 
 ::: {.callout-note title="Example 7.1 — Writing points with w = 1"}
 1. The cannon at (2, 1) becomes (2, 1, 1).
@@ -53,13 +54,14 @@ needs w = 1.
 
 ::: {.callout-note title="Do it · Add the third coordinate"}
 1. Write the points (4, −2), (0, 3) and (0, 0) in homogeneous coordinates.
-2. Multiply any 2 × 2 matrix you like by (0, 0). What do you always get?
+2. In Lecture 6, which step was an addition, not a matrix: the move, the
+   scale or the turn?
 
-*Your result:* three points with three coordinates, and one sentence.
+*Your result:* three points with three coordinates, and one word.
 
 ::: {.check}
-(4, −2, 1), (0, 3, 1) and (0, 0, 1). Any 2 × 2 matrix times (0, 0) gives
-(0, 0): the origin never moves, so a 2 × 2 matrix cannot translate.
+(4, −2, 1), (0, 3, 1) and (0, 0, 1). The move was an addition; with the
+third coordinate it becomes a matrix too (Section 7.2).
 :::
 :::
 

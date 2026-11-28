@@ -16,8 +16,8 @@ and exercises are in the lesson notes (PDF).
 
 ## 7.1 Why a 2 × 2 matrix cannot move a shape
 
-- Every 2 × 2 matrix sends (0, 0) to (0, 0): it can scale and turn, but
-  never move.
+- A 2 × 2 matrix only multiplies (a × x + b × y): it can scale and turn,
+  but it cannot add the fixed numbers of a move (x + 5).
 - **Homogeneous coordinates:** the point (x, y) becomes **(x, y, 1)**.
 - Transformations then become 3 × 3 matrices; their last row is always
   (0, 0, 1).
@@ -44,7 +44,7 @@ What does any 2 × 2 matrix give for (0, 0)?
 
 - [x] always (0, 0)
 
-  Why: Every row times (0, 0) is 0, so a 2 × 2 matrix cannot move the origin.
+  Why: Every product with 0 is 0: a matrix multiplies, so it cannot add the + 5 that moves the origin.
 
 - [ ] (1, 1)
 

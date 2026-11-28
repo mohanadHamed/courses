@@ -48,25 +48,25 @@ Why: (2 − 3, 2 + 1) = (−1, 3), the same as the lab.
 
 ### Why a 2 × 2 matrix cannot translate
 
-- Each part of M × (x, y) is (a number × x) + (a number × y).
-- At the origin x = 0 and y = 0, so every product is 0.
+- A translation **adds** fixed numbers: x + 5 and y + 2.
+- A 2 × 2 matrix only **multiplies**, then adds the products:
+  a × x + b × y and c × x + d × y.
+- Every term has x or y in it. There is no place for a fixed + 5.
+- Multiplying **scales** a number; adding **shifts** it.
 
-| Matrix (its two rows) | × (0, 0) | Result |
+| Corner | Translation: x + 5 | Matrix with a = 6: 6 × x |
 |---|---|---|
-| (1, 0) and (0, 1) | 1 × 0 + 0 × 0 and 0 × 0 + 1 × 0 | (0, 0) |
-| (2, 1) and (3, 4) | 2 × 0 + 1 × 0 and 3 × 0 + 4 × 0 | (0, 0) |
-| (−5, 7) and (9, 3) | −5 × 0 + 7 × 0 and 9 × 0 + 3 × 0 | (0, 0) |
+| (1, 0) | 1 + 5 = **6** | 6 × 1 = **6**: right |
+| (2, 0) | 2 + 5 = **7** | 6 × 2 = **12**: wrong |
+| (0, 0) | 0 + 5 = **5** | 6 × 0 = **0**: wrong |
 
-: Three matrices, one result: (0, 0) stays at (0, 0).
+: The move (5, 2), x only. On these corners y = 0, so a matrix gives a × x.
 
-- The move (5, 2) must take (0, 0) to **(5, 2)**. No 2 × 2 matrix does it.
-- A matrix can fit one corner, but not the shape. The move (5, 2) takes
-  (1, 0) to (6, 2) and (0, 1) to (5, 3).
-- The rows (6, 0) and (2, 1): (1, 0) → (6 × 1 + 0 × 0, 2 × 1 + 1 × 0) =
-  **(6, 2)**. Right!
-- The same matrix: (0, 1) → (6 × 0 + 0 × 1, 2 × 0 + 1 × 1) = **(0, 1)**,
-  not (5, 3). Wrong.
-- Lecture 7 solves this with a third coordinate.
+- × 6 fits one corner only. No number a gives x + 5 for every x.
+- (0, 0) shows it best: any number × 0 is 0. A matrix leaves (0, 0) where
+  it is, but the move must shift it to (5, 2).
+- Lecture 7 adds a third coordinate, always 1. Then a matrix can add:
+  5 × 1 = 5.
 
 ::: {.callout-tip title="Try it 1 · Translation"}
 Choose the right answer.
@@ -83,9 +83,9 @@ A corner must go from (2, 5) to (7, 1). What is the move?
     Why: new − old = (7 − 2, 1 − 5).
 
 Why can a 2 × 2 matrix not translate?
-:   it always keeps (0, 0) at (0, 0)
+:   it only multiplies; it cannot add a fixed number
 
-    Why: any matrix × (0, 0) gives (0, 0).
+    Why: a × x + b × y has no fixed part, so it cannot add the + 5 of a move.
 :::
 :::
 

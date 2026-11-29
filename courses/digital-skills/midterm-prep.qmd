@@ -1,6 +1,6 @@
 ---
 title: "Midterm Exam Preparation"
-description: "Units 1–4 · A review PDF and a practice exam: 30 random questions in 50 minutes, each answer marked at once with its reason in English and Arabic."
+description: "Units 1–4 · The midterm exam of 29 November 2026 with its answers, a review PDF and a practice exam: 30 random questions in 50 minutes, each answer with its reason in English and Arabic."
 format: lesson-html
 paged: false
 toc: false
@@ -23,6 +23,27 @@ The midterm exam covers **Units 1–4** (Lectures 1–4 and Online activities
 :::
 
 [⬇ Review PDF: Units 1–4](week-08/files/digital_skills_midterm_review.pdf){.btn .mq-pdf}
+
+## Midterm exam · 29 November 2026 {#midterm-exam}
+
+The midterm exam is over. Tap the button below to see its 45 questions, each
+with its right answer and the reason in English and Arabic, like the review
+at the end of the practice exam.
+
+::: {dir="rtl" lang="ar" .mq-ar}
+انتهى الامتحان النصفي (يوم 29 تشرين الثاني 2026). اضغط الزر أدناه لترى أسئلته
+الـ45، مع الإجابة الصحيحة لكل سؤال والسبب بالعربية والإنجليزية.
+:::
+
+```{=html}
+<div id="me-app" class="mq"><p>Loading the exam …</p></div>
+<style>
+.me-unit { color: #a33a0b; margin: 1.2rem 0 0.2rem; font-size: 1.15rem; }
+.me-list .mq-opts { margin: 0.3rem 0 0.2rem; }
+.me-list .mq-opt { cursor: default; padding: 0.4rem 0.7rem; }
+.me-list .mq-opt.mq-off { opacity: 0.7; }
+</style>
+```
 
 ## Practice exam
 
@@ -89,4 +110,6 @@ The midterm exam covers **Units 1–4** (Lectures 1–4 and Online activities
 </style>
 <script src="week-08/sims/midterm-bank.js"></script>
 <script src="week-08/sims/midterm-quiz.js"></script>
+<script src="week-08/sims/midterm-exam-data.js"></script>
+<script src="week-08/sims/midterm-exam.js"></script>
 ```

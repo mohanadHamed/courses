@@ -582,3 +582,11 @@ every calendar week, by hand, with the university's template.
   are not on the site", asked by the teacher. Only the compulsory topics of
   the course plan: nothing on the optional Extra (the AI of tutudocs.com), no lists, Table Design or Tab in a table (neither syllabus row 4 nor the worksheet of Lecture 4 has them), and no phone calendar or scans (the teacher's decision). Every question (practice and exam) says where it happens ("In Microsoft Word, …"), is a real situation that tests the idea or the basic skill, never where a button is, uses very simple English in short sentences ("In Word: …", about 13 words a question; the questions in English only; the practice reasons also in Arabic), so that a student with very basic English and the digital skills passes. No AI-only question: AI is always joined to an Office skill (a draft edited in Word, a total checked in Excel, no personal data from an Excel list).
   The exam bank (60 questions, 10 medium; Word and an Aiken file for the Moodle import) is private (`courses-private`, `midterm/`). No exam question repeats a practice question (the same situation and answer): the exam asks the same ideas in new situations, or from the other side (the teacher's request of 2026-11-27).
+
+- 2026-11-29 (the teacher's request, the day of the midterm): after the
+  exam, its 45 questions are on the preparation page, in the section
+  "Midterm exam · 29 November 2026" (`#midterm-exam`): a button shows them
+  by unit, each with its right answer and the reason in English and Arabic
+  (`week-08/sims/midterm-exam-data.js`, from the Moodle Aiken file of the
+  exam; `midterm-exam.js`). The options keep the order of that file. The
+  15 questions of the bank that the exam did not use stay private.

@@ -1601,7 +1601,9 @@ platform, in the university template. The section text is in **Arabic**
 
 Assignment solutions and marking notes, exam questions, question banks, grades,
 student data, official internal university documents (also the syllabus
-tables of the course package). Those live elsewhere, privately. Homework *tasks* are public (see "Homework").
+tables of the course package). The one exception is an exam that is over
+and that the teacher asks to publish with its answers (Digital Skills
+midterm, 29 November 2026); the rest of its bank stays private. Those live elsewhere, privately. Homework *tasks* are public (see "Homework").
 Nothing unfinished goes to `main`: the PR review is the check (see "Release:
 no drafts").
 

@@ -113,7 +113,7 @@ Course-specific rules only. Global rules are in the root `AUTHORING.md`.
     10, 2), with a new poster and recording.
 
 - 2026-12-04 (the teacher's request, before the paper midterm): a midterm
-  preparation page (`midterm-prep.qmd`, a card after Unit 7 on the
+  preparation page (`midterm-prep.qmd`, a card after Unit 6 on the
   course page) with a practice exam like the paper exam of Units 1–6: the
   same parts, the same kinds of questions and the same marks (A 11 multiple choice with three options, B a story in order 4, C a story map, INT. or EXT., shot sizes, an animatic and a gameplay panel 15),
   50 minutes, one try for each question (Check), the marks, the right

@@ -132,7 +132,7 @@ Mathematics: LaTeX math (`$…$`) in the notes; plain text with
   `BEFORE_PICTURES` and get their pictures when they are next rewritten.
 
 - 2026-12-04 (the teacher's request, before the paper midterm): a midterm
-  preparation page (`midterm-prep.qmd`, a card after Unit 7 on the
+  preparation page (`midterm-prep.qmd`, a card after Unit 6 on the
   course page) with a practice exam like the paper exam of Units 1–6: the
   same parts, the same kinds of questions and the same marks (A 10 multiple choice, B matching sin, cos and tan 3, C five questions with steps 17),
   50 minutes, one try for each question (Check), the marks, the right

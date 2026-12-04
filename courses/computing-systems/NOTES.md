@@ -76,3 +76,15 @@ Course-specific rules only. Global rules are in the root `AUTHORING.md`.
   studio with one Windows laptop, a checklist before the stores, and a test
   table of four setups; each has two or three changes to try with closed
   answers.
+
+- 2026-12-04 (the teacher's request, before the paper midterm): a midterm
+  preparation page (`midterm-prep.qmd`, a card after Unit 6 on the
+  course page) with a practice exam like the paper exam of Units 1–6: the
+  same parts, the same kinds of questions and the same marks (A 11 multiple choice, B Android or iOS 3, C five short questions 16),
+  50 minutes, one try for each question (Check), the marks, the right
+  answer and the steps at once, and the mark by part and by unit at the
+  end. Every exam is a new random set from the bank
+  (`prep/midterm-bank.js`, engine `shared/sims/paper-prep.js`), the calculations with new numbers each time. The
+  questions are like the exam's, never the same: other situations and numbers; the exam and its
+  answers stay private. An exception to "Exams are not on the site", asked
+  by the teacher, as in Digital Skills.

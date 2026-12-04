@@ -254,7 +254,11 @@ absent students study with it.
   file at the beginning of the same scene. The first number of a file's
   name is the scene where it starts (`scene-01.m4a`, then `scene-07.m4a`);
   what the earlier file holds after the end of scene 6 is left out. One
-  file for each scene works too. The recordings stay private
+  file for each scene works too, and then **every word is kept**: a
+  recording of one scene is never cut, so a sentence that the teacher adds
+  after a pause stays in the video, and the scene lasts as long as the
+  voice (the fix of 2026-12-04: the end of such a file was taken for a
+  scene read again, and dropped). The recordings stay private
   (`lab-materials/LabN_voice/`). The reading sheet (`LabN_Video_Script.pdf`,
   private) shows each scene's number, its words and its last picture.
 - **Clean the recording first** (the teacher's request of 2026-11-21: the

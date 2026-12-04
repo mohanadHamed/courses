@@ -172,7 +172,8 @@ let maxPause = Double(ProcessInfo.processInfo.environment["MAX_PAUSE"] ?? "") ??
 // more) that fit best: each scene about as long as its text (the speed of
 // the whole recording), and longer pauses first. When a later file starts at
 // a later scene (the teacher stopped after a mistake), the end of this one
-// may be left out: the scene that was stopped and read again.
+// may be left out: the scene that was stopped and read again. A recording of
+// one scene only is never cut: all of it is the scene.
 func splitScenes(_ url: URL, _ sc: [[String]], mayDropTail: Bool) throws -> [Part] {
   let loud = try speech(url)
   guard let first = loud.firstIndex(of: true), let last = loud.lastIndex(of: true) else {
@@ -259,7 +260,11 @@ var parts: [Int: Part] = [:]
 let starts = recordings.keys.sorted()
 for (j, s) in starts.enumerated() where s >= 1 && s <= scenes.count {
   let upto = j + 1 < starts.count ? min(starts[j + 1] - 1, scenes.count) : scenes.count
-  for (o, part) in try splitScenes(recordings[s]!, Array(scenes[(s - 1)..<upto]), mayDropTail: upto < scenes.count).enumerated() { parts[s + o] = part }
+  // Only a recording of several scenes may lose its end (a scene stopped and
+  // read again in the next file). A recording of one scene is kept whole: the
+  // teacher may add a sentence after a pause, and nothing he says is cut.
+  let many = upto > s
+  for (o, part) in try splitScenes(recordings[s]!, Array(scenes[(s - 1)..<upto]), mayDropTail: many && upto < scenes.count).enumerated() { parts[s + o] = part }
 }
 
 var recorded = 0

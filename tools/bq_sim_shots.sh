@@ -1,24 +1,33 @@
 #!/bin/sh
-# The screens of the Big Data Lab 2 worksheet: each one is the BigQuery Lab
-# simulator itself (courses/big-data/week-02/sims/bq-lab2.html?shot=<name>),
-# with its orange numbers, taken with headless Chrome. The worksheet is done
-# on this simulator (no Google account), so its pictures match it exactly.
+# The screens of the Big Data worksheets (Labs 2 and 3): each one is a
+# simulator of the page itself (<sim>.html?shot=<name>), with its orange
+# numbers, taken with headless Chrome. The worksheet is done on these
+# simulators (no Google account), so its pictures match them exactly.
 #
 #   python3 -m http.server 8765 --bind 127.0.0.1 &     # from the project root (or BASE=<url of _site>)
 #   sh tools/bq_sim_shots.sh                           # every screen
-#   sh tools/bq_sim_shots.sh count                     # one screen
+#   sh tools/bq_sim_shots.sh bq2-count                 # one screen
 set -e
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-BASE="${BASE:-http://127.0.0.1:8765}/courses/big-data/week-02/sims/bq-lab2.html"
-OUT="courses/big-data/week-02/images"
-# name:height (the width is 1000)
-SHOTS="menu-ds:330 dataset:600 menu-tbl:330 upload:600 picker:600 table:600 schema:470 details:430 preview:470 where:600"
+BASE="${BASE:-http://127.0.0.1:8765}/courses/big-data"
+# picture:week/simulator:shot:height (the width is 1000)
+SHOTS="
+bq2-menu-ds:week-02/bq-lab2:menu-ds:330 bq2-dataset:week-02/bq-lab2:dataset:600 bq2-menu-tbl:week-02/bq-lab2:menu-tbl:330
+bq2-upload:week-02/bq-lab2:upload:600 bq2-picker:week-02/bq-lab2:picker:600 bq2-table:week-02/bq-lab2:table:600
+bq2-schema:week-02/bq-lab2:schema:470 bq2-details:week-02/bq-lab2:details:430 bq2-preview:week-02/bq-lab2:preview:470
+bq2-where:week-02/bq-lab2:where:600
+bq3-open:week-03/bq-lab3:open:470 bq3-where:week-03/bq-lab3:where:600
+dash-add:week-03/dash-lab:add:470 dash-menu:week-03/dash-lab:menu:380 dash-score:week-03/dash-lab:score:470
+dash-series:week-03/dash-lab:series:600 dash-bar:week-03/dash-lab:bar:760 dash-control:week-03/dash-lab:control:520
+dash-filter:week-03/dash-lab:filter:760 dash-view:week-03/dash-lab:view:760
+"
 PROFILE=$(mktemp -d)
 for s in $SHOTS; do
-  name=${s%%:*}; h=${s##*:}
-  [ -n "$1" ] && [ "$1" != "$name" ] && continue
+  pic=${s%%:*}; rest=${s#*:}; sim=${rest%%:*}; rest=${rest#*:}; name=${rest%%:*}; h=${rest##*:}
+  [ -n "$1" ] && [ "$1" != "$pic" ] && continue
+  week=${sim%%/*}
   "$CHROME" --headless=new --user-data-dir="$PROFILE" --hide-scrollbars --force-device-scale-factor=1.5 \
-    --window-size=1000,"$h" --virtual-time-budget=8000 --screenshot="$OUT/bq2-$name.png" "$BASE?shot=$name" 2>/dev/null
-  echo "$OUT/bq2-$name.png"
+    --window-size=1000,"$h" --virtual-time-budget=8000 --screenshot="courses/big-data/$week/images/$pic.png" "$BASE/$week/sims/${sim#*/}.html?shot=$name" 2>/dev/null
+  echo "courses/big-data/$week/images/$pic.png"
 done
 rm -rf "$PROFILE"

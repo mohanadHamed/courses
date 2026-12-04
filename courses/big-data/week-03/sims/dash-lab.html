@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Dashboard Lab: your first dashboard</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <link rel="stylesheet" href="dash-lab.css">
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Dashboard Lab: your first dashboard</h1>
+  <p class="hint">A simulator of <b>Looker Studio</b>, a free dashboard tool. The data is your table <b>sales</b> (1 row in every 25 of the real file). Your work stays in this browser until you click <b>Start again</b>.</p>
+  <div class="dash" id="dash"></div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <div class="row"><button id="reset" type="button" class="ghost">Start again</button></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script src="../../../../shared/sims/bq-engine.js"></script>
+<script src="dash-charts.js"></script>
+<script src="dash-lab.js"></script>
+</body>
+</html>

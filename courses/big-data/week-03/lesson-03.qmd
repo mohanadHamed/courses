@@ -1,0 +1,191 @@
+---
+title: "Process and Analyse: From a Query to a Dashboard in Looker Studio"
+description: "Filter the sales of the online shop with WHERE, then build a dashboard: key numbers (KPIs), the revenue of each month and of each country, and a filter. The big picture first, then step by step together on the simulators of this page."
+lesson: 3
+ilos: [C1]
+# The lab model for business students (courses/big-data/NOTES.md): no
+# Google account; the big picture first (the teacher, 5–10 minutes, a
+# one-click simulator), then the steps screen by screen, then "Do it" on the
+# BigQuery Lab and the Dashboard Lab (a simulator of Looker Studio). The
+# students type only SELECT … FROM … WHERE; the totals of each month and
+# each country come from the dashboard tool (a dimension and a metric).
+lab: true
+lab-app: "the BigQuery Lab and the Dashboard Lab (simulators, on this page)"
+format: lesson-html
+---
+
+## Before the lab: the video
+
+::: {.prep-video}
+Watch it **before the lab**: the ideas of today, then what you do in the
+lab. In Arabic, with the words of the lab in English.
+
+{{< watch file="videos/lab3-intro.mp4" captions="videos/lab3-intro.vtt" poster="videos/lab3-intro.png" script="videos/lab3-intro-script.txt" title="Lab 3 before the lab: from a query to a dashboard" length="5:15" lang="ar" >}}
+:::
+
+## Today in the lab
+
+::: {.lab-plan}
+1. **The big picture** (your teacher, 5–10 minutes): the whole lab in
+   three clicks.
+2. **Step by step, together** (about 30 minutes): a query on the
+   **BigQuery Lab**, then a dashboard on the **Dashboard Lab**. No Google
+   account, nothing to sign in.
+3. **At the end:** your score at the bottom of this page; show your teacher.
+:::
+
+![Today: your first dashboard, from the table of sales of Lab 2.](images/dash-view.png){width=60%}
+
+## Key terms
+
+{{< glossary filter-data kpi bi-dashboard chart-dimension chart-metric >}}
+
+## 3.1 The big picture: filter, sum up, show
+
+### On the simulator
+
+- **Filter:** keep only the rows you need, with **WHERE**.
+- **Sum up:** one total for each month, each country. The dashboard tool
+  does it for you.
+- **Show:** a **dashboard**: the key numbers (**KPIs**) and charts on one
+  page.
+
+::: {.sim-part}
+{{< sim file="sims/big-picture.html" poster="sims/big-picture.png" title="Lab 3 in three clicks: filter, sum up, show" height="880" >}}
+:::
+
+::: {.callout-tip title="Try it 1 · A KPI"}
+Choose the right answer.
+
+::: {.match extra="A list of all the sales|A query with WHERE"}
+The manager of the shop wants one number that tells how the business is doing. What is it called?
+:   A KPI, for example the total revenue
+
+    Why: a KPI (key performance indicator) is one number that the business watches, such as the revenue, the orders or the customers.
+:::
+:::
+
+## 3.2 Filter with WHERE
+
+### The idea
+
+- Your table **sales** from Lab 2 is ready.
+- **WHERE** keeps only the rows you need: the sales in Germany.
+- Text goes in quotes, written exactly: **'Germany'**.
+
+### The query, line by line
+
+```sql
+SELECT Description, Quantity, Price
+FROM shop.sales
+WHERE Country = 'Germany';
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `SELECT Description, Quantity, Price` | Show these three **columns**. |
+| `FROM shop.sales` | From the table **sales** in the dataset **shop**. |
+| `WHERE Country = 'Germany';` | Only the **rows** of Germany. `;` ends it. |
+:::
+
+### The steps, screen by screen: Task 1
+
+:::: {.word-part data-app="BigQuery Lab (this page)"}
+Where to click, before you do it in 3.4. The **orange numbers** show the
+order.
+
+::: {.screens}
+![[1]{.step-n} The table **sales**. [2]{.step-n} **Preview**: its first rows.](images/bq3-open.png)
+
+![[1]{.step-n} The query. [2]{.step-n} **Run**. [3]{.step-n} **Results**: the sales in Germany.](images/bq3-where.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 2 · Text in WHERE"}
+Choose the right answer.
+
+::: {.match extra="An error message|All the rows"}
+A student types WHERE Country = 'germany' (a small g). What happens?
+:   0 rows, with no error
+
+    Why: a text value must be written exactly as in the table: 'Germany' with a capital G. The query runs, but no row matches.
+:::
+:::
+
+## 3.3 KPIs and a dashboard
+
+### The idea
+
+- A chart has a **dimension** (the groups: each month, each country) and
+  a **metric** (the number of each group: the revenue).
+- **Scorecard**: one KPI. **Time series**: each month. **Bar chart**: the
+  countries.
+- A **filter** (a drop-down list) is a WHERE without typing.
+
+### The steps, screen by screen: Tasks 2 and 3
+
+:::: {.word-part data-app="Dashboard Lab (this page)"}
+A simulator of **Looker Studio**, a free dashboard tool. The data is your
+table **sales**.
+
+::: {.screens}
+![[1]{.step-n} **BigQuery** [2]{.step-n} **big-data-lab** [3]{.step-n} **shop** [4]{.step-n} **sales** [5]{.step-n} **Add**.](images/dash-add.png)
+
+![[1]{.step-n} **Add a chart**. [2]{.step-n} **Scorecard**.](images/dash-menu.png)
+
+![[1]{.step-n} The scorecard. [2]{.step-n} **Metric**: **Revenue**.](images/dash-score.png)
+
+![[1]{.step-n} **Dimension**: **InvoiceDate**. [2]{.step-n} **Metric**: **Revenue**. [3]{.step-n} The time series.](images/dash-series.png)
+
+![[1]{.step-n} **Dimension**: **Country**. [2]{.step-n} **Metric**: **Revenue**. [3]{.step-n} The bar chart.](images/dash-bar.png)
+
+![[1]{.step-n} **Add a control**. [2]{.step-n} The list. [3]{.step-n} **Control field**: **Country**.](images/dash-control.png)
+
+![[1]{.step-n} **Germany**. [2]{.step-n} Every chart shows Germany.](images/dash-filter.png)
+
+![[1]{.step-n} **View**: the dashboard of the manager.](images/dash-view.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 3 · Dimension and metric"}
+Choose the right answer.
+
+::: {.match extra="Dimension: Revenue; metric: Country|Dimension: Quantity; metric: Price"}
+A bar chart shows the revenue of each country. What are its dimension and its metric?
+:   Dimension: Country; metric: Revenue
+
+    Why: the dimension makes the groups (one bar for each country); the metric is the number of each group (the revenue).
+:::
+:::
+
+## 3.4 Do it: the BigQuery Lab and the Dashboard Lab
+
+Now each student does Tasks 1 to 3, together with the teacher. Under each
+simulator, every step has its details, and **Show me** opens its screen.
+Your work stays in this browser. The same steps are on your
+**worksheet**.
+
+**Task 1: the BigQuery Lab** ([full page](sims/bq-lab3.html){target="_blank" rel="noopener"})
+
+::: {.sim-part}
+{{< sim file="sims/bq-lab3.html" poster="sims/bq-lab3.png" title="BigQuery Lab 3: filter the sales with WHERE" height="1000" >}}
+:::
+
+**Tasks 2 and 3: the Dashboard Lab** ([full page](sims/dash-lab.html){target="_blank" rel="noopener"})
+
+::: {.sim-part}
+{{< sim file="sims/dash-lab.html" poster="sims/dash-lab.png" title="Dashboard Lab: your first dashboard" height="1100" >}}
+:::
+
+## Summary {.summary}
+
+- Filter, sum up, show: WHERE keeps the rows you need, a dashboard tool sums them up, and a dashboard shows them.
+- Text in WHERE goes in quotes and is written exactly as in the table.
+- A KPI is one number that tells how the business is doing, shown on a scorecard.
+- Each chart has a dimension (the groups) and a metric (the number of each group).
+- A filter on a dashboard is a WHERE without typing; View shows the dashboard as a manager sees it.
+
+::: {.lab-score}
+Your score in this lab appears here: open the page in a browser.
+:::

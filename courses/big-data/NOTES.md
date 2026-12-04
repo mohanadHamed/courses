@@ -204,6 +204,21 @@ screens. The R labs (C3) stay on the real RStudio of the lab computers.
   `?shot=<name>&poster=1` gives a poster without numbers.
 - **The prep video** shows the simulator and its screens; no sign-in.
 
+## The Dashboard Lab (Lab 3, 2026-12-04)
+
+Lab 3 builds a dashboard on `week-03/sims/dash-lab.html`, a simulator of
+the editor of Looker Studio: Add data (BigQuery › big-data-lab › shop ›
+sales), Add a chart (Scorecard, Time series, Bar chart), the Properties
+panel (Dimension, Metric), Add a control (Drop-down list), View. The
+totals of each month and each country come from the tool, as in real
+Looker Studio: the student chooses a **dimension** (the groups) and a
+**metric** (Revenue = Quantity × Price, Quantity, Record Count, Orders,
+Customers), and types no SQL (`week-03/sims/dash-charts.js` sums up and
+draws). The SQL of Lab 3 is one `WHERE` on the BigQuery Lab (Task 1), and
+the drop-down filter shows the same rows without typing. The real numbers
+of the sample: revenue £403,621; Germany 333 rows, £8,537; November the
+best month; the United Kingdom most of the revenue.
+
 ## The prep video (since 2026-11-21)
 
 The course is blended: the coordinator's lectures, this lab, and offline

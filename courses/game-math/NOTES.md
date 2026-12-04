@@ -130,3 +130,15 @@ Mathematics: LaTeX math (`$…$`) in the notes; plain text with
   Cat: D), Lecture 3 (Turret Turn: drones B to F), Lecture 6 (6.5: C, H, P;
   Drawbridge: E, H) and Practice 2 (Activity 2: A, P). They are listed in
   `BEFORE_PICTURES` and get their pictures when they are next rewritten.
+
+- 2026-12-04 (the teacher's request, before the paper midterm): a midterm
+  preparation page (`midterm-prep.qmd`, a card after Unit 6 on the
+  course page) with a practice exam like the paper exam of Units 1–6: the
+  same parts, the same kinds of questions and the same marks (A 10 multiple choice, B matching sin, cos and tan 3, C five questions with steps 17),
+  50 minutes, one try for each question (Check), the marks, the right
+  answer and the steps at once, and the mark by part and by unit at the
+  end. Every exam is a new random set from the bank
+  (`prep/midterm-bank.js`, engine `shared/sims/paper-prep.js`), most questions made with new random numbers each time. The
+  questions are like the exam's, never the same: the same style with other numbers; the exam and its
+  answers stay private. An exception to "Exams are not on the site", asked
+  by the teacher, as in Digital Skills.

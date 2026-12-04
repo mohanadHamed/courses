@@ -111,3 +111,15 @@ Course-specific rules only. Global rules are in the root `AUTHORING.md`.
   - A simulator shows exactly the names and numbers of the text (Moon
     Diver: stage 1 The base, stage 2 The alarm; tension 3, 4, 5, 2, 7, 8,
     10, 2), with a new poster and recording.
+
+- 2026-12-04 (the teacher's request, before the paper midterm): a midterm
+  preparation page (`midterm-prep.qmd`, a card after Unit 6 on the
+  course page) with a practice exam like the paper exam of Units 1–6: the
+  same parts, the same kinds of questions and the same marks (A 11 multiple choice with three options, B a story in order 4, C a story map, INT. or EXT., shot sizes, an animatic and a gameplay panel 15),
+  50 minutes, one try for each question (Check), the marks, the right
+  answer and the steps at once, and the mark by part and by unit at the
+  end. Every exam is a new random set from the bank
+  (`prep/midterm-bank.js`, engine `shared/sims/paper-prep.js`), with the Arabic key words of the exam. The
+  questions are like the exam's, never the same: other stories, pictures and numbers; the exam and its
+  answers stay private. An exception to "Exams are not on the site", asked
+  by the teacher, as in Digital Skills.

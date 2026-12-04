@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: BigQuery Lab 3: filter the sales with WHERE</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <link rel="stylesheet" href="../../week-01/sims/bq-lab.css">
+  <link rel="stylesheet" href="bq-lab3.css">
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>BigQuery Lab 3: filter the sales with WHERE</h1>
+  <p class="hint">Your table <b>sales</b> from Lab 2 is ready. Ask it a question with <b>SELECT</b>, <b>FROM</b> and <b>WHERE</b>. Your work stays in this browser until you click <b>Start again</b>.</p>
+  <div class="bq" id="bq"></div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <div class="row"><button id="reset" type="button" class="ghost">Start again</button></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script src="../../../../shared/sims/vendor/sql-wasm.js"></script>
+<script src="../../../../shared/sims/bq-engine.js"></script>
+<script src="bq-lab3.js"></script>
+</body>
+</html>

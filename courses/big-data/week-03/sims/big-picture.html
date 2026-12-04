@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Lab 3 in three clicks: filter, sum up, show</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    /* The big picture of Lab 2, for the teacher on the smart screen: big
+       words, one click for each idea, the data and the questions ready. */
+    .bp-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 6px 0 12px; }
+    .sim button.bp-step { box-shadow: none; transform: none; } .sim button.bp-step:hover { background: #fff8f8; }
+    .sim button.bp-step { border: 2px solid #f1d3d3; border-radius: 14px; padding: 10px 12px; background: #fff; text-align: left; cursor: pointer; font: inherit; color: #2b1e1e; }
+    .bp-step b { display: block; font-size: 1.15rem; color: #c92a2a; }
+    .bp-step span { font-size: 0.88rem; color: #6f6262; }
+    .sim button.bp-step.on { border-color: #c92a2a; background: #fff0f0; box-shadow: 0 0 0 3px #ffa8a8; }
+    .bp-step.done b::after { content: " ✓"; color: #2f9e44; }
+    .sim button.bp-step:disabled { opacity: 0.45; cursor: default; }
+    @media (max-width: 640px) { .bp-flow { grid-template-columns: 1fr; } }
+    .bp-stage { border: 1px solid #dee2e6; border-radius: 12px; padding: 14px; background: #fffafa; min-height: 300px; }
+    .bp-say { font-size: 1.15rem; font-weight: 700; margin: 0 0 10px; }
+    .bp-say small { display: block; font-weight: 500; color: #6f6262; font-size: 0.92rem; margin-top: 3px; }
+    .bp-file { font-family: Consolas, Menlo, monospace; font-size: 0.86rem; background: #fff; border: 1px solid #ced4da; border-radius: 8px; padding: 8px 10px; overflow-x: auto; white-space: pre; line-height: 1.6; }
+    .bp-file .h { color: #c92a2a; font-weight: 800; }
+    .bp-file .c { color: #d9480f; font-weight: 800; }
+    .bp-scroll { overflow-x: auto; }
+    table.bp-t { border-collapse: collapse; font-size: 0.86rem; background: #fff; }
+    table.bp-t th, table.bp-t td { border: 1px solid #dee2e6; padding: 4px 8px; text-align: left; white-space: nowrap; }
+    table.bp-t th { background: #f1f3f5; }
+    table.bp-t th small { display: block; color: #1971c2; font-family: Consolas, Menlo, monospace; font-weight: 700; }
+    table.bp-t td.nul { color: #adb5bd; font-style: italic; }
+    .bp-count { font-size: 1.6rem; font-weight: 800; color: #2f9e44; margin: 8px 0 0; }
+    .bp-qs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .bp-qs button.on { background: #c92a2a; color: #fff; }
+    .bp-sql { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; align-items: baseline; background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 8px 12px; margin-bottom: 10px; }
+    .bp-sql code { font-family: Consolas, Menlo, monospace; font-size: 0.95rem; font-weight: 700; color: #3c4043; background: none; padding: 0; white-space: pre; }
+    .bp-sql span { color: #6f6262; font-size: 0.92rem; }
+    .bp-wait { color: #6f6262; font-style: italic; }
+    .bp-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+    @media (max-width: 640px) { .bp-two { grid-template-columns: 1fr; } }
+    .bp-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 8px; }
+    .bp-kpis > div, .bp-chart { background: #fff; border: 1px solid #dadce0; border-radius: 8px; }
+    .bp-chart { padding: 6px 8px; margin-bottom: 8px; }
+    .bp-chart b { font-size: 0.85rem; }
+    .bp-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; align-items: center; }
+    .bp-chips button.on { background: #c92a2a; color: #fff; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Lab 3 in three clicks: filter, sum up, show</h1>
+  <p class="hint">The whole lab in one picture: from the table of sales to a dashboard. Click the three steps in order. The data is your table <b>sales</b> (1 row in every 25 of the real file).</p>
+  <div class="bp-flow">
+    <button class="bp-step" data-s="0" type="button"><b>1 · Filter</b><span>Only the rows you need (WHERE)</span></button>
+    <button class="bp-step" data-s="1" type="button" disabled><b>2 · Sum up</b><span>One total for each month, each country</span></button>
+    <button class="bp-step" data-s="2" type="button" disabled><b>3 · Show</b><span>A dashboard: the numbers at a glance</span></button>
+  </div>
+  <div class="bp-stage" id="stage"><p class="bp-say">Click <b>1 · Filter</b>.<small>Every click shows one idea of today's lab.</small></p></div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <div class="row"><button id="reset" type="button" class="ghost">Start again</button></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script src="../../../../shared/sims/bq-engine.js"></script>
+<script src="dash-charts.js"></script>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const num = (n) => Number(n).toLocaleString("en-US");
+  let rows, st, D;
+  const reset = () => { st = { s: -1, seen: new Set(), country: "" }; };
+  const MISSIONS = [["<b>Filter</b>: the sales of one country", () => st.seen.has(0)], ["<b>Sum up</b>: the totals of each month and each country", () => st.seen.has(1)],
+    ["<b>Show</b>: the dashboard, and its filter", () => st.seen.has(2) && st.seen.has("filter")]];
+  function steps() {
+    const ol = $("#jobs"); ol.innerHTML = ""; let k = 0;
+    MISSIONS.forEach(([t, ok]) => { const li = document.createElement("li"); li.innerHTML = t; if (ok()) { li.className = "ok"; k++; } ol.appendChild(li); });
+    $("#progress").textContent = k + " of " + MISSIONS.length + " done";
+    document.querySelectorAll(".bp-step").forEach((b, i) => { b.classList.toggle("on", i === st.s); b.classList.toggle("done", st.seen.has(i)); b.disabled = i > 0 && !st.seen.has(i - 1); });
+    if (MISSIONS.every(([, ok]) => ok())) { $("#msg").className = "message good"; $("#msg").innerHTML = "<b>That is the whole lab: filter, sum up, show.</b> Now we do it step by step: a query in BigQuery, then a dashboard."; }
+  }
+  const say = (t) => { const m = $("#msg"); m.className = "message"; m.innerHTML = t; };
+  function show(s) {
+    st.s = s; st.seen.add(s);
+    const stage = $("#stage");
+    if (s === 0) {
+      const de = rows.filter((r) => r.country === "Germany");
+      stage.innerHTML = '<p class="bp-say">A question with <b>WHERE</b>: only the sales in Germany.<small>The query is ready; read each line with its meaning.</small></p>' +
+        '<div class="bp-sql"><code>SELECT Description, Quantity, Price</code><span>show these 3 columns</span><code>FROM shop.sales</code><span>from the table of the sales</span>' +
+        "<code>WHERE Country = 'Germany';</code><span>only the rows of Germany (text in quotes)</span></div>" +
+        '<div class="bp-scroll"><table class="bp-t"><tr><th>Description</th><th>Quantity</th><th>Price</th></tr>' +
+        de.slice(0, 5).map((r) => "<tr><td>" + esc(r.product) + "</td><td>" + r.qty + "</td><td>" + r.price + "</td></tr>").join("") + "</table></div>" +
+        '<div class="bp-count">' + num(de.length) + " rows out of " + num(rows.length) + "</div>";
+      say("<b>Filter:</b> from all the rows, only the ones you need. Next: <b>2 · Sum up</b>.");
+    }
+    if (s === 1) {
+      stage.innerHTML = '<p class="bp-say">A manager wants <b>totals</b>, not 21,019 rows: the revenue of each month, of each country.' +
+        "<small>Revenue = Quantity × Price. A dashboard tool sums it up for you: you choose the groups (a <b>dimension</b>) and the number (a <b>metric</b>).</small></p>" +
+        '<div class="bp-two"><div>' + D.table(rows, "month", "revenue", 13) + "</div><div>" + D.table(rows, "country", "revenue", 8) + "</div></div>";
+      say("<b>Sum up:</b> 21,019 rows became 13 months and a list of countries. Next: <b>3 · Show</b>.");
+    }
+    if (s === 2) dash();
+    steps();
+  }
+  function dash() {
+    const rs = st.country ? rows.filter((r) => r.country === st.country) : rows;
+    $("#stage").innerHTML = '<p class="bp-say">A <b>dashboard</b>: the key numbers (<b>KPIs</b>) and charts on one page.<small>Click a country: every number and chart changes. A filter is a WHERE without typing.</small></p>' +
+      '<div class="bp-chips"><b>Country:</b>' + ["", "United Kingdom", "Germany", "France"].map((c) => '<button type="button" class="ghost' + (c === st.country ? " on" : "") + '" data-c="' + c + '">' + (c || "All") + "</button>").join("") + "</div>" +
+      '<div class="bp-kpis"><div>' + D.scorecard(rs, "revenue") + "</div><div>" + D.scorecard(rs, "orders") + "</div><div>" + D.scorecard(rs, "customers") + "</div></div>" +
+      '<div class="bp-two"><div class="bp-chart"><b>Revenue by month</b>' + D.line(rs, "revenue", { w: 440, h: 200 }) + '</div><div class="bp-chart"><b>Revenue by country</b>' + D.bars(rs, "country", "revenue", { w: 440, top: 7, labelW: 120 }) + "</div></div>";
+    say(st.country ? "Only <b>" + esc(st.country) + "</b>. Click <b>All</b> to see every country again." : "<b>Show:</b> November is the best month (gifts before Christmas), and the United Kingdom brings most of the money. Click a country.");
+  }
+  document.querySelector(".bp-flow").addEventListener("click", (e) => { const b = e.target.closest(".bp-step"); if (b && !b.disabled && rows) show(Number(b.dataset.s)); });
+  $("#stage").addEventListener("click", (e) => { const b = e.target.closest("[data-c]"); if (!b) return; st.country = b.dataset.c; if (st.country) st.seen.add("filter"); dash(); steps(); });
+  $("#reset").addEventListener("click", () => { reset(); $("#stage").innerHTML = '<p class="bp-say">Click <b>1 · Filter</b>.</p>'; say("Start: click <b>1 · Filter</b>."); steps(); });
+  reset(); steps(); say("Opening the data…");
+  (async () => {
+    D = window.DashCharts; rows = await D.load("../../week-02/sims/online_retail_2010.csv");
+    say("Start: click <b>1 · Filter</b>.");
+    if (/demo/.test(location.search)) { show(0); show(1); show(2); }
+  })().catch((e) => say("The simulator could not start: " + esc(e.message) + ". Reload the page."));
+})();
+</script>
+</body>
+</html>

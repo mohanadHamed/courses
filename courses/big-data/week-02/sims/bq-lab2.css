@@ -73,3 +73,5 @@ body.shot .bq .b-sub button.b-mkhost { margin-right: 10px; }
 .jobs .b-show summary { cursor: pointer; color: #1a73e8; font-weight: 700; font-size: 0.85rem; display: inline-block; }
 .jobs .b-show summary::before { content: "📷 "; }
 .jobs .b-show img { display: block; max-width: 100%; border: 1px solid #ced4da; border-radius: 6px; margin: 6px 0; }
+/* The number of an orange mark is never styled as a field label. */
+.bq .b-field > .b-mk { display: block; color: #fff; font: 700 14px/24px Arial, sans-serif; margin: 0; }

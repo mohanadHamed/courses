@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prep video: Lab 3, from a query to a dashboard</title>
+<!-- The pictures of the prep video of Big Data Lab 3 (courses/big-data/NOTES.md,
+     "The prep video"). One scene for each scene of lab3-intro-script.txt
+     (Arabic, read by the teacher); the words on screen are in English, the
+     words of the lab. The pictures of the lab are the BigQuery Lab simulator
+     itself (no Google account since Lab 2). make-course-video.sh makes the video. -->
+</head>
+<body>
+<script>
+window.VIDEO = { label: "Big Data · Lab 3", title: "Filter, sum up, show: from a query to a dashboard", captions: false,
+  colors: { accent: "#C92A2A", accent2: "#FFA8A8", soft: "#FFF0F0", page: "#FFFAFA", line: "#F1D3D3", ink: "#2B1E1E", grey: "#6F6262" },
+  scenes: [] };
+</script>
+<script src="../../../../shared/sims/recordings/video-kit.js"></script>
+<script>
+const { C, text, spans, rect, pill, arrow, show, group, el, image, code } = VK;
+const IMG = (n) => "../images/" + n;
+const SIM = (n) => "../sims/" + n;
+const Q = ["SELECT Description, Quantity, Price", "FROM shop.sales", "WHERE Country = 'Germany';"];
+const ORDER = { 1: "1", 2: "2", 0: "3" };
+const GREEN = "#2F9E44";
+
+function head(g, s, o = {}) { return text(g, 60, o.y || 110, s, { size: o.size || 44, weight: 800, fill: C.accent, o: o.o }); }
+// A note: one line of text in a soft box.
+function note(g, x, y, s, o = {}) {
+  const size = o.size || 28, w = o.w || s.length * size * 0.52 + 44;
+  const gg = group(g, o);
+  rect(gg, x, y, w, size + 30, { fill: o.fill || C.soft, stroke: "none", r: 14 });
+  rect(gg, x, y, 8, size + 30, { fill: o.barColor || C.accent, r: 4 });
+  text(gg, x + 26, y + size + 7, s, { size, weight: o.weight || 700, mono: o.mono, fill: C.ink });
+  return gg;
+}
+const good = (g, x, y, s, o = {}) => note(g, x, y, s, Object.assign({ fill: "#EBFBEE", barColor: GREEN }, o));
+// A small table: head, rows, widths; o.mark: a column to light; o.bad: rows to cross out.
+function tbl(g, x, y, headRow, rows, widths, o = {}) {
+  const gg = group(g, o), rh = o.rh || 38, size = o.size || 20;
+  let cx = x;
+  headRow.forEach((h, c) => { rect(gg, cx, y, widths[c], rh, { fill: "#F1F3F5", stroke: "#DEE2E6", sw: 1, r: 0 });
+    text(gg, cx + 10, y + rh * 0.68, h, { size: size * 0.9, weight: 800, mono: true }); cx += widths[c]; });
+  rows.forEach((r, i) => {
+    cx = x;
+    const bad = (o.bad || []).includes(i);
+    r.forEach((v, c) => {
+      rect(gg, cx, y + rh * (i + 1), widths[c], rh, { fill: bad ? "#FFF5F5" : "#fff", stroke: "#DEE2E6", sw: 1, r: 0 });
+      text(gg, cx + 10, y + rh * (i + 1) + rh * 0.68, v, { size, weight: c === o.mark ? 800 : 600, mono: true,
+        fill: v === "null" ? "#ADB5BD" : c === o.mark ? C.accent : bad ? "#C92A2A" : C.ink });
+      cx += widths[c];
+    });
+    if (bad) rect(gg, x, y + rh * (i + 1) + rh / 2 - 1.5, widths.reduce((a, b) => a + b, 0), 3, { fill: "#C92A2A", r: 1 });
+  });
+  return gg;
+}
+function card(g, x, y, w, h, title, lines, o = {}) {
+  const gg = group(g, o);
+  rect(gg, x, y, w, h, { fill: C.paper, stroke: C.line, r: 16 });
+  pill(gg, x + 18, y + 18, title, { size: 22, fill: o.fill || C.accent, ink: "#fff" });
+  lines.forEach((s, i) => text(gg, x + 22, y + 100 + i * 34, s, { size: 23 }));
+  return gg;
+}
+
+// The link of the page of Lab 2: the student opens it to do the steps alone.
+const LINK = "mohanadhamed.github.io/courses/courses/big-data/week-03/lesson-03.html";
+function linkBar(g, x, y, w, o = {}) {
+  const gg = group(g, o), h = o.h || 52;
+  rect(gg, x, y, w, h, { fill: C.accent, r: 14 });
+  text(gg, x + 22, y + h * 0.66, o.label || "Do it yourself:", { size: o.size || 24, weight: 800, fill: "#fff" });
+  text(gg, x + (o.pad || 230), y + h * 0.66, LINK, { size: o.size || 24, weight: 700, mono: true, fill: "#fff" });
+  return gg;
+}
+VIDEO.scenes = [
+  // 1. Title: today, three steps.
+  (g, k, p) => {
+    rect(g, 60, 90, 1160, 220, { fill: C.paper, stroke: C.line, r: 26, o: show(k, 0, p) });
+    rect(g, 60, 90, 16, 220, { fill: C.accent, r: 8, o: show(k, 0, p) });
+    text(g, 120, 175, "Lab 3 · Process and Analyse", { size: 52, weight: 800, fill: C.accent, o: show(k, 0, p) });
+    text(g, 120, 245, "From a query to a dashboard", { size: 34, o: show(k, 0, p) });
+    note(g, 90, 360, "Lab 2: the table sales, and a question in SQL", { size: 28, o: show(k, 1, p) });
+    note(g, 90, 440, "Today: a dashboard that a manager reads at a glance", { size: 28, o: show(k, 2, p) });
+    const s = group(g, { o: show(k, 3, p) });
+    ["Filter", "Sum up", "Show"].forEach((t, i) => {
+      pill(s, 90 + i * 330, 540, (i + 1) + " · " + t, { size: 30, fill: i === 2 ? "#EBFBEE" : C.soft });
+      if (i < 2) arrow(s, 90 + i * 330 + 200, 568, 90 + i * 330 + 300, 568);
+    });
+    linkBar(g, 60, 640, 1160, { o: show(k, 0, p), size: 22, pad: 215 });
+  },
+  // 2. The two simulators: no account; the score; the link.
+  (g, k, p) => {
+    head(g, "Today: two simulators", { o: show(k, 0, p) });
+    image(g, SIM("bq-lab3.png"), 60, 140, 560, 270, { o: show(k, 1, p) });
+    text(g, 340, 440, "BigQuery Lab", { size: 26, anchor: "middle", weight: 800, o: show(k, 1, p) });
+    image(g, SIM("dash-lab.png"), 660, 140, 560, 270, { o: show(k, 1, p) });
+    text(g, 940, 440, "Dashboard Lab (like Looker Studio)", { size: 26, anchor: "middle", weight: 800, o: show(k, 1, p) });
+    good(g, 60, 480, "No Google account · no sign in", { size: 28, o: show(k, 2, p) });
+    note(g, 660, 480, "At the end: your score and %", { size: 28, o: show(k, 3, p) });
+    linkBar(g, 60, 600, 1160, { o: show(k, 4, p), size: 22, pad: 215, label: "The link:" });
+  },
+  // 3. Filter: WHERE.
+  (g, k, p) => {
+    head(g, "1 · Filter: only the rows you need", { o: show(k, 0, p) });
+    note(g, 60, 170, "21,019 rows: too many for a manager", { size: 30, o: show(k, 1, p) });
+    note(g, 60, 260, "What did the shop sell in Germany?", { size: 30, o: show(k, 2, p) });
+    pill(g, 60, 370, "WHERE", { size: 44, mono: true, fill: C.accent, ink: "#fff", o: show(k, 3, p) });
+    text(g, 300, 410, "= the filter of SQL", { size: 32, o: show(k, 3, p) });
+  },
+  // 4. The query, line by line.
+  (g, k, p) => {
+    head(g, "The query: three lines", { o: show(k, 0, p) });
+    const hl = k === 1 ? [1] : k === 2 ? [2] : k === 3 ? [0] : [];
+    code(g, 60, 160, Q, { size: 28, w: 880, hl, dim: k >= 1 && k <= 3, tags: k >= 1 ? ORDER : undefined, o: show(k, 0, p) });
+    const box = (s, kk) => note(g, 60, 360, s, { size: 30, o: k === kk ? 1 : 0 });
+    box("FROM: the table sales of Lab 2", 1);
+    box("WHERE: only the rows of Germany", 2);
+    box("SELECT: the columns of the answer", 3);
+    if (k >= 4) { image(g, IMG("bq3-where.png"), 60, 340, 620, 360, { o: show(k, 4, p) }); good(g, 720, 470, "Run: 333 rows", { size: 34, o: show(k, 4, p) }); }
+  },
+  // 5. Text in WHERE.
+  (g, k, p) => {
+    head(g, "Text in WHERE: exactly as in the table", { o: show(k, 0, p) });
+    good(g, 60, 180, "WHERE Country = 'Germany'  →  333 rows", { size: 30, mono: true, w: 1000, o: show(k, 1, p) });
+    note(g, 60, 290, "WHERE Country = 'germany'  →  0 rows, no error", { size: 30, mono: true, w: 1000, o: show(k, 2, p) });
+    note(g, 60, 400, "WHERE Country = Germany  →  an error: no quotes", { size: 30, mono: true, w: 1000, o: show(k, 3, p) });
+  },
+  // 6. Sum up: dimension and metric.
+  (g, k, p) => {
+    head(g, "2 · Sum up: totals, not rows", { o: show(k, 0, p) });
+    note(g, 60, 160, "The revenue of each month, of each country", { size: 28, o: show(k, 1, p) });
+    note(g, 60, 240, "Revenue = Quantity × Price", { size: 30, o: show(k, 2, p) });
+    good(g, 60, 320, "No SQL: the dashboard tool sums up for you", { size: 28, o: show(k, 3, p) });
+    card(g, 60, 420, 540, 200, "Dimension", ["the groups:", "each month, each country"], { o: show(k, 4, p) });
+    card(g, 660, 420, 540, 200, "Metric", ["the number of each group:", "the revenue"], { o: show(k, 5, p), fill: GREEN });
+  },
+  // 7. Show: data, a scorecard, a KPI.
+  (g, k, p) => {
+    head(g, "3 · Show: a scorecard, a KPI", { o: show(k, 0, p) });
+    image(g, IMG("dash-add.png"), 60, 140, 560, 280, { o: show(k, 1, p) });
+    image(g, IMG("dash-score.png"), 660, 140, 560, 280, { o: show(k, 2, p) });
+    note(g, 60, 470, "KPI = key performance indicator: one number", { size: 28, o: show(k, 3, p) });
+    note(g, 60, 560, "Revenue · Orders · Customers", { size: 30, o: show(k, 4, p) });
+  },
+  // 8. A time series and a bar chart.
+  (g, k, p) => {
+    head(g, "Each month, each country", { o: show(k, 0, p) });
+    image(g, IMG("dash-series.png"), 60, 140, 600, 320, { o: show(k, 0, p) });
+    note(g, 60, 500, "November: the best month (gifts)", { size: 28, o: show(k, 1, p) });
+    note(g, 60, 580, "December: short (the data ends)", { size: 28, o: show(k, 2, p) });
+    image(g, IMG("dash-bar.png"), 700, 140, 520, 400, { o: show(k, 3, p) });
+    good(g, 700, 580, "The UK: most of the revenue", { size: 28, o: show(k, 4, p) });
+  },
+  // 9. The filter control, and View.
+  (g, k, p) => {
+    head(g, "A filter, then View", { o: show(k, 0, p) });
+    image(g, IMG("dash-control.png"), 60, 140, 560, 300, { o: show(k, 1, p) });
+    image(g, IMG("dash-filter.png"), 660, 140, 560, 380, { o: show(k, 2, p) });
+    good(g, 60, 490, "A filter = a WHERE without typing", { size: 30, o: show(k, 3, p) });
+    note(g, 60, 590, "View: the dashboard of the manager", { size: 28, o: show(k, 4, p) });
+  },
+  // 10. In the lab.
+  (g, k, p) => {
+    head(g, "In the lab, together with your teacher", { o: show(k, 0, p) });
+    ["Filter", "Sum up", "Show"].forEach((t, i) => pill(g, 60 + i * 240, 150, (i + 1) + " · " + t, { size: 26, fill: C.soft, o: show(k, 0, p) }));
+    card(g, 60, 230, 360, 160, "Task 1", ["WHERE in", "the BigQuery Lab"], { o: show(k, 1, p) });
+    card(g, 460, 230, 360, 160, "Task 2", ["Your dashboard:", "3 charts"], { o: show(k, 1, p) });
+    card(g, 860, 230, 360, 160, "Task 3", ["A filter,", "then View"], { o: show(k, 1, p), fill: GREEN });
+    note(g, 60, 420, "Under each simulator: every step, and Show me", { size: 26, o: show(k, 1, p) });
+    note(g, 60, 500, "Finished early? A scorecard of the customers", { size: 26, o: show(k, 2, p) });
+    note(g, 660, 500, "At the end: your score and %", { size: 26, o: show(k, 3, p) });
+    linkBar(g, 60, 620, 1160, { o: show(k, 4, p), size: 20, pad: 245, label: "Before the lab, try it:" });
+  },
+];
+</script>
+</body>
+</html>

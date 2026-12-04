@@ -1,0 +1,110 @@
+---
+title: "Process and Analyse: From a Query to a Dashboard in Looker Studio"
+description: "Worksheet · Filter the sales with WHERE on the BigQuery Lab, then build a dashboard on the Dashboard Lab: a scorecard, the revenue of each month and of each country, and a filter."
+lesson: 3
+ilos: [C1]
+# The lab model for business students (courses/big-data/NOTES.md): the
+# same steps that the class does together on the simulators of the page of
+# Lab 3 (sims/bq-lab3.html and sims/dash-lab.html; no Google account).
+# Every picture is a simulator (tools/bq_sim_shots.sh, the orange numbers).
+# No questions, no results to record, no marks.
+lab: true
+lab-app: "the BigQuery Lab and the Dashboard Lab (simulators, on the page of Lab 3)"
+format: lesson-typst
+---
+
+```{=typst}
+// Straight quotes: a query copied from the PDF must run ('Germany', not curly quotes).
+#set smartquote(enabled: false)
+#let mk(n) = box(baseline: 22%, circle(radius: 5.8pt, fill: rgb("#d9480f"), stroke: none, inset: 0pt)[#set align(center + horizon); #text(fill: white, weight: "bold", size: 8pt)[#n]])
+#let tick = box(baseline: 12%, width: 10pt, height: 10pt, stroke: 0.9pt + luma(70), radius: 2pt)
+#let shot(path, w: 100%) = block(breakable: false, stroke: 0.8pt + luma(150), radius: 6pt, clip: true, image(path, width: w))
+#let typebox(body) = block(width: 100%, breakable: false, fill: rgb("#f1f3f4"), stroke: 0.8pt + rgb("#1a73e8"), radius: 5pt, inset: (x: 12pt, y: 9pt), body)
+#let sql(body) = typebox[#set text(font: "DejaVu Sans Mono", size: 9.5pt); #set par(justify: false, leading: 0.55em); #body]
+// What each line of the code does: (code, meaning) pairs, under the code box.
+#let explain(..pairs) = block(width: 100%, breakable: false, above: 6pt, table(columns: (auto, 1fr), inset: (x: 7pt, y: 4.5pt), stroke: 0.5pt + luma(190),
+  fill: (x, y) => if y == 0 { luma(240) },
+  [*Line*], [*What it does*],
+  ..pairs.pos().map(((c, m)) => (text(font: "DejaVu Sans Mono", size: 8.5pt, c), text(size: 9.5pt, m))).flatten()))
+#let tip(body) = block(width: 100%, breakable: false, fill: rgb("#fff4e6"), stroke: (left: 3pt + rgb("#d9480f")), inset: (x: 10pt, y: 7pt), radius: 3pt, body)
+// One step: the box to tick, its number and what to do on the left; its screen on the right.
+#let step(n, body, img: none, w: 100%, left: 40%, after: none) = block(breakable: false, above: 9pt, below: 9pt, width: 100%)[
+  #set par(justify: false, leading: 0.62em)
+  #let words = grid(columns: (auto, 1fr), column-gutter: 6pt, [#tick #h(1pt) *#n.*], body)
+  #if img == none { words } else {
+    grid(columns: (left, 1fr), column-gutter: 12pt, align: (top, top), words, align(center, shot(img, w: w)))
+  }
+  #if after != none { v(4pt); after }
+]
+```
+
+::: {.lead}
+**Today's activity:** ask your table of sales a question with **WHERE**,
+then build your first **dashboard**: the key numbers and charts of the
+shop on one page. You work on two simulators of the page of Lab 3: the
+**BigQuery Lab** and the **Dashboard Lab** (like Looker Studio). Do the
+three tasks in order, with your teacher. The **orange numbers** show where
+to click. Tick the box `#tick`{=typst} after each step. Stuck? Raise your
+hand.
+:::
+
+- **You need:** Chrome and the course site. **No Google account.** On the
+  page of **Lab 3**, section **3.4 Do it**.
+- **Your work stays in this browser.** At the end, your **score** is at
+  the bottom of the page of Lab 3.
+
+## Task 1 · Filter with WHERE
+
+On the **BigQuery Lab**. Your table **sales** from Lab 2 is ready.
+
+```{=typst}
+#step(1, [In the *Explorer*, under *shop*, click the table *sales* #mk(1). \ Click *Preview* #mk(2): the first rows of the sales.], img: "images/bq3-open.png", w: 100%, left: 46%)
+#step(2, [Click *Query*. Select the short query (*Ctrl + A*), press *Delete*. Type this query #mk(1), or click *Type for me: Task 1*. \ Click *Run* #mk(2). *Results* #mk(3): the sales in Germany, *333* rows.], img: "images/bq3-where.png", w: 100%, left: 46%, after: sql[
+  SELECT Description, Quantity, Price \
+  FROM shop.sales \
+  WHERE Country = 'Germany';
+] + explain(
+  ([SELECT Description, Quantity, Price], [Show these three *columns*.]),
+  ([FROM shop.sales], [From the table *sales* in the dataset *shop*.]),
+  ([WHERE Country = 'Germany';], [Only the *rows* of Germany. Text in quotes, written exactly (a capital G).]),
+))
+#step(3, [Under the editor, open *Try a change*. Click a change, then *Run*, and read the message. Try two, for example *Write germany in small letters* and *Forget the quotes*.])
+```
+
+## Task 2 · Your dashboard
+
+On the **Dashboard Lab**. A chart needs a **dimension** (the groups) and a
+**metric** (the number of each group). You type no SQL: the tool sums up.
+
+```{=typst}
+#step(1, [Click *Add data* (at the top). Choose *BigQuery* #mk(1), *big-data-lab* #mk(2), *shop* #mk(3), *sales* #mk(4). Click *Add* #mk(5).], img: "images/dash-add.png", w: 100%, left: 46%)
+#step(2, [Click *Add a chart* #mk(1), then *Scorecard* #mk(2).], img: "images/dash-menu.png", w: 100%, left: 46%)
+#step(3, [The scorecard #mk(1). In *Properties* on the right, *Metric* #mk(2): *Revenue*. One KPI: the total revenue.], img: "images/dash-score.png", w: 100%, left: 46%)
+#step(4, [*Add a chart*, then *Time series*. *Dimension* #mk(1): *InvoiceDate (Month)*; *Metric* #mk(2): *Revenue*. The revenue of each month #mk(3).], img: "images/dash-series.png", w: 100%, left: 46%)
+#step(5, [*Add a chart*, then *Bar chart*. *Dimension* #mk(1): *Country*; *Metric* #mk(2): *Revenue*. The revenue of each country #mk(3).], img: "images/dash-bar.png", w: 100%, left: 46%)
+```
+
+## Task 3 · A filter, then View
+
+A **filter** on a dashboard is a WHERE without typing.
+
+```{=typst}
+#step(1, [Click *Add a control* #mk(1), then *Drop-down list*: a list on the report #mk(2). In *Properties*, *Control field* #mk(3): *Country*.], img: "images/dash-control.png", w: 100%, left: 46%)
+#step(2, [In the list, choose *Germany* #mk(1). Every chart shows only Germany #mk(2): the same rows as your WHERE in Task 1.], img: "images/dash-filter.png", w: 100%, left: 46%)
+#step(3, [Click *View* #mk(1) (top right): the dashboard as a manager sees it, with no editing.], img: "images/dash-view.png", w: 100%, left: 46%)
+```
+
+## Show your teacher
+
+```{=typst}
+#block(breakable: false)[
+  #set par(spacing: 0.9em, justify: false)
+  #tick #h(4pt) Your dashboard: a scorecard, a time series and a bar chart. \
+  #tick #h(4pt) The filter shows Germany. \
+  #tick #h(4pt) Your score at the bottom of the page of Lab 3. \
+  #v(4pt)
+  *Raise your hand:* your teacher looks at your screen.
+]
+#v(8pt)
+#tip[*Finished early?* One more scorecard: *Add a chart*, then *Scorecard*, *Metric*: *Customers* (the number of different customers). Then try *Orders*. Which month brings the most revenue? Look at the time series.]
+```

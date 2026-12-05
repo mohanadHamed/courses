@@ -92,7 +92,7 @@ window.MEDBANK = {
     { id: "h-g-02", parts: 2, src: "HARD", book: "G", n: 2, w: 1.0, en: "Subfertility and assisted reproduction", ar: "العقم والمساعدة على الإنجاب" },
     { id: "h-g-03", parts: 2, src: "HARD", book: "G", n: 3, w: 1.1, en: "Early pregnancy, ectopic pregnancy and gestational trophoblastic disease", ar: "الحمل المبكر والحمل خارج الرحم ومرض الأرومة الغاذية" },
     { id: "h-g-04", parts: 2, src: "HARD", book: "G", n: 4, w: 1.0, en: "Contraception, UKMEC and termination of pregnancy", ar: "منع الحمل ومعايير UKMEC وإنهاء الحمل" },
-    { id: "h-g-05", src: "HARD", book: "G", n: 5, w: 1.1, en: "Menstrual disorders, fibroids, adenomyosis and endometriosis", ar: "اضطرابات الحيض والأورام الليفية والعضال الغدي والبطانة المهاجرة" },
+    { id: "h-g-05", parts: 2, src: "HARD", book: "G", n: 5, w: 1.1, en: "Menstrual disorders, fibroids, adenomyosis and endometriosis", ar: "اضطرابات الحيض والأورام الليفية والعضال الغدي والبطانة المهاجرة" },
     { id: "h-g-06", src: "HARD", book: "G", n: 6, w: 0.9, en: "Urogynaecology, prolapse and fistula", ar: "طب المسالك النسائية والهبوط والناسور" },
     { id: "h-g-07", src: "HARD", book: "G", n: 7, w: 0.9, en: "Genital infections, sexual health and vulval disease", ar: "العدوى التناسلية والصحة الجنسية وأمراض الفرج" },
     { id: "h-g-08", src: "HARD", book: "G", n: 8, w: 1.0, en: "Oncology: cervix, vulva and vagina", ar: "الأورام: عنق الرحم والفرج والمهبل" },

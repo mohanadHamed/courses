@@ -1,14 +1,14 @@
 // OB/GYN practice exam (medical/index.html).
 // A practice copy of the obstetrics and gynaecology part of the Jordan
 // Medical Council comprehensive exam: 30 single-best-answer questions with
-// five options in 45 minutes, pass mark 50%. Unlike the real exam it teaches:
+// five options in 45 minutes, pass mark 60%. Unlike the real exam it teaches:
 // each answer is checked once, then the explanation is shown in English and
 // Arabic, and the student can only go on to the next question.
 // The questions are in bank/*.js (bank/chapters.js lists the chapters).
 (() => {
   const N_QUESTIONS = 30;
   const MINUTES = 45;
-  const PASS = 0.5;
+  const PASS = 0.6;
   const SHARE = { O: 18, G: 12 };
   const BOOK = {
     O: { en: "Obstetrics", ar: "التوليد", ref: "Obstetrics by Ten Teachers, 20th ed." },

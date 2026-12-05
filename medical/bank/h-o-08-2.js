@@ -90,14 +90,14 @@ xa: "التدبير الفعال ينقص نزف ما بعد الولادة ون
 s: "المرحلة الثالثة المطولة: >30 دقيقة (فعال) أو >60 دقيقة (فيزيولوجي)."
 },
 {
-q: "After active management of the third stage, the placenta has not delivered at 60 minutes. Blood loss is 300 mL and she is haemodynamically stable. What does NICE recommend?",
-o: ["Inject oxytocin into the umbilical vein to separate the placenta", "Manual removal in theatre under regional anaesthesia", "IV oxytocin infusion to deliver the placenta", "Wait another 2 hours, as most placentas separate spontaneously", "Ergometrine IV and repeated controlled cord traction"],
+q: "A maternity unit introduces the OASI Care Bundle to reduce obstetric anal sphincter injuries. Which element is part of the bundle?",
+o: ["Routine episiotomy for all nulliparous women", "Manual perineal protection as the head crowns", "Perineal massage throughout the second stage", "Directed pushing from full dilatation to shorten the second stage", "Water birth for all low-risk women"],
 a: 1,
-r: ["NICE advises against umbilical vein oxytocin for retained placenta.", "Right: for retained placenta, NICE recommends assessment and transfer to theatre for manual removal, usually under regional anaesthesia, with IV access and blood available. IV oxytocin is not used to deliver a retained placenta unless there is haemorrhage. A single dose of prophylactic antibiotic is commonly given (WHO).", "IV oxytocin is used for bleeding, not to deliver a retained placenta.", "Further delay increases the risk of PPH.", "Ergometrine causes tetanic contraction and may trap the placenta."],
-ra: ["تنصح NICE بعدم حقن الأوكسيتوسين في الوريد السري للمشيمة المحتبسة.", "صحيح: للمشيمة المحتبسة توصي NICE بالتقييم والنقل لغرفة العمليات للإزالة اليدوية، عادة تحت تخدير ناحي، مع خط وريدي ودم متوفر. ولا يُستخدم الأوكسيتوسين الوريدي لإخراجها إلا مع النزف. وتُعطى غالباً جرعة صادات وقائية واحدة (WHO).", "الأوكسيتوسين الوريدي للنزف لا لإخراج المشيمة المحتبسة.", "التأخير الإضافي يزيد خطر النزف.", "الإرغومترين يسبب تقلصاً كزازياً وقد يحبس المشيمة."],
-x: "In the GOT-IT trial, sublingual glyceryl trinitrate did not reduce the need for manual removal.",
-xa: "في تجربة GOT-IT لم يُنقص الغليسيريل ثلاثي النترات تحت اللسان الحاجة للإزالة اليدوية.",
-s: "مشيمة محتبسة >30 دقيقة بعد التدبير الفعال → إزالة يدوية في العمليات؛ لا أوكسيتوسين سري."
+r: ["Episiotomy is used only when clinically indicated, cut at 60 degrees.", "Right: the OASI Care Bundle has four elements: antenatal information, manual perineal protection (hands on the head and perineum, slow controlled birth of the head), mediolateral episiotomy at 60 degrees when indicated, and a systematic perineal and rectal examination after every vaginal birth. In a national evaluation it reduced OASI by about 20% without increasing caesarean section.", "Perineal massage in the second stage is not part of the bundle.", "Directed early pushing is not part of the bundle and does not reduce OASI.", "Water birth is not part of the bundle."],
+ra: ["بضع الفرج يُستخدم فقط عند الاستطباب وبزاوية 60 درجة.", "صحيح: لحزمة رعاية OASI أربعة عناصر: المعلومات قبل الولادة، والحماية اليدوية للعجان (اليدان على الرأس والعجان وإخراج بطيء مضبوط للرأس)، وبضع الفرج الجانبي بزاوية 60 عند الاستطباب، والفحص المنهجي للعجان والمستقيم بعد كل ولادة مهبلية. وفي تقييم وطني أنقصت التمزقات الشرجية نحو 20% دون زيادة القيصرية.", "تدليك العجان في المرحلة الثانية ليس جزءاً من الحزمة.", "الدفع الموجه المبكر ليس جزءاً منها ولا ينقص التمزقات.", "الولادة في الماء ليست جزءاً من الحزمة."],
+x: "A rectal examination after every vaginal birth helps detect OASI that would otherwise be missed, including buttonhole tears.",
+xa: "الفحص الشرجي بعد كل ولادة مهبلية يكشف تمزقات كانت ستُفوت، ومنها تمزقات العروة.",
+s: "حزمة OASI: معلومات قبلية، حماية يدوية للعجان، بضع 60° عند الحاجة، فحص شرجي بعد كل ولادة."
 },
 {
 q: "A multiparous woman is fully dilated with a face presentation. The chin is posterior (mentoposterior) and has not rotated after 1 hour of good contractions. The fetal heart is normal. What is the most appropriate management?",

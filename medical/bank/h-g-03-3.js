@@ -50,14 +50,14 @@ xa: "تجنبي الحمل 3 أشهر بعد الميثوتريكسات.",
 s: "ميثوتريكسات للحمل الهاجر: تجنب التريميثوبريم والكوتريموكسازول ومضادات الالتهاب والفولات."
 },
 {
-q: "A woman with a copper IUD has a positive pregnancy test. Ultrasound shows a live intrauterine pregnancy at 7 weeks and the IUD threads are visible. She wishes to continue the pregnancy. What is the recommended action?",
-o: ["Leave the IUD in place, as removal causes miscarriage", "Remove the IUD now by gentle traction on the threads", "Terminate the pregnancy because of the IUD", "Remove the IUD only at 20 weeks", "Remove the IUD hysteroscopically under general anaesthesia"],
+q: "At laparoscopy for a suspected ectopic pregnancy, the tubes are intact and normal, and a haemorrhagic mass is attached to the right ovary, linked to the uterus by the utero-ovarian ligament. Histology shows ovarian tissue in the sac wall. Which criteria confirm the diagnosis?",
+o: ["Rotterdam criteria", "Spiegelberg criteria", "Studdiford criteria", "Amsel criteria", "Arias-Stella criteria, which describe the endometrial reaction to any ectopic pregnancy"],
 a: 1,
-r: ["Leaving the IUD raises the risk of miscarriage, septic miscarriage and preterm birth.", "Right: FSRH advises removing the IUD before 12 weeks if the threads are visible, as this lowers the risk of miscarriage, infection and preterm birth compared with leaving it in. Removal itself carries a small miscarriage risk. If the threads are not visible, the IUD is left and she is counselled about the risks.", "The IUD is not a reason for termination; in Jordan termination is not permitted for this.", "Waiting to 20 weeks loses the benefit.", "Hysteroscopic removal is not routine in pregnancy."],
-ra: ["ترك اللولب يرفع خطر الإجهاض والإجهاض الإنتاني والولادة المبكرة.", "صحيح: تنصح FSRH بإزالة اللولب قبل 12 أسبوعاً إذا كانت الخيوط مرئية، لأن ذلك يقلل خطر الإجهاض والعدوى والولادة المبكرة مقارنة بتركه، وللإزالة نفسها خطر إجهاض صغير. وإن لم تُرَ الخيوط يُترك وتُرشد بالمخاطر.", "اللولب ليس سبباً للإجهاض، وفي الأردن لا يُسمح بالإنهاء لهذا السبب.", "الانتظار إلى 20 أسبوعاً يُفقد الفائدة.", "الإزالة بالتنظير ليست روتينية في الحمل."],
-x: "Always exclude ectopic pregnancy in a woman who conceives with an IUD.",
-xa: "استبعد دائماً الحمل الهاجر لدى من تحمل مع وجود لولب.",
-s: "حمل داخل الرحم مع لولب وخيوط مرئية قبل 12 أسبوعاً: أزله بلطف."
+r: ["Rotterdam criteria define polycystic ovary syndrome.", "Right: the Spiegelberg criteria diagnose ovarian pregnancy: an intact ipsilateral tube, the sac in the position of the ovary, the sac connected to the uterus by the utero-ovarian ligament, and ovarian tissue in the sac wall. Treatment is usually laparoscopic wedge resection or cystectomy, conserving the ovary.", "Studdiford criteria define primary abdominal pregnancy.", "Amsel criteria diagnose bacterial vaginosis.", "Arias-Stella reaction is an endometrial change, not a diagnostic criterion for site."],
+ra: ["معايير روتردام تعرّف متلازمة المبيض متعدد الكيسات.", "صحيح: معايير شبيغلبرغ تشخص الحمل المبيضي: بوق سليم في الجهة نفسها، والكيس في موضع المبيض، ويتصل بالرحم عبر الرباط الرحمي المبيضي، ونسيج مبيضي في جدار الكيس. والعلاج عادة استئصال إسفيني أو استئصال كيسة بالمنظار مع حفظ المبيض.", "معايير ستوديفورد تعرّف الحمل البطني الأولي.", "معايير أمسل تشخص التهاب المهبل الجرثومي.", "تفاعل أرياس-ستيلا تغير في بطانة الرحم لا معيار لتحديد الموقع."],
+x: "Ovarian pregnancy is associated with IUD use and IVF, and is often mistaken for a haemorrhagic corpus luteum.",
+xa: "يرتبط الحمل المبيضي باستخدام اللولب والتلقيح الصناعي، وكثيراً ما يُخلط مع جسم أصفر نازف.",
+s: "حمل مبيضي: معايير شبيغلبرغ؛ علاج محافظ على المبيض بالمنظار."
 },
 {
 q: "Eighteen months after a partial mole, a woman has persistently low hCG (30–50 IU/L) with no change over 4 months. Imaging is normal, hyperglycosylated hCG is undetectable, and a heterophile antibody test is negative. What is the most appropriate management?",

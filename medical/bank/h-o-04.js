@@ -31,7 +31,7 @@ s: "سكري حمل مع صائم ≥7.0 عند التشخيص → أنسولي�
 },
 {
 q: "A woman with gestational diabetes controlled with diet and metformin, with a normally grown fetus, asks when she should give birth. What does NICE recommend?",
-o: ["At 37+0 weeks, as for any woman with diabetes", "No later than 40+6 weeks", "Elective caesarean at 38 weeks because of shoulder dystocia risk", "Induction at 39 weeks only if she is treated with insulin", "At 36 weeks after a course of antenatal corticosteroids"],
+o: ["At 37+0 weeks", "No later than 40+6 weeks", "Elective caesarean at 38 weeks because of shoulder dystocia risk", "Induction at 39 weeks only if she is treated with insulin", "At 36 weeks after a course of antenatal corticosteroids"],
 a: 1,
 r: ["The timing for type 1/2 diabetes is 37+0 to 38+6 weeks.", "Right: NICE NG3: women with uncomplicated GDM are advised to give birth no later than 40+6 weeks; elective early birth is offered for complications.", "Caesarean is not routine; it is discussed if the EFW is very large (e.g. >4.5 kg).", "Not the NICE rule.", "Not indicated."],
 ra: ["هذا توقيت السكري نوع 1/2: 37+0 إلى 38+6.", "صحيح: حسب NICE NG3 تُنصح صاحبة سكري الحمل غير المعقد بالولادة بحد أقصى 40+6، وتُعرض الولادة المبكرة عند المضاعفات.", "القيصرية ليست روتينية، وتُناقش إذا كان الوزن المقدر كبيراً جداً (>4.5 كغ مثلاً).", "ليست قاعدة NICE.", "غير مستطب."],
@@ -41,7 +41,7 @@ s: "سكري حمل غير معقد → الولادة بحد أقصى 40+6؛ ا
 },
 {
 q: "A woman with Graves' disease treated with radioactive iodine 3 years ago is now euthyroid on levothyroxine. She is 20 weeks pregnant. Which test is most important for the fetus at this stage?",
-o: ["Maternal free T4, aiming for the upper end of the normal range", "TSH receptor antibody (TRAb) level", "Fetal blood sampling for thyroid function at 22 weeks", "No test, because she is euthyroid on levothyroxine", "Thyroid peroxidase antibodies to predict fetal thyroid disease"],
+o: ["Maternal free T4, aiming for the upper end of the normal range", "TSH receptor antibody (TRAb) level", "Fetal blood sampling", "No test, because she is euthyroid on levothyroxine", "Thyroid peroxidase antibodies to predict fetal thyroid disease"],
 a: 1,
 r: ["Maternal function does not reflect fetal risk after ablation.", "Right: after radioiodine or surgery, TRAb can persist although the mother needs levothyroxine. TRAb crosses the placenta (especially after 20 weeks) and can cause fetal or neonatal thyrotoxicosis; check at booking and, if raised, at 20–24 weeks and in the third trimester.", "Cordocentesis is reserved for rare diagnostic dilemmas.", "This is the trap: the mother is euthyroid but the antibodies may stimulate the fetal thyroid.", "TPO antibodies do not cause fetal hyperthyroidism."],
 ra: ["وظيفة الأم لا تعكس خطر الجنين بعد الاستئصال.", "صحيح: بعد اليود المشع أو الجراحة قد تستمر أضداد مستقبل TSH رغم حاجة الأم لليفوثيروكسين. وتعبر هذه الأضداد المشيمة (خاصة بعد 20 أسبوعاً) وقد تسبب انسمام درقي جنيني أو وليدي؛ تُفحص عند الحجز، وإذا ارتفعت تُكرر عند 20–24 أسبوعاً وفي الثلث الثالث.", "يُخصص أخذ دم الحبل للمعضلات التشخيصية النادرة.", "هذا هو الفخ: الأم سوية الدرق لكن الأضداد قد تحفز درق الجنين.", "أضداد TPO لا تسبب فرط درق جنينياً."],
@@ -101,7 +101,7 @@ s: "قصور درق تحت سريري مع TPO+: الدليل على الفائ�
 },
 {
 q: "A woman with gestational diabetes on insulin is in established labour at 39 weeks. Her capillary glucose during labour has been 8.5 and 9.2 mmol/L. According to NICE, what is the correct intrapartum target and action?",
-o: ["Keep it at 4–7 mmol/L; IV insulin and dextrose if not", "Keep it below 11 mmol/L; no action is needed at these levels", "Keep it at 7–10 mmol/L to avoid maternal hypoglycaemia in labour", "Stop maternal monitoring in labour; check the baby after birth", "Continue her usual subcutaneous insulin doses throughout labour"],
+o: ["Keep it at 4–7 mmol/L; IV insulin and dextrose if not", "Keep it below 11 mmol/L", "Keep it at 7–10 mmol/L to avoid maternal hypoglycaemia in labour", "Stop maternal monitoring in labour; check the baby after birth", "Continue her usual subcutaneous insulin doses throughout labour"],
 a: 0,
 r: ["Right: NICE: monitor capillary glucose hourly in labour and keep it at 4–7 mmol/L; use IV dextrose and insulin for women with type 1 diabetes from the onset of established labour, and for others whose glucose is not maintained in range. Maternal hyperglycaemia causes fetal hyperinsulinaemia and neonatal hypoglycaemia.", "Too permissive.", "Not the target.", "Intrapartum monitoring is required.", "Usual subcutaneous doses are unpredictable in labour."],
 ra: ["صحيح: حسب NICE يُقاس السكر الشعري كل ساعة في المخاض ويُحافظ عليه بين 4 و7 ملمول/ل، ويُستخدم الدكستروز والأنسولين الوريديان لمريضات النوع 1 من بدء المخاض الفعلي، ولغيرهن إذا لم يُحافظ على المدى. وارتفاع سكر الأم يسبب فرط أنسولين الجنين ونقص سكر الوليد.", "متساهل جداً.", "ليس الهدف.", "المراقبة أثناء المخاض لازمة.", "الجرعات تحت الجلد المعتادة غير متوقعة الأثر في المخاض."],

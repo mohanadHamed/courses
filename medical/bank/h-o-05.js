@@ -21,7 +21,7 @@ s: "شك بالانصمام الرئوي في الحمل: ابدئي الهيب�
 },
 {
 q: "A 34-year-old at 36 weeks collapses with sudden breathlessness. BP is 70/40, pulse 130/min, SpO₂ 82%. Bedside echocardiography shows a dilated, hypokinetic right ventricle. She has not had a cardiac arrest. What is the treatment of choice?",
-o: ["Therapeutic-dose LMWH and close observation", "Immediate caesarean section to relieve caval compression", "Systemic thrombolysis", "Insertion of an inferior vena cava filter", "Oral apixaban after a loading dose"],
+o: ["Therapeutic-dose LMWH and close observation", "Immediate caesarean section", "Systemic thrombolysis", "Insertion of an inferior vena cava filter", "Oral apixaban"],
 a: 2,
 r: ["Massive PE with shock needs reperfusion.", "Delivery does not treat the PE; perimortem caesarean is for cardiac arrest.", "Right: pregnancy is not an absolute contraindication to thrombolysis for massive life-threatening PE; bleeding risk is acceptable. UFH is preferred around this time because it can be reversed.", "IVC filters are used only when anticoagulation is contraindicated or for recurrent PE despite it.", "Not used in pregnancy."],
 ra: ["الانصمام الكبير مع الصدمة يحتاج إعادة تروية.", "الولادة لا تعالج الانصمام، والقيصرية الطارئة عند الاحتضار للسكتة القلبية.", "صحيح: الحمل ليس مضاد استطباب مطلقاً للحل الخثري في الانصمام الكبير المهدد للحياة، وخطر النزف مقبول. ويُفضل الهيبارين غير المجزأ في هذا الوقت لإمكانية عكسه.", "تُستخدم مصافي الوريد الأجوف فقط عند منع التخثير أو تكرر الانصمام رغمه.", "لا يُستخدم في الحمل."],
@@ -41,7 +41,7 @@ s: "صمام ميكانيكي: الوارفارين >5 ملغ → هيبارين
 },
 {
 q: "At 28 weeks, a woman with rheumatic mitral stenosis (valve area 0.9 cm²) develops breathlessness on mild exertion and a resting heart rate of 112/min in sinus rhythm. What is the first-line management?",
-o: ["Immediate delivery after a course of corticosteroids", "A β-blocker, with a diuretic if congested", "Digoxin as first-line rate control in sinus rhythm", "Surgical mitral valve replacement on cardiopulmonary bypass", "IV fluids to correct the tachycardia and improve output"],
+o: ["Immediate delivery", "A β-blocker, with a diuretic if congested", "Digoxin as first-line rate control in sinus rhythm", "Surgical mitral valve replacement on cardiopulmonary bypass", "IV fluids to correct the tachycardia and improve output"],
 a: 1,
 r: ["Delivery is not the treatment of maternal heart disease at 28 weeks.", "Right: tachycardia shortens diastole and raises left atrial pressure, causing pulmonary oedema. Rate control is the key; balloon valvotomy (ideally after 20 weeks) is preferred over open surgery in pregnancy, which carries high fetal loss.", "Digoxin is for atrial fibrillation rate control, not sinus tachycardia.", "Cardiopulmonary bypass carries a fetal loss rate of about 20–30%.", "Fluid overload precipitates pulmonary oedema."],
 ra: ["الولادة ليست علاج مرض قلب الأم عند 28 أسبوعاً.", "صحيح: يقصر تسرع القلب الانبساط ويرفع ضغط الأذين الأيسر فيسبب وذمة الرئة. فضبط النظم أساسي، ويُفضل توسيع الصمام بالبالون (يفضل بعد 20 أسبوعاً) على الجراحة المفتوحة التي تحمل فقداً جنينياً عالياً.", "الديجوكسين لضبط الرجفان الأذيني لا لتسرع الجيبي.", "تحمل المجازة القلبية الرئوية فقداً جنينياً نحو 20–30%.", "فرط السوائل يحرض وذمة الرئة."],
@@ -61,7 +61,7 @@ s: "mWHO IV (الحمل ممنوع): ارتفاع ضغط رئوي، EF <30%، PP
 },
 {
 q: "A woman developed peripartum cardiomyopathy 2 years ago. Her left ventricular ejection fraction remains 35% despite treatment. She asks about another pregnancy. What is the correct advice?",
-o: ["Pregnancy is safe once 2 years have passed since the episode", "Pregnancy is strongly discouraged", "Pregnancy is safe if she takes bromocriptine from conception", "The recurrence risk is under 5% whatever the ejection fraction", "She may conceive if she keeps taking ACE inhibitors throughout"],
+o: ["Pregnancy is safe after 2 years", "Pregnancy is strongly discouraged", "Pregnancy is safe if she takes bromocriptine from conception", "The recurrence risk is under 5% whatever the ejection fraction", "She may conceive if she keeps taking ACE inhibitors throughout"],
 a: 1,
 r: ["Time alone does not reduce risk; ventricular function determines it.", "Right: with persistent dysfunction (EF <50%), a subsequent pregnancy carries a high risk of further LV deterioration (about 50%) and mortality; with full recovery the risk is lower but still present, and stress echocardiography helps counselling.", "Bromocriptine is an adjunct for acute PPCM, not a protective measure.", "Recurrence is much higher with residual dysfunction.", "ACE inhibitors are contraindicated in pregnancy."],
 ra: ["الوقت وحده لا يقلل الخطر؛ وظيفة البطين هي المحددة.", "صحيح: مع استمرار الخلل (EF <50%) يحمل الحمل التالي خطراً عالياً لتدهور البطين (نحو 50%) والوفاة؛ ومع التعافي الكامل يكون الخطر أقل لكنه قائم، ويساعد تخطيط الصدى بالجهد في الإرشاد.", "البروموكريبتين مساعد في الاعتلال الحاد لا وقاية.", "يكون التكرار أعلى بكثير مع الخلل المتبقي.", "مثبطات الإنزيم المحول ممنوعة في الحمل."],
@@ -71,7 +71,7 @@ s: "PPCM سابق مع EF ما زال 35% → الحمل غير منصوح به 
 },
 {
 q: "A woman with epilepsy controlled on lamotrigine has had two seizures at 24 weeks after being seizure-free for 3 years. She reports good adherence and no sleep deprivation. What is the most likely reason?",
-o: ["Iron supplements are blocking lamotrigine absorption", "Falling lamotrigine levels from increased clearance", "Eclampsia, which must be treated with magnesium regardless", "A pregnancy-induced change in the type of her epilepsy", "Folic acid is interfering with the action of lamotrigine"],
+o: ["Iron supplements are blocking lamotrigine absorption", "Falling lamotrigine levels from increased clearance", "Eclampsia", "A pregnancy-induced change in the type of her epilepsy", "Folic acid is interfering with the action of lamotrigine"],
 a: 1,
 r: ["Iron does not significantly block lamotrigine.", "Right: lamotrigine levels can fall by 50% or more in pregnancy (oestrogen-induced glucuronidation); doses usually need increasing, with a reduction after birth to avoid toxicity.", "Eclampsia must be considered for any seizure after 20 weeks, but in a known epileptic with normal BP and no proteinuria, falling drug levels are more likely; still check BP and urine.", "Not the usual explanation.", "Folic acid does not lower lamotrigine levels."],
 ra: ["الحديد لا يعيق اللاموتريجين بشكل مهم.", "صحيح: قد ينخفض مستوى اللاموتريجين 50% أو أكثر في الحمل (زيادة الغلوكورونة بالإستروجين)، فتحتاج الجرعة عادة للزيادة، ثم تُخفض بعد الولادة لتجنب السمية.", "يجب التفكير في الارتعاج لأي نوبة بعد 20 أسبوعاً، لكن مع صرع معروف وضغط طبيعي ودون بروتين يكون انخفاض المستوى أرجح؛ ومع ذلك يُقاس الضغط ويُفحص البول.", "ليس التفسير المعتاد.", "حمض الفوليك لا يخفض مستوى اللاموتريجين."],
@@ -101,7 +101,7 @@ s: "APS مع خثار سابق على الوارفارين وحامل → هيب
 },
 {
 q: "A woman with SLE in remission on hydroxychloroquine 200 mg twice daily is 7 weeks pregnant. She is anti-Ro positive and asks whether to stop hydroxychloroquine 'to protect the baby'. What is the correct advice?",
-o: ["Stop it, because it causes fetal retinal toxicity", "Continue it throughout pregnancy", "Switch to methotrexate, which is safer in pregnancy", "Switch to mycophenolate, which is safer in pregnancy", "Stop it in the third trimester only, before birth"],
+o: ["Stop it, as it is retinotoxic", "Continue it throughout pregnancy", "Switch to methotrexate, which is safer in pregnancy", "Switch to mycophenolate", "Stop it in the third trimester only, before birth"],
 a: 1,
 r: ["There is no convincing evidence of fetal toxicity at standard doses.", "Right: hydroxychloroquine is safe in pregnancy and breastfeeding. Anti-Ro: congenital heart block risk about 2% (about 16–20% if a previous child was affected); fetal PR-interval/heart rate surveillance from 16 to 26 weeks is often offered.", "Methotrexate is teratogenic (stop 3 months before conception).", "Mycophenolate is teratogenic (stop at least 6 weeks before conception).", "Stopping at any stage risks a flare."],
 ra: ["لا دليل مقنع على سمية للجنين بالجرعات المعتادة.", "صحيح: الهيدروكسي كلوروكين آمن في الحمل والإرضاع. ومع أضداد Ro يكون خطر الحصار القلبي الخلقي نحو 2% (نحو 16–20% إذا أصيب طفل سابق)، وتُعرض غالباً مراقبة فترة PR/نبض الجنين من 16 إلى 26 أسبوعاً.", "الميثوتريكسات مشوه (يُوقف قبل الحمل بـ3 أشهر).", "الميكوفينولات مشوه (يُوقف 6 أسابيع على الأقل قبل الحمل).", "الإيقاف في أي مرحلة يعرض للنكس."],
@@ -131,7 +131,7 @@ s: "المنجلي في الحمل: أوقفي الهيدروكسي كاربام
 },
 {
 q: "At 33 weeks, a woman develops a sudden severe 'thunderclap' headache, vomiting and neck stiffness. BP is 132/84 and urine is clear of protein. What is the most appropriate first investigation?",
-o: ["Lumbar puncture as the first test", "Non-contrast CT head", "MRI of the brain with gadolinium contrast", "Treat as migraine with a triptan and review if it persists", "Magnesium sulfate as for eclampsia, then imaging"],
+o: ["Lumbar puncture", "Non-contrast CT head", "MRI of the brain with gadolinium contrast", "Treat as migraine with a triptan and review if it persists", "Magnesium sulfate as for eclampsia, then imaging"],
 a: 1,
 r: ["LP is done after imaging if CT is negative (xanthochromia after 12 hours).", "Right: a thunderclap headache suggests subarachnoid haemorrhage; CT is the first test and the fetal radiation dose from head CT is negligible. Other causes: reversible cerebral vasoconstriction syndrome, cerebral venous thrombosis, pituitary apoplexy.", "Gadolinium should be avoided in pregnancy unless essential; MRI/MRV without contrast is used for venous thrombosis.", "Red-flag headaches must be investigated.", "BP and urine are normal; this pattern suggests a vascular event."],
 ra: ["يُجرى البزل القطني بعد التصوير إذا كانت الطبقي سلبية (اصفرار السائل بعد 12 ساعة).", "صحيح: الصداع الصاعق يوحي بنزف تحت العنكبوتية؛ الطبقي أول فحص، وجرعة الإشعاع للجنين من طبقي الرأس ضئيلة. أسباب أخرى: متلازمة تضيق الأوعية الدماغية العكوسة، خثار الجيوب الوريدية، السكتة النخامية.", "يُتجنب الغادولينيوم في الحمل إلا للضرورة، ويُستخدم الرنين/تصوير الأوردة دون صبغة لخثار الجيوب.", "يجب استقصاء الصداع ذي العلامات الحمراء.", "الضغط والبول طبيعيان، والنمط يوحي بحدث وعائي."],

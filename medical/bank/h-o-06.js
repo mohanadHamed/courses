@@ -1,7 +1,7 @@
 MEDBANK.add("h-o-06", [
 {
 q: "A woman at 36 weeks had a vaginal swab positive for group B streptococcus (GBS) in her previous pregnancy; that baby was well. She has had no GBS testing in this pregnancy. According to RCOG Green-top Guideline 36, what should she be offered?",
-o: ["No action is needed, because the previous baby was unaffected by GBS", "Oral penicillin now until delivery to clear the colonisation", "Either intrapartum prophylaxis or GBS testing at 35–37 weeks", "Intrapartum prophylaxis only if she develops a fever in labour", "Elective caesarean section at 39 weeks to avoid any neonatal exposure"],
+o: ["No action is needed", "Oral penicillin now until delivery to clear the colonisation", "Either intrapartum prophylaxis or GBS testing at 35–37 weeks", "Intrapartum prophylaxis only if she develops a fever in labour", "Elective caesarean section at 39 weeks to avoid any neonatal exposure"],
 a: 2,
 r: ["Colonisation in a previous pregnancy gives about a 50% chance of colonisation now.", "Antenatal treatment of carriage does not prevent recolonisation and is not recommended.", "Right: RCOG: offer IAP, or offer enriched culture testing late in pregnancy (35–37 weeks, or 3–5 weeks before planned birth) and IAP only if positive.", "Waiting for intrapartum fever misses most early-onset disease.", "Caesarean section is not indicated for GBS."],
 ra: ["الاستعمار في حمل سابق يعطي احتمالاً نحو 50% للاستعمار الآن.", "علاج الحمل قبل الولادة لا يمنع عودة الاستعمار ولا يوصى به.", "صحيح: توصي RCOG إما بالوقاية بالمضادات أثناء المخاض، أو بزرع مُغنى في أواخر الحمل (35–37 أسبوعاً أو قبل الولادة المخططة بـ3–5 أسابيع) والوقاية فقط إن كان إيجابياً.", "انتظار الحمى أثناء المخاض يفوت معظم المرض المبكر.", "القيصرية غير مستطبة بسبب GBS."],
@@ -11,7 +11,7 @@ s: "GBS في حمل سابق وطفل سليم → إما وقاية أثناء 
 },
 {
 q: "A GBS-positive woman (vaginal swab at 35 weeks) has pre-labour rupture of membranes at 39 weeks with clear liquor and no contractions. She is apyrexial. What is recommended?",
-o: ["Expectant management for up to 24 hours, then induction of labour", "Immediate induction with intrapartum antibiotic prophylaxis", "Oral amoxicillin with expectant management for up to 96 hours", "Caesarean section within 12 hours of the membranes rupturing", "IV antibiotics only if labour has not started within 18 hours"],
+o: ["Expectant management for up to 24 hours, then induction of labour", "Immediate induction with intrapartum antibiotic prophylaxis", "Oral amoxicillin and expectant management", "Caesarean section within 12 hours", "IV antibiotics only if labour has not started within 18 hours"],
 a: 1,
 r: ["Expectant management is reasonable for term PROM in GBS-negative women, not GBS-positive ones.", "Right: RCOG: in GBS-colonised women with term PROM, offer immediate IAP and induction as soon as reasonably possible.", "Oral antibiotics do not provide adequate intrapartum prophylaxis.", "Not indicated.", "Delay increases the risk of neonatal sepsis."],
 ra: ["المعالجة الانتظارية معقولة لتمزق الأغشية بتمام الحمل لدى سلبيات GBS، لا إيجابياتها.", "صحيح: توصي RCOG لمستعمرات GBS مع تمزق أغشية بتمام الحمل بالوقاية الفورية والتحريض في أقرب وقت ممكن.", "المضادات الفموية لا تعطي وقاية كافية أثناء المخاض.", "غير مستطب.", "التأخير يزيد خطر إنتان الوليد."],
@@ -21,7 +21,7 @@ s: "تمزق أغشية بتمام الحمل مع GBS إيجابي → تحري
 },
 {
 q: "A non-immune woman (VZV IgG negative) at 16 weeks had face-to-face contact with a child with chickenpox 4 days ago. She is well. According to current UK guidance (UKHSA), what is recommended?",
-o: ["Varicella zoster immunoglobulin (VZIG) immediately, within 10 days", "Live attenuated varicella vaccine within 5 days of the contact", "Oral aciclovir or valaciclovir from day 7 to day 14", "No action until a rash appears, then oral aciclovir for 7 days", "Counselling about termination because of fetal varicella syndrome"],
+o: ["VZIG immediately", "Live attenuated varicella vaccine within 5 days of the contact", "Oral aciclovir or valaciclovir from day 7 to day 14", "No action until a rash appears, then oral aciclovir for 7 days", "Counselling about termination because of fetal varicella syndrome"],
 a: 2,
 r: ["VZIG was the old standard; since 2019 UKHSA recommends antivirals as post-exposure prophylaxis for most pregnant women.", "Live vaccines are contraindicated in pregnancy.", "Right: a 7-day course of oral aciclovir (800 mg four times daily) or valaciclovir from day 7 to 14 after significant exposure is now recommended; VZIG is reserved for those who cannot take oral antivirals.", "Prophylaxis aims to prevent or attenuate infection; waiting loses that chance.", "Fetal varicella syndrome risk is about 2% even with infection at 13–20 weeks."],
 ra: ["كان VZIG المعيار القديم، ومنذ 2019 توصي UKHSA بالمضادات الفيروسية للوقاية بعد التعرض لمعظم الحوامل.", "اللقاحات الحية ممنوعة في الحمل.", "صحيح: يوصى حالياً بدورة 7 أيام من الأسيكلوفير الفموي (800 ملغ 4 مرات يومياً) أو الفالاسيكلوفير من اليوم 7 إلى 14 بعد التعرض المهم، ويُخصص VZIG لمن لا تستطيع تناول المضادات الفموية.", "تهدف الوقاية لمنع العدوى أو تخفيفها، والانتظار يضيع ذلك.", "خطر متلازمة الحماق الجنينية نحو 2% حتى مع العدوى عند 13–20 أسبوعاً."],
@@ -61,7 +61,7 @@ s: "التهاب كبد B بحمل فيروسي عالٍ → تينوفوفير 
 },
 {
 q: "A woman with hepatitis C (HCV RNA positive) asks how to reduce the risk to her baby. Which statement is correct?",
-o: ["Elective caesarean section halves the risk of transmission", "Breastfeeding is allowed; avoid fetal scalp electrodes", "Direct-acting antivirals should be started routinely at 28 weeks", "The baby should receive hepatitis C immunoglobulin within 12 hours", "The transmission risk is about 40% when the viral load is detectable"],
+o: ["Elective caesarean section halves the risk", "Breastfeeding is allowed; avoid fetal scalp electrodes", "Direct-acting antivirals should be started routinely at 28 weeks", "The baby should receive hepatitis C immunoglobulin within 12 hours", "The transmission risk is about 40% when the viral load is detectable"],
 a: 1,
 r: ["Mode of birth does not affect HCV transmission.", "Right: vertical transmission is about 5% (higher with HIV co-infection). Breastfeeding is allowed (avoid if nipples are cracked and bleeding). Invasive monitoring should be avoided where possible; the baby is tested (HCV RNA from 2–3 months or antibody at 18 months).", "DAAs are not yet recommended routinely in pregnancy; treatment is given after birth.", "No immunoglobulin or vaccine exists for HCV.", "The risk is about 5%."],
 ra: ["طريقة الولادة لا تؤثر في انتقال التهاب الكبد C.", "صحيح: الانتقال العمودي نحو 5% (أعلى مع عدوى HIV المرافقة). ويُسمح بالإرضاع (ويُتجنب مع تشقق الحلمات ونزفها)، وتُتجنب المراقبة الغازية ما أمكن، ويُفحص الطفل (HCV RNA من 2–3 أشهر أو الأضداد بعمر 18 شهراً).", "لا يوصى بعد بمضادات الفيروس المباشرة روتينياً في الحمل، ويُعطى العلاج بعد الولادة.", "لا يوجد غلوبولين مناعي ولا لقاح لالتهاب الكبد C.", "الخطر نحو 5%."],
@@ -131,7 +131,7 @@ s: "صدمة سمية بالعقديات A بعد الولادة → مضادا�
 },
 {
 q: "A woman at 32 weeks develops an itchy rash and is found to be rubella non-immune; she had a rash illness at 10 weeks that was not investigated. Her baby is born with cataracts, a patent ductus arteriosus and sensorineural deafness. Which statement about rubella is correct?",
-o: ["Congenital rubella syndrome follows mainly third-trimester infection", "Defects are most likely with infection before 12 weeks", "MMR vaccine is recommended during pregnancy for non-immune women", "Rubella immunoglobulin given after exposure reliably prevents fetal infection", "Congenital rubella does not cause sensorineural hearing loss"],
+o: ["Most defects follow third-trimester infection", "Defects are most likely with infection before 12 weeks", "MMR vaccine is recommended during pregnancy for non-immune women", "Rubella immunoglobulin given after exposure reliably prevents fetal infection", "Congenital rubella does not cause sensorineural hearing loss"],
 a: 1,
 r: ["Defects are rare after 16–20 weeks.", "Right: maternal infection before 12 weeks carries a fetal infection rate of about 80–90% and a high rate of defects (cataract, deafness, PDA/pulmonary stenosis, microcephaly). Between 13 and 16 weeks the main risk is deafness.", "MMR is a live vaccine and is contraindicated in pregnancy; it is given postpartum.", "Immunoglobulin does not reliably prevent fetal infection.", "Sensorineural deafness is the commonest defect."],
 ra: ["التشوهات نادرة بعد 16–20 أسبوعاً.", "صحيح: عدوى الأم قبل 12 أسبوعاً تحمل نسبة إصابة جنينية نحو 80–90% ونسبة عالية من التشوهات (الساد، الصمم، القناة الشريانية/تضيق الرئوي، صغر الرأس). وبين 13 و16 أسبوعاً يكون الخطر الأساسي الصمم.", "لقاح MMR حي وممنوع في الحمل، ويُعطى بعد الولادة.", "الغلوبولين المناعي لا يمنع إصابة الجنين بشكل موثوق.", "الصمم الحسي العصبي أشيع العيوب."],

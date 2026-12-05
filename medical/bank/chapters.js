@@ -3,8 +3,8 @@
 // Gynaecology by Ten Teachers, 20th edition (2017), the references the
 // Jordan Medical Council lists for the comprehensive exam, and the optional
 // reference Blueprints Obstetrics & Gynecology, 6th edition (src: "BP").
-// `w` is the weight of a chapter in a practice exam: how many of the 30
-// questions it gets on average (with its book's share: 18 obstetrics, 12
+// `w` is the weight of a chapter in a practice exam: how many of the 50
+// questions it gets on average (with its book's share: 30 obstetrics, 20
 // gynaecology). Each chapter's questions are in bank/<id>.js.
 window.MEDBANK = {
   chapters: [

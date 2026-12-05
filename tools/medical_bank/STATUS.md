@@ -14,7 +14,7 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Current state
 
-- **Hard bank: 1144 questions.** Validator: right answer longest in 13%, shortest in 9% (chance is about 20%).
+- **Hard bank: 1159 questions.** Validator: right answer longest in 12%, shortest in 9% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`). The 11 obstetric round-4 files were published with cache key `?v=hard7`.
 - **Round 4 so far.** Obstetric files (h-o-01-4 to h-o-11-4) are done and published to main. Gynaecology files are next; bump the cache key to `?v=hard8` when publishing them.
 
@@ -32,9 +32,10 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 | `h-o-10-4.js` (puerperium, mental health, newborn) | Done, 15 questions |
 | `h-o-11-4.js` (physiology, anatomy, pharmacology, statistics) | Done, 15 questions |
 | `h-g-01-4.js` (reproductive endocrinology, PCOS, DSD) | Done, 15 questions |
-| `h-g-02-4` to `h-g-11-4` | Not started |
+| `h-g-02-4.js` (subfertility and assisted reproduction) | Done, 15 questions |
+| `h-g-03-4` to `h-g-11-4` | Not started |
 
-- **Next file: `h-g-02-4.js`** (subfertility and assisted reproduction). Check existing stems first (workflow step 1).
+- **Next file: `h-g-03-4.js`** (early pregnancy, ectopic pregnancy and GTD). Check existing stems first (workflow step 1).
 
 ## Files
 
@@ -142,6 +143,6 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Plan to reach about 2000
 
-- Finish round 4: 10 gynaecology files remain (150 questions), bringing the bank to about 1294.
+- Finish round 4: 9 gynaecology files remain (135 questions), bringing the bank to about 1294.
 - Rounds 5–7 add about 330 questions each, bringing it to about 2000.
 - Publish to main after each round, with a short progress note to the user in Arabic.

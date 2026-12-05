@@ -1,0 +1,151 @@
+# Medical exam question bank: status and hand-over
+
+Last updated: 2026-12-05. Work branch: `claude/cool-mendel-3ck7pm`.
+
+## What this is
+
+- The page is a hidden practice exam for Jordan's امتحان الامتياز in obstetrics and gynaecology, at `medical/index.html`.
+- **Keep it hidden.** It is noindex, not linked from anywhere, and reachable only by its direct URL.
+  - Do not link it from any page, sitemap or listing.
+  - This folder (`tools/`) is not rendered by Quarto (only `*.qmd` are rendered), so this file is not published.
+- **Exam format.** 50 questions (30 obstetrics, 20 gynaecology), 75 minutes, pass mark 60%. Only the **hard** bank (`src: "HARD"`) is used.
+- **Level.** The user wants the **hardest level possible** (MRCOG Part 2 or above) at all times.
+- **Target.** About **2000** hard questions.
+
+## Current state
+
+- **Hard bank: 994 questions.** Validator: right answer longest in 14%, shortest in 10% (chance is about 20%).
+- **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`).
+- **Round 4 so far.** All round-4 files are on the branch; none have been published to main yet.
+
+| File | State |
+|---|---|
+| `h-o-01-4.js` (screening, genetics, fetal anomalies) | Done, 15 questions |
+| `h-o-02-4.js` (growth, Doppler, alloimmunisation, twins) | Done, 15 questions |
+| `h-o-03-4` to `h-o-11-4` | Not started |
+| `h-g-01-4` to `h-g-11-4` | Not started |
+
+- **Next file: `h-o-03-4.js`** (hypertension, HELLP and liver disease). These topics were checked and are **not yet covered**:
+  - postpartum RCVS (thunderclap headache, CTA beading, nimodipine, avoid triptans)
+  - Wilson disease (continue chelation, reduce penicillamine or trientine dose late in pregnancy)
+  - primary biliary cholangitis (continue UDCA)
+  - pre-eclampsia before 20 weeks (molar pregnancy or triploidy)
+  - superimposed pre-eclampsia in CKD (PlGF-based testing)
+  - primary aldosteronism (avoid spironolactone; use amiloride or eplerenone)
+  - persistent cholestasis postpartum (ABCB4/MDR3)
+  - severe pre-eclampsia with myasthenia gravis (avoid magnesium)
+  - second-trimester ACE-inhibitor fetopathy
+  - fetal death in pre-eclampsia (the disease continues until the placenta is delivered)
+  - postnatal NSAIDs after pre-eclampsia (NICE NG133: avoid if there is AKI)
+  - intracranial haemorrhage as the leading cause of death (treat systolic ≥160 urgently)
+- Already covered for this chapter (do not repeat): atenolol, pressor response at intubation, platelet thresholds, PlGF for diagnosis, PRES, TTP, aHUS, AFLP, hepatitis B and E, HSV hepatitis, Budd–Chiari, cirrhosis, liver transplant, hepatic adenoma, ICP (bile acids, UDCA, rifampicin), hyperemesis.
+
+## Files
+
+- `medical/bank/chapters.js` lists the chapters.
+  - Each hard chapter has `parts: N`, so the loader reads `h-x-NN.js`, `h-x-NN-2.js`, up to `h-x-NN-N.js`.
+- **Chapter IDs, obstetrics:**
+
+  | ID | Chapter |
+  |---|---|
+  | h-o-01 | Screening, genetics and fetal anomalies |
+  | h-o-02 | Fetal growth, Doppler, alloimmunisation and twins |
+  | h-o-03 | Hypertension, HELLP and liver disease |
+  | h-o-04 | Diabetes, thyroid and endocrine disease |
+  | h-o-05 | Cardiac, thromboembolic, renal, neurological and autoimmune disease |
+  | h-o-06 | Infections in pregnancy and the newborn |
+  | h-o-07 | Preterm labour, PPROM and antepartum haemorrhage |
+  | h-o-08 | Labour, fetal monitoring and operative birth |
+  | h-o-09 | Obstetric emergencies and maternal collapse |
+  | h-o-10 | Puerperium, perinatal mental health and the newborn |
+  | h-o-11 | Physiology, anatomy, pharmacology and statistics |
+
+- **Chapter IDs, gynaecology:**
+
+  | ID | Chapter |
+  |---|---|
+  | h-g-01 | Reproductive endocrinology |
+  | h-g-02 | Subfertility and ART |
+  | h-g-03 | Early pregnancy, ectopic pregnancy and GTD |
+  | h-g-04 | Contraception, UKMEC and termination of pregnancy |
+  | h-g-05 | Menstrual disorders, fibroids, adenomyosis and endometriosis |
+  | h-g-06 | Urogynaecology, prolapse and fistula |
+  | h-g-07 | Genital infections, sexual health and vulval disease |
+  | h-g-08 | Cervical, vulval and vaginal cancer |
+  | h-g-09 | Endometrial and ovarian cancer |
+  | h-g-10 | Menopause, HRT and osteoporosis |
+  | h-g-11 | Gynaecological surgery, complications, consent and paediatric gynaecology |
+
+- **Question format.** Each question object holds:
+  - `q`: the stem
+  - `o`: 5 options
+  - `a: 1`: the index of the correct option. The correct option is **always at index 1**; the page shuffles options at display.
+  - `r`: 5 reasons in English; `r[1]` starts with "Right:"
+  - `ra`: the same 5 reasons in Arabic
+  - `x` and `xa`: an extra teaching point in English and Arabic
+  - `s`: an Arabic summary
+- The file ends with `], N);`, where N is the part number.
+
+## Workflow for each new file (15 questions)
+
+1. **Check for duplicates.** Grep `medical/bank/h-*.js` (and `gyn-*.js`, `obs-*.js`, `bp-*.js`) for each candidate topic and list the existing stems:
+   ```
+   grep -o 'q: "[^"]*' medical/bank/h-o-03*.js
+   ```
+   The validator also errors on duplicate stems.
+2. **Write the file.** Follow the format above.
+3. **Register the part** with `python3 tools/medical_bank/part.py h-o-03 4`.
+4. **Check it** with `tools/medical_bank/check.sh h-o-03-4`.
+5. **Rebalance option lengths** until the LONGEST and SHORTEST lists are empty. Replace exact strings with a short Python script that asserts `s.count(old)==1` before each replace.
+   - Keep the correct option concise (about 25–45 characters).
+   - Make distractors longer, with explanatory clauses, and include one very short distractor.
+   - This is the most common defect: the correct answer tends to come out longest.
+6. **Commit and push to the branch after every file** (the user asked for continuous pushes). End the commit message with:
+   ```
+   Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+   Claude-Session: https://claude.ai/code/session_0197deoc9zt9KiNNmePaqRNq
+   ```
+   (or the attribution lines given in the new session).
+7. **Publish to main** after each round (or a large batch):
+   1. Run the browser test:
+      ```
+      python3 -m http.server 8765 --bind 127.0.0.1 &
+      node tools/medical_bank/test_exam.js
+      ```
+      It should answer 50 questions with `errors []`.
+   2. Bump the cache key in `medical/index.html`: `sed -i 's/v=hard6/v=hard7/g' medical/index.html`.
+   3. Commit, then confirm `git fetch origin main && git log HEAD..origin/main` is empty.
+   4. Run `git push origin HEAD:main`.
+   5. Check the "Render and publish" workflow for the pushed SHA with `gh api repos/mohanadHamed/courses/actions/runs?...`. It takes about 7–10 minutes.
+
+## Helpers in this folder
+
+| Helper | What it does |
+|---|---|
+| `part.py <chapter-id> <n>` | Sets `parts: n` in chapters.js |
+| `check.sh <file-id>` | Runs the validator, lists length cues and prints option lengths |
+| `longest.js` | Used by check.sh |
+| `fixa.js <file>` | Moves the option whose reason starts with "Right" to index 1 and sets `a=1` |
+| `setq.py <spec.json>` | Replaces fields of numbered questions |
+| `test_exam.js` | Playwright run of one full exam (screenshots go to `$SHOTS` or the temp directory) |
+
+## Content rules
+
+- **Original questions only.** Never copy questions from books, RCOG or past papers. Never commit book PDFs or text.
+- **Sources.** Base answers on current guidance (RCOG, NICE, FSRH, BASHH, BHIVA, ESHRE, BSGE, BAPM, BMS, WHO) and landmark trials.
+- **Bilingual.** Every question has English and Arabic explanations, a reason for every option, and an Arabic summary.
+- **Jordan context:**
+  - Termination is permitted only to protect the mother's life or health.
+  - No donor gametes, embryo donation or surrogacy.
+  - No posthumous embryo transfer.
+  - Kafala rather than adoption.
+  - PGT-M is available.
+  - Premarital thalassaemia screening is in place.
+- **Do not copy** anything from the private repo (courses-private) into this public repo.
+- Do not open a PR unless the user asks.
+
+## Plan to reach about 2000
+
+- Finish round 4: 20 files remain (300 questions), bringing the bank to about 1294.
+- Rounds 5–7 add about 330 questions each, bringing it to about 2000.
+- Publish to main after each round, with a short progress note to the user in Arabic.

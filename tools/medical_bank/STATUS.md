@@ -15,8 +15,8 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 ## Current state
 
 - **Hard bank: 1129 questions.** Validator: right answer longest in 13%, shortest in 9% (chance is about 20%).
-- **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`).
-- **Round 4 so far.** All round-4 files are on the branch; none have been published to main yet.
+- **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`). The 11 obstetric round-4 files were published with cache key `?v=hard7`.
+- **Round 4 so far.** Obstetric files (h-o-01-4 to h-o-11-4) are done and published to main. Gynaecology files are next; bump the cache key to `?v=hard8` when publishing them.
 
 | File | State |
 |---|---|

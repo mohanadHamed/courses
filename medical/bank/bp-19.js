@@ -10,7 +10,7 @@ xa: "اختبار عود القطن: تغير الزاوية >30° عند الح
 s: "سلس الإجهاد: تسرب مع السعال/العطاس دون إلحاح؛ اختبار عود القطن >30°."
 },
 {
-q: "What is the first-line treatment for stress urinary incontinence?",
+q: "A 39-year-old woman with bothersome stress urinary incontinence and a BMI of 33 asks what to try before any operation. What is recommended first?",
 o: ["Anticholinergic drugs", "Supervised pelvic floor muscle training for at least 3 months, weight loss and lifestyle changes", "Midurethral sling immediately", "Indwelling catheter", "Bladder training only"],
 a: 1,
 r: ["For overactive bladder.", "Right: NICE recommends at least 8 contractions three times daily for 3 months. Continence pessaries and duloxetine (UK, second line) are other options.", "Surgery follows failed conservative treatment.", "Not appropriate.", "Bladder training is first-line for urge incontinence."],

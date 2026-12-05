@@ -50,7 +50,7 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
   2. Continue from "Next file".
   3. Commit and push after every file.
   4. Report the running count ("N new this session; bank total M") after each file.
-  5. **At the end of the session**, update this file, then publish to main (workflow step 7), so the live page always has the latest questions.
+  5. **At the end of the session**, update this file, bump the cache key and **open a PR to main** (workflow step 7). The user merges it. Do not push to main directly.
 - **Earlier session totals.** Session of 2026-12-05: 225 questions added, from h-o-10-4 to h-g-07-4, taking the bank from 1009 to 1234.
 
 ## Files
@@ -119,7 +119,7 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
    Claude-Session: https://claude.ai/code/session_0197deoc9zt9KiNNmePaqRNq
    ```
    (or the attribution lines given in the new session).
-7. **Publish to main** after each round (or a large batch):
+7. **Publish through a PR** at the end of each session (the user merges it; do not push to main):
    1. Run the browser test:
       ```
       python3 -m http.server 8765 --bind 127.0.0.1 &
@@ -127,9 +127,9 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
       ```
       It should answer 50 questions with `errors []`.
    2. Bump the cache key in `medical/index.html`: for example `sed -i 's/v=hard8/v=hard9/g' medical/index.html`.
-   3. Commit, then confirm `git fetch origin main && git log HEAD..origin/main` is empty.
-   4. Run `git push origin HEAD:main`.
-   5. Check the "Render and publish" workflow for the pushed SHA with `gh api repos/mohanadHamed/courses/actions/runs?...`. It takes about 7–10 minutes.
+   3. Commit and push the branch. If `git fetch origin main && git log HEAD..origin/main` shows commits, merge origin/main into the branch first.
+   4. Open a PR from the branch to `main` with `gh api repos/mohanadHamed/courses/pulls -f head=<branch> -f base=main -f title=... -f body=...`, and give the user the link.
+   5. After the user merges it, the "Render and publish" workflow runs on main and takes about 7–10 minutes.
 
 ## Helpers in this folder
 
@@ -161,4 +161,4 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 - Finish round 4: 4 gynaecology files remain (h-g-08-4 to h-g-11-4, 60 questions), bringing the bank to about 1294.
 - Rounds 5–7 add about 330 questions each, bringing it to about 2000.
-- Publish to main after each round, with a short progress note to the user in Arabic.
+- Open a PR to main at the end of each session, with a short progress note to the user in Arabic.

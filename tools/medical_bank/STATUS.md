@@ -14,9 +14,9 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Current state
 
-- **Hard bank: 1219 questions.** Validator: right answer longest in 12%, shortest in 8% (chance is about 20%).
+- **Hard bank: 1234 questions.** Validator: right answer longest in 12%, shortest in 8% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`). The 11 obstetric round-4 files were published with cache key `?v=hard7`.
-- **Round 4 so far.** Obstetric files (h-o-01-4 to h-o-11-4) are done and published to main. Gynaecology files are next; bump the cache key to `?v=hard8` when publishing them.
+- **Round 4 so far.** All 11 obstetric files and gynaecology files h-g-01-4 to h-g-07-4 are done and **published to main with cache key `?v=hard8`** (2026-12-05). Bump the key to `?v=hard9` at the next publish.
 
 | File | State |
 |---|---|
@@ -37,9 +37,21 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 | `h-g-04-4.js` (contraception, UKMEC, termination) | Done, 15 questions |
 | `h-g-05-4.js` (menstrual disorders, fibroids, endometriosis) | Done, 15 questions |
 | `h-g-06-4.js` (urogynaecology, prolapse, fistula) | Done, 15 questions |
-| `h-g-07-4` to `h-g-11-4` | Not started |
+| `h-g-07-4.js` (genital infections, sexual health, vulval disease) | Done, 15 questions |
+| `h-g-08-4` to `h-g-11-4` | Not started |
 
-- **Next file: `h-g-07-4.js`** (genital infections, sexual health and vulval disease). Check existing stems first (workflow step 1).
+- **Next file: `h-g-08-4.js`** (cervical, vulval and vaginal cancer). Check existing stems first (workflow step 1).
+
+## Daily sessions
+
+- The user now adds questions **gradually, one session a day**, until the bank reaches about 2000.
+- Each session:
+  1. Read this file.
+  2. Continue from "Next file".
+  3. Commit and push after every file.
+  4. Report the running count ("N new this session; bank total M") after each file.
+  5. **At the end of the session**, update this file, then publish to main (workflow step 7), so the live page always has the latest questions.
+- **Earlier session totals.** Session of 2026-12-05: 225 questions added, from h-o-10-4 to h-g-07-4, taking the bank from 1009 to 1234.
 
 ## Files
 
@@ -114,7 +126,7 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
       node tools/medical_bank/test_exam.js
       ```
       It should answer 50 questions with `errors []`.
-   2. Bump the cache key in `medical/index.html`: `sed -i 's/v=hard6/v=hard7/g' medical/index.html`.
+   2. Bump the cache key in `medical/index.html`: for example `sed -i 's/v=hard8/v=hard9/g' medical/index.html`.
    3. Commit, then confirm `git fetch origin main && git log HEAD..origin/main` is empty.
    4. Run `git push origin HEAD:main`.
    5. Check the "Render and publish" workflow for the pushed SHA with `gh api repos/mohanadHamed/courses/actions/runs?...`. It takes about 7–10 minutes.
@@ -147,6 +159,6 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Plan to reach about 2000
 
-- Finish round 4: 5 gynaecology files remain (75 questions), bringing the bank to about 1294.
+- Finish round 4: 4 gynaecology files remain (h-g-08-4 to h-g-11-4, 60 questions), bringing the bank to about 1294.
 - Rounds 5–7 add about 330 questions each, bringing it to about 2000.
 - Publish to main after each round, with a short progress note to the user in Arabic.

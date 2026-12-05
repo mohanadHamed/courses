@@ -1,6 +1,6 @@
 # Medical exam question bank: status and hand-over
 
-Last updated: 2026-12-05. Work branch: `claude/cool-mendel-3ck7pm`.
+Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `claude/cool-mendel-3ck7pm`).
 
 ## What this is
 
@@ -14,7 +14,7 @@ Last updated: 2026-12-05. Work branch: `claude/cool-mendel-3ck7pm`.
 
 ## Current state
 
-- **Hard bank: 994 questions.** Validator: right answer longest in 14%, shortest in 10% (chance is about 20%).
+- **Hard bank: 1039 questions.** Validator: right answer longest in 14%, shortest in 10% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`).
 - **Round 4 so far.** All round-4 files are on the branch; none have been published to main yet.
 
@@ -22,23 +22,13 @@ Last updated: 2026-12-05. Work branch: `claude/cool-mendel-3ck7pm`.
 |---|---|
 | `h-o-01-4.js` (screening, genetics, fetal anomalies) | Done, 15 questions |
 | `h-o-02-4.js` (growth, Doppler, alloimmunisation, twins) | Done, 15 questions |
-| `h-o-03-4` to `h-o-11-4` | Not started |
+| `h-o-03-4.js` (hypertension, HELLP, liver) | Done, 15 questions |
+| `h-o-04-4.js` (diabetes, thyroid, endocrine) | Done, 15 questions |
+| `h-o-05-4.js` (cardiac, VTE, renal, neuro, autoimmune) | Done, 15 questions |
+| `h-o-06-4` to `h-o-11-4` | Not started |
 | `h-g-01-4` to `h-g-11-4` | Not started |
 
-- **Next file: `h-o-03-4.js`** (hypertension, HELLP and liver disease). These topics were checked and are **not yet covered**:
-  - postpartum RCVS (thunderclap headache, CTA beading, nimodipine, avoid triptans)
-  - Wilson disease (continue chelation, reduce penicillamine or trientine dose late in pregnancy)
-  - primary biliary cholangitis (continue UDCA)
-  - pre-eclampsia before 20 weeks (molar pregnancy or triploidy)
-  - superimposed pre-eclampsia in CKD (PlGF-based testing)
-  - primary aldosteronism (avoid spironolactone; use amiloride or eplerenone)
-  - persistent cholestasis postpartum (ABCB4/MDR3)
-  - severe pre-eclampsia with myasthenia gravis (avoid magnesium)
-  - second-trimester ACE-inhibitor fetopathy
-  - fetal death in pre-eclampsia (the disease continues until the placenta is delivered)
-  - postnatal NSAIDs after pre-eclampsia (NICE NG133: avoid if there is AKI)
-  - intracranial haemorrhage as the leading cause of death (treat systolic ≥160 urgently)
-- Already covered for this chapter (do not repeat): atenolol, pressor response at intubation, platelet thresholds, PlGF for diagnosis, PRES, TTP, aHUS, AFLP, hepatitis B and E, HSV hepatitis, Budd–Chiari, cirrhosis, liver transplant, hepatic adenoma, ICP (bile acids, UDCA, rifampicin), hyperemesis.
+- **Next file: `h-o-06-4.js`** (infections in pregnancy and the newborn). Check existing stems first (workflow step 1).
 
 ## Files
 

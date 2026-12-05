@@ -14,7 +14,7 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Current state
 
-- **Hard bank: 1099 questions.** Validator: right answer longest in 14%, shortest in 10% (chance is about 20%).
+- **Hard bank: 1114 questions.** Validator: right answer longest in 13%, shortest in 9% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`).
 - **Round 4 so far.** All round-4 files are on the branch; none have been published to main yet.
 
@@ -29,10 +29,11 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 | `h-o-07-4.js` (preterm labour, PPROM, APH) | Done, 15 questions |
 | `h-o-08-4.js` (labour, monitoring, operative birth) | Done, 15 questions |
 | `h-o-09-4.js` (emergencies and collapse) | Done, 15 questions |
-| `h-o-10-4` to `h-o-11-4` | Not started |
+| `h-o-10-4` | Done |
+| `h-o-11-4` | Not started |
 | `h-g-01-4` to `h-g-11-4` | Not started |
 
-- **Next file: `h-o-10-4.js`** (puerperium, perinatal mental health and the newborn). Check existing stems first (workflow step 1).
+- **Next file: `h-o-11-4.js`** (physiology, anatomy, pharmacology and statistics). Check existing stems first (workflow step 1).
 
 ## Files
 

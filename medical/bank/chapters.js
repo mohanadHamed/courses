@@ -88,7 +88,7 @@ window.MEDBANK = {
     { id: "h-o-09", parts: 3, src: "HARD", book: "O", n: 9, w: 1.2, en: "Obstetric emergencies and maternal collapse", ar: "طوارئ التوليد وانهيار الأم" },
     { id: "h-o-10", parts: 3, src: "HARD", book: "O", n: 10, w: 0.9, en: "Puerperium, perinatal mental health and the newborn", ar: "النفاس والصحة النفسية حول الولادة والمولود" },
     { id: "h-o-11", parts: 3, src: "HARD", book: "O", n: 11, w: 0.8, en: "Physiology, anatomy, pharmacology and statistics", ar: "الفيزيولوجيا والتشريح والأدوية والإحصاء" },
-    { id: "h-g-01", parts: 2, src: "HARD", book: "G", n: 1, w: 1.1, en: "Reproductive endocrinology, amenorrhoea, PCOS and DSD", ar: "الغدد الصم التناسلية وانقطاع الطمث وتكيس المبايض واضطرابات التمايز الجنسي" },
+    { id: "h-g-01", parts: 3, src: "HARD", book: "G", n: 1, w: 1.1, en: "Reproductive endocrinology, amenorrhoea, PCOS and DSD", ar: "الغدد الصم التناسلية وانقطاع الطمث وتكيس المبايض واضطرابات التمايز الجنسي" },
     { id: "h-g-02", parts: 2, src: "HARD", book: "G", n: 2, w: 1.0, en: "Subfertility and assisted reproduction", ar: "العقم والمساعدة على الإنجاب" },
     { id: "h-g-03", parts: 2, src: "HARD", book: "G", n: 3, w: 1.1, en: "Early pregnancy, ectopic pregnancy and gestational trophoblastic disease", ar: "الحمل المبكر والحمل خارج الرحم ومرض الأرومة الغاذية" },
     { id: "h-g-04", parts: 2, src: "HARD", book: "G", n: 4, w: 1.0, en: "Contraception, UKMEC and termination of pregnancy", ar: "منع الحمل ومعايير UKMEC وإنهاء الحمل" },

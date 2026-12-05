@@ -80,7 +80,7 @@ xa: "داء غريفز أشيع سبب لفرط الدرقية في الحمل. 
 s: "فرط الدرقية: PTU في الثلث الأول ثم ميثيمازول؛ TRAb تعبر المشيمة."
 },
 {
-q: "A woman on levothyroxine for hypothyroidism has a positive pregnancy test. What should be done?",
+q: "A woman taking levothyroxine for Hashimoto thyroiditis has just confirmed she is 5 weeks pregnant. What is the correct adjustment to her treatment?",
 o: ["Stop levothyroxine as it is teratogenic", "Increase the levothyroxine dose (typically by about 25–30%, e.g. two extra tablets a week) and check TSH every 4–6 weeks", "Halve the dose", "Switch to PTU", "No change and recheck after delivery"],
 a: 1,
 r: ["Levothyroxine is safe and essential.", "Right: requirements rise early in pregnancy; fetal brain development depends on maternal thyroxine in the first trimester.", "Opposite.", "PTU treats hyperthyroidism.", "Requirements change during pregnancy."],

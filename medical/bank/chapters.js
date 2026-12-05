@@ -77,7 +77,7 @@ window.MEDBANK = {
     { id: "bp-31", src: "BP", book: "G", n: 31, w: 0.4, en: "Gestational trophoblastic disease", ar: "مرض الأرومة الغاذية الحملي" },
     { id: "bp-32", src: "BP", book: "G", n: 32, w: 0.3, en: "Benign breast disease and breast cancer", ar: "أمراض الثدي الحميدة وسرطان الثدي" },
     // The advanced bank (src "HARD"): only the hard exam takes these.
-    { id: "h-o-01", src: "HARD", book: "O", n: 1, w: 1.1, en: "Screening, genetics and fetal anomalies", ar: "المسح والوراثة والتشوهات الجنينية" },
+    { id: "h-o-01", parts: 2, src: "HARD", book: "O", n: 1, w: 1.1, en: "Screening, genetics and fetal anomalies", ar: "المسح والوراثة والتشوهات الجنينية" },
     { id: "h-o-02", src: "HARD", book: "O", n: 2, w: 1.0, en: "Fetal growth, Doppler, alloimmunisation and twins", ar: "نمو الجنين والدوبلر والتمنيع الخيفي والتوائم" },
     { id: "h-o-03", src: "HARD", book: "O", n: 3, w: 1.1, en: "Hypertension, HELLP and liver disease", ar: "ارتفاع الضغط وHELLP وأمراض الكبد" },
     { id: "h-o-04", src: "HARD", book: "O", n: 4, w: 1.0, en: "Diabetes, thyroid and endocrine disease", ar: "السكري والدرق والأمراض الغدية" },

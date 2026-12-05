@@ -90,6 +90,7 @@ window.MEDBANK = {
     { id: "h-o-11", src: "HARD", book: "O", n: 11, w: 0.8, en: "Physiology, anatomy, pharmacology and statistics", ar: "الفيزيولوجيا والتشريح والأدوية والإحصاء" },
     { id: "h-g-01", src: "HARD", book: "G", n: 1, w: 1.1, en: "Reproductive endocrinology, amenorrhoea, PCOS and DSD", ar: "الغدد الصم التناسلية وانقطاع الطمث وتكيس المبايض واضطرابات التمايز الجنسي" },
     { id: "h-g-02", src: "HARD", book: "G", n: 2, w: 1.0, en: "Subfertility and assisted reproduction", ar: "العقم والمساعدة على الإنجاب" },
+    { id: "h-g-03", src: "HARD", book: "G", n: 3, w: 1.1, en: "Early pregnancy, ectopic pregnancy and gestational trophoblastic disease", ar: "الحمل المبكر والحمل خارج الرحم ومرض الأرومة الغاذية" },
   ],
   questions: [],
   // Each bank file calls MEDBANK.add("<chapter id>", [ ...questions ]).

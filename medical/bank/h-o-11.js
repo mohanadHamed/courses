@@ -13,8 +13,8 @@ s: "الكرياتينين ينخفض في الحمل؛ 95 ميكرومول/ل �
 q: "A screening test for a fetal condition has a sensitivity of 90% and a specificity of 95%. It is applied to 10,000 women in whom the prevalence is 1%. What is the positive predictive value?",
 o: ["About 9%", "About 15%", "About 99.9%", "About 84.6%", "About 1.8%"],
 a: 1,
-r: ["This is the sensitivity, not the PPV.", "Right: affected = 100; true positives = 90. Unaffected = 9,900; false positives = 5% × 9,900 = 495. PPV = 90 / (90 + 495) ≈ 15%.", "This is the specificity.", "Would require a much higher prevalence.", "Not supported by the calculation."],
-ra: ["هذه الحساسية لا القيمة التنبؤية الإيجابية.", "صحيح: المصابات = 100، والإيجابيات الحقيقية = 90. وغير المصابات = 9900، والإيجابيات الكاذبة = 5% × 9900 = 495. القيمة التنبؤية الإيجابية = 90 / (90 + 495) ≈ 15%.", "هذه النوعية.", "تتطلب انتشاراً أعلى بكثير.", "لا يدعمها الحساب."],
+r: ["Not derived from the figures (90/1,000 confuses the denominators).", "Right: affected = 100; true positives = 90. Unaffected = 9,900; false positives = 5% × 9,900 = 495. PPV = 90 / (90 + 495) ≈ 15%.", "This is the negative predictive value (9,405 / 9,415).", "This is the proportion of positives who are unaffected (1 − PPV).", "Not derived from the calculation."],
+ra: ["لا يُشتق من الأرقام (90 من 1000 يخلط المقامات).", "صحيح: المصابات = 100، والإيجابيات الحقيقية = 90. وغير المصابات = 9900، والإيجابيات الكاذبة = 5% × 9900 = 495. القيمة التنبؤية الإيجابية = 90 / (90 + 495) ≈ 15%.", "هذه القيمة التنبؤية السلبية (9405 / 9415).", "هذه نسبة غير المصابات بين الإيجابيات (1 − القيمة الإيجابية).", "لا يدعمها الحساب."],
 x: "PPV depends heavily on prevalence: the same test in a high-risk group has a much higher PPV. NPV here = 9,405 / (9,405 + 10) ≈ 99.9%. Sensitivity and specificity are properties of the test; predictive values are properties of the test in a population.",
 xa: "تعتمد القيمة التنبؤية الإيجابية بشدة على الانتشار، فالاختبار نفسه في مجموعة عالية الخطر قيمته أعلى بكثير. والقيمة السلبية هنا = 9405 / (9405 + 10) ≈ 99.9%. والحساسية والنوعية خصائص الاختبار، أما القيم التنبؤية فخصائصه في مجتمع معين.",
 s: "حساسية 90%، نوعية 95%، انتشار 1% → القيمة التنبؤية الإيجابية نحو 15% فقط."
@@ -23,8 +23,8 @@ s: "حساسية 90%، نوعية 95%، انتشار 1% → القيمة الت�
 q: "In a trial, aspirin reduced pre-term pre-eclampsia from 8% to 5% in high-risk women. What is the number needed to treat to prevent one case?",
 o: ["3", "33", "13", "38", "333"],
 a: 1,
-r: ["Confuses absolute risk reduction (3%) with NNT.", "Right: absolute risk reduction = 8% − 5% = 3% = 0.03; NNT = 1 / 0.03 ≈ 33.", "Not derived from these figures.", "This is the relative risk reduction expressed as a number (37.5%).", "Not derived from these figures."],
-ra: ["يخلط بين خفض الخطر المطلق (3%) والعدد اللازم للعلاج.", "صحيح: خفض الخطر المطلق = 8% − 5% = 3% = 0.03، والعدد اللازم للعلاج = 1 / 0.03 ≈ 33.", "لا يُشتق من هذه الأرقام.", "هذا خفض الخطر النسبي معبراً عنه برقم (37.5%).", "لا يُشتق من هذه الأرقام."],
+r: ["Confuses absolute risk reduction (3%) with NNT.", "Right: absolute risk reduction = 8% − 5% = 3% = 0.03; NNT = 1 / 0.03 ≈ 33.", "Not derived from these figures.", "This is the relative risk reduction expressed as a number (37.5%).", "A decimal error (1 / 0.003)."],
+ra: ["يخلط بين خفض الخطر المطلق (3%) والعدد اللازم للعلاج.", "صحيح: خفض الخطر المطلق = 8% − 5% = 3% = 0.03، والعدد اللازم للعلاج = 1 / 0.03 ≈ 33.", "لا يُشتق من هذه الأرقام.", "هذا خفض الخطر النسبي معبراً عنه برقم (37.5%).", "خطأ في الفاصلة العشرية (1 / 0.003)."],
 x: "Relative risk = 5/8 = 0.625; relative risk reduction = 37.5%. Relative measures look impressive; absolute measures and NNT guide clinical decisions and counselling.",
 xa: "الخطر النسبي = 5/8 = 0.625، وخفض الخطر النسبي = 37.5%. المقاييس النسبية تبدو مبهرة، لكن المطلقة والعدد اللازم للعلاج توجه القرار والاستشارة.",
 s: "العدد اللازم للعلاج = 1 ÷ خفض الخطر المطلق = 1 ÷ 0.03 ≈ 33."

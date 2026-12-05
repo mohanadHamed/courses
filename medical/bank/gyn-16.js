@@ -20,7 +20,7 @@ xa: "يقع الملتقى الحرشفي العمودي عند الفوهة ا�
 s: "CIN والسرطان ينشآن في منطقة التحول (بين الملتقى الأصلي والحالي)."
 },
 {
-q: "How is CIN graded?",
+q: "How is cervical intraepithelial neoplasia (CIN) graded?",
 o: ["By the size of the lesion on the cervix", "By the proportion of epithelial thickness occupied by abnormal (immature) cells: CIN 1 lower third (low grade); CIN 2–3 upper two-thirds/full thickness (high grade)", "By the patient's age", "By the HPV type", "By the depth of stromal invasion"],
 a: 1,
 r: ["Not the grading basis.", "Right: CIN is intraepithelial; breach of the basement membrane defines invasive cancer.", "Not relevant.", "Not the grading basis.", "Stromal invasion means cancer, not CIN."],

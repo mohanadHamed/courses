@@ -14,7 +14,7 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Current state
 
-- **Hard bank: 1114 questions.** Validator: right answer longest in 13%, shortest in 9% (chance is about 20%).
+- **Hard bank: 1129 questions.** Validator: right answer longest in 13%, shortest in 9% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`).
 - **Round 4 so far.** All round-4 files are on the branch; none have been published to main yet.
 
@@ -29,11 +29,11 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 | `h-o-07-4.js` (preterm labour, PPROM, APH) | Done, 15 questions |
 | `h-o-08-4.js` (labour, monitoring, operative birth) | Done, 15 questions |
 | `h-o-09-4.js` (emergencies and collapse) | Done, 15 questions |
-| `h-o-10-4` | Done |
-| `h-o-11-4` | Not started |
+| `h-o-10-4.js` (puerperium, mental health, newborn) | Done, 15 questions |
+| `h-o-11-4.js` (physiology, anatomy, pharmacology, statistics) | Done, 15 questions |
 | `h-g-01-4` to `h-g-11-4` | Not started |
 
-- **Next file: `h-o-11-4.js`** (physiology, anatomy, pharmacology and statistics). Check existing stems first (workflow step 1).
+- **Next file: `h-g-01-4.js`** (reproductive endocrinology, amenorrhoea, PCOS and DSD). Check existing stems first (workflow step 1).
 
 ## Files
 
@@ -141,6 +141,6 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Plan to reach about 2000
 
-- Finish round 4: 20 files remain (300 questions), bringing the bank to about 1294.
+- Finish round 4: 11 gynaecology files remain (165 questions), bringing the bank to about 1294.
 - Rounds 5–7 add about 330 questions each, bringing it to about 2000.
 - Publish to main after each round, with a short progress note to the user in Arabic.

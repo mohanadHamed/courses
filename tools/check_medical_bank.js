@@ -37,14 +37,15 @@ const by = {};
 B.questions.forEach((q) => { by[q.ch] = (by[q.ch] || 0) + 1; });
 const pos = [0, 0, 0, 0, 0];
 B.questions.forEach((q) => pos[q.a]++);
-let o = 0, g = 0, bp = 0;
+let o = 0, g = 0, bp = 0, hard = 0;
 for (const c of B.chapters) {
   const n = by[c.id] || 0;
   if (c.book === "O") o += n; else g += n;
   if (c.src === "BP") bp += n;
+  if (c.src === "HARD") hard += n;
   console.log(`${c.id}  ${String(n).padStart(4)}  ${c.en}`);
 }
-console.log(`\nObstetrics ${o} · Gynaecology ${g} · Total ${o + g} (Ten Teachers ${o + g - bp}, Blueprints ${bp})`);
+console.log(`\nObstetrics ${o} · Gynaecology ${g} · Total ${o + g} (hard ${hard}, Ten Teachers ${o + g - bp - hard}, Blueprints ${bp})`);
 console.log(`Right answer position A-E (before shuffling): ${pos.join(" ")}`);
 if (errors.length) { console.log("\nErrors:\n" + errors.join("\n")); process.exit(1); }
 console.log("OK");

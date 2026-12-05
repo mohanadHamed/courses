@@ -5,7 +5,9 @@
 // reference Blueprints Obstetrics & Gynecology, 6th edition (src: "BP").
 // `w` is the weight of a chapter in a practice exam: how many of the 50
 // questions it gets on average (with its book's share: 30 obstetrics, 20
-// gynaecology). Each chapter's questions are in bank/<id>.js.
+// gynaecology). Each chapter's questions are in bank/<id>.js. The hard
+// exam uses only the chapters with src "HARD" and the standard exam only the
+// others, each with the same 30 + 20 split.
 window.MEDBANK = {
   chapters: [
     { id: "obs-01", book: "O", n: 1, w: 0.5, en: "Obstetric history and examination", ar: "القصة المرضية والفحص في التوليد" },
@@ -74,6 +76,8 @@ window.MEDBANK = {
     { id: "bp-30", src: "BP", book: "G", n: 30, w: 0.5, en: "Ovarian and fallopian tube tumors", ar: "أورام المبيض وقناة فالوب" },
     { id: "bp-31", src: "BP", book: "G", n: 31, w: 0.4, en: "Gestational trophoblastic disease", ar: "مرض الأرومة الغاذية الحملي" },
     { id: "bp-32", src: "BP", book: "G", n: 32, w: 0.3, en: "Benign breast disease and breast cancer", ar: "أمراض الثدي الحميدة وسرطان الثدي" },
+    // The advanced bank (src "HARD"): only the hard exam takes these.
+    { id: "h-o-01", src: "HARD", book: "O", n: 1, w: 1.1, en: "Screening, genetics and fetal anomalies", ar: "المسح والوراثة والتشوهات الجنينية" },
   ],
   questions: [],
   // Each bank file calls MEDBANK.add("<chapter id>", [ ...questions ]).

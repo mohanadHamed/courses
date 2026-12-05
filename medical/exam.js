@@ -1,7 +1,8 @@
 // OB/GYN practice exam (medical/index.html).
 // A practice copy of the obstetrics and gynaecology part of the Jordan
-// Medical Council comprehensive exam: 50 single-best-answer questions with
-// five options in 75 minutes, pass mark 60%. Unlike the real exam it teaches:
+// Medical Council comprehensive exam, at MRCOG Part 2 level or above: 50
+// single-best-answer questions with five options in 75 minutes, pass mark
+// 60%. Unlike the real exam it teaches:
 // each answer is checked once, then the explanation is shown in English and
 // Arabic, and the student can only go on to the next question.
 // The questions are in bank/*.js (bank/chapters.js lists the chapters).
@@ -14,15 +15,19 @@
     O: { en: "Obstetrics", ar: "التوليد", ref: "Obstetrics by Ten Teachers, 20th ed." },
     G: { en: "Gynaecology", ar: "أمراض النساء", ref: "Gynaecology by Ten Teachers, 20th ed." },
   };
-  // Chapters with src "BP" come from the optional reference, Blueprints.
-  const BP_REF = "Blueprints Obstetrics & Gynecology, 6th ed.";
-  const refOf = (c) => (c.src === "BP" ? BP_REF : BOOK[c.book].ref);
-  const nameOf = (c) => (c.src === "BP" ? "Blueprints" : BOOK[c.book].en);
+  // The exam uses only the advanced bank (chapters with src "HARD"): long
+  // cases, close options and guideline detail, at MRCOG Part 2 level or
+  // above. The older, easier chapters (Ten Teachers and Blueprints) are kept
+  // in bank/ but are not loaded.
+  const REF = "RCOG Green-top guidelines, NICE guidance and Ten Teachers, 20th ed.";
+  const refOf = () => REF;
+  const nameOf = (c) => BOOK[c.book].en;
   const KEY = "medexam.obgyn.v1.";
   const LETTERS = "ABCDE";
 
   const app = document.getElementById("mx-app");
   const B = window.MEDBANK;
+  B.chapters = B.chapters.filter((c) => c.src === "HARD");
   const store = {
     get(k, d) { try { const v = localStorage.getItem(KEY + k); return v ? JSON.parse(v) : d; } catch (_) { return d; } },
     set(k, v) { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch (_) {} },
@@ -88,6 +93,13 @@
       spare += over;
       alloc.forEach((x) => picked.push(...pool[x.c.id].slice(0, x.k)));
     });
+    // If one part is short of questions, the other part fills the exam.
+    if (picked.length < N_QUESTIONS) {
+      const have = new Set(picked.map((q) => q.id));
+      const rest = shuffle(B.questions.filter((q) => !have.has(q.id)));
+      rest.sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0));
+      picked.push(...rest.slice(0, N_QUESTIONS - picked.length));
+    }
     return shuffle(picked).map((q) => ({ id: q.id, order: shuffle([0, 1, 2, 3, 4]), chosen: null }));
   };
 
@@ -102,21 +114,19 @@
     const per = B.chapters.map((c) => ({ c, n: B.questions.filter((q) => q.ch === c.id).length }));
     const nO = per.filter((x) => x.c.book === "O").reduce((t, x) => t + x.n, 0);
     const nG = count - nO;
-    const nBP = per.filter((x) => x.c.src === "BP").reduce((t, x) => t + x.n, 0);
+
     const resume = cur && !cur.done && Date.now() < cur.endAt;
     app.innerHTML = `
       <section class="mx-card mx-stats">
         <div><b>${count}</b><span>questions in the bank<br><span dir="rtl" lang="ar">سؤالاً في البنك</span></span></div>
         <div><b>${nO}</b><span>Obstetrics<br><span dir="rtl" lang="ar">التوليد</span></span></div>
         <div><b>${nG}</b><span>Gynaecology<br><span dir="rtl" lang="ar">أمراض النساء</span></span></div>
-        <div><b>${count - nBP}</b><span>from Ten Teachers<br><span dir="rtl" lang="ar">من كتابي Ten Teachers</span></span></div>
-        <div><b>${nBP}</b><span>from Blueprints<br><span dir="rtl" lang="ar">من كتاب Blueprints</span></span></div>
         <div><b>${B.chapters.length}</b><span>chapters<br><span dir="rtl" lang="ar">فصلاً</span></span></div>
       </section>
       <section class="mx-card mx-intro">
         <h2>Practice exam</h2>
         <ul class="mx-facts">
-          <li><b>${N_QUESTIONS}</b> questions, a new random set each time, from every chapter of the books</li>
+          <li><b>${N_QUESTIONS}</b> questions at MRCOG Part 2 level or above (long cases, close options, guideline detail, numbers), a new random set each time</li>
           <li><b>${MINUTES}</b> minutes: the same time per question as the real exam (120 questions in 180 minutes)</li>
           <li><b>5</b> options, one best answer</li>
           <li>Pass mark: <b>${Math.round(PASS * 100)}%</b> (${Math.ceil(N_QUESTIONS * PASS)} of ${N_QUESTIONS})</li>
@@ -124,7 +134,7 @@
         </ul>
         <div class="mx-ar" dir="rtl" lang="ar">
           <ul class="mx-facts">
-            <li><b>${N_QUESTIONS}</b> سؤالاً، مجموعة عشوائية جديدة في كل مرة، من جميع فصول الكتب</li>
+            <li><b>${N_QUESTIONS}</b> سؤالاً بمستوى MRCOG Part 2 أو أعلى (حالات طويلة، خيارات متقاربة، تفاصيل الإرشادات والأرقام)، مجموعة عشوائية جديدة في كل مرة</li>
             <li><b>${MINUTES}</b> دقيقة: نفس الوقت لكل سؤال في الامتحان الحقيقي (120 سؤالاً في 180 دقيقة)</li>
             <li><b>5</b> خيارات، إجابة واحدة هي الأفضل</li>
             <li>علامة النجاح: <b>${Math.round(PASS * 100)}%</b> (${Math.ceil(N_QUESTIONS * PASS)} من ${N_QUESTIONS})</li>
@@ -132,9 +142,8 @@
           </ul>
         </div>
         <div class="mx-actions">
-          ${resume ? `<button class="mx-btn mx-main" data-act="resume">Resume the exam · متابعة الامتحان (${cur.items.filter((x) => x.chosen !== null).length}/${cur.items.length})</button>
-                      <button class="mx-btn" data-act="new">Start a new exam · امتحان جديد</button>`
-                   : `<button class="mx-btn mx-main" data-act="new"${count ? "" : " disabled"}>Start the practice exam · ابدأ الامتحان التجريبي</button>`}
+          ${resume ? `<button class="mx-btn mx-main" data-act="resume">Resume the exam · متابعة الامتحان (${cur.items.filter((x) => x.chosen !== null).length}/${cur.items.length})</button>` : ""}
+          <button class="mx-btn${resume ? "" : " mx-main"}" data-act="new"${count ? "" : " disabled"}>Start a new exam · ابدأ امتحاناً جديداً</button>
         </div>
       </section>
       ${hist.length ? `<section class="mx-card"><h3>Your last exams · نتائجك السابقة</h3>
@@ -143,12 +152,12 @@
         </table></section>` : ""}
       <section class="mx-card">
         <details>
-          <summary>The question bank: <b>${count}</b> questions (Obstetrics ${nO}, Gynaecology ${nG}; Ten Teachers ${count - nBP}, Blueprints ${nBP}) · بنك الأسئلة</summary>
+          <summary>The question bank: <b>${count}</b> questions (Obstetrics ${nO}, Gynaecology ${nG}) · بنك الأسئلة</summary>
           <table class="mx-table">
-            <tr><th>Book</th><th>Part</th><th>Chapter</th><th>Questions</th></tr>
-            ${per.map((x) => `<tr><td>${x.c.src === "BP" ? "Blueprints" : "Ten Teachers"}</td><td>${BOOK[x.c.book].en}</td><td>${x.c.n}. ${esc(x.c.en)}<div class="mx-ar-small" dir="rtl" lang="ar">${esc(x.c.ar)}</div></td><td>${x.n}</td></tr>`).join("")}
+            <tr><th>Part</th><th>Topic</th><th>Questions</th></tr>
+            ${per.map((x) => `<tr><td>${BOOK[x.c.book].en}</td><td>${esc(x.c.en)}<div class="mx-ar-small" dir="rtl" lang="ar">${esc(x.c.ar)}</div></td><td>${x.n}</td></tr>`).join("")}
           </table>
-          <p class="mx-note">Books: <i>Obstetrics by Ten Teachers</i> and <i>Gynaecology by Ten Teachers</i>, 20th editions, the references of the Jordan Medical Council, and the optional reference <i>Blueprints Obstetrics &amp; Gynecology</i>, 6th edition (an American book: where its US practice differs from the UK books, the explanation says so). The questions are new, written for practice; they are not the council's questions.</p>
+          <p class="mx-note">Level: MRCOG Part 2 or above. Sources: RCOG Green-top guidelines, NICE guidance and <i>Ten Teachers</i> (20th editions), the references of the Jordan Medical Council; where US (ACOG) practice differs, the explanation says so. The questions are new, written for practice; they are not the council's or the RCOG's questions.</p>
         </details>
       </section>`;
     app.querySelector('[data-act="new"]').onclick = () => {
@@ -207,7 +216,7 @@
       <div class="mx-exp"><h4>Explanation</h4><p>${esc(q.x)}</p></div>
       <div class="mx-exp mx-ar" dir="rtl" lang="ar"><h4>الشرح</h4><p>${esc(q.xa)}</p></div>
       <div class="mx-sum" dir="rtl" lang="ar"><h4>الخلاصة</h4><p>${esc(q.s)}</p></div>
-      <p class="mx-src">${refOf(c)} · Chapter ${c.n}: ${esc(c.en)}</p>`;
+      <p class="mx-src">${refOf(c)} · ${BOOK[c.book].en}: ${esc(c.en)}</p>`;
   };
 
   const questionScreen = () => {
@@ -307,7 +316,7 @@
     const part = (b) => { const l = items.filter((i) => chapter(i.q.ch).book === b); return `${l.filter((i) => i.ok).length}/${l.length}`; };
     const chRows = B.chapters.map((c) => {
       const l = items.filter((i) => i.q.ch === c.id);
-      return l.length ? `<tr><td>${nameOf(c)} ${c.n}. ${esc(c.en)}</td><td>${l.filter((i) => i.ok).length}/${l.length}</td></tr>` : "";
+      return l.length ? `<tr><td>${nameOf(c)}: ${esc(c.en)}</td><td>${l.filter((i) => i.ok).length}/${l.length}</td></tr>` : "";
     }).join("");
     app.innerHTML = `
       <section class="mx-card mx-result ${pass ? "mx-r-pass" : "mx-r-fail"}">

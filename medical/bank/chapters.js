@@ -85,6 +85,7 @@ window.MEDBANK = {
     { id: "h-o-06", src: "HARD", book: "O", n: 6, w: 1.0, en: "Infections in pregnancy and the newborn", ar: "العدوى في الحمل وحديثي الولادة" },
     { id: "h-o-07", src: "HARD", book: "O", n: 7, w: 1.0, en: "Preterm labour, PPROM and antepartum haemorrhage", ar: "الولادة المبكرة وتمزق الأغشية المبكر والنزف قبل الولادة" },
     { id: "h-o-08", src: "HARD", book: "O", n: 8, w: 1.3, en: "Labour, fetal monitoring and operative birth", ar: "المخاض ومراقبة الجنين والولادة الجراحية" },
+    { id: "h-o-09", src: "HARD", book: "O", n: 9, w: 1.2, en: "Obstetric emergencies and maternal collapse", ar: "طوارئ التوليد وانهيار الأم" },
   ],
   questions: [],
   // Each bank file calls MEDBANK.add("<chapter id>", [ ...questions ]).

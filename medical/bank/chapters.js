@@ -78,17 +78,23 @@ window.MEDBANK = {
     { id: "bp-32", src: "BP", book: "G", n: 32, w: 0.3, en: "Benign breast disease and breast cancer", ar: "أمراض الثدي الحميدة وسرطان الثدي" },
     // The advanced bank (src "HARD"): only the hard exam takes these.
     { id: "h-o-01", src: "HARD", book: "O", n: 1, w: 1.1, en: "Screening, genetics and fetal anomalies", ar: "المسح والوراثة والتشوهات الجنينية" },
+    { id: "h-o-02", src: "HARD", book: "O", n: 2, w: 1.0, en: "Fetal growth, Doppler, alloimmunisation and twins", ar: "نمو الجنين والدوبلر والتمنيع الخيفي والتوائم" },
+    { id: "h-o-03", src: "HARD", book: "O", n: 3, w: 1.1, en: "Hypertension, HELLP and liver disease", ar: "ارتفاع الضغط وHELLP وأمراض الكبد" },
   ],
   questions: [],
   // Each bank file calls MEDBANK.add("<chapter id>", [ ...questions ]).
   // A question: q (the case and question), o (five options), a (index of the
   // right option, 0-4), r (why each option is right or wrong, English),
   // ra (the same in Arabic), x (explanation, English), xa (explanation,
-  // Arabic), s (summary, Arabic). The id is the chapter id and the number.
-  add(ch, list) {
+  // Arabic), s (summary, Arabic). The id is the chapter id and the number;
+  // a chapter's later files (<id>-2.js ...) call add(ch, list, part), and
+  // their ids carry the part too, so they stay the same whatever the order
+  // the files load in.
+  add(ch, list, part) {
+    const pre = ch + (part > 1 ? "-p" + part : "") + "-";
     list.forEach((q, i) => {
       q.ch = ch;
-      q.id = ch + "-" + String(i + 1).padStart(3, "0");
+      q.id = pre + String(i + 1).padStart(3, "0");
       this.questions.push(q);
     });
   },

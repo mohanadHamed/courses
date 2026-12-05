@@ -12,10 +12,13 @@ const B = ctx.window.MEDBANK;
 ctx.MEDBANK = B;
 const errors = [];
 for (const c of B.chapters) {
-  const f = path.join(dir, c.id + ".js");
-  if (!fs.existsSync(f)) continue;
-  try { vm.runInContext(fs.readFileSync(f, "utf8"), ctx, { filename: f }); }
-  catch (e) { errors.push(`${c.id}.js: ${e.message}`); }
+  for (let k = 1; k <= (c.parts || 1); k++) {
+    const name = c.id + (k > 1 ? "-" + k : "") + ".js";
+    const f = path.join(dir, name);
+    if (!fs.existsSync(f)) { errors.push(`${name}: missing`); continue; }
+    try { vm.runInContext(fs.readFileSync(f, "utf8"), ctx, { filename: f }); }
+    catch (e) { errors.push(`${name}: ${e.message}`); }
+  }
 }
 const AR = /[؀-ۿ]/;
 const stems = new Map();

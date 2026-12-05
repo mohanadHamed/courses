@@ -45,9 +45,12 @@
     const m = s && s.match(/[?&]v=([^&#]+)/);
     return m ? "?v=" + m[1] : "";
   })();
-  const loadAll = () => Promise.all(B.chapters.map((c) => new Promise((done) => {
+  // A chapter's questions may be split over several files: <id>.js, then
+  // <id>-2.js ... <id>-<parts>.js when the chapter has "parts".
+  const files = (c) => [c.id].concat(Array.from({ length: (c.parts || 1) - 1 }, (_, i) => c.id + "-" + (i + 2)));
+  const loadAll = () => Promise.all(B.chapters.flatMap((c) => files(c)).map((f) => new Promise((done) => {
     const el = document.createElement("script");
-    el.src = "bank/" + c.id + ".js" + version;
+    el.src = "bank/" + f + ".js" + version;
     el.onload = el.onerror = () => done();
     document.head.appendChild(el);
   })));

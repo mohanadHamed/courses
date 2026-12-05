@@ -50,5 +50,14 @@ for (const c of B.chapters) {
 }
 console.log(`\nObstetrics ${o} · Gynaecology ${g} · Total ${o + g} (hard ${hard}, Ten Teachers ${o + g - bp - hard}, Blueprints ${bp})`);
 console.log(`Right answer position A-E (before shuffling): ${pos.join(" ")}`);
+// In the hard bank, the right answer should not stand out as the longest
+// option (a cue a test-wise candidate would use).
+const hardQ = B.questions.filter((q) => (B.chapters.find((c) => c.id === q.ch) || {}).src === "HARD");
+const longest = hardQ.filter((q) => { const L = q.o.map((x) => x.length); return L[q.a] === Math.max(...L); });
+if (hardQ.length) {
+  const share = longest.length / hardQ.length;
+  console.log(`Hard bank: right answer is the longest option in ${longest.length}/${hardQ.length} (${Math.round(100 * share)}%; by chance about 20%)`);
+  if (share > 0.35) errors.push("hard bank: the right answer is too often the longest option: " + longest.map((q) => q.id).join(" "));
+}
 if (errors.length) { console.log("\nErrors:\n" + errors.join("\n")); process.exit(1); }
 console.log("OK");

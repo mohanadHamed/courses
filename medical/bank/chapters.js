@@ -96,6 +96,7 @@ window.MEDBANK = {
     { id: "h-g-06", src: "HARD", book: "G", n: 6, w: 0.9, en: "Urogynaecology, prolapse and fistula", ar: "طب المسالك النسائية والهبوط والناسور" },
     { id: "h-g-07", src: "HARD", book: "G", n: 7, w: 0.9, en: "Genital infections, sexual health and vulval disease", ar: "العدوى التناسلية والصحة الجنسية وأمراض الفرج" },
     { id: "h-g-08", src: "HARD", book: "G", n: 8, w: 1.0, en: "Oncology: cervix, vulva and vagina", ar: "الأورام: عنق الرحم والفرج والمهبل" },
+    { id: "h-g-09", src: "HARD", book: "G", n: 9, w: 1.1, en: "Oncology: endometrium and ovary", ar: "الأورام: بطانة الرحم والمبيض" },
   ],
   questions: [],
   // Each bank file calls MEDBANK.add("<chapter id>", [ ...questions ]).

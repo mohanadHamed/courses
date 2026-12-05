@@ -56,7 +56,9 @@ const hardQ = B.questions.filter((q) => (B.chapters.find((c) => c.id === q.ch) |
 const longest = hardQ.filter((q) => { const L = q.o.map((x) => x.length); return L[q.a] === Math.max(...L); });
 if (hardQ.length) {
   const share = longest.length / hardQ.length;
-  console.log(`Hard bank: right answer is the longest option in ${longest.length}/${hardQ.length} (${Math.round(100 * share)}%; by chance about 20%)`);
+  const shortest = hardQ.filter((q) => { const L = q.o.map((x) => x.length); return L[q.a] === Math.min(...L); });
+  console.log(`Hard bank: right answer is the longest option in ${longest.length}/${hardQ.length} (${Math.round(100 * share)}%), the shortest in ${shortest.length} (${Math.round(100 * shortest.length / hardQ.length)}%); by chance about 20% each`);
+  if (shortest.length / hardQ.length > 0.35) errors.push("hard bank: the right answer is too often the shortest option");
   if (share > 0.35) errors.push("hard bank: the right answer is too often the longest option: " + longest.map((q) => q.id).join(" "));
 }
 if (errors.length) { console.log("\nErrors:\n" + errors.join("\n")); process.exit(1); }

@@ -1,0 +1,360 @@
+// OB/GYN practice exam (medical/index.html).
+// A practice copy of the obstetrics and gynaecology part of the Jordan
+// Medical Council comprehensive exam: 30 single-best-answer questions with
+// five options in 45 minutes, pass mark 50%. Unlike the real exam it teaches:
+// each answer is checked once, then the explanation is shown in English and
+// Arabic, and the student can only go on to the next question.
+// The questions are in bank/*.js (bank/chapters.js lists the chapters).
+(() => {
+  const N_QUESTIONS = 30;
+  const MINUTES = 45;
+  const PASS = 0.5;
+  const SHARE = { O: 18, G: 12 };
+  const BOOK = {
+    O: { en: "Obstetrics", ar: "التوليد", ref: "Obstetrics by Ten Teachers, 20th ed." },
+    G: { en: "Gynaecology", ar: "أمراض النساء", ref: "Gynaecology by Ten Teachers, 20th ed." },
+  };
+  const KEY = "medexam.obgyn.v1.";
+  const LETTERS = "ABCDE";
+
+  const app = document.getElementById("mx-app");
+  const B = window.MEDBANK;
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(KEY + k); return v ? JSON.parse(v) : d; } catch (_) { return d; } },
+    set(k, v) { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch (_) {} },
+    del(k) { try { localStorage.removeItem(KEY + k); } catch (_) {} },
+  };
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const chapter = (id) => B.chapters.find((c) => c.id === id);
+  const byId = {};
+  let timerId = null;
+
+  // ---- Loading the bank files (each one adds the questions of a chapter) ----
+  const version = (() => {
+    const s = document.currentScript && document.currentScript.src;
+    const m = s && s.match(/[?&]v=([^&#]+)/);
+    return m ? "?v=" + m[1] : "";
+  })();
+  const loadAll = () => Promise.all(B.chapters.map((c) => new Promise((done) => {
+    const el = document.createElement("script");
+    el.src = "bank/" + c.id + ".js" + version;
+    el.onload = el.onerror = () => done();
+    document.head.appendChild(el);
+  })));
+
+  // ---- Choosing the questions of one exam ----
+  // Each book gets its share (18 + 12). Inside a book, each chapter gets
+  // questions in proportion to its weight; the fractions are given at random,
+  // so every exam covers the whole subject but no two are the same. Inside a
+  // chapter, the questions seen fewest times come first.
+  const pickExam = () => {
+    const seen = store.get("seen", {});
+    const pool = {};
+    B.questions.forEach((q) => { (pool[q.ch] = pool[q.ch] || []).push(q); });
+    Object.values(pool).forEach((list) => {
+      shuffle(list);
+      list.sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0));
+    });
+    const picked = [];
+    const books = Object.keys(SHARE);
+    const totalShare = books.reduce((t, b) => t + SHARE[b], 0);
+    let spare = 0;
+    books.forEach((b, bi) => {
+      const chs = B.chapters.filter((c) => c.book === b && pool[c.id] && pool[c.id].length);
+      let want = Math.round(N_QUESTIONS * SHARE[b] / totalShare) + (bi === books.length - 1 ? spare : 0);
+      if (!chs.length) { spare += want; return; }
+      const wsum = chs.reduce((t, c) => t + c.w, 0);
+      const alloc = chs.map((c) => ({ c, k: Math.floor(want * c.w / wsum), f: (want * c.w / wsum) % 1 }));
+      let left = want - alloc.reduce((t, x) => t + x.k, 0);
+      while (left > 0) {
+        const fsum = alloc.reduce((t, x) => t + x.f, 0);
+        let r = Math.random() * (fsum || 1), x = alloc[alloc.length - 1];
+        for (const y of alloc) { r -= fsum ? y.f : 1 / alloc.length; if (r <= 0) { x = y; break; } }
+        x.k++; x.f = 0; left--;
+      }
+      // A chapter with too few questions passes the rest to the others.
+      let over = 0;
+      alloc.forEach((x) => { const have = pool[x.c.id].length; if (x.k > have) { over += x.k - have; x.k = have; } });
+      while (over > 0) {
+        const room = alloc.filter((x) => pool[x.c.id].length > x.k);
+        if (!room.length) break;
+        room[Math.floor(Math.random() * room.length)].k++; over--;
+      }
+      spare += over;
+      alloc.forEach((x) => picked.push(...pool[x.c.id].slice(0, x.k)));
+    });
+    return shuffle(picked).map((q) => ({ id: q.id, order: shuffle([0, 1, 2, 3, 4]), chosen: null }));
+  };
+
+  // ---- Screens ----
+  const header = (inner) => `<div class="mx-top">${inner}</div>`;
+
+  const startScreen = () => {
+    stopTimer();
+    const cur = store.get("current", null);
+    const hist = store.get("history", []);
+    const count = B.questions.length;
+    const per = B.chapters.map((c) => ({ c, n: B.questions.filter((q) => q.ch === c.id).length }));
+    const nO = per.filter((x) => x.c.book === "O").reduce((t, x) => t + x.n, 0);
+    const nG = count - nO;
+    const resume = cur && !cur.done && Date.now() < cur.endAt;
+    app.innerHTML = `
+      <section class="mx-card mx-stats">
+        <div><b>${count}</b><span>questions in the bank<br><span dir="rtl" lang="ar">سؤالاً في البنك</span></span></div>
+        <div><b>${nO}</b><span>Obstetrics<br><span dir="rtl" lang="ar">التوليد</span></span></div>
+        <div><b>${nG}</b><span>Gynaecology<br><span dir="rtl" lang="ar">أمراض النساء</span></span></div>
+        <div><b>${B.chapters.length}</b><span>chapters<br><span dir="rtl" lang="ar">فصلاً</span></span></div>
+      </section>
+      <section class="mx-card mx-intro">
+        <h2>Practice exam</h2>
+        <ul class="mx-facts">
+          <li><b>${N_QUESTIONS}</b> questions, a new random set each time, from every chapter of both books</li>
+          <li><b>${MINUTES}</b> minutes: the same time per question as the real exam (120 questions in 180 minutes)</li>
+          <li><b>5</b> options, one best answer</li>
+          <li>Pass mark: <b>${Math.round(PASS * 100)}%</b> (${Math.ceil(N_QUESTIONS * PASS)} of ${N_QUESTIONS})</li>
+          <li>One try per question: choose, press <b>Check answer</b>, read the explanation, go on. You cannot go back.</li>
+        </ul>
+        <div class="mx-ar" dir="rtl" lang="ar">
+          <ul class="mx-facts">
+            <li><b>${N_QUESTIONS}</b> سؤالاً، مجموعة عشوائية جديدة في كل مرة، من جميع فصول الكتابين</li>
+            <li><b>${MINUTES}</b> دقيقة: نفس الوقت لكل سؤال في الامتحان الحقيقي (120 سؤالاً في 180 دقيقة)</li>
+            <li><b>5</b> خيارات، إجابة واحدة هي الأفضل</li>
+            <li>علامة النجاح: <b>${Math.round(PASS * 100)}%</b> (${Math.ceil(N_QUESTIONS * PASS)} من ${N_QUESTIONS})</li>
+            <li>محاولة واحدة لكل سؤال: اختر الإجابة، ثم اضغط <b>Check answer</b>، فيظهر الشرح بالإنجليزية والعربية، ثم انتقل إلى السؤال التالي. لا يمكن الرجوع إلى سؤال سابق.</li>
+          </ul>
+        </div>
+        <div class="mx-actions">
+          ${resume ? `<button class="mx-btn mx-main" data-act="resume">Resume the exam · متابعة الامتحان (${cur.items.filter((x) => x.chosen !== null).length}/${cur.items.length})</button>
+                      <button class="mx-btn" data-act="new">Start a new exam · امتحان جديد</button>`
+                   : `<button class="mx-btn mx-main" data-act="new"${count ? "" : " disabled"}>Start the practice exam · ابدأ الامتحان التجريبي</button>`}
+        </div>
+      </section>
+      ${hist.length ? `<section class="mx-card"><h3>Your last exams · نتائجك السابقة</h3>
+        <table class="mx-table"><tr><th>Date</th><th>Score</th><th>%</th><th></th></tr>
+        ${hist.slice(-10).reverse().map((h) => `<tr><td>${new Date(h.at).toLocaleString()}</td><td>${h.score}/${h.total}</td><td>${Math.round(100 * h.score / h.total)}%</td><td>${h.score / h.total >= PASS ? '<span class="mx-pass">Pass</span>' : '<span class="mx-fail">Fail</span>'}</td></tr>`).join("")}
+        </table></section>` : ""}
+      <section class="mx-card">
+        <details>
+          <summary>The question bank: <b>${count}</b> questions (Obstetrics ${nO}, Gynaecology ${nG}) · بنك الأسئلة</summary>
+          <table class="mx-table">
+            <tr><th>Book</th><th>Chapter</th><th>Questions</th></tr>
+            ${per.map((x) => `<tr><td>${BOOK[x.c.book].en}</td><td>${x.c.n}. ${esc(x.c.en)}<div class="mx-ar-small" dir="rtl" lang="ar">${esc(x.c.ar)}</div></td><td>${x.n}</td></tr>`).join("")}
+          </table>
+          <p class="mx-note">Books: <i>Obstetrics by Ten Teachers</i> and <i>Gynaecology by Ten Teachers</i>, 20th editions, the references of the Jordan Medical Council. The questions are new, written for practice; they are not the council's questions.</p>
+        </details>
+      </section>`;
+    app.querySelector('[data-act="new"]').onclick = () => {
+      if (resume && !confirm("Stop the exam you started and begin a new one?")) return;
+      newExam();
+    };
+    const r = app.querySelector('[data-act="resume"]');
+    if (r) r.onclick = () => questionScreen();
+  };
+
+  const newExam = () => {
+    const now = Date.now();
+    const items = pickExam();
+    store.set("current", { items, idx: 0, startAt: now, endAt: now + MINUTES * 60000, done: false });
+    const seen = store.get("seen", {});
+    items.forEach((it) => { seen[it.id] = (seen[it.id] || 0) + 1; });
+    store.set("seen", seen);
+    questionScreen();
+  };
+
+  const startTimer = () => {
+    stopTimer();
+    const tick = () => {
+      const cur = store.get("current", null);
+      const el = document.getElementById("mx-timer");
+      if (!cur || !el) return stopTimer();
+      const left = Math.max(0, cur.endAt - Date.now());
+      const m = Math.floor(left / 60000), s = Math.floor((left % 60000) / 1000);
+      el.textContent = `${m}:${String(s).padStart(2, "0")}`;
+      el.classList.toggle("mx-low", left < 5 * 60000);
+      if (left <= 0) { stopTimer(); finish(true); }
+    };
+    tick();
+    timerId = setInterval(tick, 1000);
+  };
+  const stopTimer = () => { if (timerId) clearInterval(timerId); timerId = null; };
+
+  const optionsHtml = (q, it, checked) => it.order.map((oi, k) => {
+    let cls = "mx-opt";
+    if (it.chosen === oi) cls += " mx-chosen";
+    if (checked) cls += oi === q.a ? " mx-right" : it.chosen === oi ? " mx-wrong" : " mx-other";
+    const why = checked ? `<div class="mx-why"><div class="mx-why-en">${esc(q.r[oi])}</div><div class="mx-why-ar" dir="rtl" lang="ar">${esc(q.ra[oi])}</div></div>` : "";
+    return `<button class="${cls}" data-oi="${oi}"${checked ? " disabled" : ""}><span class="mx-letter">${LETTERS[k]}</span><span class="mx-otext">${esc(q.o[oi])}</span></button>${why}`;
+  }).join("");
+
+  const explanationHtml = (q, it) => {
+    const c = chapter(q.ch);
+    const right = it.chosen === q.a;
+    const k = it.order.indexOf(q.a);
+    return `
+      <div class="mx-verdict ${right ? "mx-v-right" : "mx-v-wrong"}">
+        ${right ? `<div>✓ Correct</div><div dir="rtl" lang="ar">إجابة صحيحة</div>`
+          : it.chosen === null ? `<div>✗ Not answered. The right answer is ${LETTERS[k]}.</div><div dir="rtl" lang="ar">لم تُجب عن السؤال. الإجابة الصحيحة هي ${LETTERS[k]}.</div>`
+          : `<div>✗ Wrong. The right answer is ${LETTERS[k]}.</div><div dir="rtl" lang="ar">إجابة خاطئة. الإجابة الصحيحة هي ${LETTERS[k]}.</div>`}
+      </div>
+      <div class="mx-exp"><h4>Explanation</h4><p>${esc(q.x)}</p></div>
+      <div class="mx-exp mx-ar" dir="rtl" lang="ar"><h4>الشرح</h4><p>${esc(q.xa)}</p></div>
+      <div class="mx-sum" dir="rtl" lang="ar"><h4>الخلاصة</h4><p>${esc(q.s)}</p></div>
+      <p class="mx-src">${BOOK[c.book].ref} · Chapter ${c.n}: ${esc(c.en)}</p>`;
+  };
+
+  const questionScreen = () => {
+    const cur = store.get("current", null);
+    if (!cur) return startScreen();
+    if (cur.done) return resultScreen();
+    if (Date.now() >= cur.endAt) return finish(true);
+    const it = cur.items[cur.idx];
+    const q = byId[it.id];
+    const checked = it.chosen !== null && it.checked;
+    const last = cur.idx === cur.items.length - 1;
+    const dots = cur.items.map((x, i) => {
+      const qq = byId[x.id];
+      const st = x.checked ? (x.chosen === qq.a ? "r" : "w") : i === cur.idx ? "c" : "";
+      return `<span class="mx-dot ${st ? "mx-d-" + st : ""}"></span>`;
+    }).join("");
+    app.innerHTML = `
+      ${header(`<span>Question <b>${cur.idx + 1}</b> of ${cur.items.length}</span>
+        <span class="mx-clock">⏱ <b id="mx-timer">--:--</b></span>
+        <button class="mx-link" data-act="end">End exam</button>`)}
+      <div class="mx-dots">${dots}</div>
+      <section class="mx-card mx-q">
+        <p class="mx-stem">${esc(q.q)}</p>
+        <div class="mx-opts">${optionsHtml(q, it, checked)}</div>
+        ${checked ? explanationHtml(q, it) : ""}
+        <div class="mx-actions">
+          ${checked ? `<button class="mx-btn mx-main" data-act="next">${last ? "Finish and see the result · النتيجة" : "Next question · السؤال التالي"} →</button>`
+                    : `<button class="mx-btn mx-main" data-act="check"${it.chosen === null ? " disabled" : ""}>Check answer · تحقق من الإجابة</button>`}
+        </div>
+      </section>`;
+    startTimer();
+    if (!checked) {
+      app.querySelectorAll(".mx-opt").forEach((b) => {
+        b.onclick = () => {
+          const c2 = store.get("current", null);
+          c2.items[c2.idx].chosen = +b.dataset.oi;
+          store.set("current", c2);
+          app.querySelectorAll(".mx-opt").forEach((x) => x.classList.toggle("mx-chosen", x === b));
+          app.querySelector('[data-act="check"]').disabled = false;
+        };
+      });
+      app.querySelector('[data-act="check"]').onclick = check;
+    } else {
+      app.querySelector('[data-act="next"]').onclick = next;
+    }
+    app.querySelector('[data-act="end"]').onclick = () => {
+      if (confirm("End the exam now? Questions you have not answered count as wrong.")) finish(false);
+    };
+    window.scrollTo(0, 0);
+  };
+
+  const check = () => {
+    const cur = store.get("current", null);
+    const it = cur.items[cur.idx];
+    if (it.chosen === null) return;
+    it.checked = true;
+    store.set("current", cur);
+    const y = window.scrollY;
+    questionScreen();
+    window.scrollTo(0, y);
+  };
+
+  const next = () => {
+    const cur = store.get("current", null);
+    if (cur.idx >= cur.items.length - 1) return finish(false);
+    cur.idx++;
+    store.set("current", cur);
+    questionScreen();
+  };
+
+  const finish = (timeUp) => {
+    stopTimer();
+    const cur = store.get("current", null);
+    if (!cur) return startScreen();
+    if (!cur.done) {
+      cur.done = true;
+      cur.timeUp = !!timeUp;
+      cur.finishedAt = Math.min(Date.now(), cur.endAt);
+      store.set("current", cur);
+      const score = cur.items.filter((x) => x.checked && x.chosen === byId[x.id].a).length;
+      const hist = store.get("history", []);
+      hist.push({ at: cur.finishedAt, score, total: cur.items.length });
+      store.set("history", hist.slice(-50));
+    }
+    resultScreen();
+  };
+
+  const resultScreen = () => {
+    stopTimer();
+    const cur = store.get("current", null);
+    if (!cur) return startScreen();
+    const items = cur.items.map((x) => ({ x, q: byId[x.id], ok: x.checked && x.chosen === byId[x.id].a }));
+    const score = items.filter((i) => i.ok).length;
+    const total = items.length;
+    const pass = score / total >= PASS;
+    const used = Math.round(((cur.finishedAt || Date.now()) - cur.startAt) / 1000);
+    const part = (b) => { const l = items.filter((i) => chapter(i.q.ch).book === b); return `${l.filter((i) => i.ok).length}/${l.length}`; };
+    const chRows = B.chapters.map((c) => {
+      const l = items.filter((i) => i.q.ch === c.id);
+      return l.length ? `<tr><td>${BOOK[c.book].en} ${c.n}. ${esc(c.en)}</td><td>${l.filter((i) => i.ok).length}/${l.length}</td></tr>` : "";
+    }).join("");
+    app.innerHTML = `
+      <section class="mx-card mx-result ${pass ? "mx-r-pass" : "mx-r-fail"}">
+        <h2>${pass ? "Pass · ناجح" : "Fail · راسب"}</h2>
+        <p class="mx-big">${score} / ${total} · ${Math.round(100 * score / total)}%</p>
+        <p>Pass mark ${Math.round(PASS * 100)}% (${Math.ceil(total * PASS)} of ${total}) · Time used ${Math.floor(used / 60)}:${String(used % 60).padStart(2, "0")}${cur.timeUp ? " · the time ran out · انتهى الوقت" : ""}</p>
+        <p>Obstetrics · التوليد: <b>${part("O")}</b> &nbsp; · &nbsp; Gynaecology · أمراض النساء: <b>${part("G")}</b></p>
+        <div class="mx-actions">
+          <button class="mx-btn mx-main" data-act="new">New practice exam · امتحان جديد</button>
+          <button class="mx-btn" data-act="home">Home · الرئيسية</button>
+        </div>
+      </section>
+      <section class="mx-card"><h3>By chapter · حسب الفصل</h3><table class="mx-table">${chRows}</table></section>
+      <section class="mx-card"><h3>Review · مراجعة الأسئلة</h3>
+        <label class="mx-filter"><input type="checkbox" id="mx-only-wrong" checked> Only the questions I got wrong · الأسئلة الخاطئة فقط</label>
+        <div id="mx-review">${items.map((i, n) => `
+          <details class="mx-rev ${i.ok ? "mx-rev-ok" : "mx-rev-bad"}">
+            <summary>${i.ok ? "✓" : "✗"} ${n + 1}. ${esc(i.q.q.length > 140 ? i.q.q.slice(0, 140) + "…" : i.q.q)}</summary>
+            <p class="mx-stem">${esc(i.q.q)}</p>
+            <div class="mx-opts">${optionsHtml(i.q, Object.assign({}, i.x, { chosen: i.x.checked ? i.x.chosen : null }), true)}</div>
+            ${explanationHtml(i.q, Object.assign({}, i.x, { chosen: i.x.checked ? i.x.chosen : null }))}
+          </details>`).join("")}</div>
+      </section>`;
+    const filt = () => {
+      const only = document.getElementById("mx-only-wrong").checked;
+      app.querySelectorAll(".mx-rev-ok").forEach((d) => { d.hidden = only; });
+    };
+    document.getElementById("mx-only-wrong").onchange = filt;
+    filt();
+    app.querySelector('[data-act="new"]').onclick = newExam;
+    app.querySelector('[data-act="home"]').onclick = () => { store.del("current"); startScreen(); };
+    window.scrollTo(0, 0);
+  };
+
+  // Keys: A-E or 1-5 choose, Enter checks or goes on.
+  document.addEventListener("keydown", (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const btns = [...app.querySelectorAll(".mx-q .mx-opt:not([disabled])")];
+    const k = e.key.toUpperCase();
+    const n = "12345".indexOf(k) >= 0 ? "12345".indexOf(k) : LETTERS.indexOf(k);
+    if (btns.length && n >= 0 && k.length === 1) { btns[n] && btns[n].click(); return; }
+    if (e.key === "Enter") {
+      const b = app.querySelector('.mx-q [data-act="check"]:not([disabled]), .mx-q [data-act="next"]');
+      if (b) { e.preventDefault(); b.click(); }
+    }
+  });
+
+  loadAll().then(() => {
+    B.questions.forEach((q) => { byId[q.id] = q; });
+    // An exam saved with questions that are no longer in the bank is dropped.
+    const cur = store.get("current", null);
+    if (cur && cur.items.some((x) => !byId[x.id])) store.del("current");
+    if (cur && !cur.done && byId[cur.items[0].id] && Date.now() < cur.endAt) questionScreen();
+    else if (cur && !cur.done && byId[cur.items[0].id]) finish(true);
+    else startScreen();
+  });
+})();

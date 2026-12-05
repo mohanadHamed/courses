@@ -46,6 +46,10 @@ project:
     - "courses/*/week-*/videos/*.png"
     # The preview picture of a shared link (LinkedIn, WhatsApp, X).
     - "images/og-image.png"
+    # A private practice page outside the courses (plain HTML, not linked from
+    # the site, not indexed): reached only by its address, /courses/medical/.
+    - "medical/*"
+    - "medical/bank/*"
 
 website:
   title: "Mohanad Hamed — Courses"

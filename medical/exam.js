@@ -14,6 +14,10 @@
     O: { en: "Obstetrics", ar: "التوليد", ref: "Obstetrics by Ten Teachers, 20th ed." },
     G: { en: "Gynaecology", ar: "أمراض النساء", ref: "Gynaecology by Ten Teachers, 20th ed." },
   };
+  // Chapters with src "BP" come from the optional reference, Blueprints.
+  const BP_REF = "Blueprints Obstetrics & Gynecology, 6th ed.";
+  const refOf = (c) => (c.src === "BP" ? BP_REF : BOOK[c.book].ref);
+  const nameOf = (c) => (c.src === "BP" ? "Blueprints" : BOOK[c.book].en);
   const KEY = "medexam.obgyn.v1.";
   const LETTERS = "ABCDE";
 
@@ -98,18 +102,21 @@
     const per = B.chapters.map((c) => ({ c, n: B.questions.filter((q) => q.ch === c.id).length }));
     const nO = per.filter((x) => x.c.book === "O").reduce((t, x) => t + x.n, 0);
     const nG = count - nO;
+    const nBP = per.filter((x) => x.c.src === "BP").reduce((t, x) => t + x.n, 0);
     const resume = cur && !cur.done && Date.now() < cur.endAt;
     app.innerHTML = `
       <section class="mx-card mx-stats">
         <div><b>${count}</b><span>questions in the bank<br><span dir="rtl" lang="ar">سؤالاً في البنك</span></span></div>
         <div><b>${nO}</b><span>Obstetrics<br><span dir="rtl" lang="ar">التوليد</span></span></div>
         <div><b>${nG}</b><span>Gynaecology<br><span dir="rtl" lang="ar">أمراض النساء</span></span></div>
+        <div><b>${count - nBP}</b><span>from Ten Teachers<br><span dir="rtl" lang="ar">من كتابي Ten Teachers</span></span></div>
+        <div><b>${nBP}</b><span>from Blueprints<br><span dir="rtl" lang="ar">من كتاب Blueprints</span></span></div>
         <div><b>${B.chapters.length}</b><span>chapters<br><span dir="rtl" lang="ar">فصلاً</span></span></div>
       </section>
       <section class="mx-card mx-intro">
         <h2>Practice exam</h2>
         <ul class="mx-facts">
-          <li><b>${N_QUESTIONS}</b> questions, a new random set each time, from every chapter of both books</li>
+          <li><b>${N_QUESTIONS}</b> questions, a new random set each time, from every chapter of the books</li>
           <li><b>${MINUTES}</b> minutes: the same time per question as the real exam (120 questions in 180 minutes)</li>
           <li><b>5</b> options, one best answer</li>
           <li>Pass mark: <b>${Math.round(PASS * 100)}%</b> (${Math.ceil(N_QUESTIONS * PASS)} of ${N_QUESTIONS})</li>
@@ -117,7 +124,7 @@
         </ul>
         <div class="mx-ar" dir="rtl" lang="ar">
           <ul class="mx-facts">
-            <li><b>${N_QUESTIONS}</b> سؤالاً، مجموعة عشوائية جديدة في كل مرة، من جميع فصول الكتابين</li>
+            <li><b>${N_QUESTIONS}</b> سؤالاً، مجموعة عشوائية جديدة في كل مرة، من جميع فصول الكتب</li>
             <li><b>${MINUTES}</b> دقيقة: نفس الوقت لكل سؤال في الامتحان الحقيقي (120 سؤالاً في 180 دقيقة)</li>
             <li><b>5</b> خيارات، إجابة واحدة هي الأفضل</li>
             <li>علامة النجاح: <b>${Math.round(PASS * 100)}%</b> (${Math.ceil(N_QUESTIONS * PASS)} من ${N_QUESTIONS})</li>
@@ -136,12 +143,12 @@
         </table></section>` : ""}
       <section class="mx-card">
         <details>
-          <summary>The question bank: <b>${count}</b> questions (Obstetrics ${nO}, Gynaecology ${nG}) · بنك الأسئلة</summary>
+          <summary>The question bank: <b>${count}</b> questions (Obstetrics ${nO}, Gynaecology ${nG}; Ten Teachers ${count - nBP}, Blueprints ${nBP}) · بنك الأسئلة</summary>
           <table class="mx-table">
-            <tr><th>Book</th><th>Chapter</th><th>Questions</th></tr>
-            ${per.map((x) => `<tr><td>${BOOK[x.c.book].en}</td><td>${x.c.n}. ${esc(x.c.en)}<div class="mx-ar-small" dir="rtl" lang="ar">${esc(x.c.ar)}</div></td><td>${x.n}</td></tr>`).join("")}
+            <tr><th>Book</th><th>Part</th><th>Chapter</th><th>Questions</th></tr>
+            ${per.map((x) => `<tr><td>${x.c.src === "BP" ? "Blueprints" : "Ten Teachers"}</td><td>${BOOK[x.c.book].en}</td><td>${x.c.n}. ${esc(x.c.en)}<div class="mx-ar-small" dir="rtl" lang="ar">${esc(x.c.ar)}</div></td><td>${x.n}</td></tr>`).join("")}
           </table>
-          <p class="mx-note">Books: <i>Obstetrics by Ten Teachers</i> and <i>Gynaecology by Ten Teachers</i>, 20th editions, the references of the Jordan Medical Council. The questions are new, written for practice; they are not the council's questions.</p>
+          <p class="mx-note">Books: <i>Obstetrics by Ten Teachers</i> and <i>Gynaecology by Ten Teachers</i>, 20th editions, the references of the Jordan Medical Council, and the optional reference <i>Blueprints Obstetrics &amp; Gynecology</i>, 6th edition (an American book: where its US practice differs from the UK books, the explanation says so). The questions are new, written for practice; they are not the council's questions.</p>
         </details>
       </section>`;
     app.querySelector('[data-act="new"]').onclick = () => {
@@ -200,7 +207,7 @@
       <div class="mx-exp"><h4>Explanation</h4><p>${esc(q.x)}</p></div>
       <div class="mx-exp mx-ar" dir="rtl" lang="ar"><h4>الشرح</h4><p>${esc(q.xa)}</p></div>
       <div class="mx-sum" dir="rtl" lang="ar"><h4>الخلاصة</h4><p>${esc(q.s)}</p></div>
-      <p class="mx-src">${BOOK[c.book].ref} · Chapter ${c.n}: ${esc(c.en)}</p>`;
+      <p class="mx-src">${refOf(c)} · Chapter ${c.n}: ${esc(c.en)}</p>`;
   };
 
   const questionScreen = () => {
@@ -300,7 +307,7 @@
     const part = (b) => { const l = items.filter((i) => chapter(i.q.ch).book === b); return `${l.filter((i) => i.ok).length}/${l.length}`; };
     const chRows = B.chapters.map((c) => {
       const l = items.filter((i) => i.q.ch === c.id);
-      return l.length ? `<tr><td>${BOOK[c.book].en} ${c.n}. ${esc(c.en)}</td><td>${l.filter((i) => i.ok).length}/${l.length}</td></tr>` : "";
+      return l.length ? `<tr><td>${nameOf(c)} ${c.n}. ${esc(c.en)}</td><td>${l.filter((i) => i.ok).length}/${l.length}</td></tr>` : "";
     }).join("");
     app.innerHTML = `
       <section class="mx-card mx-result ${pass ? "mx-r-pass" : "mx-r-fail"}">

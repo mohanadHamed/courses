@@ -1,7 +1,8 @@
 // The chapters of the OB/GYN practice bank (medical/index.html).
 // Books: Obstetrics by Ten Teachers, 20th edition (2017) and
 // Gynaecology by Ten Teachers, 20th edition (2017), the references the
-// Jordan Medical Council lists for the comprehensive exam.
+// Jordan Medical Council lists for the comprehensive exam, and the optional
+// reference Blueprints Obstetrics & Gynecology, 6th edition (src: "BP").
 // `w` is the weight of a chapter in a practice exam: how many of the 30
 // questions it gets on average (with its book's share: 18 obstetrics, 12
 // gynaecology). Each chapter's questions are in bank/<id>.js.
@@ -40,6 +41,39 @@ window.MEDBANK = {
     { id: "gyn-15", book: "G", n: 15, w: 0.9, en: "Malignant disease of the uterus", ar: "أورام الرحم الخبيثة" },
     { id: "gyn-16", book: "G", n: 16, w: 1.1, en: "Premalignant and malignant disease of the lower genital tract", ar: "أمراض الجهاز التناسلي السفلي ما قبل الخبيثة والخبيثة" },
     { id: "gyn-17", book: "G", n: 17, w: 0.5, en: "Gynaecological surgery and therapeutics", ar: "الجراحة والعلاجات في أمراض النساء" },
+    // Blueprints Obstetrics & Gynecology, 6th edition (optional reference; US practice).
+    { id: "bp-01", src: "BP", book: "O", n: 1, w: 0.5, en: "Pregnancy and prenatal care", ar: "الحمل ورعاية ما قبل الولادة" },
+    { id: "bp-02", src: "BP", book: "O", n: 2, w: 0.7, en: "Early pregnancy complications", ar: "مضاعفات الحمل المبكر" },
+    { id: "bp-03", src: "BP", book: "O", n: 3, w: 0.6, en: "Prenatal screening, diagnosis and treatment", ar: "الفحص والتشخيص والعلاج قبل الولادة" },
+    { id: "bp-04", src: "BP", book: "O", n: 4, w: 0.8, en: "Normal labor and delivery", ar: "المخاض والولادة الطبيعية" },
+    { id: "bp-05", src: "BP", book: "O", n: 5, w: 0.7, en: "Antepartum hemorrhage", ar: "النزف قبل الولادة" },
+    { id: "bp-06", src: "BP", book: "O", n: 6, w: 0.7, en: "Complications of labor and delivery", ar: "مضاعفات المخاض والولادة" },
+    { id: "bp-07", src: "BP", book: "O", n: 7, w: 0.6, en: "Fetal complications of pregnancy", ar: "مضاعفات الحمل الجنينية" },
+    { id: "bp-08", src: "BP", book: "O", n: 8, w: 0.7, en: "Hypertension and pregnancy", ar: "ارتفاع ضغط الدم والحمل" },
+    { id: "bp-09", src: "BP", book: "O", n: 9, w: 0.6, en: "Diabetes during pregnancy", ar: "السكري أثناء الحمل" },
+    { id: "bp-10", src: "BP", book: "O", n: 10, w: 0.7, en: "Infectious diseases in pregnancy", ar: "الأمراض المعدية في الحمل" },
+    { id: "bp-11", src: "BP", book: "O", n: 11, w: 0.6, en: "Other medical complications of pregnancy", ar: "مضاعفات طبية أخرى في الحمل" },
+    { id: "bp-12", src: "BP", book: "O", n: 12, w: 0.6, en: "Postpartum care and complications", ar: "رعاية ما بعد الولادة ومضاعفاتها" },
+    { id: "bp-13", src: "BP", book: "G", n: 13, w: 0.4, en: "Benign disorders of the lower genital tract", ar: "الاضطرابات الحميدة في الجهاز التناسلي السفلي" },
+    { id: "bp-14", src: "BP", book: "G", n: 14, w: 0.5, en: "Benign disorders of the upper genital tract", ar: "الاضطرابات الحميدة في الجهاز التناسلي العلوي" },
+    { id: "bp-15", src: "BP", book: "G", n: 15, w: 0.5, en: "Endometriosis and adenomyosis", ar: "الانتباذ البطاني الرحمي والعضال الغدي" },
+    { id: "bp-16", src: "BP", book: "G", n: 16, w: 0.5, en: "Infections of the lower female reproductive tract", ar: "عدوى الجهاز التناسلي الأنثوي السفلي" },
+    { id: "bp-17", src: "BP", book: "G", n: 17, w: 0.5, en: "Upper female reproductive tract and systemic infections", ar: "عدوى الجهاز التناسلي العلوي والعدوى الجهازية" },
+    { id: "bp-18", src: "BP", book: "G", n: 18, w: 0.4, en: "Pelvic organ prolapse", ar: "هبوط أعضاء الحوض" },
+    { id: "bp-19", src: "BP", book: "G", n: 19, w: 0.4, en: "Urinary incontinence", ar: "سلس البول" },
+    { id: "bp-20", src: "BP", book: "G", n: 20, w: 0.5, en: "Puberty, the menstrual cycle and menopause", ar: "البلوغ والدورة الشهرية وسن اليأس" },
+    { id: "bp-21", src: "BP", book: "G", n: 21, w: 0.5, en: "Amenorrhea", ar: "انقطاع الطمث" },
+    { id: "bp-22", src: "BP", book: "G", n: 22, w: 0.5, en: "Abnormalities of the menstrual cycle", ar: "اضطرابات الدورة الشهرية" },
+    { id: "bp-23", src: "BP", book: "G", n: 23, w: 0.4, en: "Hirsutism and virilism", ar: "الشعرانية والترجل" },
+    { id: "bp-24", src: "BP", book: "G", n: 24, w: 0.5, en: "Contraception and sterilization", ar: "منع الحمل والتعقيم" },
+    { id: "bp-25", src: "BP", book: "G", n: 25, w: 0.3, en: "Elective termination of pregnancy", ar: "الإنهاء الاختياري للحمل" },
+    { id: "bp-26", src: "BP", book: "G", n: 26, w: 0.5, en: "Infertility and assisted reproductive technologies", ar: "العقم وتقنيات المساعدة على الإنجاب" },
+    { id: "bp-27", src: "BP", book: "G", n: 27, w: 0.3, en: "Neoplastic disease of the vulva and vagina", ar: "أورام الفرج والمهبل" },
+    { id: "bp-28", src: "BP", book: "G", n: 28, w: 0.5, en: "Cervical neoplasia and cervical cancer", ar: "أورام عنق الرحم وسرطانه" },
+    { id: "bp-29", src: "BP", book: "G", n: 29, w: 0.4, en: "Endometrial cancer", ar: "سرطان بطانة الرحم" },
+    { id: "bp-30", src: "BP", book: "G", n: 30, w: 0.5, en: "Ovarian and fallopian tube tumors", ar: "أورام المبيض وقناة فالوب" },
+    { id: "bp-31", src: "BP", book: "G", n: 31, w: 0.4, en: "Gestational trophoblastic disease", ar: "مرض الأرومة الغاذية الحملي" },
+    { id: "bp-32", src: "BP", book: "G", n: 32, w: 0.3, en: "Benign breast disease and breast cancer", ar: "أمراض الثدي الحميدة وسرطان الثدي" },
   ],
   questions: [],
   // Each bank file calls MEDBANK.add("<chapter id>", [ ...questions ]).

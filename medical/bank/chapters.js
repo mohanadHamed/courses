@@ -89,6 +89,7 @@ window.MEDBANK = {
     { id: "h-o-10", src: "HARD", book: "O", n: 10, w: 0.9, en: "Puerperium, perinatal mental health and the newborn", ar: "النفاس والصحة النفسية حول الولادة والمولود" },
     { id: "h-o-11", src: "HARD", book: "O", n: 11, w: 0.8, en: "Physiology, anatomy, pharmacology and statistics", ar: "الفيزيولوجيا والتشريح والأدوية والإحصاء" },
     { id: "h-g-01", src: "HARD", book: "G", n: 1, w: 1.1, en: "Reproductive endocrinology, amenorrhoea, PCOS and DSD", ar: "الغدد الصم التناسلية وانقطاع الطمث وتكيس المبايض واضطرابات التمايز الجنسي" },
+    { id: "h-g-02", src: "HARD", book: "G", n: 2, w: 1.0, en: "Subfertility and assisted reproduction", ar: "العقم والمساعدة على الإنجاب" },
   ],
   questions: [],
   // Each bank file calls MEDBANK.add("<chapter id>", [ ...questions ]).

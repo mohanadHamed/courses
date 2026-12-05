@@ -98,6 +98,7 @@ window.MEDBANK = {
     { id: "h-g-08", src: "HARD", book: "G", n: 8, w: 1.0, en: "Oncology: cervix, vulva and vagina", ar: "الأورام: عنق الرحم والفرج والمهبل" },
     { id: "h-g-09", src: "HARD", book: "G", n: 9, w: 1.1, en: "Oncology: endometrium and ovary", ar: "الأورام: بطانة الرحم والمبيض" },
     { id: "h-g-10", src: "HARD", book: "G", n: 10, w: 0.9, en: "Menopause, HRT and osteoporosis", ar: "سن اليأس والعلاج الهرموني البديل وهشاشة العظام" },
+    { id: "h-g-11", src: "HARD", book: "G", n: 11, w: 0.9, en: "Gynaecological surgery, complications, consent and paediatric gynaecology", ar: "الجراحة النسائية والمضاعفات والموافقة وأمراض النساء لدى الأطفال والمراهقات" },
   ],
   questions: [],
   // Each bank file calls MEDBANK.add("<chapter id>", [ ...questions ]).

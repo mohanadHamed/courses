@@ -172,5 +172,5 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
 
 - Round 4 is finished (1294 after round 4).
 - Round 5: 20 files remain (h-o-03-5 to h-o-11-5, then h-g-01-5 to h-g-11-5), about 300 questions, bringing the bank to about 1624.
-- Rounds 6–7 add about 330 questions together with round 5 remainder to reach about 2000.
+- Rounds 6 and 7 then add the remaining ~380 questions to reach about 2000.
 - Open a PR to main at the end of each session, with a short progress note to the user in Arabic.

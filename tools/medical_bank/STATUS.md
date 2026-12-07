@@ -71,7 +71,7 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
 | `h-o-03-6.js` (hypertension, HELLP, liver disease) | Done, 15 questions (round 6) |
 | `h-o-04-6` to `h-g-11-6` (round 6) | Not started |
 
-- **Next file: `h-o-04-6.js`** (endocrine and diabetes in pregnancy; round 6). Register with `python3 tools/medical_bank/part.py h-o-04 6`. Each chapter now has 5 parts, so duplicate screening must cover all five files of the chapter (and related chapters).
+- **Next file: `h-o-04-6.js`** (diabetes, thyroid and endocrine disease; round 6). Register with `python3 tools/medical_bank/part.py h-o-04 6`. Each chapter now has 5 parts, so duplicate screening must cover all five files of the chapter (and related chapters).
 - **Duplicate check (lesson from round 5, 14 repeats caught).** Grepping stems for a diagnosis name is not enough: older stems often describe the picture without naming it (for example 'rapidly increasing abdominal distension' for Budd–Chiari). Before writing, score each candidate topic (symptoms + answer words) against every stem and correct option in `h-*.js`, and grep whole files (reasons too) for key drugs and terms. After writing, run a stem-similarity check of the new file against all `h-*.js` stems and read every pair above about 0.2.
 - **Exam settings (2026-12-07):** the start button now opens a settings screen: number of questions by slider (20–150, any number, default 50) and pass mark by dropdown (40/50/60/70/80%, default 60%). Time is 1.5 minutes a question. Settings are remembered; each exam stores its own pass mark (history shows it). `tools/medical_bank/test_exam.js` drives the settings screen (env `N`, `PASSMARK`).
 - Tip: dump all stems once per session to a scratch file (`grep -oh 'q: "[^"]*' medical/bank/h-o-*.js > stems.txt`) and grep it per topic; keywords found only in reasons or `x` fields are not duplicates.
@@ -88,6 +88,7 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
 - **Earlier session totals.**
   - Session of 2026-12-05: 225 questions added, from h-o-10-4 to h-g-07-4, taking the bank from 1009 to 1234.
   - Session of 2026-12-06/07: 90 questions added, from h-g-08-4 to h-o-02-5, taking the bank from 1234 to 1324.
+  - Session of 2026-12-07 (continued): finished round 5 (to h-g-11-5) and started round 6 (h-o-01-6 to h-o-03-6), taking the bank to 1669. PR #57 merged at the end of the session (cache key `?v=hard9`).
   - Session of 2026-12-07 (continued): h-o-03-5 to h-o-09-5 added, taking the bank from 1324 to 1429 (195 questions added since the start of the 2026-12-06/07 session).
 - Session of 2026-12-07 (later): 14 round-5 repeats replaced; h-o-10-5, h-o-11-5 and h-g-01-5 added (bank 1474).
 - Session of 2026-12-07 (continued): h-g-02-5 to h-g-06-5 added (bank 1549).

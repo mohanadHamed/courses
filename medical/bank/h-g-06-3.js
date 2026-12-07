@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-06", [
 {
 q: "A 58-year-old with recurrent cystitis (four episodes in a year) asks whether daily D-mannose powder will prevent further infections, instead of antibiotics. What does the best current evidence show?",
+qa: "امرأة عمرها 58 عاماً لديها التهاب مثانة متكرر (أربع نوبات في السنة) تسأل هل يمنع مسحوق D-مانوز اليومي نوبات أخرى بدلاً من المضادات الحيوية. ماذا يُظهر أفضل دليل حالي؟",
 o: ["D-mannose is as effective as nitrofurantoin prophylaxis and should be first line", "A large RCT found no reduction in recurrence", "Works only with cranberry", "D-mannose is contraindicated after the menopause because it raises vaginal pH", "It is proven only for catheter-associated infection"],
 a: 1,
 r: ["Earlier small trials suggested benefit, but they were at high risk of bias.", "Right: the MERIT trial, a large placebo-controlled RCT in primary care, found that D-mannose did not reduce the proportion of women with a further medically attended UTI. For postmenopausal women, vaginal oestrogen, methenamine hippurate and antibiotic prophylaxis have better evidence.", "There is no such combined effect in trials.", "There is no such contraindication.", "It has not been proven for catheter-associated infection."],
@@ -11,6 +12,7 @@ s: "D-mannose لعدوى بولية متكررة: تجربة MERIT لم تُظه
 },
 {
 q: "A 63-year-old with stage III anterior prolapse has no incontinence, but leaks with cough when the prolapse is reduced during examination. She is having vaginal prolapse surgery. What did the OPUS trial show about adding a prophylactic mid-urethral sling?",
+qa: "امرأة عمرها 63 عاماً لديها هبوط أمامي من المرحلة III دون سلس، لكنها تسرب البول مع السعال عند رد الهبوط أثناء الفحص. يُجرى لها إصلاح مهبلي للهبوط. ماذا أظهرت تجربة OPUS بشأن إضافة شريط منتصف الإحليل الوقائي؟",
 o: ["No difference in postoperative incontinence", "Less incontinence at 12 months, but more adverse events", "Increased stress incontinence because of outlet obstruction from the sling", "Better outcomes only with a transobturator sling", "It eliminated the need for any further surgery"],
 a: 1,
 r: ["Occult stress incontinence was significantly less common with a sling.", "Right: in OPUS, a prophylactic sling at vaginal prolapse surgery reduced urinary incontinence at 3 and 12 months, but increased bladder perforation, UTI, bleeding and incomplete emptying. About 6 slings were needed to prevent one case. NICE advises discussing a staged approach versus concomitant surgery.", "Slings reduce stress incontinence.", "OPUS used a retropubic sling.", "Some women still needed further treatment."],
@@ -21,6 +23,7 @@ s: "OPUS: الشريط الوقائي مع جراحة الهبوط يقلل ال
 },
 {
 q: "A 42-year-old with multiple sclerosis has urgency, frequency and urge incontinence. Her post-void residual is 280 mL on two occasions. Upper tracts are normal. What is the most appropriate management?",
+qa: "امرأة عمرها 42 عاماً مصابة بالتصلب المتعدد لديها إلحاح وتعدد بيلات وسلس إلحاحي. البول المتبقي بعد التبول 280 مل في مناسبتين. المسالك العلوية طبيعية. ما التدبير الأنسب؟",
 o: ["Antimuscarinic alone at full dose", "Self-catheterisation plus an antimuscarinic", "Long-term indwelling urethral catheter to keep the bladder empty", "Tamsulosin alone", "Fluid restriction"],
 a: 1,
 r: ["An antimuscarinic alone may worsen retention with this residual.", "Right: in neurogenic lower urinary tract dysfunction with incomplete emptying, NICE advises intermittent self-catheterisation to empty the bladder, combined with an antimuscarinic for detrusor overactivity. Botulinum toxin is an option if drugs fail, as she can already self-catheterise.", "Indwelling catheters are a last resort because of infection, stones and urethral damage.", "Alpha-blockers have limited evidence in women.", "Fluid restriction does not address retention."],
@@ -31,6 +34,7 @@ s: "تصلب متعدد + إلحاح + ثمالة عالية: قثطرة ذات�
 },
 {
 q: "A 68-year-old has spotting on wiping and dysuria. There is a 6-mm red, fleshy, tender lesion on the posterior lip of the urethral meatus. The rest of the urethra is normal on palpation. What is the most appropriate first-line management?",
+qa: "امرأة عمرها 68 عاماً لديها تبقيع عند المسح وعسر تبول. توجد آفة حمراء لحمية مؤلمة بقطر 6 مم على الشفة الخلفية لصماخ الإحليل. باقي الإحليل طبيعي بالجس. ما التدبير الأنسب في الخط الأول؟",
 o: ["Urgent excision under general anaesthesia", "Topical vaginal oestrogen", "Urethrectomy", "Radiotherapy", "Long-term antibiotics for urethritis"],
 a: 1,
 r: ["Excision is for lesions that are large, fail treatment or look atypical.", "Right: a urethral caruncle is a benign polypoid lesion of the posterior meatus in postmenopausal women, linked to oestrogen deficiency. First-line treatment is topical oestrogen with or without a short course of topical steroid. Biopsy or excision is indicated if it is atypical, indurated or does not respond, to exclude urethral carcinoma.", "Urethrectomy is for urethral cancer.", "Radiotherapy is not used for benign caruncle.", "This is not an infection."],
@@ -41,6 +45,7 @@ s: "ورم لحمي إحليلي خلفي بعد الضهي: إستروجين م
 },
 {
 q: "A 24-year-old has a first episode of genital herpes with extensive vulval ulceration. On day 4 she cannot pass urine, despite adequate analgesia, and has perineal numbness and constipation. What is the most likely cause?",
+qa: "امرأة عمرها 24 عاماً لديها النوبة الأولى من الهربس التناسلي مع تقرحات فرجية واسعة. في اليوم 4 لا تستطيع التبول رغم التسكين الكافي، ولديها خدر عجاني وإمساك. ما السبب الأرجح؟",
 o: ["Pain-related retention only", "Sacral radiculitis (Elsberg syndrome)", "Cauda equina compression from a disc", "Urethral stricture from scarring of the ulcers", "Psychogenic retention"],
 a: 1,
 r: ["Perineal numbness and constipation point to a neurological cause beyond pain.", "Right: Elsberg syndrome is lumbosacral radiculitis, most often from HSV-2, causing urinary retention, constipation and saddle sensory change. Management is a suprapubic or urethral catheter (suprapubic often preferred with severe vulval lesions) and antivirals. Recovery usually occurs over weeks.", "Herpetic radiculitis is more likely in this context; urgent MRI is still needed if there is doubt about compression.", "A stricture would not cause numbness.", "This has an organic cause."],
@@ -51,6 +56,7 @@ s: "هربس أولي + احتباس + خدر عجاني: متلازمة إلس�
 },
 {
 q: "A 45-year-old had a forceps delivery 15 years ago. Translabial 3D ultrasound before anterior repair shows bilateral levator ani avulsion. How does this finding affect her prognosis?",
+qa: "امرأة عمرها 45 عاماً ولدت بالملقط قبل 15 عاماً. يُظهر التصوير ثلاثي الأبعاد عبر الشفرين قبل الإصلاح الأمامي انفصالاً (avulsion) للعضلة الرافعة للشرج في الجانبين. كيف يؤثر ذلك في إنذارها؟",
 o: ["It has no effect on outcome", "It roughly doubles the risk of prolapse recurrence", "It reduces the risk of stress incontinence after repair, because the bladder neck is supported", "It is a contraindication to any prolapse surgery", "It mainly predicts faecal incontinence"],
 a: 1,
 r: ["Avulsion is a strong predictor of recurrence.", "Right: levator ani avulsion, usually from forceps or a long second stage, is associated with about a two- to threefold higher risk of prolapse recurrence after surgery, especially in the anterior compartment. It helps counselling and may influence the choice of procedure.", "There is no such protective effect.", "It is not a contraindication.", "Its main association is with prolapse."],
@@ -61,6 +67,7 @@ s: "انقلاع الرافعة الشرجية: يضاعف خطر نكس اله�
 },
 {
 q: "Ten years after chemoradiotherapy for cervical cancer, a 58-year-old has a 2-cm vesicovaginal fistula with indurated surrounding tissue. What is the most important step before planning repair?",
+qa: "بعد عشر سنوات من العلاج الكيميائي الشعاعي لسرطان عنق الرحم، لدى امرأة عمرها 58 عاماً ناسور مثاني مهبلي بقطر 2 سم مع تصلب الأنسجة المحيطة. ما أهم خطوة قبل التخطيط للإصلاح؟",
 o: ["Immediate primary layered repair", "Biopsy of the fistula edge", "Fibrin glue injection", "Long-term catheter alone", "Hyperbaric oxygen alone"],
 a: 1,
 r: ["Radiation fistulas have poor tissue; early primary repair without flap support often fails.", "Right: before repairing a radiation fistula, biopsy the edges to exclude recurrent cancer. Repair needs well-vascularised tissue interposition (e.g. Martius labial fat pad or omentum), and urinary diversion may be needed if the bladder is small and fibrotic.", "Glue is unlikely to close a large radiation fistula.", "A catheter alone will not close it.", "Hyperbaric oxygen is an adjunct at most."],
@@ -71,6 +78,7 @@ s: "ناسور مثاني مهبلي إشعاعي: خزعة لاستبعاد ا�
 },
 {
 q: "A 39-year-old has urinary leakage only at orgasm during intercourse, not on penetration. She has mild daytime urgency. What is the most likely mechanism and best first treatment?",
+qa: "امرأة عمرها 39 عاماً تسرب البول فقط عند النشوة أثناء الجماع، لا عند الإيلاج. لديها إلحاح نهاري خفيف. ما الآلية الأرجح وأفضل علاج أولي؟",
 o: ["Urodynamic stress incontinence; mid-urethral sling", "Detrusor overactivity; bladder training and drugs", "Urethral diverticulum; excision", "Vesicovaginal fistula; repair", "Normal female ejaculation; no treatment"],
 a: 1,
 r: ["Leakage on penetration suggests stress incontinence.", "Right: coital incontinence at orgasm is usually linked to detrusor overactivity, whereas leakage on penetration suggests stress incontinence. Treat with bladder training, voiding before intercourse and an antimuscarinic or mirabegron.", "A diverticulum causes post-void dribbling.", "A fistula causes continuous leakage.", "Leakage of urine is not ejaculation; the history of urgency points to DO."],
@@ -81,6 +89,7 @@ s: "سلس عند النشوة: فرط نشاط العضلة؛ عند الإيل
 },
 {
 q: "During vaginal hysterectomy with high uterosacral ligament suspension, cystoscopy after giving IV indigo carmine shows a good jet from the left ureteric orifice but none from the right after 10 minutes. What should be done first?",
+qa: "أثناء استئصال الرحم المهبلي مع تعليق مرتفع للرباط الرحمي العجزي، يُظهر تنظير المثانة بعد إعطاء الإنديغو كارمين وريدياً دفقة جيدة من فوهة الحالب الأيسر ولا شيء من الأيمن بعد 10 دقائق. ماذا يجب أن يُفعل أولاً؟",
 o: ["Finish the operation and arrange a renal ultrasound tomorrow", "Remove the right suspension sutures and recheck", "Immediate open ureteric reimplantation", "Give IV furosemide and wait another hour", "Nephrostomy"],
 a: 1,
 r: ["Delaying recognition increases the risk of kidney damage and a second operation.", "Right: uterosacral ligament suspension carries a recognised risk of ureteric kinking or ligation, because the ureter lies close. If a jet is absent, remove the ipsilateral sutures and repeat cystoscopy. If the jet is still absent, attempt retrograde stenting and involve a urologist.", "Reimplantation is premature before releasing the sutures.", "Diuretics do not relieve an obstruction.", "Nephrostomy is not the first step intraoperatively."],
@@ -91,6 +100,7 @@ s: "غياب دفق حالبي بعد تعليق رحمي عجزي: فك الغ�
 },
 {
 q: "A 55-year-old has faecal incontinence to loose stool several times a week. Diet changes, loperamide and pelvic floor biofeedback have not helped. Endoanal ultrasound shows an intact sphincter. What does NICE recommend next?",
+qa: "امرأة عمرها 55 عاماً لديها سلس غائطي للبراز الرخو عدة مرات أسبوعياً. لم تُفد تعديلات الحمية واللوبيراميد والارتجاع البيولوجي لقاع الحوض. يُظهر التصوير الشرجي الداخلي مصرة سليمة. بماذا توصي NICE بعد ذلك؟",
 o: ["Anal sphincteroplasty", "Sacral nerve stimulation", "Permanent end colostomy as the next step", "Total colectomy", "Dynamic graciloplasty"],
 a: 1,
 r: ["Sphincteroplasty is for a defect in the sphincter, which she does not have.", "Right: NICE CG49 recommends considering sacral nerve stimulation (after a temporary test) for faecal incontinence that persists after specialist conservative management, including women with an intact sphincter. A stoma is a last resort.", "A stoma is considered only after other options fail.", "Colectomy is not a treatment for incontinence.", "Graciloplasty is a specialised option rarely used, with high morbidity."],
@@ -101,6 +111,7 @@ s: "سلس برازي معند مع مصرة سليمة: تحفيز العصب �
 },
 {
 q: "A 30-year-old with Crohn's disease has passage of wind and faeculent discharge through the vagina. Examination shows a low rectovaginal fistula with active proctitis. What is the most appropriate initial management?",
+qa: "امرأة عمرها 30 عاماً مصابة بداء كرون يخرج لديها ريح وإفرازات برازية عبر المهبل. يُظهر الفحص ناسوراً مستقيمياً مهبلياً منخفضاً مع التهاب مستقيم نشط. ما التدبير الأولي الأنسب؟",
 o: ["Immediate rectal advancement flap repair", "Seton drainage and anti-TNF therapy", "Colpocleisis", "Episioproctotomy", "Fibrin glue alone"],
 a: 1,
 r: ["Repair in active proctitis has a high failure rate.", "Right: in Crohn's rectovaginal fistula, control sepsis (loose seton if there is an abscess or tract) and induce remission with biological therapy (anti-TNF) before considering repair. Definitive repair is attempted only when the rectal disease is quiescent; diversion may be needed.", "Colpocleisis does not treat a rectovaginal fistula.", "Episioproctotomy is for obstetric fistulae with a deficient sphincter, not active Crohn's.", "Glue has poor results in Crohn's fistulae."],
@@ -111,6 +122,7 @@ s: "ناسور مستقيمي مهبلي بكرون نشط: خيط تصريف + 
 },
 {
 q: "A 52-year-old with myasthenia gravis has overactive bladder that has not responded to bladder training. Her blood pressure is 128/78 mmHg. Which drug is most appropriate?",
+qa: "امرأة عمرها 52 عاماً مصابة بالوهن العضلي الوبيل لديها فرط نشاط المثانة لم يستجب لتدريب المثانة. ضغطها 128/78 mmHg. أي دواء هو الأنسب؟",
 o: ["Oxybutynin", "Mirabegron 50 mg", "Tolterodine", "Solifenacin", "Trospium, because it does not cross the blood–brain barrier and is safe in myasthenia"],
 a: 1,
 r: ["Antimuscarinics are contraindicated in myasthenia gravis.", "Right: antimuscarinics can worsen myasthenia gravis and are contraindicated. Mirabegron, a beta-3 agonist, is the appropriate choice. Check blood pressure before and during treatment, and avoid it in severe uncontrolled hypertension.", "Tolterodine is an antimuscarinic.", "Solifenacin is an antimuscarinic.", "Trospium still blocks peripheral muscarinic receptors and is contraindicated in myasthenia."],
@@ -121,6 +133,7 @@ s: "مثانة مفرطة النشاط + وهن عضلي وبيل: ميرابي�
 },
 {
 q: "A 32-year-old had a difficult repeat caesarean with bladder adhesions 6 months ago. She now has cyclical haematuria during periods, no vaginal bleeding and is fully continent. What is the most likely diagnosis?",
+qa: "امرأة عمرها 32 عاماً أُجريت لها قيصرية متكررة صعبة مع التصاقات في المثانة قبل 6 أشهر. لديها الآن بيلة دموية دورية أثناء الحيض، دون نزف مهبلي، واستمساكها كامل. ما التشخيص الأرجح؟",
 o: ["Bladder endometriosis invading the detrusor", "A vesicouterine fistula", "Vesicovaginal fistula", "Haemorrhagic cystitis", "Asherman syndrome"],
 a: 1,
 r: ["Bladder endometriosis does not usually cause loss of vaginal menstrual flow.", "Right: Youssef syndrome follows a vesicouterine fistula, usually after caesarean section. It causes menouria (cyclical haematuria), apparent amenorrhoea and continence, because the isthmus acts as a sphincter. Diagnosis is by cystoscopy, hysteroscopy, or MRI; small fistulas may close with hormonal amenorrhoea, otherwise surgical repair.", "A vesicovaginal fistula causes continuous leakage.", "Haemorrhagic cystitis is not cyclical.", "Asherman syndrome causes amenorrhoea without haematuria."],
@@ -131,6 +144,7 @@ s: "بيلة دموية دورية + غياب الطمث + استمساك بعد
 },
 {
 q: "An 11-year-old girl has had constant dampness since toilet training, despite voiding normally at regular intervals. Examination is normal. What is the most likely cause?",
+qa: "طفلة عمرها 11 عاماً لديها رطوبة مستمرة منذ تدريبها على المرحاض، رغم أنها تتبول طبيعياً على فترات منتظمة. الفحص طبيعي. ما السبب الأرجح؟",
 o: ["Detrusor overactivity with urge incontinence", "Ectopic ureter from a duplex kidney", "Giggle incontinence", "Vesicovaginal fistula", "Psychological"],
 a: 1,
 r: ["Detrusor overactivity causes urgency with intermittent wetting, not constant dampness.", "Right: constant dripping in a girl who also voids normally suggests an ectopic ureter, usually draining the upper pole of a duplex kidney into the urethra below the sphincter or into the vagina. MR urography identifies it; treatment is surgical (e.g. upper-pole heminephrectomy or ureteric reimplantation).", "Giggle incontinence occurs with laughter only.", "A vesicovaginal fistula is acquired.", "Constant dampness with normal voiding has an anatomical cause."],
@@ -141,6 +155,7 @@ s: "رطوبة مستمرة منذ تعلم المرحاض مع تبول طبي�
 },
 {
 q: "A 50-year-old with stress urinary incontinence wants a mid-urethral sling. Urodynamics show a low, prolonged flow with straining and a post-void residual of 160 mL, with detrusor underactivity. What should she be told and offered before surgery?",
+qa: "امرأة عمرها 50 عاماً لديها سلس بول جهدي تريد شريط منتصف الإحليل. تُظهر دراسة ديناميكية البول جرياناً منخفضاً مطولاً مع الحزق، وبولاً متبقياً 160 مل، مع قصور نشاط العضلة الدافعة. بماذا يجب أن تُخبر وما الذي يُعرض عليها قبل الجراحة؟",
 o: ["Surgery is contraindicated", "Higher retention risk; learn self-catheterisation first", "Retention risk is lower than usual because she can strain to void", "An alpha-blocker cures voiding dysfunction before surgery", "Choose a bulking agent only"],
 a: 1,
 r: ["Surgery is not absolutely contraindicated.", "Right: women with pre-existing voiding dysfunction have a higher risk of postoperative retention after continence surgery. They should be counselled and must be willing and able to perform intermittent self-catheterisation, which is taught before surgery. NICE advises urodynamics when voiding dysfunction is suspected.", "Straining increases, not lowers, the risk.", "Alpha-blockers do not reliably fix detrusor underactivity.", "A bulking agent is an option, but not the only one."],

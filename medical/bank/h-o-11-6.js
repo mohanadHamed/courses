@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-11", [
 {
 q: "A registry study restricted to babies weighing under 2,500 g finds that, within this group, babies of mothers who smoked had lower neonatal mortality than babies of non-smokers. In the whole population, smoking clearly increases neonatal mortality. What is the best explanation for the finding in low-birthweight babies?",
+qa: "دراسة سجل مقتصرة على الأطفال الذين يزنون أقل من 2,500 g تجد أنه، ضمن هذه المجموعة، كانت وفيات حديثي الولادة لدى أطفال الأمهات المدخنات أقل منها لدى أطفال غير المدخنات. في المجتمع كله، يزيد التدخين بوضوح وفيات حديثي الولادة. ما أفضل تفسير للنتيجة لدى ناقصي وزن الولادة؟",
 o: ["Smoking truly protects small babies, possibly by speeding lung maturity, so this subgroup effect is real", "Collider bias from restricting to low birthweight", "Recall bias, because mothers of babies who died were more likely to deny smoking", "Lead-time bias, because smokers' babies are diagnosed with problems earlier", "Chance"],
 a: 1,
 r: ["The reversal comes from the study design, not from a real protective effect.", "Right: birthweight is affected by both smoking and other, often more harmful, causes (such as malformations, infection or placental disease). Restricting to low-birthweight babies conditions on this common effect (a collider). Small babies of non-smokers are more likely to be small for these more dangerous reasons, so smoking appears protective. This is the 'birthweight paradox'; the same bias affects any analysis stratified on gestational age or birthweight.", "Recall bias concerns reporting of exposure; a registry recorded smoking before the outcome.", "Lead-time bias concerns survival measured from earlier diagnosis; it does not apply here.", "A consistent, well-known reversal in large datasets is not due to chance."],
@@ -11,6 +12,7 @@ s: "التدخين 'وقائي' بين ناقصي الوزن → انحياز ا
 },
 {
 q: "A trial compares time from cerclage to birth between two suture techniques using Kaplan–Meier curves. Some women moved abroad before giving birth, and others were still pregnant when the study closed. How are these women handled in the analysis?",
+qa: "تقارن تجربة الوقت من التطويق إلى الولادة بين تقنيتي خياطة باستخدام منحنيات Kaplan–Meier. انتقلت بعض النساء إلى الخارج قبل الولادة، وكانت أخريات ما زلن حوامل عند إغلاق الدراسة. كيف تُعالَج هؤلاء النساء في التحليل؟",
 o: ["Excluded completely, because their outcome is unknown and would bias the survival curve", "Censored: counted as at risk until last seen", "Counted as having given birth on the day they were last seen, as a conservative approach", "Assigned a birth at 40 weeks, the most likely outcome for a healthy pregnancy", "Analysed separately"],
 a: 1,
 r: ["Excluding them wastes information and can bias the result, because they contributed event-free time.", "Right: in time-to-event analysis, women whose follow-up ends without the event are censored. They count in the risk set for as long as they were observed and are then removed without being counted as events. This is valid if censoring is unrelated to the chance of the event (non-informative); if women left because of complications, the estimate would be biased.", "Treating censoring as an event overestimates the event rate.", "Imputing a fixed outcome invents data and biases the curve.", "Separate analysis loses the information they provide to the main comparison."],
@@ -21,6 +23,7 @@ s: "نساء فُقدن من المتابعة في تحليل كابلان–م�
 },
 {
 q: "A trial of a new tocolytic will recruit only 120 women from 4 hospitals. The investigators want both arms to be well balanced for gestational age, twins, cervical length and hospital, because these strongly affect outcome. Which allocation method is most suitable?",
+qa: "ستجند تجربة لمثبط مخاض جديد 120 امرأة فقط من 4 مستشفيات. يريد الباحثون أن يكون الذراعان متوازنين جيداً في العمر الحملي، والتوائم، وطول العنق والمستشفى، لأنها تؤثر بقوة في النتيجة. أي طريقة توزيع هي الأنسب؟",
 o: ["Simple randomisation, which reliably balances all prognostic factors even in small trials", "Minimisation on the four factors, with a random element", "Alternate allocation by hospital number, which is quick and balances groups well", "Matching each woman with a historical control who has the same four factors", "Cluster randomisation"],
 a: 1,
 r: ["In small trials, simple randomisation often leaves chance imbalances in important factors.", "Right: minimisation allocates each new woman to the arm that minimises the imbalance in the chosen factors across arms, usually with a random element to keep allocation unpredictable. It handles several factors in small trials better than stratified block randomisation, which runs out of women per stratum. It is accepted by CONSORT as equivalent to randomisation.", "Alternation is predictable and open to selection bias; it is not randomisation.", "Historical controls bring time-related bias and are not a randomised comparison.", "Randomising 4 hospitals as clusters would leave very few units and poor balance."],
@@ -31,6 +34,7 @@ s: "تجربة صغيرة مع عدة عوامل إنذارية → التخصي
 },
 {
 q: "An observational study compares outcomes of planned caesarean and planned vaginal birth for twins. The groups differ in age, parity, BMI and chorionicity, so the authors use propensity score matching. What is its main limitation compared with randomisation?",
+qa: "تقارن دراسة رصدية نتائج القيصرية المخططة والولادة المهبلية المخططة للتوائم. تختلف المجموعتان في العمر، وعدد الولادات، ومؤشر كتلة الجسم وعدد المشيماء، لذا يستخدم المؤلفون مطابقة درجة الميل (propensity score matching). ما قيدها الرئيسي مقارنة بالتوزيع العشوائي؟",
 o: ["It cannot be used when the outcome is binary, such as neonatal death or survival", "It balances only measured confounders", "It always overestimates treatment effects compared with standard logistic regression", "It needs exactly equal numbers of women in each group before any matching can be done", "None"],
 a: 1,
 r: ["Propensity methods work with binary, continuous and time-to-event outcomes.", "Right: the propensity score is each woman's predicted probability of the exposure (here, planned caesarean) from measured characteristics. Matching or weighting on it balances those measured factors, but unmeasured or unrecorded ones, such as the clinician's judgement of fetal wellbeing, may still differ. Only randomisation balances unknown confounders on average.", "It does not systematically overestimate effects; its estimates are often similar to regression adjustment.", "Matching usually discards unmatched women; equal starting numbers are not required.", "Residual confounding is a real limitation of all observational methods."],
@@ -41,6 +45,7 @@ s: "مطابقة درجة الميل → توازن العوامل المقاس�
 },
 {
 q: "A health authority in England reports its perinatal mortality rate using the Office for National Statistics definition. What does this rate measure?",
+qa: "تذكر سلطة صحية في إنجلترا معدل الوفيات حول الولادة لديها باستخدام تعريف Office for National Statistics. ماذا يقيس هذا المعدل؟",
 o: ["Stillbirths plus all infant deaths in the first year of life, per 1,000 live births", "Stillbirths plus deaths under 7 days, per 1,000 total births", "Deaths in the first 28 days of life, per 1,000 live births, excluding stillbirths", "Fetal deaths from 20 weeks plus neonatal deaths in the first 28 days, per 100,000 maternities", "Stillbirths only"],
 a: 1,
 r: ["This mixes the infant mortality rate with stillbirths.", "Right: the perinatal mortality rate is stillbirths (from 24 weeks in the UK) plus early neonatal deaths (0–6 days), per 1,000 total births (live births plus stillbirths). The denominator includes stillbirths because they are in the numerator. MBRRACE also reports 'extended perinatal' mortality, which includes all neonatal deaths up to 28 days.", "That is the neonatal mortality rate.", "The UK uses 24 weeks for stillbirth registration, and perinatal rates are per 1,000 total births.", "Stillbirths alone form the stillbirth rate."],
@@ -51,6 +56,7 @@ s: "معدل الوفيات حول الولادة → إملاص + وفيات د
 },
 {
 q: "A country reports its maternal mortality ratio to WHO for the Sustainable Development Goals. Which definition does WHO use?",
+qa: "يبلّغ بلد نسبة وفيات الأمهات لديه إلى WHO لأهداف التنمية المستدامة. أي تعريف تستخدمه WHO؟",
 o: ["Maternal deaths per 1,000 women aged 15–49 years, including all deaths up to 1 year after birth", "Maternal deaths per 100,000 live births", "All deaths of pregnant women, including accidents and homicide, per 100,000 pregnancies", "Maternal deaths per 100,000 maternities, including late deaths from 42 days to 1 year after birth", "Per 1,000 births"],
 a: 1,
 r: ["Deaths per women of reproductive age is the maternal mortality rate, a different measure; and WHO's maternal death ends at 42 days.", "Right: WHO defines a maternal death as a death during pregnancy or within 42 days of its end, from any cause related to or aggravated by the pregnancy or its management, but not from accidental or incidental causes. The maternal mortality ratio is maternal deaths per 100,000 live births; the SDG target is below 70 globally by 2030. Late maternal deaths (42 days to 1 year) are counted separately.", "Accidental and incidental deaths are excluded from maternal deaths.", "MBRRACE in the UK uses maternities as the denominator, but WHO's ratio uses live births and excludes late deaths.", "The ratio is expressed per 100,000 live births, not per 1,000 births."],
@@ -61,6 +67,7 @@ s: "نسبة وفيات الأمهات عند WHO → وفيات لكل 100,000 
 },
 {
 q: "A CTG in labour shows decelerations that begin after the peak of each contraction and return slowly to baseline, with a lag of more than 20 seconds. What is the main physiological mechanism?",
+qa: "يُظهر CTG في المخاض تباطؤات تبدأ بعد ذروة كل تقلص وتعود ببطء إلى خط الأساس، مع تأخر أكثر من 20 ثانية. ما الآلية الفيزيولوجية الرئيسية؟",
 o: ["A vagal reflex from fetal head compression, which is benign and needs no action", "A chemoreceptor response to falling fetal PO₂", "A baroreceptor response to a sudden rise in fetal blood pressure from compression of the umbilical cord", "Direct depression of the fetal myocardium by acidosis, which is always the first sign of hypoxia", "Fetal sleep"],
 a: 1,
 r: ["Head compression causes early decelerations that mirror contractions.", "Right: these are late decelerations. During each contraction, blood flow to the intervillous space falls; when placental reserve is reduced, fetal PO₂ drops below a threshold. Chemoreceptors trigger a reflex (sympathetic vasoconstriction, then a vagal slowing of the heart). The delay reflects the time for oxygen to fall and be sensed. With severe, prolonged hypoxia, direct myocardial depression adds to it.", "Cord compression produces baroreceptor-mediated decelerations that are abrupt in onset and recovery.", "Direct myocardial depression is a late event in severe acidosis, not the usual mechanism.", "Fetal sleep reduces variability; it does not cause decelerations."],
@@ -71,6 +78,7 @@ s: "تباطؤات متأخرة → منعكس المستقبلات الكيمي
 },
 {
 q: "Which statement correctly describes calcium physiology in normal pregnancy?",
+qa: "أي عبارة تصف فيزيولوجيا الكالسيوم في الحمل الطبيعي وصفاً صحيحاً؟",
 o: ["Ionised calcium falls by about 20%, so most pregnant women need calcium supplements to avoid tetany", "Calcitriol doubles; gut calcium absorption about doubles", "PTH rises two- to threefold in the first trimester to release calcium from the mother's skeleton", "Total serum calcium rises because the liver makes more albumin in pregnancy", "Calcitonin falls"],
 a: 1,
 r: ["Ionised calcium stays normal in pregnancy.", "Right: calcitriol (1,25-dihydroxyvitamin D) roughly doubles from the first trimester, driven by renal and placental 1α-hydroxylase and PTHrP. Intestinal calcium absorption doubles, meeting the fetus's needs (about 30 g, mostly in the third trimester) and causing absorptive hypercalciuria. Total calcium falls with albumin, ionised calcium is unchanged, and PTH is low-normal. In lactation, by contrast, calcium comes mainly from maternal bone.", "PTH is low-normal in early pregnancy, not high; the skeleton is mainly a source in lactation.", "Albumin falls in pregnancy, so total calcium falls.", "Calcitonin rises in pregnancy and may protect the maternal skeleton."],
@@ -81,6 +89,7 @@ s: "الكالسيوم في الحمل → الكالسيتريول يتضاعف
 },
 {
 q: "A term baby is left wet and uncovered for 10 minutes after birth while attention is on the mother. Which mechanism produces most of a term newborn's extra heat in response to cold?",
+qa: "تُرك طفل في تمام الحمل مبللاً ومكشوفاً 10 دقائق بعد الولادة بينما الاهتمام منصبّ على الأم. أي آلية تُنتج معظم الحرارة الإضافية لدى المولود في تمام الحمل استجابة للبرد؟",
 o: ["Shivering, which is well developed at birth and provides most of the heat in term babies", "Brown fat burning fuel without making ATP (via UCP1)", "Tight coupling of oxidative phosphorylation in brown fat, which makes ATP very efficiently", "Increased muscle activity and crying, so that a quiet baby cannot produce heat", "Glycolysis"],
 a: 1,
 r: ["Newborns shiver poorly; shivering is not their main source of heat.", "Right: cold stimulates noradrenaline release, which activates brown adipose tissue around the neck, scapulae, kidneys and great vessels. Uncoupling protein 1 (thermogenin) lets protons leak across the mitochondrial membrane, so energy from fat oxidation is released as heat instead of ATP. This non-shivering thermogenesis uses oxygen and glucose, so cold stress can cause hypoxia and hypoglycaemia; preterm babies have little brown fat.", "Brown fat is deliberately uncoupled; it makes heat, not ATP.", "Activity adds little heat compared with brown fat.", "Glycolysis contributes far less heat than brown fat oxidation."],
@@ -91,6 +100,7 @@ s: "حرارة الوليد عند البرد → الدهن البني عبر U
 },
 {
 q: "A woman with a complete molar pregnancy has an hCG of 900,000 IU/L, a suppressed TSH and a raised free T4. Which explanation of the link between hCG and thyroid function is correct?",
+qa: "امرأة لديها حمل عنقودي كامل قيمة hCG لديها 900,000 IU/L، مع TSH مثبط وfree T4 مرتفع. أي تفسير للعلاقة بين hCG ووظيفة الدرق صحيح؟",
 o: ["hCG stimulates the pituitary to release more TSH, which then drives the thyroid gland", "Shared α-subunit; its β-subunit resembles TSH's", "hCG raises thyroxine-binding globulin, which directly increases the free T4 level", "hCG blocks deiodinase, so less T4 is converted to T3 and free T4 builds up", "Iodine loss"],
 a: 1,
 r: ["TSH is suppressed, not raised: the thyroid is driven directly, and the pituitary responds with negative feedback.", "Right: hCG, LH, FSH and TSH share an identical α-subunit; their β-subunits give specificity. The hCG β-subunit is similar enough to TSH's to act as a weak agonist at the TSH receptor. Very high hCG (molar pregnancy, hyperemesis, multiple pregnancy, the normal 10–12-week peak) can therefore raise free T4 and suppress TSH. It settles as hCG falls.", "Oestrogen, not hCG, raises TBG; this raises total, not free, T4.", "hCG does not act on deiodinase.", "Renal iodine loss in pregnancy does not cause thyrotoxicosis."],
@@ -101,6 +111,7 @@ s: "hCG عالٍ في الحمل العنقودي → فرط درقية بتشا
 },
 {
 q: "A woman took a single course of a short-acting drug known to cause malformations during organogenesis. She took it 9 days after conception, before her missed period. Which principle best guides counselling about the effect on the embryo?",
+qa: "تناولت امرأة شوطاً واحداً من دواء قصير المفعول معروف أنه يسبب تشوهات أثناء تكوّن الأعضاء. تناولته بعد 9 أيام من الإخصاب، قبل غياب دورتها. أي مبدأ يوجّه الإرشاد بشأن الأثر على المضغة أفضل توجيه؟",
 o: ["This is the time of highest risk for major structural anomalies, because organogenesis is at its peak", "All-or-none: loss of the embryo or normal development", "The only risks are growth restriction and functional problems later in pregnancy", "Termination is advised, because injury to cells at this stage always causes anomalies", "Neural tube"],
 a: 1,
 r: ["Organogenesis runs from about day 15 to day 60 after conception (weeks 5–10 of gestation); day 9 is before it.", "Right: in the first 2 weeks after conception, before cells are committed to specific organs, an embryo exposed to a damaging agent either dies or repairs itself, because the remaining totipotent cells can replace those lost. Structural malformations are therefore unlikely. The exception is a drug with a long half-life (such as acitretin or leflunomide) that persists into organogenesis.", "Growth and functional effects come from exposure later in pregnancy.", "Damage at this stage usually causes loss or no effect, not anomalies; termination is not indicated on this basis.", "The neural tube closes around day 28 after conception, after this exposure."],
@@ -111,6 +122,7 @@ s: "دواء مشوّه في اليوم 9 بعد الإخصاب → مبدأ ا�
 },
 {
 q: "A pharmacist explains how the US Food and Drug Administration now labels prescription drugs for use in pregnancy and breastfeeding. Which statement is correct?",
+qa: "يشرح صيدلاني كيف تضع إدارة الغذاء والدواء الأمريكية (FDA) الآن ملصقات الأدوية الموصوفة للاستخدام في الحمل والإرضاع. أي عبارة صحيحة؟",
 o: ["Drugs are still labelled A, B, C, D or X, and category B means human studies have proven safety", "Letter categories replaced by narrative risk summaries", "Only drugs specifically licensed for pregnancy may legally be prescribed to pregnant women in the US", "The UK BNF uses the same five-letter system as the FDA to classify safety in pregnancy", "No change"],
 a: 1,
 r: ["The letter categories were removed because they were misread as a grading of risk; category B was often based only on animal data.", "Right: since 2015 the Pregnancy and Lactation Labeling Rule (PLLR) has replaced the A–X letters with narrative sections on pregnancy, lactation, and females and males of reproductive potential. Each summarises the human and animal data, the background risk and clinical considerations. In the UK, the UK Teratology Information Service (UKTIS) gives evidence summaries.", "Many drugs are used off-label in pregnancy when benefits outweigh risks.", "The BNF does not use FDA letter categories.", "The letter system was formally phased out."],
@@ -121,6 +133,7 @@ s: "وسم FDA الحالي للحمل → ملخصات سردية (PLLR) بدل
 },
 {
 q: "Placental corticotrophin-releasing hormone (CRH) has been called a 'placental clock' that helps set the timing of birth. Which statement about it is correct?",
+qa: "سُمّي الهرمون المحرر لموجهة القشرة المشيمي (CRH) \"الساعة المشيمية\" التي تساعد على تحديد توقيت الولادة. أي عبارة عنه صحيحة؟",
 o: ["CRH is made only by the fetal hypothalamus, and the placenta has no role in its production", "Levels rise exponentially; an early rise predicts preterm birth", "Cortisol suppresses placental CRH, just as it suppresses hypothalamic CRH through negative feedback", "CRH-binding protein rises sharply near term, which lowers the level of free CRH", "Oxytocin"],
 a: 1,
 r: ["The placenta is the main source of CRH in maternal blood in pregnancy.", "Right: placental CRH rises exponentially through pregnancy, and the rise is steeper and earlier in women who give birth preterm. Near term, CRH-binding protein falls, so free CRH rises. Unlike in the hypothalamus, cortisol stimulates placental CRH (positive feedback). CRH promotes fetal cortisol and DHEA-S production (and so placental oestrogens) and may increase myometrial contractility.", "Glucocorticoids increase placental CRH: a positive feedback loop.", "CRH-binding protein falls near term, increasing free CRH.", "Oxytocin acts later in labour; it is not the placental clock."],
@@ -131,6 +144,7 @@ s: "CRH المشيمي → ارتفاع أسي، والارتفاع المبكر
 },
 {
 q: "A new treatment allows women with pulmonary arterial hypertension to live many years longer, but it does not cure the disease or change how often new cases arise. What happens to the incidence and prevalence of the condition among women of reproductive age?",
+qa: "علاج جديد يتيح للنساء المصابات بارتفاع ضغط الشريان الرئوي العيش سنوات أطول بكثير، لكنه لا يشفي المرض ولا يغير عدد الحالات الجديدة. ماذا يحدث لوقوع الحالة (incidence) وانتشارها (prevalence) بين النساء في سن الإنجاب؟",
 o: ["Both incidence and prevalence fall, because fewer women die from the disease", "Prevalence rises; incidence is unchanged", "Both rise, because more new cases are diagnosed once treatment improves", "Incidence rises but prevalence is unchanged, as prevalence depends only on new cases", "No change"],
 a: 1,
 r: ["Fewer deaths keep more women living with the disease; they do not reduce numbers.", "Right: incidence is the rate of new cases over time; prevalence is the proportion of people who have the disease at a given time. Approximately, prevalence = incidence × average duration. A treatment that prolongs life without cure lengthens duration, so prevalence rises while incidence is unchanged. More women with the condition will therefore need pre-pregnancy counselling and contraception.", "The question states that the treatment does not change how often new cases arise.", "Prevalence depends on both incidence and duration.", "Longer survival changes prevalence."],
@@ -141,6 +155,7 @@ s: "علاج يطيل العمر دون شفاء → يرتفع الانتشار
 },
 {
 q: "At 28 weeks, a healthy woman has 2+ glucose on urine dipstick. Her 75 g OGTT is normal (fasting 4.6 mmol/L, 2 hours 6.9 mmol/L). What is the most likely explanation for the glycosuria?",
+qa: "في الأسبوع 28، لدى امرأة سليمة غلوكوز 2+ في تحليل البول بالشريط. اختبار تحمل الغلوكوز 75 g طبيعي (صائم 4.6 mmol/L، وبعد ساعتين 6.9 mmol/L). ما التفسير الأرجح للبيلة السكرية؟",
 o: ["Insulin resistance raises blood glucose above the renal threshold in all pregnant women", "Higher GFR and less tubular glucose reabsorption", "It shows early gestational diabetes even though the OGTT is normal, so insulin should be started", "Human placental lactogen damages the proximal tubule, causing permanent renal glycosuria", "UTI"],
 a: 1,
 r: ["Her blood glucose is normal; the change is in the kidney, not in blood glucose levels.", "Right: GFR rises by about 50% in pregnancy, so more glucose is filtered, while proximal tubular reabsorption of glucose becomes less efficient. Glycosuria can therefore occur at normal blood glucose levels. This is why dipstick glycosuria is a poor screening test; NICE advises considering testing for gestational diabetes if there is glycosuria of 2+ once or 1+ on two or more occasions.", "A normal OGTT excludes gestational diabetes at this point; insulin is not indicated.", "The change is physiological and reverses after birth.", "Infection does not cause glycosuria."],

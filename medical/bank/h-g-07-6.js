@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-07", [
 {
 q: "A 38-year-old with advanced HIV (CD4 count 40 cells/µL, recently restarted on antiretrovirals) has large, painful perianal and vulval ulcers that have not healed after 3 weeks of high-dose oral aciclovir. Ulcer swabs are HSV-2 PCR positive. What is the most likely problem and the appropriate treatment?",
+qa: "امرأة عمرها 38 عاماً لديها HIV متقدم (CD4 40 خلية/µL، أعيد بدء مضادات الفيروسات القهقرية حديثاً) ولديها قرحات كبيرة مؤلمة حول الشرج وفي الفرج لم تلتئم بعد 3 أسابيع من الأسيكلوفير الفموي بجرعة عالية. مسحات القرحات إيجابية لـ HSV-2 بـ PCR. ما المشكلة الأرجح والعلاج المناسب؟",
 o: ["Poor absorption of aciclovir; switch to the same dose of valaciclovir and continue for 6 more weeks", "Aciclovir-resistant HSV; IV foscarnet", "Syphilis co-infection masking HSV; give benzathine penicillin and stop aciclovir", "Immune reconstitution only; stop antivirals and give oral prednisolone", "Topical aciclovir"],
 a: 1,
 r: ["Valaciclovir is a prodrug of aciclovir and shares the same resistance mechanism.", "Right: in severe immunosuppression, HSV that fails to respond to high-dose aciclovir is often resistant, usually from mutations in viral thymidine kinase. Valaciclovir and famciclovir share this pathway. Resistance testing should be sent, and IV foscarnet (which does not need thymidine kinase) is the usual treatment; topical cidofovir or imiquimod are alternatives. Monitor renal function and electrolytes with foscarnet.", "Syphilis can coexist and should be tested for, but the PCR confirms active HSV.", "Stopping antivirals would allow the ulcers to progress.", "Topical aciclovir is ineffective and shares the same resistance."],
@@ -11,6 +12,7 @@ s: "قرحات هربس لا تشفى بالأسيكلوفير مع CD4 منخف
 },
 {
 q: "A 29-year-old has only ever had sexual partners who are women. She has been told by a friend that she does not need cervical screening because she has never had sex with a man. What is the most accurate advice?",
+qa: "امرأة عمرها 29 عاماً كان جميع شركائها الجنسيين من النساء. أخبرتها صديقة أنها لا تحتاج إلى مسح عنق الرحم لأنها لم تمارس الجنس مع رجل قط. ما النصيحة الأدق؟",
 o: ["She is correct: HPV is transmitted only by penile–vaginal intercourse, so she can decline screening", "She should have routine screening; HPV spreads between women", "She needs screening only if she has had more than 10 female partners", "She should have yearly screening because women who have sex with women have the highest cervical cancer risk", "Only HPV vaccine"],
 a: 1,
 r: ["HPV is spread by skin-to-skin and genital contact, including between women.", "Right: HPV can be passed between female partners through genital contact, fingers and shared sex toys. Women who have sex with women should be invited for routine cervical screening like other women. They are also more likely to have bacterial vaginosis, which can be shared between partners.", "Screening eligibility does not depend on the number of partners.", "The usual screening interval applies; there is no need for yearly screening.", "Vaccination does not replace screening."],
@@ -21,6 +23,7 @@ s: "امرأة شريكاتها نساء فقط → تحتاج مسحة عنق �
 },
 {
 q: "A 32-year-old has taken sertraline 100 mg for depression for a year, with good effect. Since starting it, she has had low desire and difficulty reaching orgasm, which is straining her marriage. Hormone tests and examination are normal. What is the most appropriate approach?",
+qa: "امرأة عمرها 32 عاماً تتناول السيرترالين 100 ملغ للاكتئاب منذ سنة بنتيجة جيدة. منذ بدئه لديها رغبة منخفضة وصعوبة في الوصول إلى النشوة، مما يرهق زواجها. الفحوص الهرمونية والفحص السريري طبيعية. ما النهج الأنسب؟",
 o: ["Start testosterone gel, which is licensed for premenopausal women with low desire", "Treat as SSRI-related: consider dose reduction or a switch with her prescriber", "Stop sertraline immediately, because sexual side effects mean the drug has failed", "Refer for pelvic floor surgery, because anorgasmia indicates nerve damage", "Reassure"],
 a: 1,
 r: ["Testosterone is not licensed or recommended for premenopausal women.", "Right: sexual dysfunction (low desire, arousal problems and delayed or absent orgasm) is common with SSRIs. With her prescriber, options include lowering the dose if her mood allows, or switching to an antidepressant with fewer sexual side effects, such as mirtazapine, vortioxetine or (where available) bupropion. Psychosexual support for the couple can help. Her mood must be protected during any change.", "Stopping suddenly risks relapse and discontinuation symptoms.", "There is no surgical cause here.", "Simple reassurance ignores a treatable cause that is harming her relationship."],
@@ -31,6 +34,7 @@ s: "ضعف رغبة ونشوة مع سيرترالين → خلل جنسي دو�
 },
 {
 q: "A 26-year-old has had four episodes of target-shaped lesions on her palms, soles and lips over a year. Each episode starts a few days after an outbreak of recurrent genital herpes. What is the most appropriate way to prevent further episodes?",
+qa: "امرأة عمرها 26 عاماً أصيبت بأربع نوبات من آفات بشكل الهدف على راحتيها وأخمصيها وشفتيها خلال سنة. تبدأ كل نوبة بعد أيام قليلة من هجمة هربس تناسلي ناكس. ما الطريقة الأنسب لمنع نوبات أخرى؟",
 o: ["Oral prednisolone at the start of each herpes outbreak, continued for 6 weeks", "Continuous suppressive aciclovir, which prevents both conditions", "Stop all medicines, because target lesions are always caused by a drug reaction", "Topical aciclovir cream applied to the lesions on her hands and feet", "Antihistamines"],
 a: 1,
 r: ["Steroids do not prevent recurrences and may increase the frequency of herpes.", "Right: recurrent erythema multiforme is most often triggered by HSV infection. Continuous suppressive aciclovir (for example 400 mg twice daily) or valaciclovir reduces herpes recurrences and therefore erythema multiforme episodes. Episodic treatment given after the lesions appear is often too late to prevent the reaction.", "Erythema multiforme is usually triggered by infection, especially HSV, rather than drugs (which more often cause SJS/TEN).", "Topical aciclovir on the target lesions does not treat the cause.", "Antihistamines may ease itch but do not prevent episodes."],
@@ -41,6 +45,7 @@ s: "آفات هدفية بعد كل نوبة هربس → أسيكلوفير ك�
 },
 {
 q: "A 24-year-old has a positive cervical NAAT for Neisseria gonorrhoeae on a screening test and attends for treatment. According to BASHH, what should be done before giving ceftriaxone?",
+qa: "امرأة عمرها 24 عاماً لديها اختبار NAAT عنقي إيجابي للنيسرية البنية في فحص مسحي وتراجع للعلاج. حسب BASHH، ماذا يجب فعله قبل إعطاء السيفترياكسون؟",
 o: ["Nothing, because the NAAT result is enough and culture adds no information", "Take cultures from infected sites for susceptibility testing", "Wait for a repeat NAAT in 2 weeks to confirm the result before treating", "Give azithromycin first and take cultures only if she remains positive", "Blood cultures"],
 a: 1,
 r: ["NAATs do not provide antimicrobial susceptibility results.", "Right: BASHH advises taking cultures (from cervix, and from rectum and pharynx as indicated) before treatment, so that antimicrobial susceptibility can be tested. This is important because of rising resistance, including ceftriaxone-resistant strains. Treatment with ceftriaxone 1 g IM should not be delayed, and a test of cure is recommended.", "Treatment should not be delayed for a repeat NAAT.", "Azithromycin alone is not recommended for gonorrhoea.", "Blood cultures are only for suspected disseminated infection."],
@@ -51,6 +56,7 @@ s: "NAAT إيجابي للسيلان → مزرعة قبل العلاج لاخت
 },
 {
 q: "A 30-year-old has had four abscesses in the groin and labia majora in a year, each needing drainage. Her partner has also had boils. Cultures grow Staphylococcus aureus sensitive to flucloxacillin. What is the most appropriate next step?",
+qa: "امرأة عمرها 30 عاماً أصيبت بأربعة خراجات في المغبن والشفرين الكبيرين خلال سنة، احتاج كل منها إلى تصريف. أصيب زوجها أيضاً بدمامل. نمت في المزارع Staphylococcus aureus حساسة للفلوكلوكساسيلين. ما الخطوة التالية الأنسب؟",
 o: ["Long-term oral flucloxacillin for 12 months to prevent recurrence", "Test for PVL toxin and decolonise her and household contacts", "Excise the skin of both groins, because recurrent abscesses always mean hidradenitis", "No further action, because recurrent boils are normal in warm climates", "Shave"],
 a: 1,
 r: ["Long-term antibiotics do not eradicate carriage and promote resistance.", "Right: recurrent boils and abscesses in a person and their close contacts suggest Panton–Valentine leukocidin (PVL)-producing S. aureus. The isolate should be tested for PVL. If positive, treat active infection, then decolonise the patient and household (for example chlorhexidine body wash and nasal mupirocin for 5 days), with hygiene advice such as not sharing towels.", "Hidradenitis causes recurrent nodules and sinus tracts, but spread to a partner suggests infection.", "Recurrent abscesses need investigation.", "Shaving can spread bacteria and is not a treatment."],
@@ -61,6 +67,7 @@ s: "خراجات عانية متكررة ودمامل عند الزوج → فح
 },
 {
 q: "A woman's husband was diagnosed with primary syphilis yesterday. They last had sex 3 weeks ago. She has no symptoms, and her syphilis serology today is negative. What does BASHH recommend?",
+qa: "شُخّص لدى زوج امرأة زهري أولي أمس. آخر جماع بينهما قبل 3 أسابيع. لا أعراض لديها، ومصليات الزهري لديها اليوم سلبية. بماذا توصي BASHH؟",
 o: ["No treatment; repeat serology at 6 months and treat only if it becomes positive", "Treat now; she may be incubating syphilis", "Treat only her husband, because negative serology excludes infection", "Give a single dose of azithromycin, which is the first-line treatment for syphilis contacts", "Wait"],
 a: 1,
 r: ["Waiting risks progression and further transmission.", "Right: early syphilis has an incubation period of up to 90 days, and serology may still be negative. BASHH recommends epidemiological treatment of sexual contacts of early syphilis within the previous 90 days (for example benzathine penicillin 2.4 MU IM once, or doxycycline if allergic), with repeat serology to confirm she has not been infected.", "Negative serology does not exclude incubating infection.", "Azithromycin resistance in T. pallidum is common; it is not first-line.", "Delay allows infection to progress."],
@@ -71,6 +78,7 @@ s: "زوج مصاب بزهري أولي قبل 3 أسابيع ومصليات س�
 },
 {
 q: "A 71-year-old has 3 days of burning pain in the right buttock and labium majus, followed by grouped vesicles on a red base in a band that stops at the midline. She also has difficulty passing urine. She has had no new sexual partners for 30 years. What is the most likely diagnosis?",
+qa: "امرأة عمرها 71 عاماً لديها منذ 3 أيام ألم حارق في الإلية اليمنى والشفر الكبير، تلته حويصلات متجمعة على قاعدة حمراء في شريط يتوقف عند الخط الناصف. لديها أيضاً صعوبة في التبول. لا شركاء جنسيين جدد منذ 30 سنة. ما التشخيص الأرجح؟",
 o: ["First episode of genital herpes simplex acquired from her husband", "Sacral herpes zoster (S2–S3 shingles)", "Vulval lichen planus with erosions", "Bullous pemphigoid limited to one side of the vulva", "Contact dermatitis"],
 a: 1,
 r: ["HSV lesions are not usually dermatomal and do not stop sharply at the midline.", "Right: a painful prodrome followed by grouped vesicles in a unilateral band that stops at the midline is typical of herpes zoster. Sacral (S2–S4) zoster can involve the buttock, vulva and perineum and cause urinary retention by affecting the sacral nerves. VZV PCR confirms the diagnosis. Treatment is oral aciclovir or valaciclovir, with bladder drainage if needed.", "Lichen planus does not cause vesicles in a dermatomal band.", "Bullous pemphigoid causes tense blisters, usually widespread, and not with dermatomal pain.", "Contact dermatitis is not dermatomal and does not cause retention."],
@@ -81,6 +89,7 @@ s: "حويصلات على شريط في الإلية والفرج مع احتب�
 },
 {
 q: "A 25-year-old has intense genital and body itch, worse at night, with papules on the finger webs, wrists and vulva and a few burrows. Her husband is also itchy. Which treatment plan is correct?",
+qa: "امرأة عمرها 25 عاماً لديها حكة شديدة في الأعضاء التناسلية والجسم تسوء ليلاً، مع حطاطات على الوترات بين الأصابع والرسغين والفرج وبعض الأنفاق. زوجها أيضاً يشكو الحكة. أي خطة علاجية صحيحة؟",
 o: ["One application of permethrin to the affected areas only, and treat her husband only if he develops a rash", "Permethrin to the whole body, repeated after 7 days; treat contacts together", "Oral fluconazole for 2 weeks, as the itch is from candida", "Potent topical steroid to the vulva alone, which will cure the infestation", "Shower"],
 a: 1,
 r: ["Treating only visible areas or only symptomatic contacts leads to reinfestation.", "Right: classic scabies is treated with permethrin 5% cream applied to the whole body from the neck down (including genitals, under nails and between fingers), left on for 8–12 hours, and repeated after 7 days. All household and sexual contacts should be treated at the same time, and bedding and clothes washed at 50 °C or above. Itch can persist for 2–4 weeks after successful treatment.", "Candida does not cause burrows or finger-web papules.", "Steroids alone may worsen the infestation.", "Washing does not cure scabies."],
@@ -91,6 +100,7 @@ s: "جرب مع حكة الزوج → بيرميثرين على كامل الج�
 },
 {
 q: "A 45-year-old has several flat, irregular, dark brown macules on the labia minora, noticed by her husband. They are asymptomatic. There is no nodule, ulceration or bleeding. What is the most appropriate management?",
+qa: "امرأة عمرها 45 عاماً لديها عدة لطخات مسطحة غير منتظمة بنية داكنة على الشفرين الصغيرين لاحظها زوجها. هي بلا أعراض. لا عقيدة ولا تقرح ولا نزف. ما التدبير الأنسب؟",
 o: ["Reassure without examination, because vulval pigmentation is always physiological", "Biopsy to confirm vulval melanosis and exclude melanoma", "Wide local excision of the whole labium minus as for invasive melanoma", "Laser ablation of all pigmented areas without histology", "Bleaching cream"],
 a: 1,
 r: ["Irregular pigmentation needs a tissue diagnosis because melanoma can look similar.", "Right: vulval melanosis (lentiginosis) causes benign, often irregular, flat brown or black macules on mucosal surfaces. It can resemble early melanoma, so a biopsy of the most irregular area is usually needed. If benign, photographs and periodic review are reasonable.", "Wide excision is not appropriate without a diagnosis of cancer.", "Ablation destroys tissue needed for diagnosis.", "Bleaching creams are inappropriate and irritating."],
@@ -101,6 +111,7 @@ s: "لطخات بنية غير منتظمة على الشفرين → خزعة �
 },
 {
 q: "A 35-year-old has a 10-day history of a foul-smelling, brown vaginal discharge. She is afebrile and well, with normal blood pressure. Speculum examination finds a forgotten tampon in the posterior fornix. What is the most appropriate management?",
+qa: "امرأة عمرها 35 عاماً لديها منذ 10 أيام إفراز مهبلي بني كريه الرائحة. لا حرارة لديها وهي بحالة جيدة وضغطها طبيعي. يكشف الفحص بالمنظار سدادة قطنية منسية في الردب الخلفي. ما التدبير الأنسب؟",
 o: ["Admit for IV broad-spectrum antibiotics because of the high risk of toxic shock", "Remove it; usually no antibiotics; give toxic shock advice", "Leave it in place and give oral metronidazole for 7 days to treat the infection first", "Arrange a hysteroscopy, because a retained foreign body causes endometrial infection", "Douching"],
 a: 1,
 r: ["She is well, with no signs of toxic shock or pelvic infection.", "Right: a retained tampon should be removed (wrapped in a glove or bag to contain the odour). The discharge usually settles quickly without antibiotics. She should be told to seek urgent help for fever, rash, vomiting, diarrhoea or dizziness, which may be early toxic shock syndrome, and be advised on tampon use. If tampons were retained after sex, STI testing can be offered.", "The tampon should be removed, not left in.", "A vaginal foreign body does not need hysteroscopy.", "Douching is not recommended."],
@@ -111,6 +122,7 @@ s: "سدادة منسية مع إفرازات كريهة وامرأة بخير �
 },
 {
 q: "In bacterial vaginosis, adding a drop of 10% potassium hydroxide to the discharge on a slide releases a strong fishy odour (the 'whiff test'). What explains this odour?",
+qa: "في التهاب المهبل الجرثومي، إضافة قطرة من هيدروكسيد البوتاسيوم 10% إلى الإفراز على شريحة تطلق رائحة سمكية قوية («اختبار الشم»). ما الذي يفسر هذه الرائحة؟",
 o: ["KOH kills lactobacilli, which then release sulphur compounds from their cell walls", "Alkali frees volatile amines made by anaerobes", "KOH dissolves epithelial cells and releases their glycogen as a volatile gas", "The odour comes from candida hyphae, which are made visible by KOH", "Ammonia from urine"],
 a: 1,
 r: ["Lactobacilli are already depleted in BV and do not produce these odours.", "Right: in BV, lactobacilli are replaced by a polymicrobial biofilm of anaerobes such as Gardnerella, Fannyhessea (Atopobium), Prevotella and Mobiluncus. These produce amines, such as trimethylamine, putrescine and cadaverine. Raising the pH with KOH (or semen after sex) turns these amines into volatile forms, releasing the fishy smell. The pH is above 4.5 because less lactic acid is produced.", "Glycogen is not volatile and does not smell.", "KOH is used to see candida hyphae, but candida does not cause a fishy odour.", "The odour does not come from urine."],
@@ -121,6 +133,7 @@ s: "اختبار الشم الإيجابي → القلوي يطلق أمينا�
 },
 {
 q: "Why is the vaginal pH about 6–7 in prepubertal girls and postmenopausal women not taking oestrogen, but about 3.8–4.5 in women of reproductive age?",
+qa: "لماذا تكون حموضة المهبل نحو 6–7 لدى الفتيات قبل البلوغ والنساء بعد سن اليأس اللواتي لا يتناولن الإستروجين، بينما تكون نحو 3.8–4.5 لدى النساء في سن الإنجاب؟",
 o: ["Vaginal acidity comes from cervical mucus, which is produced only during pregnancy", "Low oestrogen means less glycogen, fewer lactobacilli and less lactic acid", "Menstrual blood contains lactic acid, which acidifies the vagina only in menstruating women", "Androgens from the ovary acidify the vagina, and they are absent in children", "Diet"],
 a: 1,
 r: ["Cervical mucus is alkaline, not acidic, and is not limited to pregnancy.", "Right: oestrogen thickens the vaginal epithelium and increases its glycogen content. Glycogen breakdown products feed lactobacilli, which produce lactic acid and keep the pH low, protecting against pathogens. Without oestrogen, before puberty and after the menopause, the epithelium is thin and low in glycogen, lactobacilli are scarce and the pH rises. This is why a pH over 4.5 is expected in atrophic vaginitis.", "Menstrual blood is near neutral and raises vaginal pH.", "Androgens do not create vaginal acidity.", "Diet has little effect on vaginal pH."],
@@ -131,6 +144,7 @@ s: "حموضة المهبل المرتفعة قبل البلوغ وبعد الي
 },
 {
 q: "A 40-year-old with no previous STI tests is diagnosed with chlamydia at a sexual health clinic. She asks which other tests she should have. According to BASHH, which testing is recommended for anyone diagnosed with an STI?",
+qa: "امرأة عمرها 40 عاماً لم تُجرِ أي فحوص سابقة للأمراض المنقولة جنسياً شُخّصت لديها المتدثرة في عيادة الصحة الجنسية. تسأل عن الفحوص الأخرى التي يجب أن تجريها. حسب BASHH، أي فحوص يوصى بها لكل من يُشخَّص بمرض منقول جنسياً؟",
 o: ["Only a repeat chlamydia test, because other infections are unrelated", "HIV and syphilis tests, with hepatitis B if at risk", "Cervical cytology every 6 months, regardless of her screening history", "Serum CA-125, because chlamydia raises the risk of ovarian cancer", "Herpes serology"],
 a: 1,
 r: ["Having one STI raises the chance of having others.", "Right: anyone diagnosed with an STI should be offered HIV testing and syphilis serology, together with gonorrhoea testing if not already done, and hepatitis B testing and vaccination if they are at risk. Partner notification is also part of care.", "Cervical screening follows the usual programme, not every 6 months.", "Chlamydia is not a reason for CA-125 testing.", "Type-specific herpes serology is not recommended for routine screening."],
@@ -141,6 +155,7 @@ s: "تشخيص كلاميديا → اعرض فحص HIV والزهري (والك
 },
 {
 q: "A 33-year-old with severe ulcerative vulval lichen planus is treated with an ultrapotent topical steroid. Despite good symptom control, she now has narrowing of the upper vagina, and intercourse has become impossible. What is the most appropriate additional measure?",
+qa: "امرأة عمرها 33 عاماً لديها حزاز منبسط فرجي تقرحي شديد تُعالج بستيرويد موضعي فائق القوة. رغم ضبط الأعراض جيداً، لديها الآن تضيق في أعلى المهبل وأصبح الجماع مستحيلاً. ما الإجراء الإضافي الأنسب؟",
 o: ["Stop all topical steroids, because they caused the vaginal narrowing", "Dilators plus intravaginal steroid; surgery if needed", "Immediate vaginal hysterectomy to remove the scarred tissue", "Tell her that the narrowing is permanent and cannot be helped", "Oestrogen only"],
 a: 1,
 r: ["Steroids did not cause the scarring; the disease did.", "Right: erosive lichen planus can cause vaginal adhesions and stenosis. Intravaginal steroid (for example hydrocortisone foam or a steroid suppository) helps control vaginal disease, and graded dilators help prevent and treat adhesions. Surgical division of adhesions may be needed, followed by dilators and steroids to prevent recurrence. Systemic treatment may be considered for refractory disease.", "Hysterectomy does not treat vaginal stenosis.", "Stenosis can often be improved.", "Oestrogen helps atrophy but does not treat lichen planus."],

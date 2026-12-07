@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-09", [
 {
 q: "At category 1 caesarean under general anaesthesia for fetal bradycardia, two attempts at tracheal intubation fail. Oxygenation is maintained by facemask. What is the next step in the OAA/DAS algorithm?",
+qa: "في قيصرية من الفئة 1 تحت التخدير العام بسبب بطء قلب الجنين، تفشل محاولتان للتنبيب الرغامي. يُحافظ على الأكسجة بالقناع الوجهي. ما الخطوة التالية في خوارزمية OAA/DAS؟",
 o: ["A third and fourth attempt at intubation by the same anaesthetist using a different blade", "Insert a second-generation supraglottic airway", "Immediate front-of-neck access with a scalpel cricothyroidotomy", "Wake the woman in every case and convert to spinal anaesthesia", "Continue facemask ventilation and start surgery without a secured airway"],
 a: 1,
 r: ["Repeated attempts cause airway trauma and worsen the chance of ventilation; OAA/DAS limit attempts (a third only by an experienced colleague).", "Right: after failed intubation, declare it and insert a second-generation supraglottic airway. Then decide, using the OAA/DAS Table 1 factors (maternal and fetal condition), whether to wake her or proceed with surgery using the supraglottic airway.", "Front-of-neck access is for 'can't intubate, can't oxygenate'. Here oxygenation is maintained.", "Waking is one option, but the decision depends on the urgency and her condition; it is not automatic.", "Proceeding is considered only after a supraglottic airway is in place, not with facemask alone."],
@@ -11,6 +12,7 @@ s: "فشل التنبيب في القيصرية: جهاز فوق المزمار 
 },
 {
 q: "Forty minutes after a vaginal birth, a woman's estimated blood loss is recorded as 600 mL. Her pulse is 124 and BP 104/68. She is pale and anxious. What is the most important interpretation?",
+qa: "بعد أربعين دقيقة من ولادة مهبلية، سُجّل فقدان الدم المقدّر لدى امرأة 600 مل. نبضها 124 والضغط 104/68. هي شاحبة وقلقة. ما التفسير الأهم؟",
 o: ["Blood loss is minor, because the systolic BP is still above 100 mmHg and she is talking", "Shock index above 1 suggests significant, probably underestimated loss", "The tachycardia reflects anxiety and needs only reassurance", "PPH is defined only when loss exceeds 1,000 mL, so observe", "Hypotension always precedes tachycardia in pregnant women"],
 a: 1,
 r: ["Pregnant women maintain BP until large volumes are lost; a normal BP is falsely reassuring.", "Right: the shock index (heart rate ÷ systolic BP) here is about 1.2. A value of 0.9–1.0 or more suggests significant haemorrhage and the need for escalation and transfusion. Visual estimates often underestimate loss, so measure it.", "Tachycardia should be presumed to be from blood loss until proven otherwise.", "Escalation is based on the clinical picture, not just measured loss.", "In pregnancy, tachycardia usually precedes hypotension, which is a late sign."],
@@ -21,6 +23,7 @@ s: "مؤشر الصدمة ≥0.9–1 بعد الولادة = نزف مهم غا�
 },
 {
 q: "At 26 weeks, a woman has 18 hours of right-sided abdominal pain, fever of 38.2 °C and a raised white count. Ultrasound cannot see the appendix. What is the most appropriate next step?",
+qa: "في الأسبوع 26، لدى امرأة ألم بطني في الجهة اليمنى منذ 18 ساعة، وحرارة 38.2 °C وارتفاع في الكريات البيض. لا يُرى الزائدة بالتصوير بالأمواج فوق الصوتية. ما الخطوة التالية الأنسب؟",
 o: ["CT abdomen and pelvis as first-line imaging in pregnancy", "MRI without gadolinium", "Observe for 24 hours with IV antibiotics", "Diagnostic laparoscopy is contraindicated after 20 weeks", "Treat as pyelonephritis and reassess in 48 hours"],
 a: 1,
 r: ["CT is acceptable if MRI is not available, but MRI avoids radiation and is preferred.", "Right: when ultrasound is inconclusive, non-contrast MRI is the preferred test in pregnancy for suspected appendicitis. Delay in diagnosis increases perforation, which carries a high rate of fetal loss. Laparoscopic appendicectomy is safe in any trimester.", "Delay increases the risk of perforation.", "Laparoscopy can be performed in all trimesters with an adjusted entry technique.", "Anchoring on pyelonephritis risks missing perforation."],
@@ -31,6 +34,7 @@ s: "اشتباه زائدة في الحمل مع أمواج غير حاسمة: �
 },
 {
 q: "A woman at 34 weeks has a cardiac arrest from ventricular fibrillation. Manual uterine displacement is in place. Which statement about advanced life support in pregnancy is correct?",
+qa: "امرأة في الأسبوع 34 أصابها توقف قلب بسبب رجفان بطيني. الإزاحة اليدوية للرحم مطبّقة. أي عبارة عن دعم الحياة المتقدم في الحمل صحيحة؟",
 o: ["Halve the defibrillation energy", "Standard defibrillation energies and drug doses are used", "Remove the CTG and fetal scalp electrode before every shock", "Adrenaline is contraindicated because it reduces uterine blood flow", "Chest compressions should be done with the hands lower on the sternum"],
 a: 1,
 r: ["Energy levels are unchanged; the fetus receives negligible current.", "Right: Resuscitation Council UK advises standard ALS drugs and defibrillation energies in pregnancy. Key modifications are manual left uterine displacement, early expert airway management, and resuscitative hysterotomy within 5 minutes if there is no return of circulation from 20 weeks.", "Monitors should be removed if practical, but shocks should not be delayed for this.", "Maternal resuscitation is the priority and adrenaline is given as usual.", "Hand position is the same as for non-pregnant adults in current UK guidance."],
@@ -41,6 +45,7 @@ s: "توقف قلب في الحمل: طاقات صدم وأدوية معياري
 },
 {
 q: "Two hours into transfusion of the fourth unit of red cells for PPH, a woman develops acute breathlessness, hypoxia, fever and hypotension. Chest X-ray shows bilateral infiltrates. Her JVP is not raised and echo shows normal left ventricular function. What is the most likely diagnosis?",
+qa: "بعد ساعتين من بدء نقل الوحدة الرابعة من الكريات الحمر لنزف ما بعد الولادة، يصيب امرأة ضيق نفس حاد، ونقص أكسجة، وحرارة وانخفاض ضغط. تُظهر صورة الصدر ارتشاحات ثنائية الجانب. الضغط الوريدي الوداجي غير مرتفع ويُظهر الإيكو وظيفة بطين أيسر طبيعية. ما التشخيص الأرجح؟",
 o: ["Transfusion-associated circulatory overload", "Transfusion-related acute lung injury", "Acute haemolytic transfusion reaction from ABO incompatibility", "Amniotic fluid embolism", "Anaphylaxis to plasma proteins"],
 a: 1,
 r: ["TACO causes hypertension, a raised JVP and responds to diuretics.", "Right: TRALI causes hypoxia and bilateral infiltrates within 6 hours of transfusion, often with fever and hypotension, without evidence of fluid overload. It is managed with supportive care and oxygen; diuretics may worsen it. It must be reported to the blood service (SHOT).", "ABO incompatibility causes haemolysis, haemoglobinuria and DIC, usually early in the transfusion.", "Amniotic fluid embolism occurs in labour or immediately after birth, not 2 hours into a transfusion.", "Anaphylaxis presents with bronchospasm, urticaria and angioedema."],
@@ -51,6 +56,7 @@ s: "زلة تنفسية + رشاحات + حمى وهبوط ضغط دون فرط 
 },
 {
 q: "Four days after caesarean section, a woman has severe wound pain out of proportion to the findings, a dusky area of skin with crepitus, a temperature of 39 °C, and a lactate of 4.2 mmol/L. What is the most important step?",
+qa: "بعد أربعة أيام من القيصرية، لدى امرأة ألم شديد في الجرح لا يتناسب مع الموجودات، ومنطقة جلد داكنة مع فرقعة (crepitus)، وحرارة 39 °C، ولاكتات 4.2 mmol/L. ما الخطوة الأهم؟",
 o: ["Open the wound on the ward and start oral antibiotics", "IV broad-spectrum antibiotics including clindamycin, and urgent surgical debridement", "MRI of the abdominal wall before any surgery", "IV antibiotics for 48 hours, then reassess", "Negative pressure wound therapy over the area"],
 a: 1,
 r: ["This is a surgical emergency; ward management is inadequate.", "Right: pain out of proportion, dusky skin, crepitus and systemic sepsis suggest necrotising fasciitis. It needs urgent radical surgical debridement, IV broad-spectrum antibiotics including clindamycin (which suppresses toxin production), and critical care. Delay greatly increases mortality.", "Imaging must not delay surgery when the clinical picture is clear.", "Antibiotics alone do not penetrate necrotic tissue.", "NPWT may be used after debridement, not instead of it."],
@@ -61,6 +67,7 @@ s: "ألم جرح غير متناسب + جلد داكن + فرقعة + إنتا�
 },
 {
 q: "A woman at 30 weeks was the restrained driver in a low-speed car collision. She has no pain or bleeding, no abdominal tenderness and normal observations. She is RhD positive. What is the most appropriate management?",
+qa: "امرأة في الأسبوع 30 كانت تقود سيارة مع حزام الأمان في حادث تصادم بسرعة منخفضة. ليس لديها ألم أو نزف، ولا إيلام بطني والعلامات الحيوية طبيعية. هي إيجابية RhD. ما التدبير الأنسب؟",
 o: ["Discharge with advice if the fetal heart is heard on Doppler", "CTG monitoring for at least 4 hours", "Kleihauer test and anti-D", "Ultrasound to exclude abruption, then discharge", "Admit for 48 hours of bed rest"],
 a: 1,
 r: ["A single Doppler check does not detect evolving abruption.", "Right: placental abruption can occur after minor trauma and may first appear as uterine activity or CTG changes. Monitoring for at least 4 hours is advised from viability. Monitoring is extended if there are contractions, tenderness, bleeding or an abnormal CTG.", "Anti-D is not needed in an RhD-positive woman.", "Ultrasound misses most abruptions.", "Bed rest has no proven benefit."],
@@ -71,6 +78,7 @@ s: "رضح بسيط بعد الحيوية: تخطيط ≥4 ساعات؛ مع س�
 },
 {
 q: "A woman at 28 weeks arrives after a high-speed road collision. She is hypotensive despite 2 units of blood, with a distended abdomen. The trauma team hesitates to perform CT because of radiation. What is the correct approach?",
+qa: "امرأة في الأسبوع 28 تصل بعد حادث طرق بسرعة عالية. ضغطها منخفض رغم وحدتين من الدم، مع بطن منتفخ. يتردد فريق الرضوض في إجراء CT بسبب الأشعة. ما النهج الصحيح؟",
 o: ["Use ultrasound only and avoid CT throughout pregnancy", "Perform whole-body CT if indicated; maternal assessment takes priority", "Deliver the fetus by caesarean before any imaging", "Limit imaging to plain X-rays with abdominal shielding", "Wait until 34 weeks before CT, if she stabilises"],
 a: 1,
 r: ["FAST helps but cannot exclude many injuries.", "Right: the best way to protect the fetus is to resuscitate and treat the mother. A trauma CT gives a fetal dose well below that linked with harm (below about 50 mGy for most protocols), so it should not be withheld. Manual uterine displacement and early obstetric input are essential.", "Caesarean before maternal assessment may be needed only for maternal arrest or to aid resuscitation.", "Plain films are inadequate for major trauma.", "Delaying imaging risks missing life-threatening injuries."],
@@ -81,6 +89,7 @@ s: "رضح كبير في الحمل: الأم أولاً؛ الطبقي الشا
 },
 {
 q: "A woman with PPH from atony received 1 g IV tranexamic acid 35 minutes ago. Bleeding settled briefly but has restarted heavily. What is the correct tranexamic acid dosing?",
+qa: "امرأة لديها نزف بعد الولادة من الونى تلقت 1 g من حمض الترانيكساميك وريدياً قبل 35 دقيقة. هدأ النزف قليلاً لكنه عاد بغزارة. ما الجرعة الصحيحة لحمض الترانيكساميك؟",
 o: ["No further dose; tranexamic acid is limited to one dose", "A second 1 g IV dose now", "2 g IV bolus, then 1 g/h infusion", "Oral tranexamic acid 1.3 g three times daily", "Intramyometrial 500 mg"],
 a: 1,
 r: ["A second dose is supported if bleeding continues.", "Right: following the WOMAN trial, 1 g IV is given over 10 minutes; a second 1 g dose is given if bleeding continues after 30 minutes or restarts within 24 hours. It works best when given within 3 hours of birth.", "Higher bolus and infusion doses are not standard for PPH.", "Oral dosing has no place in acute haemorrhage.", "Intramyometrial injection is not the recommended route."],
@@ -91,6 +100,7 @@ s: "ترانيكساميك في النزف: 1 غ وريدياً، وجرعة ث�
 },
 {
 q: "A woman with known severe endometriosis collapses at 30 weeks with sudden abdominal pain, tachycardia and falling haemoglobin. The CTG shows fetal tachycardia. Ultrasound shows free fluid and a normal placenta with no retroplacental clot. What is the most likely diagnosis?",
+qa: "امرأة معروفة بانتباذ بطانة رحم شديد تنهار في الأسبوع 30 مع ألم بطني مفاجئ، وتسرع قلب وانخفاض في الخضاب. يُظهر CTG تسرع قلب جنيني. يُظهر التصوير سائلاً حراً ومشيمة طبيعية دون خثرة خلف المشيمة. ما التشخيص الأرجح؟",
 o: ["Concealed placental abruption", "Spontaneous haemoperitoneum in pregnancy", "Rupture of an unscarred uterus from undiagnosed placenta percreta", "Red degeneration of a fibroid", "Acute pancreatitis"],
 a: 1,
 r: ["Abruption is possible, but a normal placenta with free fluid and known endometriosis point elsewhere.", "Right: spontaneous haemoperitoneum in pregnancy (SHiP) is linked with endometriosis, which causes fragile, decidualised vessels. It needs urgent laparotomy. It is often misdiagnosed as abruption or uterine rupture, and maternal and fetal mortality are high.", "Rupture of an unscarred uterus is rare and usually occurs in labour.", "Fibroid degeneration does not cause haemoperitoneum.", "Pancreatitis does not cause sudden haemoperitoneum."],
@@ -101,6 +111,7 @@ s: "انتباذ بطاني + انهيار + سائل حر ومشيمة طبيع
 },
 {
 q: "A woman at low risk of haemorrhage is having a planned caesarean section. A trainee suggests routine prophylactic tranexamic acid. Which statement best reflects current evidence?",
+qa: "امرأة منخفضة الخطورة للنزف تخضع لقيصرية مخططة. يقترح متدرب حمض الترانيكساميك الوقائي الروتيني. أي عبارة تعكس الدليل الحالي أكثر؟",
 o: ["Routine use halves the need for blood transfusion", "It reduced calculated blood loss but not clinically important outcomes; it is not routine", "It is contraindicated at caesarean because of a high VTE risk", "It should replace oxytocin or carbetocin for prophylaxis", "It is only effective if given after the placenta is delivered"],
 a: 1,
 r: ["The large trials did not show a reduction in transfusion or other important outcomes.", "Right: in the TRAAP2 trial, prophylactic tranexamic acid at caesarean reduced calculated blood loss but not transfusion or other clinical outcomes. Routine use in low-risk women is not recommended (NICE), although it may be considered for women at higher risk.", "Trials have not shown a clear rise in VTE.", "Uterotonics remain the main prophylaxis.", "Timing in trials was after cord clamping."],
@@ -111,6 +122,7 @@ s: "ترانيكساميك وقائي في القيصرية: قلل النزف �
 },
 {
 q: "Ten hours after delivery, a woman who had an epidural (catheter removed 2 hours after a prophylactic LMWH dose was mistakenly given) cannot move her legs and has new back pain. The block had previously worn off. What is the most appropriate action?",
+qa: "بعد عشر ساعات من الولادة، امرأة كان لديها تخدير فوق الجافية (أُزيل القثطار بعد ساعتين من إعطاء جرعة وقائية من LMWH بالخطأ) لا تستطيع تحريك ساقيها ولديها ألم ظهر جديد. كان التخدير قد زال سابقاً. ما الإجراء الأنسب؟",
 o: ["Reassure her that the epidural is wearing off slowly", "Urgent MRI of the spine and neurosurgical referral", "Give protamine and review in 6 hours", "Start physiotherapy and review the next day", "Lumbar puncture to exclude meningitis"],
 a: 1,
 r: ["Return of weakness after the block has worn off is never normal.", "Right: new or worsening weakness after the block has receded, especially with back pain and LMWH near catheter removal, suggests a spinal epidural haematoma. MRI and decompression are needed urgently; outcome is much better if decompression occurs within 8–12 hours.", "Protamine only partly reverses LMWH and does not treat an established haematoma.", "Delay risks permanent paraplegia.", "Lumbar puncture is dangerous and does not help."],
@@ -121,6 +133,7 @@ s: "ضعف ساقين جديد بعد زوال الإحصار + LMWH = ورم د
 },
 {
 q: "A woman aged 26 has massive obstetric haemorrhage and needs blood before her group is known. Which red cells should be given?",
+qa: "امرأة عمرها 26 عاماً لديها نزف توليدي كبير وتحتاج دماً قبل معرفة زمرتها. أي كريات حمر يجب إعطاؤها؟",
 o: ["Group O RhD-positive cells", "Group O RhD-negative, K-negative cells", "Group AB cells", "Group-specific cells only after crossmatch", "Fresh whole blood from a relative"],
 a: 1,
 r: ["RhD-positive cells may sensitise a woman of childbearing potential.", "Right: in an emergency, women of childbearing potential receive group O RhD-negative, K-negative red cells until group-specific blood is available, to avoid anti-D and anti-K alloimmunisation that could cause haemolytic disease in future pregnancies.", "AB cells are not universal donor red cells.", "Waiting for crossmatch in massive haemorrhage is unsafe; switch to group-specific as soon as the group is known.", "Directed relative donation is not used in emergencies and increases risks."],
@@ -131,6 +144,7 @@ s: "نزف هائل قبل معرفة الزمرة لامرأة في سن الإ
 },
 {
 q: "During massive obstetric haemorrhage, results show platelets 62 × 10⁹/L, fibrinogen 2.4 g/L and a normal PT. Bleeding continues. According to RCOG, what should be given?",
+qa: "أثناء نزف توليدي كبير، تُظهر النتائج صفائح 62 × 10⁹/L، وfibrinogen 2.4 g/L وPT طبيعياً. النزف مستمر. حسب RCOG، ماذا يجب إعطاؤه؟",
 o: ["Cryoprecipitate", "Platelet transfusion", "FFP 15 mL/kg", "Recombinant factor VIIa", "Nothing, as platelets above 50 are adequate"],
 a: 1,
 r: ["Fibrinogen is above 2 g/L, so cryoprecipitate is not indicated.", "Right: RCOG GTG52 advises platelet transfusion when the count falls below 75 × 10⁹/L in ongoing haemorrhage, to keep it above 50 × 10⁹/L.", "The PT is normal, so FFP is not indicated.", "Recombinant VIIa is not recommended outside trials and is a last resort.", "The target above 50 means transfusion is started at 75 during active bleeding."],
@@ -141,6 +155,7 @@ s: "نزف توليدي مستمر مع صفائح <75: انقل صفائح لل
 },
 {
 q: "A woman had a uterine rupture in her last labour, repaired at laparotomy. She is now 12 weeks pregnant. What is the most appropriate plan for delivery?",
+qa: "حدث لامرأة تمزق رحم في مخاضها الأخير، أُصلح بفتح البطن. هي الآن حامل في الأسبوع 12. ما الخطة الأنسب للولادة؟",
 o: ["VBAC with continuous CTG if the repair was in the lower segment", "Planned caesarean section at about 36–37 weeks", "Planned caesarean section at 39 weeks", "Induction of labour with a balloon at 38 weeks", "Caesarean section only when labour begins"],
 a: 1,
 r: ["Labour after a previous rupture carries a high risk of recurrence and is not recommended.", "Right: after a previous uterine rupture, recurrence risk in labour is high. Planned caesarean section is recommended before the onset of labour, usually at 36–37 weeks. Steroids are considered depending on the gestation.", "Waiting until 39 weeks raises the chance of spontaneous labour.", "Induction is contraindicated.", "Waiting for labour risks rupture."],

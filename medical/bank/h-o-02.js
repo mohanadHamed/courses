@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-02", [
 {
 q: "A 32-year-old woman at 34+2 weeks has a fetus with an estimated weight below the 3rd centile. Umbilical artery Doppler shows absent end-diastolic flow; the ductus venosus waveform is normal and the computerised CTG has a short-term variation of 6.1 ms. She has had antenatal corticosteroids. What is the most appropriate management?",
+qa: "امرأة عمرها 32 عاماً في الأسبوع 34+2 لديها جنين وزنه المقدر تحت المئين الثالث. يُظهر دوبلر الشريان السري غياب الجريان في نهاية الانبساط؛ وموجة القناة الوريدية طبيعية، وتغيرية المدى القصير في تخطيط CTG المحوسب 6.1 ms. تلقت الكورتيكوستيرويدات قبل الولادة. ما التدبير الأنسب؟",
 o: ["Continue twice-weekly Doppler and deliver at 37 weeks", "Induction of labour", "Delivery by caesarean section now", "Repeat umbilical artery Doppler in 24 hours and deliver only if flow becomes reversed", "Ductus venosus Doppler daily; deliver when the a-wave becomes absent"],
 a: 2,
 r: ["Absent end-diastolic flow beyond 32 weeks is an indication for delivery, not continued surveillance.", "With absent or reversed end-diastolic flow, the fetus tolerates contractions poorly; caesarean section is recommended.", "Right: RCOG GTG 31: in an SGA fetus with absent/reversed end-diastolic flow, delivery is recommended by 32 weeks (after steroids) and is by caesarean section; at 34 weeks there is no reason to wait.", "Waiting for reversed flow at 34 weeks only exposes the fetus to the risk of death.", "Ductus venosus-guided timing is used in very preterm FGR (before 32 weeks), not at 34 weeks."],
@@ -11,6 +12,7 @@ s: "جنين صغير مع غياب الجريان الانبساطي عند ≥
 },
 {
 q: "At 28+0 weeks, a fetus has an estimated weight on the 1st centile with reversed end-diastolic flow in the umbilical artery. Ductus venosus a-wave is positive (PI normal) and computerised CTG short-term variation is 4.6 ms. Steroids have been given 48 hours ago. What does the best evidence (TRUFFLE study) support?",
+qa: "في الأسبوع 28+0، وزن الجنين المقدر على المئين الأول مع جريان معكوس في نهاية الانبساط في الشريان السري. موجة a في القناة الوريدية إيجابية (PI طبيعي) وتغيرية المدى القصير في CTG المحوسب 4.6 ms. أُعطيت الستيرويدات قبل 48 ساعة. بماذا تدعم أفضل الأدلة (دراسة TRUFFLE)؟",
 o: ["Immediate caesarean delivery, because reversed end-diastolic flow is present", "Inpatient daily cCTG and DV Doppler; deliver if DV or STV becomes abnormal", "Discharge home with twice-weekly umbilical artery Doppler as an outpatient", "Plan delivery at 34 weeks regardless of any change in the Doppler or CTG", "Start LMWH and sildenafil to improve placental flow, then reassess in a week"],
 a: 1,
 r: ["Before 30 weeks, each day in utero improves survival without impairment; delivery for reversed EDF alone is not required if DV and cCTG are normal.", "Right: TRUFFLE showed that, in early-onset FGR (26–32 weeks), timing delivery by late DV changes (a-wave at or below baseline) plus cCTG safety-net criteria gave the best 2-year neurodevelopmental outcome. STV cut-offs: <3.5 ms at 26–28+6 weeks; <4.0 ms at 29–31+6 weeks.", "Reversed EDF needs inpatient surveillance.", "Reversed EDF usually leads to delivery well before 34 weeks; waiting regardless of changes risks death.", "Sildenafil (STRIDER) did not help and was harmful in one trial; heparin is not effective for FGR without a specific indication."],
@@ -21,6 +23,7 @@ s: "تقييد نمو مبكر مع انعكاس الجريان قبل 30 أسب
 },
 {
 q: "At 37+0 weeks, a fetus has an estimated weight on the 8th centile. Umbilical artery PI is normal, but the middle cerebral artery PI is below the 5th centile and the cerebroplacental ratio is low. Liquor volume is normal. What is the most appropriate plan?",
+qa: "في الأسبوع 37+0، وزن الجنين المقدر على المئين الثامن. PI الشريان السري طبيعي، لكن PI الشريان الدماغي الأوسط تحت المئين الخامس والنسبة الدماغية المشيمية منخفضة. حجم السائل طبيعي. ما الخطة الأنسب؟",
 o: ["Reassure her and repeat the growth and Doppler scan in two weeks' time", "Offer birth now; induction with continuous monitoring is reasonable", "Await spontaneous labour, with twice-weekly CTG until 41 weeks", "Elective caesarean section, because labour is contraindicated", "Repeat umbilical artery Doppler only, as MCA findings do not guide timing"],
 a: 1,
 r: ["Cerebral redistribution in late SGA predicts acidosis in labour and adverse outcome.", "Right: RCOG GTG 31: in an SGA fetus after 32 weeks with abnormal MCA Doppler, delivery should be no later than 37 weeks. Labour can be induced with continuous monitoring, though the rate of emergency caesarean section is higher.", "Waiting increases the risk of stillbirth.", "Vaginal birth is not contraindicated when umbilical artery end-diastolic flow is present.", "MCA Doppler is the key test for late-onset placental insufficiency because UA Doppler is often normal."],
@@ -31,6 +34,7 @@ s: "جنين صغير متأخر مع انخفاض مقاومة الشريان �
 },
 {
 q: "A rhesus-negative woman in her third pregnancy has an anti-D level of 18 IU/mL at 22 weeks. Paternal genotype is heterozygous and cell-free fetal DNA shows a RhD-positive fetus. Middle cerebral artery peak systolic velocity is 1.65 MoM and there is mild ascites. What is the next step?",
+qa: "امرأة سلبية الريزوس في حملها الثالث مستوى anti-D لديها 18 IU/mL في الأسبوع 22. النمط الجيني للأب متغاير الزيجوت، ويُظهر DNA الجنيني الحر جنيناً إيجابي RhD. السرعة الانقباضية القصوى في الشريان الدماغي الأوسط 1.65 MoM مع حبن خفيف. ما الخطوة التالية؟",
 o: ["Repeat the MCA peak systolic velocity measurement in one week", "Amniocentesis for bilirubin (ΔOD450) plotted on a Liley chart", "Fetal blood sampling with intrauterine transfusion ready", "Maternal plasmapheresis and IV immunoglobulin as first-line", "Delivery by caesarean section after corticosteroids"],
 a: 2,
 r: ["MCA PSV >1.5 MoM with ascites indicates moderate–severe anaemia; delay risks hydrops and death.", "ΔOD450 has been replaced by MCA Doppler, which is non-invasive and more accurate.", "Right: the blood is group O RhD-negative (and negative for other relevant antigens), CMV-negative, irradiated, cross-matched to maternal serum, with a haematocrit of about 0.75–0.85.", "IVIG/plasmapheresis is reserved for very early severe disease (before about 20 weeks) with a history of early hydrops, to delay the need for transfusion.", "22 weeks is far too early; transfusion is the treatment."],
@@ -41,6 +45,7 @@ s: "أضداد D مرتفعة + MCA PSV >1.5 MoM + حبن → أخذ دم جني
 },
 {
 q: "A woman who received a blood transfusion after a previous postpartum haemorrhage is found at booking to have anti-K (Kell) antibodies at a titre of 1 in 8. Why is the management of anti-K different from that of anti-D?",
+qa: "امرأة تلقت نقل دم بعد نزف تالٍ للولادة سابق وُجد لديها في زيارة الحجز أضداد anti-K (Kell) بعيار 1 إلى 8. لماذا يختلف تدبير anti-K عن تدبير anti-D؟",
 o: ["Anti-K is an IgM antibody, so it does not cross the placenta and can be ignored", "It suppresses fetal erythropoiesis, so titres poorly predict severity", "Anti-K causes fetal disease only when the titre rises above 1 in 128", "Anti-K causes neonatal thrombocytopenia rather than fetal anaemia", "Anti-K sensitisation is prevented by giving anti-D immunoglobulin"],
 a: 1,
 r: ["Anti-K is IgG and crosses the placenta.", "Right: severe fetal anaemia can occur at low titres, with less hyperbilirubinaemia (so amniotic fluid bilirubin underestimates disease). Testing the partner's Kell status (about 91% are K-negative) or fetal genotyping by cffDNA identifies whether the fetus is at risk.", "Severe anaemia occurs at low titres.", "The main effect is anaemia.", "Anti-D immunoglobulin prevents only RhD sensitisation."],
@@ -51,6 +56,7 @@ s: "أضداد Kell: تثبط إنتاج الكريات الحمر الجنين�
 },
 {
 q: "A rhesus-negative, non-sensitised woman has a placental abruption at 30 weeks. She receives 500 IU of anti-D intramuscularly, and the Kleihauer test estimates a fetomaternal haemorrhage of 12 mL of fetal red cells. What is the total intramuscular dose of anti-D that should be given to cover this bleed?",
+qa: "امرأة سلبية الريزوس غير متحسسة أصيبت بانفصال مشيمة في الأسبوع 30. تلقت 500 IU من anti-D عضلياً، ويقدر اختبار Kleihauer نزفاً جنينياً أمومياً من 12 مل من الكريات الحمر الجنينية. ما الجرعة العضلية الكلية من anti-D التي يجب إعطاؤها لتغطية هذا النزف؟",
 o: ["500 IU (already given; no more needed)", "1,000 IU", "1,500 IU", "2,500 IU", "4,000 IU"],
 a: 2,
 r: ["500 IU covers only 4 mL of fetal red cells.", "Covers 8 mL only.", "Right: 125 IU per mL of fetal red cells: 12 × 125 = 1,500 IU in total (1,000 IU more after the initial 500 IU), with a follow-up sample at 72 hours (48 hours if given IV) to confirm clearance of fetal cells.", "Too much for 12 mL by intramuscular dosing; the dose is calculated, not guessed.", "Too much."],
@@ -61,6 +67,7 @@ s: "Anti-D: 125 وحدة لكل مل كريات جنينية؛ 500 وحدة تغ
 },
 {
 q: "A monochorionic diamniotic twin pregnancy at 19 weeks: the deepest vertical pocket is 9 cm around twin A and 1.5 cm around twin B. Twin B's bladder cannot be seen during a 60-minute scan. Umbilical artery and ductus venosus Dopplers are normal in both, and there is no hydrops. What is the stage and best treatment?",
+qa: "حمل توأم أحادي المشيماء ثنائي السلى في الأسبوع 19: أعمق جيب عمودي 9 سم حول التوأم A و1.5 سم حول التوأم B. لا تُرى مثانة التوأم B خلال تصوير مدته 60 دقيقة. دوبلر الشريان السري والقناة الوريدية طبيعي في كليهما، ولا استسقاء. ما المرحلة وأفضل علاج؟",
 o: ["Quintero stage I; serial amnioreduction", "Quintero stage II; fetoscopic laser of the anastomoses", "Quintero stage III; selective feticide of the donor by cord occlusion", "Quintero stage II; weekly surveillance", "Quintero stage IV; delivery after a course of corticosteroids"],
 a: 1,
 r: ["Stage I has a visible donor bladder; and laser, not amnioreduction, is first-line at this gestation.", "Right: TTTS (recipient DVP ≥8 cm, donor <2 cm) with a non-visible donor bladder is stage II. Fetoscopic laser (Solomon technique) between 16 and 26 weeks is the treatment of choice, with survival of both twins in about 60–70% and at least one in about 85–90%.", "Stage III requires critically abnormal Dopplers.", "Stage II and above should be treated, not observed.", "Stage IV is hydrops; stage V is death of one or both twins."],
@@ -71,6 +78,7 @@ s: "TTTS مع عدم رؤية مثانة المانح = مرحلة II → ليز
 },
 {
 q: "In a monochorionic diamniotic twin pregnancy at 28 weeks (no previous intervention), liquor volumes are normal in both sacs. Middle cerebral artery peak systolic velocity is 1.7 MoM in twin A and 0.8 MoM in twin B. What is the diagnosis?",
+qa: "في حمل توأم أحادي المشيماء ثنائي السلى في الأسبوع 28 (دون تدخل سابق)، حجم السائل طبيعي في الكيسين. السرعة الانقباضية القصوى في الشريان الدماغي الأوسط 1.7 MoM لدى التوأم A و0.8 MoM لدى التوأم B. ما التشخيص؟",
 o: ["Twin-to-twin transfusion syndrome, Quintero stage I", "Twin anaemia–polycythaemia sequence (TAPS)", "Selective fetal growth restriction, Gratacós type II", "Twin reversed arterial perfusion sequence", "Red-cell alloimmunisation affecting twin A only"],
 a: 1,
 r: ["TTTS requires the polyhydramnios–oligohydramnios sequence.", "Right: TAPS results from tiny (<1 mm) arteriovenous anastomoses causing slow chronic transfusion; diagnosis is by MCA PSV discordance (donor >1.5 MoM, recipient <1.0 MoM, or a delta ≥0.5 MoM) without liquor discordance. It occurs spontaneously in about 3–5% of MC twins and in up to 13% after incomplete laser.", "sFGR is defined by growth discordance and small EFW, not MCA discordance.", "TRAP involves an acardiac twin perfused by the pump twin.", "Alloimmunisation would affect both twins equally."],
@@ -81,6 +89,7 @@ s: "تفاوت MCA PSV (>1.5 و<1.0 MoM) دون تفاوت السائل في ا�
 },
 {
 q: "In a monochorionic diamniotic twin pregnancy at 30 weeks, one twin has died. The surviving twin has a normal CTG and normal biophysical findings. What is the most appropriate management?",
+qa: "في حمل توأم أحادي المشيماء ثنائي السلى في الأسبوع 30، توفي أحد التوأمين. لدى التوأم الباقي CTG طبيعي وموجودات فيزيائية حيوية طبيعية. ما التدبير الأنسب؟",
 o: ["Immediate caesarean section to protect the survivor from the co-twin's death", "Expectant care with MCA Doppler and a fetal brain MRI in 3–4 weeks", "Start maternal LMWH to prevent disseminated intravascular coagulation", "Induction of labour at once, to avoid maternal coagulopathy later", "Expectant management with routine antenatal care and no extra scans"],
 a: 1,
 r: ["Damage to the survivor results from acute haemorrhage into the dead twin's low-pressure circulation at or around the time of death; immediate delivery does not reverse it and adds prematurity.", "Right: RCOG: after a single death in MC twins, the co-twin has about a 15% risk of death and about 25% risk of neurodevelopmental impairment. Assess for anaemia (MCA PSV) and brain injury (ultrasound and MRI after 2–4 weeks); delivery is usually planned at about 34–36 weeks.", "Maternal DIC is rare and heparin is not indicated.", "Same error as immediate caesarean; prematurity adds harm.", "Specific surveillance is needed."],
@@ -91,6 +100,7 @@ s: "وفاة أحد التوأمين أحاديي المشيماء: لا ولا�
 },
 {
 q: "According to NICE guidance on twin and triplet pregnancy (NG137), when should planned birth be offered for an uncomplicated monochorionic monoamniotic twin pregnancy?",
+qa: "حسب إرشادات NICE حول حمل التوأم والثلاثة (NG137)، متى يجب عرض الولادة المخططة لحمل توأم أحادي المشيماء أحادي السلى غير مختلط؟",
 o: ["37+0 weeks, by induction of labour or caesarean", "36+0 weeks, after considering corticosteroids", "34+0 to 35+6 weeks, by caesarean section", "32+0 to 33+6 weeks, by caesarean section", "30+0 to 31+6 weeks, after magnesium sulfate"],
 a: 3,
 r: ["The timing for uncomplicated dichorionic diamniotic twins.", "The timing for uncomplicated monochorionic diamniotic twins (after steroids are considered).", "Close to the timing for triplets (35+0), not MCMA twins.", "Right: because of the risk of cord entanglement and sudden death, MCMA twins are delivered by caesarean at 32+0–33+6 weeks, after corticosteroids.", "Too early without a specific indication."],
@@ -101,6 +111,7 @@ s: "توقيت ولادة التوائم: DCDA 37؛ MCDA 36؛ MCMA 32–33+6 ق�
 },
 {
 q: "In a monochorionic diamniotic twin pregnancy with selective fetal growth restriction, the smaller twin's umbilical artery shows cyclical alternation between positive, absent and reversed end-diastolic flow within a single recording. What does this pattern indicate?",
+qa: "في حمل توأم أحادي المشيماء ثنائي السلى مع تحدد نمو جنيني انتقائي، يُظهر الشريان السري للتوأم الأصغر تناوباً دورياً بين الجريان الإيجابي والغائب والمعكوس في نهاية الانبساط ضمن تسجيل واحد. على ماذا يدل هذا النمط؟",
 o: ["Gratacós type I, with a generally good prognosis for both twins", "Gratacós type II, with a predictable progressive deterioration of the smaller twin", "Gratacós type III, from a large artery-to-artery anastomosis", "Twin reversed arterial perfusion with an acardiac co-twin", "An artefact of maternal breathing movements that can be ignored"],
 a: 2,
 r: ["Type I has persistently positive end-diastolic flow and a usually good outcome.", "Type II has persistently absent or reversed flow with a deterioration that can be followed by Doppler.", "Right: intermittent absent/reversed EDF reflects a large arterio-arterial anastomosis transmitting the co-twin's pulse waves. The course is unpredictable: sudden death of the small twin can cause acute exsanguination and brain injury in the larger twin.", "TRAP involves an acardiac twin.", "It is a real pattern with prognostic meaning."],
@@ -111,6 +122,7 @@ s: "انعكاس/غياب متقطع للجريان السري في التوأم
 },
 {
 q: "Which of these women, all with singleton pregnancies, should be offered serial ultrasound assessment of fetal growth and umbilical artery Doppler from 26–28 weeks rather than symphysis–fundal height measurement, according to RCOG guidance on the small-for-gestational-age fetus?",
+qa: "أي من هؤلاء النساء، وكلهن بحمل مفرد، يجب أن يُعرض عليها تقييم تسلسلي لنمو الجنين بالأمواج فوق الصوتية ودوبلر الشريان السري من الأسبوع 26–28 بدلاً من قياس ارتفاع قاع الرحم، حسب إرشادات RCOG حول الجنين الصغير لعمره الحملي؟",
 o: ["A 36-year-old nulliparous woman", "A woman with a BMI of 28 kg/m²", "A woman whose first-trimester PAPP-A was 0.38 MoM", "A woman who conceived by IVF", "A woman who smoked 5 cigarettes a day before stopping at 8 weeks"],
 a: 2,
 r: ["Maternal age >40 is a major risk factor; 35 is a minor one.", "BMI 25–29.9 is a minor risk factor; a BMI over 35 makes SFH unreliable and warrants scans.", "Right: PAPP-A <0.415 MoM is a major risk factor (OR >2) for SGA, so serial growth scans with UA Doppler are recommended from 26–28 weeks.", "IVF singleton is a minor risk factor.", "Smoking ≥11 cigarettes per day is the major risk factor; stopping early lowers risk."],
@@ -121,6 +133,7 @@ s: "PAPP-A <0.415 MoM عامل خطر رئيسي → تصوير النمو ود�
 },
 {
 q: "A woman's previous baby had an intracranial haemorrhage at birth caused by fetal and neonatal alloimmune thrombocytopenia (anti-HPA-1a). Her partner is HPA-1a homozygous. She is now 12 weeks pregnant. What is the recommended antenatal treatment?",
+qa: "أصيب طفل امرأة السابق بنزف داخل القحف عند الولادة بسبب قلة الصفائح المناعية الخيفية الجنينية والوليدية (anti-HPA-1a). زوجها متماثل الزيجوت لـ HPA-1a. هي الآن حامل في الأسبوع 12. ما العلاج الموصى به قبل الولادة؟",
 o: ["Serial fetal blood sampling with platelet transfusions from 20 weeks", "Weekly maternal IV immunoglobulin from about 12–16 weeks", "Maternal platelets at delivery", "No antenatal treatment; planned caesarean section at 38 weeks", "Low-dose aspirin"],
 a: 1,
 r: ["Serial FBS/intrauterine platelet transfusion has a high procedure-related loss rate (bleeding from the puncture site) and is now avoided as first-line.", "Right: FNAIT is the platelet equivalent of RhD disease but often affects the first pregnancy. Recurrence is nearly 100% when the partner is homozygous, and is often more severe. Maternal IVIG (± prednisolone) is the mainstay, starting earlier when a previous sibling had an ICH.", "Maternal platelets do not help; the antibody destroys fetal HPA-1a-positive platelets.", "Without treatment, ICH can occur in utero.", "Aspirin would increase bleeding risk."],
@@ -131,6 +144,7 @@ s: "نقص الصفائح المناعي الخيفي الجنيني مع نزف
 },
 {
 q: "A monochorionic twin pregnancy at 14 weeks: one twin has a normal heart and normal growth; the other has no recognisable heart, an absent head, and oedematous lower body, yet it is growing. Colour Doppler shows reversed flow in its umbilical artery. What is the main risk, and what is the usual treatment if signs of compromise appear?",
+qa: "حمل توأم أحادي المشيماء في الأسبوع 14: لدى أحد التوأمين قلب طبيعي ونمو طبيعي؛ والآخر بلا قلب مميز، وبلا رأس، مع وذمة في الجزء السفلي من الجسم، ومع ذلك ينمو. يُظهر الدوبلر الملون جرياناً معكوساً في شريانه السري. ما الخطر الرئيسي، وما العلاج المعتاد إذا ظهرت علامات الخطر؟",
 o: ["Death of the acardiac twin; no treatment needed", "Pump-twin heart failure; ablation of the acardiac twin's vessels", "Aneuploidy in the normal twin; amniocentesis before any intervention", "Mirror syndrome; delivery", "Polycythaemia in the acardiac twin; intrauterine exchange transfusion"],
 a: 1,
 r: ["The acardiac twin is non-viable; the concern is the healthy twin.", "Right: in twin reversed arterial perfusion (TRAP), the pump twin perfuses the acardiac twin through an artery-to-artery anastomosis, risking heart failure, polyhydramnios and death in about 50% untreated. Indications for treatment include a large acardiac mass or signs of cardiac strain.", "The pump twin is usually karyotypically normal; this is not the main risk.", "Mirror syndrome can occur with hydrops but is not the main issue.", "Not applicable."],

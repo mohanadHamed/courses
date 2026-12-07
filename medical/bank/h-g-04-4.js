@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-04", [
 {
 q: "A 25-year-old plans to use the combined pill for 10 years and asks about its effect on cancer risk. Which statement best reflects current evidence?",
+qa: "امرأة عمرها 25 عاماً تخطط لاستخدام الحبوب المركبة لمدة 10 سنوات وتسأل عن تأثيرها في خطر السرطان. أي عبارة تعكس الدليل الحالي على أفضل وجه؟",
 o: ["It raises the risk of every common cancer, including ovarian and endometrial cancer", "Less ovarian/endometrial; slight breast, cervical rise", "It has no effect on any cancer", "Doubles", "It protects against breast cancer but raises colorectal cancer risk"],
 a: 1,
 r: ["The pill reduces ovarian, endometrial and probably colorectal cancer.", "Right: combined pill use reduces ovarian and endometrial cancer by about 30–50%, with protection lasting decades after stopping, and probably reduces colorectal cancer. There is a small increase in breast cancer risk during use that returns to baseline within about 10 years of stopping, and a rise in cervical cancer with use beyond 5 years, which falls after stopping. Long-term use does not increase overall cancer risk.", "Some effects, both protective and harmful, are well documented.", "No common cancer risk is doubled by the pill.", "It does not protect against breast cancer, and it probably lowers colorectal cancer risk."],
@@ -11,6 +12,7 @@ s: "الحبوب المركبة: تخفض سرطان المبيض والبطان
 },
 {
 q: "A woman uses subcutaneous DMPA (104 mg) and injects it herself at home. Her last injection was 13 weeks and 5 days ago, and she has had unprotected sex in the last few days. According to FSRH guidance, what should she do?",
+qa: "امرأة تستخدم DMPA تحت الجلد (104 ملغ) وتحقنه بنفسها في المنزل. كانت آخر حقنة قبل 13 أسبوعاً و5 أيام، وكان لديها جماع دون وقاية في الأيام الأخيرة. وفق إرشادات FSRH، ماذا يجب أن تفعل؟",
 o: ["She is overdue and needs emergency contraception and a pregnancy test before injecting", "Inject now; no extra precautions needed", "Wait for her next period before injecting", "Stop DMPA", "Inject now and use condoms for 7 days in all cases"],
 a: 1,
 r: ["FSRH allows a repeat DMPA injection up to 14 weeks after the last one without extra precautions.", "Right: both IM DMPA (150 mg) and SC DMPA (104 mg, which can be self-injected) are given every 13 weeks, but FSRH allows the repeat injection up to 14 weeks after the last one with no need for emergency contraception or extra precautions. Beyond 14 weeks, pregnancy must be considered, and emergency contraception and condoms may be needed. Self-injection improves continuation.", "Waiting would leave her unprotected.", "There is no reason to stop.", "Extra precautions are needed only if the injection is given more than 14 weeks after the last one."],
@@ -21,6 +23,7 @@ s: "حقنة DMPA (العضلية أو تحت الجلد): كل 13 أسبوعا�
 },
 {
 q: "A 38-year-old with a copper IUD for 6 years has routine cervical screening, and the report mentions actinomyces-like organisms. She has no pain, discharge or fever, and examination is normal. What is the most appropriate management?",
+qa: "امرأة عمرها 38 عاماً لديها لولب نحاسي منذ 6 سنوات أجرت مسحة عنق رحم روتينية، ويذكر التقرير وجود متعضيات شبيهة بالشعيات (actinomyces). لا ألم ولا إفرازات ولا حرارة لديها، والفحص طبيعي. ما التدبير الأنسب؟",
 o: ["Remove the IUD immediately and give a 6-week course of penicillin", "Leave the IUD; explain symptoms to report", "Give doxycycline for 14 days and repeat cytology", "Hysterectomy", "Replace the IUD with a new one every year while the organisms persist"],
 a: 1,
 r: ["Removal and antibiotics are not needed in a woman without symptoms.", "Right: actinomyces-like organisms are found in a few percent of IUD users and are usually harmless commensals. FSRH advises that women without symptoms do not need removal of the device or antibiotics. She should return if she develops pelvic pain, dyspareunia, discharge or fever, which could indicate rare pelvic actinomycosis; the device would then be removed and specialist treatment given.", "Antibiotics are not indicated without symptoms.", "Hysterectomy is inappropriate.", "Routine replacement is unnecessary."],
@@ -31,6 +34,7 @@ s: "كائنات شبيهة بالشعيات في لطاخة عنق مستخدم
 },
 {
 q: "A 24-year-old with a copper IUD fitted 8 months ago has lower abdominal pain, cervical motion tenderness and a temperature of 38.1 °C. She is not pregnant. Mild-to-moderate pelvic inflammatory disease is diagnosed. She wishes to keep the IUD. What is the most appropriate management?",
+qa: "امرأة عمرها 24 عاماً لديها لولب نحاسي أُدخل قبل 8 أشهر تعاني من ألم أسفل البطن وإيلام عند تحريك العنق وحرارة 38.1 °م. هي غير حامل. شُخّص داء التهاب الحوض الخفيف إلى المتوسط. ترغب في الإبقاء على اللولب. ما التدبير الأنسب؟",
 o: ["Remove the IUD before starting antibiotics in every case", "Antibiotics; leave IUD; review in 72 hours", "Admit for laparoscopy to confirm the diagnosis first", "Analgesia only", "Remove the IUD and insert an LNG-IUS at the same visit"],
 a: 1,
 r: ["Routine removal is not required; evidence suggests outcomes are similar if the device stays.", "Right: BASHH and FSRH advise treating PID with antibiotics (for example ceftriaxone with doxycycline and metronidazole), leaving the IUD in place if she wishes, with review at 48–72 hours. If there is no improvement, removal should be considered, with emergency contraception if she has had sex in the previous 7 days. Partners should be tested and treated.", "Mild-to-moderate PID is diagnosed clinically and treated without laparoscopy.", "PID needs antibiotics to prevent tubal damage.", "Inserting a new device into an infected uterus is contraindicated (UKMEC 4 for starting with current PID)."],
@@ -41,6 +45,7 @@ s: "التهاب الحوض مع لولب: مضادات حيوية مع ترك �
 },
 {
 q: "A woman with a serious medical condition has an early medical termination at 7 weeks, permitted to protect her health, taking mifepristone in clinic and misoprostol at home. How should completion be confirmed?",
+qa: "امرأة لديها حالة طبية خطيرة يُجرى لها إنهاء دوائي مبكر للحمل في الأسبوع 7، مسموح لحماية صحتها، فتتناول الميفيبريستون في العيادة والميزوبروستول في المنزل. كيف يجب تأكيد اكتمال الإنهاء؟",
 o: ["A routine ultrasound scan for every woman at 1 week", "Low-sensitivity pregnancy test at 2–3 weeks", "A standard high-sensitivity urine test at 3 days", "No follow-up", "Weekly serum hCG until it is undetectable"],
 a: 1,
 r: ["Routine ultrasound is not needed and can lead to unnecessary intervention for retained blood or tissue that would pass.", "Right: NICE (NG140) and RCOG support follow-up with a low-sensitivity (or multilevel) urine pregnancy test about 2–3 weeks after an early medical abortion, with a check of symptoms. A positive result, or continuing pregnancy symptoms, needs assessment for an ongoing pregnancy. Standard tests can stay positive for weeks because hCG takes time to clear.", "A high-sensitivity test at 3 days will still be positive even after a complete abortion.", "Follow-up is needed to detect the rare ongoing pregnancy (about 1%).", "Serial serum hCG is unnecessary in most cases."],
@@ -51,6 +56,7 @@ s: "التأكد من اكتمال الإجهاض الدوائي المبكر: �
 },
 {
 q: "A 19-year-old wants the combined pill. Her mother had a DVT, and family testing showed that both her mother and she are heterozygous for factor V Leiden. She has never had a thrombosis. What is her UKMEC category for combined hormonal contraception?",
+qa: "فتاة عمرها 19 عاماً تريد الحبوب المركبة. أُصيبت والدتها بخثار وريدي عميق، وأظهر فحص العائلة أن والدتها وهي متغايرتا الزيجوت للعامل الخامس لايدن. لم يحدث لديها خثار قط. ما فئتها في UKMEC لموانع الحمل الهرمونية المركبة؟",
 o: ["UKMEC 1, as she has never had a thrombosis", "UKMEC 4: known thrombogenic mutation", "UKMEC 2, the same as for a family history alone", "UKMEC 3", "UKMEC 1 if she takes aspirin with the pill"],
 a: 1,
 r: ["A known thrombogenic mutation is an unacceptable risk even without a personal history.", "Right: UKMEC classifies known thrombogenic mutations (factor V Leiden, prothrombin mutation, and protein S, protein C and antithrombin deficiency) as UKMEC 4 for combined hormonal contraception, because oestrogen multiplies the risk. Progestogen-only methods are UKMEC 2 and the copper IUD UKMEC 1. Routine thrombophilia screening before prescribing is not recommended; it matters here because her status is already known.", "A family history alone is UKMEC 2 or 3 depending on the relative's age; a known mutation is higher.", "UKMEC 3 applies to a first-degree relative with VTE under 45 without a known mutation.", "Aspirin does not make combined methods acceptable."],
@@ -61,6 +67,7 @@ s: "طفرة مخثرة معروفة (عامل لايدن الخامس) حتى �
 },
 {
 q: "A woman using an etonogestrel implant starts a 6-month treatment regimen for tuberculosis that includes rifampicin. What is the most appropriate contraceptive advice?",
+qa: "امرأة تستخدم غرسة الإيتونوجيستريل تبدأ نظاماً علاجياً للسل مدته 6 أشهر يتضمن الريفامبيسين. ما النصيحة الأنسب بخصوص منع الحمل؟",
 o: ["Continue the implant alone; rifampicin does not affect it", "Switch to an IUD, IUS or DMPA during treatment", "Insert a second implant rod to double the dose", "Condoms only", "Switch to a 30 µg combined pill, which overcomes enzyme induction"],
 a: 1,
 r: ["Rifampicin is a potent enzyme inducer that reduces implant hormone levels, risking pregnancy.", "Right: rifampicin and rifabutin strongly induce liver enzymes, reducing the efficacy of the implant, pills, patch, ring and oral emergency contraception. FSRH advises switching to a method unaffected by enzyme inducers: the copper IUD, LNG-IUS or DMPA. If she keeps the implant, she should also use condoms during treatment and for 28 days after stopping the enzyme inducer.", "Two implants are not a recommended approach.", "Condoms are less effective than switching to an unaffected method.", "No combined pill regimen is recommended with rifampicin, which is too strong an inducer."],
@@ -71,6 +78,7 @@ s: "الريفامبيسين محرض إنزيمي قوي يضعف الغرسة 
 },
 {
 q: "A woman on a combined pill is prescribed a 7-day course of amoxicillin for a chest infection. She has no vomiting or diarrhoea. What should she be advised?",
+qa: "وُصف لامرأة تتناول الحبوب المركبة أموكسيسيلين لمدة 7 أيام لالتهاب في الصدر. لا إقياء ولا إسهال لديها. بماذا يجب أن تُنصح؟",
 o: ["Use condoms for the course and for 7 days after it", "No extra precautions needed", "Stop the pill until the course finishes", "Double dose", "Take emergency contraception after the course"],
 a: 1,
 r: ["This was older advice, dropped because there is no evidence that non-enzyme-inducing antibiotics reduce efficacy.", "Right: FSRH advises that antibiotics that are not enzyme inducers (such as amoxicillin and doxycycline) do not reduce the effectiveness of hormonal contraception, so no extra precautions are needed. Among antibiotics, only rifampicin and rifabutin are enzyme inducers. Severe vomiting or diarrhoea from the illness would need the missed-pill rules.", "Stopping would leave her unprotected.", "Doubling the dose is not recommended.", "Emergency contraception is not needed."],
@@ -81,6 +89,7 @@ s: "المضادات الحيوية غير المحرضة للإنزيمات (ك
 },
 {
 q: "After manual vacuum aspiration at 6 weeks for a termination permitted on medical grounds, the aspirate is floated in saline, and no chorionic villi or gestational sac are seen. The scan before the procedure had shown an intrauterine sac without a yolk sac. What is the most appropriate next step?",
+qa: "بعد الشفط اليدوي بالتخلية في الأسبوع 6 لإنهاء حمل مسموح لأسباب طبية، وُضع النسيج المشفوط في محلول ملحي فلم تُرَ زغابات مشيمية ولا كيس حملي. كان التصوير قبل الإجراء قد أظهر كيساً داخل الرحم دون كيس محي. ما الخطوة التالية الأنسب؟",
 o: ["Reassure her; villi are often too small to see, so no follow-up is needed", "Serum hCG now and in 48 hours; exclude ectopic", "Repeat aspiration immediately under general anaesthesia", "Methotrexate", "Send her home and repeat a urine pregnancy test in 3 months"],
 a: 1,
 r: ["The absence of villi must be explained: the procedure may have failed, or the pregnancy may be ectopic, as the 'sac' may have been a pseudosac.", "Right: after very early aspiration, the tissue should be inspected for villi and a sac. If none are seen, the abortion may have failed (a missed sac) or the pregnancy may be ectopic, because an early 'sac' without a yolk sac can be a pseudosac. Serum hCG is measured on the day and 48 hours later, with ultrasound and clinical review; a plateau or rise needs urgent assessment for ectopic pregnancy.", "Repeat aspiration without a diagnosis may miss an ectopic pregnancy.", "Methotrexate is not given until an ectopic pregnancy or persisting trophoblast is confirmed and a viable intrauterine pregnancy is excluded.", "Waiting 3 months could miss a ruptured ectopic pregnancy."],
@@ -91,6 +100,7 @@ s: "عدم رؤية الزغابات بعد الشفط المبكر: قِس hCG 
 },
 {
 q: "A woman with Addison's disease on hydrocortisone and fludrocortisone needs a medical termination at 8 weeks because of severe pulmonary arterial hypertension. What is the most important consideration about mifepristone?",
+qa: "امرأة مصابة بداء أديسون تتناول الهيدروكورتيزون والفلودروكورتيزون تحتاج إلى إنهاء دوائي للحمل في الأسبوع 8 بسبب ارتفاع ضغط الشريان الرئوي الشديد. ما الاعتبار الأهم بخصوص الميفيبريستون؟",
 o: ["Mifepristone can be given as usual without any change to her steroids", "Avoid: it blocks glucocorticoid receptors", "Mifepristone causes hyperkalaemia, so fludrocortisone must stop", "No risk", "Mifepristone is safe because it acts only on progesterone receptors"],
 a: 1,
 r: ["Mifepristone can precipitate an adrenal crisis in adrenal failure.", "Right: mifepristone antagonises the glucocorticoid receptor as well as the progesterone receptor. It is contraindicated in chronic adrenal failure because it can precipitate an adrenal crisis. Alternatives are a misoprostol-only regimen or surgical evacuation, with stress-dose steroids and expert anaesthetic care because of her pulmonary hypertension. In women on long-term corticosteroids for other reasons (such as asthma), mifepristone can be used with an increased steroid dose.", "Mifepristone does not cause hyperkalaemia, and stopping fludrocortisone would be dangerous.", "There is a real risk of adrenal crisis.", "Mifepristone also blocks glucocorticoid receptors."],
@@ -101,6 +111,7 @@ s: "الميفيبريستون يحصر مستقبلات الغلوكوكورت�
 },
 {
 q: "In a hospital where mifepristone is not available, a woman at 9 weeks needs a medical termination because continuing the pregnancy endangers her life. According to WHO (2022), what is the recommended misoprostol-only regimen?",
+qa: "في مستشفى لا يتوفر فيه الميفيبريستون، تحتاج امرأة في الأسبوع 9 إلى إنهاء دوائي للحمل لأن استمراره يعرض حياتها للخطر. وفق WHO (2022)، ما النظام الموصى به بالميزوبروستول وحده؟",
 o: ["A single 200 µg oral dose of misoprostol", "800 µg every 3 hours (vaginal, buccal or sublingual)", "400 µg orally once a day for 7 days", "Oxytocin", "Methotrexate plus misoprostol as the WHO-preferred regimen"],
 a: 1,
 r: ["A single 200 µg dose is far too low.", "Right: for medical abortion under 12 weeks when mifepristone is not available, WHO (2022) recommends misoprostol 800 µg buccally, sublingually or vaginally, repeated every 3 hours until expulsion. It works in most women but less well than the mifepristone–misoprostol combination, with more side effects such as diarrhoea, fever and chills, so follow-up for an ongoing pregnancy is important.", "Daily oral dosing is not an effective regimen.", "Oxytocin is ineffective in early pregnancy because the uterus has few oxytocin receptors.", "Methotrexate regimens are not the WHO-preferred option."],
@@ -111,6 +122,7 @@ s: "الإجهاض الدوائي دون الميفيبريستون قبل 12 أ
 },
 {
 q: "A couple ask which contraceptive method has the lowest pregnancy rate in the first year of typical use. Which is correct?",
+qa: "يسأل زوجان أي وسيلة منع حمل لها أقل معدل حمل في السنة الأولى من الاستخدام المعتاد. أي إجابة صحيحة؟",
 o: ["Female sterilisation, which is the most effective of all methods", "The etonogestrel implant", "The combined pill, if taken daily", "Condoms", "Vasectomy, which works immediately after the procedure"],
 a: 1,
 r: ["Female sterilisation has a first-year failure rate of about 0.5%, higher than the implant.", "Right: with typical use, first-year pregnancy rates are about 0.05% for the implant, 0.15% for vasectomy, 0.2% for the LNG-IUS, 0.5% for female sterilisation, 0.8% for the copper IUD, 6% for DMPA, 9% for the pill, patch and ring, and 18% for male condoms. Long-acting methods do not depend on daily use.", "Typical-use failure of the pill is about 9% in the first year, because pills are missed.", "Male condoms have a typical-use failure rate of about 18%.", "Vasectomy is not effective until azoospermia is confirmed; its first-year failure rate is about 0.15%."],
@@ -121,6 +133,7 @@ s: "أدنى معدل فشل بالاستخدام المعتاد: الغرسة (
 },
 {
 q: "A woman with a serious cardiac condition, for whom continuing pregnancy poses a grave risk, has a positive test at 4 weeks and 5 days. Transvaginal ultrasound does not yet show an intrauterine pregnancy, and she has no symptoms or signs of ectopic pregnancy. What is the most appropriate approach?",
+qa: "امرأة لديها حالة قلبية خطيرة، ويشكل استمرار الحمل خطراً جسيماً عليها، اختبارها إيجابي في الأسبوع 4 واليوم 5. لا يُظهر التصوير المهبلي حملاً داخل الرحم بعد، ولا توجد لديها أعراض أو علامات لحمل خارج الرحم. ما المقاربة الأنسب؟",
 o: ["Wait until a yolk sac is seen before any treatment can be offered", "Early medical abortion now with hCG follow-up", "Give methotrexate for a presumed ectopic pregnancy", "Hysterectomy", "Surgical aspiration only, as medical abortion is unsafe before 6 weeks"],
 a: 1,
 r: ["NICE allows medical abortion before an intrauterine pregnancy is confirmed, which avoids delay in a high-risk woman.", "Right: NICE (NG140) supports very early medical abortion before ultrasound confirms an intrauterine pregnancy, if there are no symptoms or signs of ectopic pregnancy. Serum hCG is measured at the start and repeated after about a week to confirm a substantial fall, and she is told the warning signs of ectopic pregnancy. Early treatment limits the time during which the pregnancy adds strain to her heart.", "There is no evidence of ectopic pregnancy; methotrexate would not be appropriate.", "Hysterectomy is not indicated.", "Medical abortion is effective very early, while surgical aspiration before 7 weeks has a higher failure rate."],
@@ -131,6 +144,7 @@ s: "الإجهاض الدوائي المبكر جداً قبل رؤية الحم
 },
 {
 q: "A woman with a copper IUD becomes pregnant. Ultrasound shows a 7-week intrauterine pregnancy with the threads visible. She needs a medical termination because of a serious medical condition. What should be done with the IUD?",
+qa: "امرأة لديها لولب نحاسي حملت. يُظهر التصوير حملاً داخل الرحم بعمر 7 أسابيع مع خيوط مرئية. تحتاج إلى إنهاء دوائي للحمل بسبب حالة طبية خطيرة. ماذا يجب أن يُفعل باللولب؟",
 o: ["Leave it in place during the medical abortion and check it afterwards", "Remove it before starting the abortion", "Remove it only if bleeding is heavy after misoprostol", "Push it up", "Leave it, as the abortion will expel it together with the pregnancy"],
 a: 1,
 r: ["A device left in the uterus may interfere with expulsion and increases the risk of infection and perforation.", "Right: the intrauterine device should be removed before a medical abortion, once ectopic pregnancy has been excluded. A new IUD or IUS can be inserted once the abortion is complete, and hormonal methods such as an implant or pill can be started at the time of the abortion.", "Waiting risks a failed or incomplete abortion and infection.", "Pushing the device up is not a recognised practice.", "The device is not reliably expelled with the pregnancy."],
@@ -141,6 +155,7 @@ s: "حمل مع لولب يحتاج إجهاضاً دوائياً لاستطبا
 },
 {
 q: "A woman took mifepristone and misoprostol for a medical termination at 8 weeks, permitted because of a serious medical condition. At follow-up, the pregnancy is ongoing and viable. Her condition has since improved, and she now wishes to continue the pregnancy. What is the most important counselling point?",
+qa: "تناولت امرأة الميفيبريستون والميزوبروستول لإنهاء دوائي للحمل في الأسبوع 8، مسموح بسبب حالة طبية خطيرة. عند المتابعة كان الحمل مستمراً وحياً. تحسنت حالتها منذ ذلك الحين، وترغب الآن في الاستمرار بالحمل. ما أهم نقطة في الإرشاد؟",
 o: ["Mifepristone alone is the main cause of fetal anomalies after a failed abortion", "Misoprostol exposure: Möbius syndrome and limb defects", "There is no risk at all to the fetus", "Termination", "The risk of anomalies is over 50%, so continuing is not advised"],
 a: 1,
 r: ["Data on mifepristone alone have not shown a clear increase in anomalies.", "Right: misoprostol exposure in the first trimester is associated with Möbius syndrome (facial and abducens nerve palsies) and terminal transverse limb defects, probably from vascular disruption caused by uterine contractions. The absolute risk is low (around 1% or less), but she should be told about it and offered a detailed anomaly scan. The decision to continue is hers, with supportive care.", "There is a small but real risk from misoprostol.", "Termination is not required, and in Jordan it is permitted only to protect the mother's life or health.", "The absolute risk is low, not over 50%."],

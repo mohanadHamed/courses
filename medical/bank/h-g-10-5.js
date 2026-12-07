@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-10", [
 {
 q: "A 48-year-old has had two metatarsal stress fractures and a low-trauma femoral shaft fracture. She lost several adult teeth early and has chondrocalcinosis. DXA shows a hip T-score of −2.6. Her serum alkaline phosphatase is persistently low (20 IU/L). What is the most important management point?",
+qa: "امرأة عمرها 48 عاماً أصيبت بكسرين إجهاديين في عظام المشط وكسر في جسم الفخذ برضّ خفيف. فقدت عدة أسنان دائمة مبكراً ولديها تكلس الغضروف. يُظهر DXA قيمة T في الورك −2.6. الفوسفاتاز القلوي في المصل منخفض باستمرار (20 IU/L). ما أهم نقطة في التدبير؟",
 o: ["Start alendronic acid, as the T-score confirms osteoporosis", "Suspect hypophosphatasia; avoid antiresorptive drugs", "Start high-dose vitamin D and calcium only", "Start denosumab every 6 months", "Low ALP is a lab error; repeat in a year"],
 a: 1,
 r: ["A low T-score alone does not distinguish osteoporosis from other bone diseases; low ALP is a warning sign.", "Right: persistently low ALP with stress fractures, femoral fractures, early tooth loss and chondrocalcinosis suggests hypophosphatasia, caused by ALPL variants. It is confirmed with a raised pyridoxal-5'-phosphate (vitamin B6) and genetic testing. Antiresorptive drugs (bisphosphonates and denosumab) can worsen mineralisation and increase atypical femoral fracture risk, so they should be avoided. She needs a metabolic bone specialist; enzyme replacement with asfotase alfa is an option for paediatric-onset disease.", "Calcium and vitamin D do not treat the enzyme defect.", "Denosumab is also an antiresorptive and should be avoided.", "Persistently low ALP should be investigated, not ignored."],
@@ -11,6 +12,7 @@ s: "ALP منخفض + كسور إجهاد/فخذية → نقص الفوسفات�
 },
 {
 q: "A 63-year-old who rarely goes outside and wears covering clothing has diffuse bone pain and difficulty climbing stairs. DXA shows a T-score of −2.7. Bloods: calcium 2.10 mmol/L, phosphate 0.65 mmol/L (low), ALP 310 IU/L (raised), PTH raised and 25-hydroxyvitamin D below 10 nmol/L. X-ray shows a pseudofracture (Looser zone) of the pubic ramus. What is the most appropriate initial treatment?",
+qa: "امرأة عمرها 63 عاماً نادراً ما تخرج من البيت وتلبس ملابس ساترة لديها ألم عظمي منتشر وصعوبة في صعود الدرج. يُظهر DXA قيمة T −2.7. الدم: كالسيوم 2.10 mmol/L، فوسفات 0.65 mmol/L (منخفض)، ALP بقيمة 310 IU/L (مرتفع)، PTH مرتفع، و25-هيدروكسي فيتامين D أقل من 10 nmol/L. تُظهر الأشعة كسراً كاذباً (منطقة Looser) في الفرع العاني. ما العلاج الأولي الأنسب؟",
 o: ["IV zoledronic acid now, as the T-score confirms osteoporosis", "Vitamin D and calcium first; delay any antiresorptive", "Teriparatide", "Parathyroidectomy", "Denosumab with no supplements"],
 a: 1,
 r: ["Giving a bisphosphonate to someone with osteomalacia can cause severe hypocalcaemia and does not treat the mineralisation defect.", "Right: bone pain, proximal myopathy, low phosphate, raised ALP, secondary hyperparathyroidism, very low vitamin D and Looser zones indicate osteomalacia, not just osteoporosis. A low T-score reflects poor mineralisation. Treatment is vitamin D loading (for example, colecalciferol about 300,000 IU over 6–10 weeks), then maintenance with adequate calcium. BMD often improves markedly. Fracture risk and the need for bone protection are reassessed once biochemistry has normalised.", "An anabolic agent is not appropriate while she is severely vitamin D deficient.", "Her raised PTH is secondary to vitamin D deficiency, not primary hyperparathyroidism.", "Denosumab without supplements risks severe hypocalcaemia."],
@@ -21,6 +23,7 @@ s: "ألم عظم + فوسفات منخفض + ALP مرتفع + مناطق لوز
 },
 {
 q: "A 51-year-old has severe vasomotor symptoms that are affecting her work. She is known to be heterozygous for factor V Leiden (tested after her brother's DVT) but has never had a thrombosis herself. She has a uterus. What is the most appropriate HRT advice?",
+qa: "امرأة عمرها 51 عاماً لديها أعراض وعائية حركية شديدة تؤثر في عملها. معروف أنها متغايرة الزيجوت للعامل الخامس لايدن (فُحصت بعد خثار أوردة عميقة لدى أخيها) لكنها لم تُصب بخثار قط. لديها رحم. ما نصيحة العلاج الهرموني البديل الأنسب؟",
 o: ["HRT is absolutely contraindicated; offer only non-hormonal treatment such as fezolinetant", "Transdermal estradiol with micronised progesterone, with haematology input", "Oral conjugated oestrogens with medroxyprogesterone acetate", "Tibolone, as it does not affect VTE risk", "Oral estradiol with prophylactic aspirin"],
 a: 1,
 r: ["A thrombophilia without a personal history of thrombosis is not an absolute contraindication.", "Right: oral oestrogen increases VTE risk through first-pass hepatic effects, especially in women with thrombophilia. Transdermal estradiol at standard doses does not appear to increase VTE risk. NICE advises considering transdermal HRT and referring women at high VTE risk to haematology before starting. Micronised progesterone (or an LNG-IUS) is the preferred progestogen, as some synthetic progestogens may add to the risk.", "Oral oestrogen with a synthetic progestogen carries the highest VTE risk.", "Tibolone is taken orally and is not risk-free.", "Aspirin is not effective prevention of venous thrombosis on oral HRT."],
@@ -31,6 +34,7 @@ s: "عامل لايدن V متغاير دون خثار سابق → إستراد
 },
 {
 q: "A 50-year-old with epilepsy has been seizure-free for 3 years on lamotrigine monotherapy. She wants HRT for severe vasomotor symptoms. What is the most appropriate advice?",
+qa: "امرأة عمرها 50 عاماً لديها صرع بلا نوبات منذ 3 سنوات على اللاموتريجين وحده. تريد العلاج الهرموني البديل لأعراض وعائية حركية شديدة. ما النصيحة الأنسب؟",
 o: ["HRT is contraindicated in epilepsy", "Prefer transdermal estradiol and monitor seizures and lamotrigine levels", "Double the lamotrigine dose routinely on the day HRT is started, without checking levels", "Use oral conjugated oestrogens, which have no interaction", "Switch to sodium valproate before HRT"],
 a: 1,
 r: ["Epilepsy is not a contraindication to HRT.", "Right: oestrogen induces the glucuronidation of lamotrigine, so starting oestrogen (most clearly with oral and contraceptive doses) can reduce lamotrigine levels and lead to breakthrough seizures. Transdermal estradiol is usually preferred, and seizure control and lamotrigine levels are monitored. The dose is adjusted with the epilepsy team if needed, and levels may rise again if HRT is stopped.", "Routinely doubling the dose without monitoring risks toxicity; adjust only on clinical grounds and levels.", "Oral conjugated oestrogens have been linked to increased seizure frequency.", "Valproate is not appropriate here and has its own risks."],
@@ -41,6 +45,7 @@ s: "صرع على لاموتريجين + علاج هرموني → عبر الج
 },
 {
 q: "Three days after her first IV zoledronic acid infusion, a 67-year-old has a painful red right eye with photophobia and blurred vision. What is the most appropriate management?",
+qa: "بعد ثلاثة أيام من أول تسريب وريدي لحمض الزوليدرونيك، لدى امرأة عمرها 67 عاماً عين يمنى حمراء مؤلمة مع رهاب الضوء وتشوش الرؤية. ما التدبير الأنسب؟",
 o: ["Reassure; this is part of the acute-phase reaction and will settle within a few days", "Urgent ophthalmology review for uveitis; avoid further bisphosphonate infusions", "Topical antibiotic drops", "Give the next infusion with paracetamol cover", "Switch to oral alendronic acid next week"],
 a: 1,
 r: ["Flu-like symptoms are common after a first infusion, but a painful red eye with photophobia is not part of this.", "Right: bisphosphonates, especially IV zoledronic acid, can rarely cause uveitis, scleritis or episcleritis, usually within days of the infusion. A painful red eye with photophobia and reduced vision needs urgent ophthalmology assessment and usually topical or systemic steroids. Rechallenge, particularly with an IV bisphosphonate, can cause recurrence, so an alternative such as denosumab is usually chosen.", "This is not bacterial conjunctivitis, and antibiotics delay the correct treatment.", "Paracetamol reduces the acute-phase reaction, not ocular inflammation.", "Oral bisphosphonates can also cause ocular inflammation; the alternative should be chosen with specialists."],
@@ -51,6 +56,7 @@ s: "عين حمراء مؤلمة + رهاب ضوء بعد زوليدرونات �
 },
 {
 q: "A 64-year-old had pelvic chemoradiation for cervical cancer 6 years ago. She now has two new vertebral fractures and a lumbar spine T-score of −3.5, placing her at very high fracture risk. She has no cardiovascular disease. Which anabolic treatment is most appropriate?",
+qa: "امرأة عمرها 64 عاماً تلقت علاجاً كيميائياً شعاعياً حوضياً لسرطان عنق الرحم قبل 6 سنوات. لديها الآن كسران فقريان جديدان وقيمة T في العمود القطني −3.5، مما يضعها في خطر كسور مرتفع جداً. لا مرض قلبي وعائي لديها. أي علاج بانٍ هو الأنسب؟",
 o: ["Teriparatide daily for 24 months", "Romosozumab monthly for 12 months, then an antiresorptive", "Abaloparatide daily for 18 months, then an antiresorptive drug", "HRT alone", "Calcium and vitamin D only"],
 a: 1,
 r: ["Teriparatide is contraindicated after radiotherapy to the skeleton, because of the theoretical risk of osteosarcoma.", "Right: previous radiation to the skeleton (including pelvic radiotherapy) contraindicates PTH and PTHrP analogues. With no history of myocardial infarction or stroke, romosozumab (a sclerostin antibody) for 12 months, followed by an antiresorptive such as zoledronic acid or denosumab, is a suitable anabolic option. If romosozumab is unsuitable, a potent antiresorptive is used.", "Abaloparatide, like teriparatide, carries the same contraindication after skeletal radiation.", "HRT is not the treatment of choice for very high fracture risk at 64.", "Supplements alone are not enough at very high fracture risk."],
@@ -61,6 +67,7 @@ s: "إشعاع حوضي سابق + خطر كسر عالٍ جداً → رومو�
 },
 {
 q: "A 69-year-old attends for a FRAX-based fracture risk review. She has lost 5 cm in height since her twenties and has developed a mild thoracic kyphosis, but reports no back pain or known fractures. FRAX puts her just below the intervention threshold. What is the most appropriate next step according to NOGG?",
+qa: "تراجع امرأة عمرها 69 عاماً لمراجعة خطر الكسور بـ FRAX. فقدت 5 سم من طولها منذ العشرينيات وظهر لديها حداب صدري خفيف، لكنها لا تذكر ألم ظهر ولا كسوراً معروفة. يضعها FRAX تحت عتبة التدخل بقليل. ما الخطوة التالية الأنسب حسب NOGG؟",
 o: ["Reassure her, as FRAX is below the NOGG intervention threshold", "Vertebral fracture assessment (lateral spine imaging)", "Start romosozumab", "MRI of the whole spine", "Repeat FRAX in 5 years"],
 a: 1,
 r: ["Undiagnosed vertebral fractures would change her risk category, so reassurance is premature.", "Right: most vertebral fractures are not clinically diagnosed. NOGG recommends vertebral fracture assessment for people with height loss of 4 cm or more, kyphosis, recent or current long-term glucocorticoid use, or back pain suggesting fracture. Finding a vertebral fracture would put her at high or very high risk and change her treatment.", "Anabolic treatment is only for very high risk, which is not yet established.", "MRI is not the screening test for vertebral fracture.", "Waiting 5 years could miss a fracture that needs treatment now."],
@@ -71,6 +78,7 @@ s: "فقدان طول ≥4 سم أو حداب → تقييم كسور فقرية
 },
 {
 q: "A 31-year-old was treated for Hodgkin lymphoma at 19 with chemotherapy and mantle-field radiotherapy. She now has premature ovarian insufficiency. She asks about HRT and whether she needs any special screening. What is the most appropriate advice?",
+qa: "امرأة عمرها 31 عاماً عولجت من لمفوما هودجكن في سن 19 بالعلاج الكيميائي والعلاج الشعاعي بحقل الرداء (mantle). لديها الآن قصور مبيض مبكر. تسأل عن العلاج الهرموني البديل وهل تحتاج إلى مسح خاص. ما النصيحة الأنسب؟",
 o: ["HRT is contraindicated because of previous lymphoma", "HRT until about 51, plus annual breast MRI (high-risk programme)", "HRT is fine, and routine NHS breast screening from age 50 is all she needs", "Use the combined pill only until 35", "Bisphosphonates instead of HRT"],
 a: 1,
 r: ["Previous Hodgkin lymphoma is not a contraindication to HRT.", "Right: women with premature ovarian insufficiency should have HRT (or a combined pill) until about the average age of menopause, to protect bone, heart and brain health and relieve symptoms. Chest radiotherapy at a young age (mantle field) greatly increases breast cancer risk, so she qualifies for the NHS high-risk breast screening programme, with annual MRI from her late twenties or 30s, adding mammography later. HRT does not substantially change this radiotherapy-related risk.", "Screening from 50 is far too late for chest radiotherapy at 19.", "Oestrogen replacement is needed until about 51, not 35.", "Bisphosphonates do not replace oestrogen's wider benefits in POI."],
@@ -81,6 +89,7 @@ s: "قصور مبيض مبكر + إشعاع وشاح سابق → علاج هر�
 },
 {
 q: "A 43-year-old has had no periods for 10 months since finishing chemotherapy for oestrogen receptor-positive breast cancer. She now takes tamoxifen and asks whether she still needs contraception. What is the correct advice?",
+qa: "امرأة عمرها 43 عاماً لم تأتها دورة منذ 10 أشهر منذ إنهاء العلاج الكيميائي لسرطان ثدي إيجابي لمستقبلات الإستروجين. تتناول الآن التاموكسيفين وتسأل هل ما زالت تحتاج إلى منع الحمل. ما النصيحة الصحيحة؟",
 o: ["No; chemotherapy-induced amenorrhoea for 6 months means she is menopausal", "Yes; she needs a copper IUD, as ovulation may return", "Yes; use the combined pill", "Check FSH; if raised she can stop contraception", "Yes; use the progestogen-only pill"],
 a: 1,
 r: ["Chemotherapy-induced amenorrhoea is often temporary in women in their early 40s, and tamoxifen can stimulate ovulation.", "Right: in women under 45, ovarian function may recover months or years after chemotherapy, and FSH is unreliable, especially on tamoxifen. Tamoxifen is potentially teratogenic, so effective contraception is essential. Hormonal methods are UKMEC 4 with current breast cancer, so a copper IUD is the method of choice (or a barrier method or sterilisation).", "Combined hormonal contraception is UKMEC 4 with current breast cancer.", "FSH cannot reliably confirm menopause after chemotherapy or on tamoxifen.", "Progestogen-only methods are also UKMEC 4 with current breast cancer."],
@@ -91,6 +100,7 @@ s: "انقطاع طمث بعد كيميائي + تاموكسيفين بعمر 43
 },
 {
 q: "A 71-year-old at very high fracture risk is offered abaloparatide by her osteoporosis specialist. She asks how it works and how long she will take it. Which statement is correct?",
+qa: "امرأة عمرها 71 عاماً معرضة جداً لخطر الكسور يعرض عليها أخصائي هشاشة العظام الأبالوباراتيد. تسأل كيف يعمل وكم مدة تناوله. أي عبارة صحيحة؟",
 o: ["It is a sclerostin antibody given monthly for 12 months", "A PTHrP analogue, daily injection for up to 18 months, then an antiresorptive", "It is an antiresorptive antibody given every 6 months by subcutaneous injection indefinitely", "It is an oral selective oestrogen receptor modulator", "It is given once a year by IV infusion"],
 a: 1,
 r: ["This describes romosozumab.", "Right: abaloparatide is a synthetic analogue of PTH-related peptide (PTHrP) that stimulates bone formation. It is given by daily subcutaneous injection for a maximum of 18 months. In the ACTIVE trial it reduced vertebral and non-vertebral fractures, with less hypercalcaemia than teriparatide. As with all anabolic agents, an antiresorptive must follow to keep the gains. It shares teriparatide's contraindications, such as previous skeletal radiotherapy or Paget's disease.", "This describes denosumab, which needs a planned transition if stopped.", "This describes raloxifene.", "This describes zoledronic acid."],
@@ -101,6 +111,7 @@ s: "أبالوباراتيد: نظير PTHrP، حقن يومي حتى 18 شهر�
 },
 {
 q: "A 63-year-old, 12 years after menopause, has persistent hot flushes and low libido. She asks to start tibolone, which a friend recommended. She has no history of cancer. What is the most important risk to discuss?",
+qa: "امرأة عمرها 63 عاماً، بعد 12 سنة من سن اليأس، لديها هبات حرارة مستمرة ورغبة جنسية منخفضة. تطلب بدء التيبولون الذي نصحتها به صديقة. لا سوابق سرطان لديها. ما أهم خطر يجب مناقشته؟",
 o: ["Tibolone increases hip fracture risk", "Tibolone roughly doubles stroke risk in women over 60 (LIFT trial)", "Tibolone has no known risks", "Tibolone causes endometrial hyperplasia, so a progestogen must be added", "Tibolone is contraindicated only with fibroids"],
 a: 1,
 r: ["Tibolone reduces vertebral and non-vertebral fractures.", "Right: in the LIFT trial (women aged 60–85), tibolone reduced fractures and invasive breast cancer, but the trial was stopped early because stroke risk roughly doubled. In LIBERATE, tibolone increased breast cancer recurrence in women with previous breast cancer. Its absolute stroke risk is greater in older women, so it is not a preferred option over 60. It may help libido and mood, but risks must be weighed carefully.", "Its risks include stroke and breast cancer recurrence.", "Tibolone does not need an added progestogen; it is designed to be taken without one.", "Fibroids are not the main safety concern."],
@@ -111,6 +122,7 @@ s: "تيبولون فوق 60 → خطر السكتة يتضاعف تقريباً
 },
 {
 q: "A 78-year-old had a new L1 osteoporotic vertebral compression fracture 4 weeks ago. Despite optimal analgesia, including opioids, she has severe pain that keeps her bedbound. MRI shows bone marrow oedema at L1, matching the tender level on examination. According to NICE TA279, what is the most appropriate option to consider?",
+qa: "امرأة عمرها 78 عاماً أصيبت قبل 4 أسابيع بكسر انضغاطي فقري جديد ناجم عن الهشاشة في L1. رغم أفضل تسكين، بما فيه الأفيونات، لديها ألم شديد يبقيها طريحة الفراش. يُظهر الرنين وذمة نقي العظم في L1، تطابق المستوى المؤلم بالفحص. حسب NICE TA279، ما الخيار الأنسب للنظر فيه؟",
 o: ["Percutaneous vertebroplasty is never recommended", "Percutaneous vertebroplasty or balloon kyphoplasty", "Open spinal fusion", "Calcitonin injections for 6 months to relieve the fracture pain", "Bed rest for 3 months"],
 a: 1,
 r: ["NICE does recommend vertebroplasty and kyphoplasty, but only in specific circumstances.", "Right: NICE TA279 recommends percutaneous vertebroplasty, or balloon kyphoplasty without stenting, for osteoporotic vertebral compression fractures only in people with severe ongoing pain after a recent, unhealed fracture despite optimal pain management. The level of pain must be confirmed by examination and imaging, such as MRI oedema. Osteoporosis treatment is also started.", "Open fusion is reserved for instability or neurological compromise.", "Calcitonin has limited benefit and carries a cancer signal with long-term use.", "Prolonged bed rest worsens bone loss, deconditioning and VTE risk."],
@@ -121,6 +133,7 @@ s: "كسر فقري حديث + ألم شديد رغم المسكنات + وذم�
 },
 {
 q: "A 49-year-old had a Roux-en-Y gastric bypass 3 years ago. She started oral estradiol 2 mg with oral micronised progesterone 3 months ago, but her vasomotor symptoms have hardly improved and she has had irregular bleeding. What is the most appropriate change?",
+qa: "امرأة عمرها 49 عاماً أُجريت لها مجازة معدية Roux-en-Y قبل 3 سنوات. بدأت الإستراديول الفموي 2 ملغ مع البروجستيرون الفموي المجهري قبل 3 أشهر، لكن أعراضها الوعائية الحركية لم تتحسن تقريباً ولديها نزف غير منتظم. ما التغيير الأنسب؟",
 o: ["Increase oral estradiol to 4 mg", "Transdermal estradiol with an LNG-IUS", "Stop HRT and start fezolinetant", "Stop the progesterone and add oral tibolone instead", "Switch to vaginal estradiol only"],
 a: 1,
 r: ["Doubling an oral dose that may be poorly and unpredictably absorbed does not address the cause.", "Right: after bariatric surgery, especially malabsorptive procedures such as Roux-en-Y bypass, oral hormone absorption can be unpredictable. This can lead to poor symptom control and possibly inadequate endometrial protection from oral progesterone. Transdermal estradiol avoids the gut. An LNG-IUS provides reliable local endometrial protection, which is especially important with irregular bleeding (which should also be assessed).", "Fezolinetant is for women who cannot or do not want to take HRT; she has no contraindication.", "Tibolone is also oral and does not solve the absorption problem.", "Vaginal oestrogen does not treat systemic vasomotor symptoms."],
@@ -131,6 +144,7 @@ s: "مجازة معدية + فشل العلاج الفموي → إسترادي�
 },
 {
 q: "A 66-year-old started oral alendronic acid 3 months ago for osteoporosis. Her osteoporosis service measured serum P1NP before treatment (58 µg/L) and again now (54 µg/L). What does this result most likely indicate, according to NOGG?",
+qa: "امرأة عمرها 66 عاماً بدأت حمض الألندرونيك الفموي قبل 3 أشهر لهشاشة العظام. قاست خدمة الهشاشة P1NP في المصل قبل العلاج (58 µg/L) ومرة أخرى الآن (54 µg/L). على ماذا تدل هذه النتيجة على الأرجح حسب NOGG؟",
 o: ["An excellent response; no action needed", "An inadequate fall; review adherence and how she takes it", "Primary hyperparathyroidism", "Atypical femoral fracture", "She should switch to denosumab straight away without any further review"],
 a: 1,
 r: ["A small fall within the expected variability does not show an adequate response.", "Right: NOGG supports measuring a bone formation marker (P1NP) or resorption marker (CTX) at baseline and about 3 months after starting oral bisphosphonates. A clear fall (beyond the least significant change, or to the lower half of the premenopausal range) shows adherence and response. A minimal fall should prompt review of adherence and technique (fasting, upright, water only, 30 minutes before food), malabsorption and secondary causes. Treatment is switched, for example to IV zoledronic acid, if the problem cannot be resolved.", "Bone turnover markers do not diagnose hyperparathyroidism.", "Markers do not detect atypical fractures; thigh pain needs imaging.", "Switching without reviewing adherence or secondary causes misses correctable problems."],
@@ -141,6 +155,7 @@ s: "P1NP لم ينخفض بعد 3 أشهر من ألندرونات → راجع 
 },
 {
 q: "A 58-year-old has used combined HRT for 6 years and wants to stop. She asks whether she should stop gradually or all at once. What does NICE NG23 advise?",
+qa: "امرأة عمرها 58 عاماً تستخدم العلاج الهرموني البديل المركب منذ 6 سنوات وتريد التوقف. تسأل هل تتوقف تدريجياً أم دفعة واحدة. بماذا تنصح NICE NG23؟",
 o: ["She must taper over 12 months to avoid bone loss", "Either; tapering may limit short-term symptom recurrence only", "She must stop abruptly, as tapering increases breast cancer risk", "She must continue HRT for life once started", "Stopping HRT immediately causes a rebound rise in heart disease"],
 a: 1,
 r: ["The method of stopping does not change long-term bone loss; bone density falls after stopping either way.", "Right: NICE advises that women can stop HRT either gradually or immediately. Gradual reduction may limit the recurrence of symptoms in the short term, but there is no difference in symptoms in the longer term. Unexpected or persistent bleeding after stopping needs assessment, and bone health should be reviewed.", "Tapering does not increase breast cancer risk.", "HRT can be stopped at any time; there is no rule that it must continue for life.", "There is no evidence that stopping causes a rebound rise in coronary disease."],

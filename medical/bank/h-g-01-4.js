@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-01", [
 {
 q: "A 17-year-old has short stature, headaches and primary amenorrhoea. MRI shows a partly calcified, cystic suprasellar mass. Before neurosurgery, tests show low free T4 with low TSH, a 9 am cortisol of 90 nmol/L and low gonadotrophins. Which hormone replacement should be started first?",
+qa: "فتاة عمرها 17 عاماً لديها قصر قامة وصداع وانقطاع طمث أولي. يُظهر الرنين كتلة كيسية فوق السرج متكلسة جزئياً. قبل جراحة الأعصاب تُظهر التحاليل T4 حراً منخفضاً مع TSH منخفض، وكورتيزول الساعة 9 صباحاً 90 nmol/L، وموجهات قندية منخفضة. أي تعويض هرموني يجب البدء به أولاً؟",
 o: ["Levothyroxine first, as hypothyroidism makes anaesthesia unsafe", "Hydrocortisone, before any levothyroxine", "Oestradiol to start puberty before the operation", "None", "Desmopressin, as diabetes insipidus is always present before surgery"],
 a: 1,
 r: ["Starting thyroxine first increases cortisol clearance and metabolic demand and can precipitate an adrenal crisis.", "Right: this is probably a craniopharyngioma with hypopituitarism. When ACTH and TSH deficiency coexist, glucocorticoid replacement starts first (or at the same time), and levothyroxine is added once cortisol is replaced. Stress-dose hydrocortisone is given around surgery, and fluid balance and sodium are watched closely for diabetes insipidus, which often appears or worsens after the operation.", "Puberty induction is planned after surgery and recovery; it is not urgent.", "A 9 am cortisol of 90 nmol/L indicates adrenal insufficiency, which needs treatment.", "Diabetes insipidus is common, especially after surgery, but it is not always present beforehand and is treated when confirmed."],
@@ -11,6 +12,7 @@ s: "قصور النخامى (ورم قحفي بلعومي): يُبدأ الهي�
 },
 {
 q: "A 32-year-old on long-term methadone 120 mg daily has had amenorrhoea for 14 months. LH is 1.1 IU/L, FSH 2.0 IU/L, oestradiol 70 pmol/L and prolactin 520 mU/L (upper limit about 500). TSH is normal, the pregnancy test is negative and pituitary MRI is normal. What is the most likely cause?",
+qa: "امرأة عمرها 32 عاماً تتناول الميثادون 120 ملغ يومياً لفترة طويلة، لديها انقطاع طمث منذ 14 شهراً. LH بقيمة 1.1 IU/L، وFSH بقيمة 2.0 IU/L، والإستراديول 70 pmol/L، والبرولاكتين 520 mU/L (الحد الأعلى نحو 500). TSH طبيعي، واختبار الحمل سلبي، ورنين النخامى طبيعي. ما السبب الأرجح؟",
 o: ["A prolactinoma too small to see on MRI, needing cabergoline", "Opioid-induced hypogonadotropic hypogonadism", "Premature ovarian insufficiency", "PCOS", "Sheehan syndrome from a past postpartum haemorrhage that she cannot recall"],
 a: 1,
 r: ["A prolactin only slightly above the limit does not explain amenorrhoea; opioids themselves raise prolactin mildly.", "Right: long-term opioids suppress hypothalamic GnRH pulsatility, causing low LH, FSH and oestradiol, amenorrhoea, low libido and bone loss, often with a mild rise in prolactin. Management includes discussing a slow dose reduction or a switch (buprenorphine may have less effect), oestrogen replacement to protect bone if amenorrhoea persists, and a bone density scan.", "POI causes a high FSH, not a low one.", "PCOS usually has normal or raised LH and adequate oestrogen.", "Sheehan syndrome follows a known massive haemorrhage, usually with failure to lactate, and affects other pituitary hormones."],
@@ -21,6 +23,7 @@ s: "الأفيونات طويلة الأمد تثبط نبضات GnRH فتسبب
 },
 {
 q: "A 12-year-old with Turner syndrome (45,X) has no breast development and an FSH of 85 IU/L. She has been on growth hormone. How should puberty be induced?",
+qa: "فتاة عمرها 12 عاماً مصابة بمتلازمة تيرنر (45,X) لا يوجد لديها نمو للثديين وFSH لديها 85 IU/L. كانت تتلقى هرمون النمو. كيف يجب تحريض البلوغ؟",
 o: ["Standard combined oral contraceptive pill from age 12", "Low-dose oestradiol, increased over 2–3 years", "Wait until she stops growing, at about 16, then start full adult HRT", "Progestogen", "Ethinylestradiol 30 micrograms daily with cyclic progestogen from the first month"],
 a: 1,
 r: ["The COC gives too high and unphysiological an oestrogen dose for induction, causing rapid bone age advance and poor breast shape, and it contains a progestogen from the start.", "Right: oestrogen is started at about 11–12 years when there is no spontaneous puberty and gonadotrophins are raised, using low-dose oestradiol, preferably transdermal (about one-tenth to one-eighth of the adult dose), increased gradually over 2–3 years to adult replacement. A progestogen is added after about 2 years or when breakthrough bleeding occurs. This mimics normal puberty and supports breast and uterine development, bone mass and final height.", "Delaying until 16 is no longer advised; it harms bone and psychosocial development, and low-dose oestrogen does not compromise final height.", "Progestogen alone does not cause breast development.", "Starting with an adult-strength dose and early progestogen leads to poor breast development."],
@@ -31,6 +34,7 @@ s: "تحريض البلوغ في متلازمة تيرنر: استراديول �
 },
 {
 q: "A 27-year-old with classic salt-wasting CAH (21-hydroxylase deficiency) on hydrocortisone and fludrocortisone wants to conceive. Her cycles are irregular, her follicular-phase progesterone is 6 nmol/L, and 17-hydroxyprogesterone and androstenedione are raised. What is the most appropriate step?",
+qa: "امرأة عمرها 27 عاماً مصابة بفرط تنسج الكظر الخلقي التقليدي المضيع للملح (عوز 21-هيدروكسيلاز) وتتناول الهيدروكورتيزون والفلودروكورتيزون، تريد الحمل. دوراتها غير منتظمة، والبروجسترون في الطور الجريبي 6 nmol/L، و17-هيدروكسي بروجسترون والأندروستنديون مرتفعان. ما الخطوة الأنسب؟",
 o: ["Switch to dexamethasone, which crosses the placenta and protects a female fetus", "Intensify glucocorticoid to suppress progesterone", "Stop fludrocortisone before conception", "IVF", "Clomifene immediately, as adrenal suppression is not relevant to fertility"],
 a: 1,
 r: ["Dexamethasone crosses the placenta and is avoided for maternal treatment when trying to conceive; hydrocortisone or prednisolone is used.", "Right: in CAH, adrenal progesterone in the follicular phase impairs endometrial receptivity and cervical mucus and can prevent conception even when ovulation occurs. Glucocorticoid treatment is optimised (often prednisolone, or a larger night-time hydrocortisone dose) to bring follicular progesterone below about 2 nmol/L. Her partner should be offered CYP21A2 carrier testing, and pregnancy is managed jointly with endocrinology.", "Fludrocortisone continues in pregnancy; the requirement may rise because progesterone has an anti-mineralocorticoid effect.", "Most women with well-controlled CAH conceive without IVF.", "Adrenal suppression is central: high progesterone prevents conception."],
@@ -41,6 +45,7 @@ s: "تضخم الكظر الخلقي الكلاسيكي: البروجستيرو�
 },
 {
 q: "A 14-year-old has primary amenorrhoea and severe monthly pelvic pain. Her breasts and pubic hair are normal. MRI shows a uterus with haematometra, a normal vagina and no cervix (cervical agenesis). What is the best initial management?",
+qa: "فتاة عمرها 14 عاماً لديها انقطاع طمث أولي وألم حوضي شهري شديد. الثديان وشعر العانة طبيعيان. يُظهر الرنين رحماً فيه تجمع دموي (haematometra) ومهبلاً طبيعياً وغياب عنق الرحم (عدم تخلق العنق). ما أفضل تدبير أولي؟",
 o: ["Vaginal incision and needle drainage of the uterus by the gynaecologist on call", "Suppress menses; refer to a specialist centre", "Immediate hysterectomy", "Analgesia only", "Insertion of a stent through the vaginal vault into the uterine cavity at the first visit"],
 a: 1,
 r: ["Drainage without a lasting canal is followed by reaccumulation and risks ascending infection, which can be fatal.", "Right: cervical agenesis is rare and complex. Menstruation is suppressed first (GnRH analogue with add-back, or continuous progestogen or combined pill) to relieve pain, and she is referred to a specialist centre for Müllerian anomalies. Options include uterovaginal anastomosis, which carries risks of restenosis and infection, or hysterectomy. The decision is made with her and her family after counselling.", "Hysterectomy may eventually be chosen, but not as an emergency without counselling and specialist assessment.", "Pain will recur each month, and endometriosis may develop from retrograde flow; analgesia alone is inadequate.", "Creating a canal needs careful specialist planning; attempts by inexperienced surgeons fail and cause infection."],
@@ -51,6 +56,7 @@ s: "رتق عنق الرحم: إيقاف الحيض دوائياً ثم إحال
 },
 {
 q: "A 29-year-old on cabergoline for a macroprolactinoma says she has started gambling online heavily and spending money she does not have. Her prolactin is normal and the tumour has shrunk. What is the most appropriate response?",
+qa: "امرأة عمرها 29 عاماً تتناول الكابرغولين لورم برولاكتيني كبير تقول إنها بدأت تقامر على الإنترنت بكثرة وتنفق مالاً لا تملكه. البرولاكتين طبيعي وقد تقلص الورم. ما الاستجابة الأنسب؟",
 o: ["Reassure her that this is unrelated to her medication", "Likely drug-induced impulse control disorder", "Increase the dose of cabergoline to stabilise her mood", "Psychiatry only", "Switch to bromocriptine, which never causes these effects"],
 a: 1,
 r: ["Dopamine agonists are recognised causes of impulse control disorders.", "Right: dopamine agonists, including cabergoline for prolactinomas, can cause impulse control disorders such as pathological gambling, compulsive shopping, hypersexuality and binge eating. Patients should be warned before treatment and asked about these symptoms. Management includes reducing or stopping the drug, considering surgery or other options for the tumour, and support for the consequences.", "A higher dose would worsen the problem.", "Psychiatric support may help, but the drug must be addressed.", "Bromocriptine is also a dopamine agonist and can cause the same effects."],
@@ -61,6 +67,7 @@ s: "ناهضات الدوبامين (الكابيرغولين) قد تسبب ا�
 },
 {
 q: "A 4-year-old girl has an operation for bilateral inguinal hernias. The surgeon finds a gonad in one hernia sac that looks like a testis. What should happen next?",
+qa: "طفلة عمرها 4 سنوات تُجرى لها عملية لفتقين إربيين في الجانبين. يجد الجراح في أحد كيسي الفتق غدة تناسلية تشبه الخصية. ماذا يجب أن يحدث بعد ذلك؟",
 o: ["Remove both gonads at once and tell the parents later", "Karyotype, then DSD team counselling", "Return the gonad to the abdomen with no further action", "Nothing", "Assign male gender immediately and arrange genital surgery"],
 a: 1,
 r: ["Irreversible decisions without a diagnosis and without the parents are not appropriate; the timing of gonadectomy is decided by the specialist team.", "Right: complete androgen insensitivity syndrome (46,XY) is found in about 1–2% of girls with inguinal hernias, especially bilateral ones. The gonad is preserved (and may be biopsied), a karyotype is done, and the family is counselled by a specialist DSD team. In CAIS, gonadectomy is often deferred until after puberty, because the testes provide oestrogen (from aromatised testosterone) for spontaneous breast development and the risk of malignancy before puberty is low.", "Further investigation is essential to make the diagnosis.", "A diagnosis is needed.", "Children with CAIS have a female gender identity; gender is not reassigned on the basis of the gonad alone."],
@@ -71,6 +78,7 @@ s: "وجود خصية في فتق إربي عند طفلة: يُحافظ على 
 },
 {
 q: "A 41-year-old has a head MRI for migraine. It shows a 6 mm pituitary lesion that does not touch the optic chiasm. She has regular cycles and no clinical features of hormone excess. What is the most appropriate management?",
+qa: "امرأة عمرها 41 عاماً أُجري لها رنين للرأس بسبب الشقيقة. يُظهر آفة نخامية بقطر 6 مم لا تلامس التصالب البصري. دوراتها منتظمة ولا توجد علامات سريرية لفرط هرموني. ما التدبير الأنسب؟",
 o: ["Trans-sphenoidal surgery to remove the lesion before it grows", "Hormone screen; repeat MRI in a year", "Cabergoline empirically, as most small lesions secrete prolactin", "Ignore it", "Formal visual field testing every 3 months and MRI every 6 months for life"],
 a: 1,
 r: ["Surgery is not indicated for a small non-functioning incidentaloma.", "Right: pituitary incidentalomas are common. Endocrine Society guidance advises testing for hormone excess (prolactin, IGF-1, and screening for cortisol excess if there are features) and for hypopituitarism, then repeating MRI at about 1 year for a microincidentaloma, with less frequent imaging if it is stable. Visual field testing is needed only if the lesion abuts or compresses the optic chiasm.", "Treatment depends on proving a prolactinoma.", "Incidentalomas need an assessment of function.", "Lifelong frequent imaging is unnecessary for a stable microadenoma."],
@@ -81,6 +89,7 @@ s: "حادثة نخامية صغيرة (6 ملم) غير ضاغطة: فحص هر
 },
 {
 q: "A 38-year-old has developed increasing facial hair, acne and slight clitoral enlargement over 4 months. Testosterone is 4.8 nmol/L, DHEAS is normal, and imaging of the ovaries and adrenals is normal. Her husband started testosterone gel for hypogonadism 5 months ago. What is the most likely cause?",
+qa: "امرأة عمرها 38 عاماً ظهرت لديها خلال 4 أشهر زيادة في شعر الوجه وحب شباب وتضخم خفيف في البظر. التستوستيرون 4.8 nmol/L، وDHEAS طبيعي، وتصوير المبيضين والكظرين طبيعي. بدأ زوجها جل التستوستيرون لقصور الغدد التناسلية قبل 5 أشهر. ما السبب الأرجح؟",
 o: ["An occult ovarian steroid cell tumour needing bilateral oophorectomy", "Testosterone transfer from her husband's gel", "Non-classic CAH presenting late", "PCOS", "Ovarian hyperthecosis needing GnRH analogue treatment for life"],
 a: 1,
 r: ["Imaging is normal, and there is a clear external source to remove first.", "Right: testosterone gel can transfer through skin contact, and women and children in close contact can become virilised. The husband should cover the application sites with clothing, wash his hands and avoid skin contact until the gel dries, or switch to injections. Her testosterone should fall within weeks once exposure stops; a persistently raised level would need further investigation.", "Onset at 38 with a clear exposure makes this unlikely; 17-hydroxyprogesterone can be checked if levels do not fall.", "PCOS starts around puberty and rarely causes clitoromegaly.", "Hyperthecosis is usually postmenopausal and slowly progressive."],
@@ -91,6 +100,7 @@ s: "انتقال هلام التستوستيرون من الزوج بالتلا�
 },
 {
 q: "A 23-year-old with a BMI of 18.6 kg/m² exercises 2 hours daily and has had amenorrhoea for 9 months. Ultrasound shows 24 follicles in each ovary, and AMH is high. LH is 1.0 IU/L, FSH 3.5 IU/L, oestradiol 65 pmol/L and testosterone normal. What is the most likely diagnosis?",
+qa: "امرأة عمرها 23 عاماً ومؤشر كتلة جسمها 18.6 كغ/م² تمارس الرياضة ساعتين يومياً ولديها انقطاع طمث منذ 9 أشهر. يُظهر التصوير 24 جريباً في كل مبيض، وAMH مرتفع. LH بقيمة 1.0 IU/L، وFSH بقيمة 3.5 IU/L، والإستراديول 65 pmol/L، والتستوستيرون طبيعي. ما التشخيص الأرجح؟",
 o: ["PCOS, as she has polycystic ovarian morphology and anovulation", "Functional hypothalamic amenorrhoea", "PCOS with hypothalamic amenorrhoea", "POI", "Non-classic CAH masquerading as PCOS, needing an ACTH stimulation test"],
 a: 1,
 r: ["Polycystic ovarian morphology is common in healthy young women and in FHA. PCOS can be diagnosed only after other causes of anovulation, including FHA, are excluded; low LH and low oestradiol point away from PCOS.", "Right: low energy availability with low LH, low-normal FSH and low oestradiol indicates functional hypothalamic amenorrhoea. Up to half of women with FHA have polycystic ovarian morphology and a high AMH. Treatment is to restore energy balance (more intake, less exercise) with psychological support; oestrogen replacement may be needed to protect bone.", "PCOS cannot be diagnosed while FHA is present. If PCOS features persist after recovery, the diagnosis can be reconsidered; some women have both, and ovulation induction then carries a higher risk of overstimulation.", "FSH is low, not raised, and AMH is high.", "Testosterone is normal, and hypothalamic suppression explains the whole picture."],
@@ -101,6 +111,7 @@ s: "شكل المبيض المتعدد الكيسات شائع في انقطاع
 },
 {
 q: "A 26-year-old has moderate hirsutism and irregular cycles. Total testosterone measured by a direct immunoassay on an automated analyser is reported as normal. According to the 2023 International PCOS Guideline, what is the best way to assess biochemical hyperandrogenism?",
+qa: "امرأة عمرها 26 عاماً لديها شعرانية متوسطة ودورات غير منتظمة. التستوستيرون الكلي المقاس بمقايسة مناعية مباشرة على محلل آلي طبيعي. وفق الدليل الدولي لتكيس المبايض لعام 2023، ما أفضل طريقة لتقييم فرط الأندروجين الكيميائي الحيوي؟",
 o: ["Direct free testosterone immunoassay, which is the most accurate test", "Total and free testosterone (LC-MS, SHBG)", "DHEAS alone, which reflects ovarian androgen production", "Nothing", "Salivary testosterone measured on three consecutive days"],
 a: 1,
 r: ["Direct free testosterone immunoassays are inaccurate and should not be used.", "Right: the guideline recommends total and free testosterone, with free testosterone calculated (or the free androgen index) from total testosterone and SHBG. Liquid chromatography–mass spectrometry (LC-MS) gives the most accurate total testosterone; direct immunoassays are unreliable at the low levels found in women. If these are not raised, androstenedione and DHEAS can be considered, though they add little.", "DHEAS reflects adrenal androgen production and has limited value in PCOS.", "Biochemical testing is part of the assessment, especially when clinical signs are mild or unclear.", "Salivary testosterone is not validated for diagnosis."],
@@ -111,6 +122,7 @@ s: "فرط الأندروجين البيوكيميائي: تستوستيرون �
 },
 {
 q: "A 46,XY adolescent raised as a girl virilises at puberty, with clitoral enlargement and a deepening voice. Testes lie in the inguinal canals. Testosterone is in the low-normal male range, but androstenedione is very high, giving a testosterone-to-androstenedione ratio of 0.3. Which enzyme deficiency is most likely?",
+qa: "مراهقة بنمط نووي 46,XY رُبّيت كأنثى يحدث لديها ترجل عند البلوغ مع تضخم البظر وخشونة الصوت. الخصيتان في القناتين الإربيتين. التستوستيرون في الحد الأدنى الطبيعي للذكور، لكن الأندروستنديون مرتفع جداً، فتكون نسبة التستوستيرون إلى الأندروستنديون 0.3. أي عوز إنزيمي هو الأرجح؟",
 o: ["5α-reductase type 2, which gives a low testosterone-to-androstenedione ratio", "17β-HSD type 3 deficiency", "Complete androgen insensitivity, with resistance at the receptor", "Aromatase", "17α-hydroxylase deficiency, which causes hypertension and low androgens"],
 a: 1,
 r: ["5α-reductase deficiency gives a high testosterone-to-DHT ratio, with a normal testosterone-to-androstenedione ratio.", "Right: 17β-hydroxysteroid dehydrogenase type 3 converts androstenedione to testosterone in the testis. Deficiency causes undervirilised 46,XY newborns, who often virilise at puberty as peripheral enzymes convert some androstenedione. A testosterone-to-androstenedione ratio below about 0.8 (especially after hCG stimulation) suggests the diagnosis, which is confirmed by HSD17B3 gene testing. Both this and 5α-reductase deficiency are autosomal recessive and more common with consanguinity.", "CAIS does not virilise at puberty; it causes breast development with absent pubic hair.", "Aromatase deficiency is a 46,XX condition causing maternal virilisation in pregnancy and virilisation of the baby girl.", "17α-hydroxylase deficiency causes absent puberty, not virilisation."],
@@ -121,6 +133,7 @@ s: "نقص 17β-HSD3: ترجيل عند البلوغ لدى 46,XY مع نسبة 
 },
 {
 q: "A 22-year-old with PCOS wants contraception that will also help her mild hirsutism and irregular cycles. She has no contraindications to oestrogen. According to the 2023 International PCOS Guideline, which choice is most appropriate?",
+qa: "امرأة عمرها 22 عاماً مصابة بتكيس المبايض تريد مانع حمل يساعد أيضاً في شعرانيتها الخفيفة ودوراتها غير المنتظمة. لا موانع لديها للإستروجين. وفق الدليل الدولي لتكيس المبايض لعام 2023، أي خيار هو الأنسب؟",
 o: ["A pill with 35 micrograms ethinylestradiol and cyproterone acetate as first choice", "Lowest effective-dose COC (20–30 µg EE)", "Progestogen-only pill, which is the best treatment for hirsutism", "Metformin", "A pill containing 50 micrograms ethinylestradiol for maximal SHBG rise"],
 a: 1,
 r: ["Preparations with 35 µg ethinylestradiol and cyproterone acetate are not first line because of a higher VTE risk; they are kept for specific situations.", "Right: no specific COC is preferred for PCOS. The guideline advises the lowest effective ethinylestradiol dose (20–30 µg) or a natural oestrogen preparation, considering VTE risk. COCs lower androgens by raising SHBG and suppressing LH. Hirsutism improves slowly, so treatment should continue for at least 6 months before an anti-androgen is added.", "A progestogen-only pill does not raise SHBG and has little effect on hirsutism.", "Metformin is not a contraceptive and has little effect on hirsutism.", "High-dose 50 µg pills are not recommended because of VTE risk."],
@@ -131,6 +144,7 @@ s: "متلازمة تكيس المبايض: لا يُفضل نوع محدد من
 },
 {
 q: "Which mechanism best explains how low energy availability in an athlete leads to amenorrhoea?",
+qa: "أي آلية تفسر على أفضل وجه كيف يؤدي نقص توفر الطاقة لدى الرياضية إلى انقطاع الطمث؟",
 o: ["Excess cortisol directly destroys ovarian follicles", "Low leptin reduces kisspeptin and GnRH pulses", "Raised prolactin from exercise suppresses the ovaries", "High FSH", "Exercise raises oestrogen, causing negative feedback on the pituitary"],
 a: 1,
 r: ["Cortisol rises, but it suppresses the hypothalamus rather than destroying follicles; ovarian reserve is preserved.", "Right: energy deficit lowers leptin (a signal of fat stores) and insulin and raises cortisol and ghrelin. These reduce the activity of hypothalamic kisspeptin neurons, which slows GnRH pulses, so LH pulses and follicle development fail and oestradiol falls. Recombinant leptin restored menses in trials, and kisspeptin can stimulate LH in women with FHA, showing that the axis itself is intact.", "Prolactin is not significantly raised in FHA.", "FSH is low or normal in FHA, not high.", "Oestrogen is low in FHA."],
@@ -141,6 +155,7 @@ s: "نقص الطاقة يخفض اللبتين فيثبط عصبونات الك
 },
 {
 q: "A 30-year-old has a milky discharge from both nipples on squeezing, from several ducts, 2 years after she stopped breastfeeding. Her cycles are regular, she takes no medication, and prolactin and TSH are normal on two occasions. Breast examination is otherwise normal. What is the most appropriate management?",
+qa: "امرأة عمرها 30 عاماً لديها إفراز حليبي من الحلمتين عند العصر، من عدة قنوات، بعد سنتين من توقفها عن الإرضاع. دوراتها منتظمة، ولا تتناول أدوية، والبرولاكتين وTSH طبيعيان في مناسبتين. فحص الثدي طبيعي فيما عدا ذلك. ما التدبير الأنسب؟",
 o: ["Pituitary MRI to look for a prolactinoma despite the normal prolactin", "Reassure; advise her to stop nipple stimulation", "Cabergoline to stop the discharge", "Ductectomy", "Mammography and duct cytology because of a risk of breast cancer"],
 a: 1,
 r: ["With a normal prolactin and regular cycles, imaging is not needed.", "Right: bilateral, multi-duct, milky discharge with normal prolactin, regular cycles and no drugs is common after breastfeeding and is kept going by repeated expression. Reassurance and advice to stop squeezing the nipples are appropriate. Blood-stained, single-duct or spontaneous discharge, or a lump, would need breast assessment.", "Cabergoline is not needed when prolactin is normal; the discharge usually settles once stimulation stops.", "Surgery is for troublesome single-duct or blood-stained discharge.", "Bilateral milky discharge is not a sign of cancer; imaging follows age-based guidance and suspicious features."],

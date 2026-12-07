@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-03", [
 {
 q: "A woman with a tubal ectopic pregnancy receives single-dose IM methotrexate (day 1). Her hCG is 1,850 IU/L on day 4 and 1,700 IU/L on day 7. She remains well with minimal pain. What does NICE recommend?",
+qa: "امرأة لديها حمل بوقي تتلقى جرعة واحدة من الميثوتريكسات عضلياً (اليوم 1). hCG لديها 1,850 IU/L في اليوم 4 و1,700 IU/L في اليوم 7. ما زالت بخير مع ألم خفيف جداً. بماذا توصي NICE؟",
 o: ["Continue weekly hCG; the fall is adequate", "Reassess; consider a second methotrexate dose", "Immediate laparoscopic salpingectomy", "Expectant management, as the hCG is below 2,000 IU/L", "Repeat hCG on day 14 before deciding"],
 a: 1,
 r: ["A fall of less than 15% between day 4 and day 7 is inadequate.", "Right: after methotrexate, NICE recommends hCG on days 4 and 7. If it has fallen by 15% or more, measure weekly until negative. Here the fall is about 8%, so she needs reassessment and a second dose of methotrexate (or surgery if clinically indicated). She should avoid pregnancy for 3 months after methotrexate.", "Surgery is needed if she becomes unstable, has significant pain or evidence of rupture, but a second dose is reasonable while she is well.", "Expectant management is not appropriate after an inadequate response to methotrexate.", "Waiting until day 14 delays treatment."],
@@ -11,6 +12,7 @@ s: "ميثوتريكسات للحمل الهاجر: hCG يوم 4 و7؛ انخف�
 },
 {
 q: "A 38-year-old presents 8 months after a term birth with haemoptysis. hCG is 180,000 IU/L, chest CT shows six lung metastases (largest 4 cm), and brain MRI is normal. Her FIGO prognostic score is 9. What is the most appropriate treatment?",
+qa: "امرأة عمرها 38 عاماً تراجع بعد 8 أشهر من ولادة في تمام الحمل بنفث دم. hCG بقيمة 180,000 IU/L، ويُظهر التصوير المقطعي للصدر ست نقائل رئوية (أكبرها 4 سم)، ورنين الدماغ طبيعي. نقاط الإنذار حسب FIGO هي 9. ما العلاج الأنسب؟",
 o: ["Single-agent methotrexate with folinic acid", "Multi-agent chemotherapy (EMA-CO)", "Hysterectomy followed by observation", "Lung metastasectomy, then methotrexate", "Whole-brain radiotherapy as prophylaxis"],
 a: 1,
 r: ["Single-agent methotrexate is for low-risk disease (FIGO score 0–6).", "Right: a FIGO score of 7 or more indicates high-risk gestational trophoblastic neoplasia, treated with multi-agent chemotherapy, usually EMA-CO (etoposide, methotrexate, actinomycin D, cyclophosphamide, vincristine), in a specialist centre. Cure rates are still high (over 90%). Very high scores (13 or more) may need low-dose induction to avoid early deaths from tumour haemorrhage.", "Hysterectomy does not treat metastatic disease.", "Surgery for metastases is reserved for chemoresistant disease.", "There are no brain metastases; prophylactic radiotherapy is not used."],
@@ -21,6 +23,7 @@ s: "ورم أرومي غاذي بدرجة FIGO ≥7 → علاج كيميائي 
 },
 {
 q: "Fourteen months after a term birth, a 35-year-old has irregular bleeding. hCG is 160 IU/L. MRI shows a 3-cm myometrial mass with no metastases on staging. Biopsy shows placental site trophoblastic tumour (PSTT). What is the most appropriate treatment?",
+qa: "بعد أربعة عشر شهراً من ولادة في تمام الحمل، تعاني امرأة عمرها 35 عاماً من نزف غير منتظم. hCG بقيمة 160 IU/L. يُظهر الرنين كتلة في عضلة الرحم بقطر 3 سم دون نقائل في التصنيف المرحلي. تُظهر الخزعة ورم الأرومة الغاذية في موضع المشيمة (PSTT). ما العلاج الأنسب؟",
 o: ["Single-agent methotrexate, as for low-risk GTN", "Hysterectomy", "Repeat suction evacuation", "Observation with monthly hCG", "Actinomycin D alone"],
 a: 1,
 r: ["PSTT is relatively chemoresistant, so methotrexate alone is inadequate.", "Right: PSTT arises from intermediate trophoblast, produces relatively little hCG (with hPL positivity on staining) and is relatively resistant to chemotherapy. Localised disease is treated by hysterectomy (the ovaries can usually be conserved). Metastatic disease, or an interval of more than 4 years from the last pregnancy, carries a worse prognosis and needs platinum-based chemotherapy as well.", "Evacuation does not remove a myometrial tumour.", "Observation is not appropriate for a malignant tumour.", "Single-agent chemotherapy is not effective for PSTT."],
@@ -31,6 +34,7 @@ s: "ورم موقع المشيمة (hCG منخفض، مقاوم للكيمياء
 },
 {
 q: "After suction evacuation of a complete hydatidiform mole, a woman's hCG became normal 49 days after evacuation. According to RCOG Green-top Guideline 38, how long should hCG monitoring continue?",
+qa: "بعد التفريغ بالشفط لحمل عنقودي كامل، عاد hCG لدى امرأة إلى الطبيعي بعد 49 يوماً من التفريغ. وفق دليل RCOG Green-top 38، كم يجب أن تستمر مراقبة hCG؟",
 o: ["Stop now, as hCG is normal", "Until 6 months after evacuation", "Until 6 months after hCG normalised", "One further sample 4 weeks later", "For 2 years"],
 a: 1,
 r: ["Follow-up continues after normalisation for complete moles.", "Right: for complete moles, if hCG normalises within 56 days of evacuation, monitoring continues until 6 months after evacuation; if it takes longer than 56 days, monitoring continues for 6 months after normalisation. For partial moles, follow-up ends once hCG is normal on two samples at least 4 weeks apart.", "That applies when hCG normalises more than 56 days after evacuation.", "That is the follow-up for a partial mole.", "Two years is not required."],
@@ -41,6 +45,7 @@ s: "عنقودي كامل: hCG طبيعي خلال 56 يوماً → متابع�
 },
 {
 q: "After evacuation of a complete mole, a woman's hCG is falling but not yet normal. She wants reliable contraception. According to RCOG Green-top Guideline 38, which advice is correct?",
+qa: "بعد تفريغ حمل عنقودي كامل، hCG لدى امرأة في انخفاض لكنه لم يصبح طبيعياً بعد. تريد مانع حمل موثوقاً. وفق دليل RCOG Green-top 38، أي نصيحة صحيحة؟",
 o: ["All hormonal contraception must be avoided until hCG is normal", "Hormonal contraception is fine; avoid an IUD until hCG is normal", "A copper IUD should be inserted now, as it is non-hormonal", "Only condoms can be used for 12 months", "The combined pill should be started only after 6 months"],
 a: 1,
 r: ["Older advice to avoid hormonal methods is no longer supported; they do not increase the risk of GTN.", "Right: RCOG advises that combined or progestogen-only hormonal contraception can be used safely after molar evacuation, including before hCG is normal. Intrauterine devices should not be inserted until hCG is normal because of the risk of uterine perforation if there is residual disease.", "An IUD should wait until hCG is normal.", "Effective hormonal methods are preferable to condoms alone.", "There is no need to wait 6 months."],
@@ -51,6 +56,7 @@ s: "بعد الحمل العنقودي: الوسائل الهرمونية آمن
 },
 {
 q: "A 30-year-old completed methotrexate treatment for low-risk gestational trophoblastic neoplasia 2 months ago, and her hCG is now normal. She asks when she can safely conceive. What does RCOG advise?",
+qa: "امرأة عمرها 30 عاماً أنهت قبل شهرين علاجاً بالميثوتريكسات لورم أرومة غاذية حملي منخفض الخطورة، وhCG لديها الآن طبيعي. تسأل متى يمكنها الحمل بأمان. بماذا تنصح RCOG؟",
 o: ["Immediately, as hCG is normal", "Wait 1 year after completing chemotherapy", "Wait 6 months after hCG normalises", "Wait 3 years", "Pregnancy is contraindicated after chemotherapy"],
 a: 1,
 r: ["A waiting period is advised to allow monitoring for relapse.", "Right: RCOG advises women to avoid pregnancy for 1 year after completing chemotherapy for GTN, mainly to allow hCG surveillance for relapse (most relapses occur in the first year) and to reduce any theoretical teratogenic risk. Fertility is generally preserved, and later pregnancies have outcomes similar to the general population.", "Six months after normalisation applies to hCG follow-up after a complete mole without chemotherapy.", "Three years is not necessary.", "Pregnancy is not contraindicated."],
@@ -61,6 +67,7 @@ s: "بعد كيمياء الورم الأرومي الغاذي → تجنبي ا
 },
 {
 q: "A woman with three first-trimester miscarriages is heterozygous for factor V Leiden. She has no personal history of thrombosis. She asks whether LMWH in her next pregnancy will improve her chance of a live birth. What does the evidence show?",
+qa: "امرأة لديها ثلاثة إجهاضات في الثلث الأول متغايرة الزيجوت للعامل الخامس لايدن. لا قصة خثار شخصية لديها. تسأل هل يحسّن الهيبارين منخفض الوزن الجزيئي في حملها القادم فرصتها في ولادة حية. ماذا يُظهر الدليل؟",
 o: ["LMWH increases live birth by about 20% in inherited thrombophilia", "No improvement in live birth (ALIFE2)", "Aspirin and LMWH together are proven to help all women with recurrent miscarriage", "Warfarin should be used instead of LMWH", "LMWH should be started before conception and continued to term to prevent miscarriage"],
 a: 1,
 r: ["The ALIFE2 trial found no difference in live birth.", "Right: in the ALIFE2 trial, LMWH in women with two or more pregnancy losses and confirmed inherited thrombophilia did not increase live birth rates. LMWH may still be indicated for VTE prophylaxis according to her overall risk assessment. This differs from antiphospholipid syndrome, where aspirin plus heparin is recommended.", "Combined aspirin and heparin is recommended for antiphospholipid syndrome, not for unexplained or thrombophilia-associated recurrent miscarriage.", "Warfarin is teratogenic in the first trimester.", "Preconception LMWH has no proven benefit for miscarriage prevention."],
@@ -71,6 +78,7 @@ s: "إجهاض متكرر مع أهبة خثارية وراثية → LMWH لا 
 },
 {
 q: "A woman with two first-trimester miscarriages has a 1.5 cm partial uterine septum on 3D ultrasound. She asks whether hysteroscopic resection will improve her chance of a live birth. Which statement best reflects current evidence?",
+qa: "امرأة لديها إجهاضان في الثلث الأول ولديها حاجز رحمي جزئي بطول 1.5 سم في التصوير ثلاثي الأبعاد. تسأل هل يحسّن الاستئصال بالتنظير الرحمي فرصتها في ولادة حية. أي عبارة تعكس الدليل الحالي على أفضل وجه؟",
 o: ["Resection doubles the live birth rate and is recommended for all", "Not shown to improve live birth (TRUST); decide individually", "Resection is contraindicated because it causes cervical weakness", "Septum resection should be done by laparotomy", "A septum does not affect pregnancy and needs no discussion"],
 a: 1,
 r: ["Randomised evidence does not support this.", "Right: in the TRUST randomised trial, hysteroscopic septum resection did not improve live birth rates in women with a septate uterus and a history of subfertility, pregnancy loss or preterm birth. RCOG (2023) advises that the evidence is uncertain, so the decision should be individualised after discussing risks and benefits.", "Hysteroscopic resection does not cause cervical weakness.", "Hysteroscopic resection is the standard technique when surgery is chosen.", "A septum is associated with adverse outcomes; the uncertainty is about whether resection helps."],
@@ -81,6 +89,7 @@ s: "حاجز رحمي مع إجهاض → الاستئصال لم يحسن ال�
 },
 {
 q: "At 8 weeks by dates, a transvaginal scan shows an intrauterine gestational sac with a mean sac diameter of 22 mm and no fetal pole or yolk sac. She has no pain or bleeding. What does NICE recommend?",
+qa: "في الأسبوع 8 حسب التاريخ، يُظهر التصوير المهبلي كيساً حملياً داخل الرحم متوسط قطره 22 مم دون قطب جنيني أو كيس محي. لا ألم ولا نزف لديها. بماذا توصي NICE؟",
 o: ["Diagnose miscarriage and offer management options", "Repeat the scan at least 7 days later", "Measure serum hCG and diagnose miscarriage if below 1,500 IU/L", "Diagnose miscarriage if a second sonographer agrees on the same day", "Give progesterone and rescan at 12 weeks"],
 a: 1,
 r: ["A mean sac diameter below 25 mm without a fetal pole does not meet the criteria for miscarriage.", "Right: NICE criteria: if the mean sac diameter is below 25 mm with no visible fetal pole, repeat the scan at least 7 days later before making a diagnosis. If it is 25 mm or more with no fetal pole, or the crown–rump length is 7 mm or more with no heartbeat, seek a second opinion or rescan at least 7 days later. Dating by last period can be unreliable.", "hCG levels do not diagnose miscarriage when an intrauterine sac is present.", "Same-day second opinion is used when MSD is 25 mm or more or CRL 7 mm or more.", "Progesterone is for women with bleeding and a previous miscarriage, not for an uncertain viability scan."],
@@ -91,6 +100,7 @@ s: "كيس <25 ملم دون قطب جنيني → أعد الفحص بعد 7 أ
 },
 {
 q: "One week after suction evacuation of a complete mole (pre-evacuation hCG 450,000 IU/L), ultrasound shows bilateral 8-cm multiloculated ovarian cysts. She has mild abdominal discomfort but no acute pain, and her hCG is falling. What is the most appropriate management?",
+qa: "بعد أسبوع من التفريغ بالشفط لحمل عنقودي كامل (hCG قبل التفريغ 450,000 IU/L)، يُظهر التصوير كيسات مبيضية متعددة الحجيرات بقطر 8 سم في الجانبين. لديها انزعاج بطني خفيف دون ألم حاد، وhCG في انخفاض. ما التدبير الأنسب؟",
 o: ["Laparoscopic bilateral cystectomy", "Conservative care; they regress as hCG falls", "Ultrasound-guided aspiration of both cysts", "Start the combined pill to suppress the cysts", "CA-125 and MRI to exclude ovarian malignancy"],
 a: 1,
 r: ["Surgery is reserved for torsion, rupture or haemorrhage.", "Right: theca-lutein cysts result from ovarian hyperstimulation by very high hCG. They regress over weeks to months as hCG falls. Management is conservative, with surgery only for complications such as torsion or rupture. Their presence is associated with a higher risk of post-molar GTN, so hCG follow-up is important.", "Aspiration is not routinely needed.", "The pill does not speed regression.", "The appearance and context are typical; malignancy work-up is not needed."],
@@ -101,6 +111,7 @@ s: "كيسات قرابية صفراء بعد الحمل العنقودي → ع
 },
 {
 q: "A 34-year-old has a persistently raised serum hCG (around 60 IU/L) over 3 months after a normal pregnancy. She is well, imaging is normal and she has been offered methotrexate. A urine hCG is negative. What is the most likely explanation and next step?",
+qa: "امرأة عمرها 34 عاماً لديها ارتفاع مستمر في hCG المصل (نحو 60 IU/L) لمدة 3 أشهر بعد حمل طبيعي. هي بخير، والتصوير طبيعي، وعُرض عليها الميثوتريكسات. hCG في البول سلبي. ما التفسير الأرجح والخطوة التالية؟",
 o: ["Early GTN; start methotrexate", "False-positive serum hCG; test with another assay and dilution", "Pituitary hCG; start the combined pill and recheck", "Ectopic pregnancy; diagnostic laparoscopy", "Renal failure; check creatinine"],
 a: 1,
 r: ["Treating a false-positive result exposes her to unnecessary chemotherapy.", "Right: heterophile antibodies can cause false-positive serum hCG ('phantom hCG'). Because these large antibodies are not filtered into urine, the urine hCG is negative, and serum results are inconsistent across assays and do not dilute linearly. Confirming this avoids unnecessary chemotherapy or surgery.", "Pituitary hCG occurs in perimenopausal women and is suppressible with oestrogen; it would usually also appear in urine.", "Imaging is normal and the urine test is negative.", "Renal failure can modestly raise hCG but would not explain a negative urine test with a well woman."],
@@ -111,6 +122,7 @@ s: "hCG مصلي مرتفع مع بولي سلبي وامرأة سليمة → �
 },
 {
 q: "A woman has an incomplete miscarriage at 9 weeks with retained products on ultrasound. She is stable and chooses medical management. Which regimen does NICE recommend?",
+qa: "امرأة لديها إجهاض ناقص في الأسبوع 9 مع بقايا حمل في التصوير. حالتها مستقرة وتختار التدبير الدوائي. أي نظام توصي به NICE؟",
 o: ["Mifepristone 200 mg, then misoprostol 800 µg 48 hours later", "Misoprostol 600 µg as a single dose", "Misoprostol 200 µg daily for 7 days", "Oxytocin infusion", "Methotrexate 50 mg/m² IM"],
 a: 1,
 r: ["Mifepristone plus misoprostol 800 µg is the NICE regimen for missed miscarriage.", "Right: for incomplete miscarriage, NICE recommends a single dose of misoprostol 600 µg (oral, sublingual or vaginal). She should take a urine pregnancy test 3 weeks later and return if it is positive. For missed miscarriage, mifepristone 200 mg followed 48 hours later by misoprostol 800 µg is recommended.", "Low daily doses are not effective.", "Oxytocin is not effective in the first trimester because of few oxytocin receptors.", "Methotrexate is for ectopic pregnancy, not miscarriage."],
@@ -121,6 +133,7 @@ s: "إجهاض غير تام → ميزوبروستول 600 مكغ جرعة وا
 },
 {
 q: "A stable, pain-free woman has a 20-mm tubal ectopic pregnancy without a heartbeat. Her hCG is 850 IU/L and she can return for follow-up. According to NICE, which management should be offered as an option?",
+qa: "امرأة مستقرة بلا ألم لديها حمل بوقي بقطر 20 مم دون نبض قلب. hCG لديها 850 IU/L ويمكنها العودة للمتابعة. وفق NICE، أي تدبير يجب أن يُعرض كخيار؟",
 o: ["Laparoscopic salpingectomy is mandatory", "Expectant management with hCG on days 2, 4 and 7", "Methotrexate is the only acceptable option", "Admit until the hCG is negative", "Salpingotomy to preserve the tube"],
 a: 1,
 r: ["Surgery is not mandatory in a stable woman with a small ectopic and low hCG.", "Right: NICE recommends offering expectant management to women who are clinically stable and pain-free with a tubal ectopic smaller than 35 mm, no visible heartbeat and hCG of 1,000 IU/L or less, who can return for follow-up (and considering it up to 1,500 IU/L). hCG is measured on days 2, 4 and 7; if it falls by 15% or more each time, continue weekly until negative. Outcomes are similar to methotrexate, with fewer side effects.", "Methotrexate is an option but not the only one.", "Inpatient care is not necessary.", "Salpingotomy is for women with contralateral tubal damage needing surgery."],
@@ -131,6 +144,7 @@ s: "حمل هاجر <35 ملم دون نبض وhCG ≤1,000 مع استقرار 
 },
 {
 q: "At 16 weeks, a 24-year-old has a BP of 158/104 mmHg, proteinuria (PCR 120 mg/mmol) and hyperemesis. She has no history of hypertension. What should the ultrasound be specifically assessed for?",
+qa: "في الأسبوع 16، لدى امرأة عمرها 24 عاماً ضغط دم 158/104 mmHg وبيلة بروتينية (نسبة البروتين إلى الكرياتينين 120 mg/mmol) وتقيؤ حملي مفرط. لا قصة ارتفاع ضغط لديها. عن أي شيء يجب أن يبحث التصوير بالأمواج فوق الصوتية تحديداً؟",
 o: ["Placental abruption", "Molar pregnancy (complete or partial)", "Fetal macrosomia", "Placenta accreta", "Twin-to-twin transfusion syndrome"],
 a: 1,
 r: ["Abruption does not cause hypertension and proteinuria at 16 weeks.", "Right: pre-eclampsia before 20 weeks is rare and should prompt a search for a hydatidiform mole (complete mole, or partial mole with triploidy), often with very high hCG, hyperemesis, an enlarged uterus and theca-lutein cysts. Other causes include antiphospholipid syndrome and underlying renal disease.", "Macrosomia is not relevant at 16 weeks.", "Placenta accreta does not cause early pre-eclampsia.", "TTTS is a monochorionic twin complication and does not cause maternal pre-eclampsia this early."],
@@ -141,6 +155,7 @@ s: "ما قبل ارتعاج قبل 20 أسبوعاً → ابحث عن حمل �
 },
 {
 q: "A woman with four unexplained first-trimester miscarriages, no bleeding currently, is 5 weeks pregnant. She asks whether to start vaginal progesterone now. What does the evidence show?",
+qa: "امرأة لديها أربعة إجهاضات غير مفسرة في الثلث الأول، ولا نزف حالياً، حامل في الأسبوع 5. تسأل هل تبدأ البروجسترون المهبلي الآن. ماذا يُظهر الدليل؟",
 o: ["Progesterone from 5 weeks is proven to improve live birth in all women with recurrent miscarriage", "No benefit from progesterone without bleeding (PROMISE)", "Progesterone causes congenital anomalies", "hCG injections are more effective than progesterone", "Progesterone should be given only after a heartbeat is seen"],
 a: 1,
 r: ["The PROMISE trial did not show benefit in women with unexplained recurrent miscarriage without bleeding.", "Right: PROMISE found that vaginal progesterone started in early pregnancy did not improve live birth in women with unexplained recurrent miscarriage. The later PRISM trial showed benefit only for women with bleeding in early pregnancy and at least one previous miscarriage, which is the basis for NICE's recommendation. She should be offered early pregnancy support and progesterone if bleeding occurs.", "Progesterone is not teratogenic at these doses.", "hCG supplementation is not recommended.", "Timing is not the issue; the evidence of benefit relates to bleeding."],

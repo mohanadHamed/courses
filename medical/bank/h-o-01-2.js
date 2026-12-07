@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-01", [
 {
 q: "A 35-year-old's cell-free DNA screening at 10 weeks returns 'no result' because of a low fetal fraction. Her BMI is 24 kg/m² and she takes no anticoagulants. What is the most appropriate advice?",
+qa: "عادت نتيجة مسح DNA الجنيني الحر لامرأة عمرها 35 عاماً في الأسبوع 10 «بلا نتيجة» بسبب انخفاض الجزء الجنيني. BMI لديها 24 kg/m² ولا تتناول مضادات تخثر. ما النصيحة الأنسب؟",
 o: ["Repeat cfDNA in 2 weeks, as a no-call carries no additional risk of aneuploidy", "Counsel about higher aneuploidy risk; offer scan and invasive test", "Offer combined screening instead and treat the result as low chance", "Reassure her, because low fetal fraction is usually due to maternal obesity", "Repeat cfDNA weekly until a result is obtained"],
 a: 1,
 r: ["A repeat test is reasonable for some women, but a no-call without an obvious cause carries a higher chance of aneuploidy and needs counselling.", "Right: low fetal fraction is associated with trisomies 13 and 18 and triploidy (small placentas), as well as with high BMI, early gestation and LMWH. Without an obvious cause, offer a detailed scan and diagnostic testing as well as the option of a repeat sample.", "Combined screening is an option but does not remove the increased chance; the result should not be assumed low.", "Her BMI is normal, so obesity does not explain it.", "Repeated sampling delays diagnosis."],
@@ -11,6 +12,7 @@ s: "عدم نتيجة NIPT لانخفاض الجزء الجنيني دون سب�
 },
 {
 q: "CVS at 12 weeks shows mosaic trisomy 16 in the cytotrophoblast. Amniocentesis at 16 weeks shows a normal 46,XX karyotype and uniparental disomy testing is negative. What is the most important implication for the rest of the pregnancy?",
+qa: "تُظهر عينة الزغابات المشيمية في الأسبوع 12 تثلثاً صبغياً 16 فسيفسائياً في الأرومة الغاذية الخلوية. يُظهر بزل السلى في الأسبوع 16 نمطاً نووياً طبيعياً 46,XX، وفحص الثنائية الصبغية أحادية الوالد سلبي. ما أهم ما يترتب على ذلك لبقية الحمل؟",
 o: ["No further action, as the normal amniocentesis excludes any fetal or placental problem", "Serial growth scans and pre-eclampsia surveillance", "Repeat amniocentesis at 24 weeks to exclude low-level mosaicism", "Offer termination as fetal trisomy 16 is likely", "Fetal blood sampling to confirm the karyotype"],
 a: 1,
 r: ["The fetus is chromosomally normal, but the abnormal placenta increases risks.", "Right: confined placental mosaicism (especially trisomy 16) is associated with fetal growth restriction, pre-eclampsia and stillbirth; aspirin and serial growth/Doppler surveillance are appropriate. UPD for chromosomes 6, 7, 11, 14, 15 and 20 matters for imprinting disorders.", "A normal amniocentesis is reassuring for the fetal karyotype.", "The amniocentesis is normal; termination for anomaly is also not permitted in Jordan.", "Not needed after a normal amniocentesis."],
@@ -21,6 +23,7 @@ s: "فسيفساء محصورة بالمشيمة (تثلث 16) مع بزل سل�
 },
 {
 q: "A 20-week scan shows a structural anomaly: an atrioventricular septal defect with a normal karyotype by QF-PCR for trisomies 13, 18 and 21. Which test should be offered next?",
+qa: "يُظهر تصوير الأسبوع 20 تشوهاً بنيوياً: عيب الحاجز الأذيني البطيني مع نمط نووي طبيعي بـ QF-PCR للتثلثات الصبغية 13 و18 و21. أي فحص يجب أن يُعرض تالياً؟",
 o: ["Full G-banded karyotype only", "Chromosomal microarray", "No further testing; QF-PCR is sufficient", "Whole-genome sequencing of both parents first", "Repeat QF-PCR at 24 weeks"],
 a: 1,
 r: ["Karyotype detects only large changes (about 5–10 Mb).", "Right: with a structural anomaly, chromosomal microarray detects pathogenic copy number variants in about 6% of fetuses with a normal karyotype; rapid prenatal exome sequencing is offered (NHS R21 criteria) when microarray is normal and the anomaly pattern suggests a monogenic cause.", "QF-PCR tests only the common aneuploidies.", "Parental sequencing is not the first step.", "Repeating the same test adds nothing."],
@@ -31,6 +34,7 @@ s: "تشوه بنيوي مع QF-PCR طبيعي → مصفوفة صبغية (ثم
 },
 {
 q: "At 21 weeks, a scan shows a lateral ventricle atrium of 11 mm (isolated mild ventriculomegaly), with otherwise normal anatomy. Which investigations are most appropriate?",
+qa: "في الأسبوع 21، يُظهر التصوير أذين البطين الجانبي بقطر 11 مم (توسع بطيني خفيف معزول)، مع تشريح طبيعي عدا ذلك. أي استقصاءات هي الأنسب؟",
 o: ["Reassure; isolated ventriculomegaly under 15 mm needs no further tests", "Neurosonography, microarray, CMV/toxoplasma serology and MRI", "Plan delivery at a neurosurgical centre for early ventriculoperitoneal shunting", "Repeat scan only at 36 weeks", "Maternal thrombophilia screening"],
 a: 1,
 r: ["Mild ventriculomegaly (10–15 mm) is associated with aneuploidy, infection and other brain anomalies, and needs work-up.", "Right: assess for associated anomalies (neurosonography and MRI, which detects additional anomalies in about 5–10%), offer genetic testing (microarray) and infection screening (CMV, toxoplasma), and serial scans for progression. Isolated mild ventriculomegaly with normal tests has a good outcome in about 90%.", "Not indicated.", "Progression must be assessed earlier.", "Not part of the standard work-up (consider for haemorrhage)."],
@@ -41,6 +45,7 @@ s: "اتساع بطينات خفيف معزول → تصوير عصبي مفصل
 },
 {
 q: "A 22-week scan shows transposition of the great arteries with an intact ventricular septum. The parents wish to continue the pregnancy. What is most important for delivery planning?",
+qa: "يُظهر تصوير الأسبوع 22 تبدل الشرايين الكبيرة مع حاجز بطيني سليم. يرغب الوالدان في استمرار الحمل. ما الأهم في التخطيط للولادة؟",
 o: ["Deliver at the local unit and transfer the baby to the cardiac centre if cyanosis develops", "Deliver near a cardiac centre; prostaglandin and septostomy ready", "Elective caesarean at 37 weeks to protect the heart", "Early delivery at 34 weeks", "No special planning; repair is at 6 months"],
 a: 1,
 r: ["Babies with TGA and a restrictive atrial septum can deteriorate within hours.", "Right: TGA is duct- and atrial-mixing-dependent; delivery near a paediatric cardiac centre allows prostaglandin E to keep the duct open and urgent balloon atrial septostomy if mixing is inadequate; arterial switch is done in the first weeks. Mode of delivery follows obstetric indications.", "Caesarean is not indicated for the heart lesion itself.", "Preterm birth worsens outcome.", "The arterial switch is performed in the first 2–3 weeks."],
@@ -51,6 +56,7 @@ s: "تبادل الشرايين الكبيرة → ولادة قرب مركز ق
 },
 {
 q: "A 13-week scan shows an exomphalos containing only bowel (no liver). The nuchal translucency is 2.1 mm. What is the most appropriate next step?",
+qa: "يُظهر تصوير الأسبوع 13 قيلة سرية لا تحوي إلا الأمعاء (بلا كبد). الشفافية القفوية 2.1 مم. ما الخطوة التالية الأنسب؟",
 o: ["Reassure; bowel-only exomphalos at 13 weeks is physiological and resolves", "Offer invasive testing; consider Beckwith–Wiedemann syndrome", "Plan an elective caesarean at 37 weeks", "Repeat scan at 20 weeks only", "Maternal serum AFP to confirm the diagnosis"],
 a: 1,
 r: ["Physiological herniation resolves by about 12 weeks (CRL 45 mm); persistent exomphalos at 13 weeks is pathological.", "Right: exomphalos (especially bowel-only) is associated with aneuploidy (mainly trisomy 18, also 13) in about 30–50% when detected early; offer invasive testing. Beckwith–Wiedemann syndrome (macroglossia, organomegaly, neonatal hypoglycaemia) is another association.", "Mode of delivery for exomphalos is usually vaginal unless large with liver.", "Delays diagnosis.", "Not diagnostic."],
@@ -61,6 +67,7 @@ s: "قيلة سرية (أمعاء فقط) → فحص غازي للشذوذ ال�
 },
 {
 q: "A woman's nephew has fragile X syndrome. She is found to carry a premutation of 90 CGG repeats in FMR1. She is 8 weeks pregnant with a male fetus. What is the best estimate of the risk that her son will have fragile X syndrome?",
+qa: "ابن أخت امرأة مصاب بمتلازمة الصبغي X الهش. وُجد أنها تحمل طفرة أولية من 90 تكراراً CGG في FMR1. هي حامل في الأسبوع 8 بجنين ذكر. ما أفضل تقدير لخطر إصابة ابنها بمتلازمة X الهش؟",
 o: ["Close to 0%, as expansion to a full mutation occurs only through fathers", "About 50%", "About 25%", "100%", "About 10%"],
 a: 1,
 r: ["Expansion to a full mutation occurs on maternal transmission, not paternal.", "Right: maternal premutations ≥90–100 repeats expand to a full mutation almost always when transmitted; each child has a 50% chance of inheriting the X with the expanded allele, so a son has about a 50% risk of fragile X syndrome. Smaller premutations (55–70) have a lower expansion risk.", "Not the correct calculation.", "Only half her children inherit that X.", "Underestimates the risk for this repeat size."],
@@ -71,6 +78,7 @@ s: "طفرة مسبقة كبيرة (90 تكراراً) لدى الأم → خط�
 },
 {
 q: "A known Duchenne muscular dystrophy carrier is 9 weeks pregnant and wants the earliest information about whether her fetus could be affected, while minimising procedure-related risk. What is the most appropriate first test?",
+qa: "حاملة معروفة لحثل دوشين العضلي حامل في الأسبوع 9 وتريد أبكر معلومة عن احتمال إصابة جنينها، مع تقليل الخطر المرتبط بالإجراء. ما الفحص الأول الأنسب؟",
 o: ["Amniocentesis at 15 weeks", "Cell-free DNA fetal sex determination now, then CVS only if the fetus is male", "CVS for all, regardless of fetal sex", "Detailed ultrasound at 12 weeks for muscle abnormalities", "Maternal CK level in pregnancy"],
 a: 1,
 r: ["Later and invasive for all.", "Right: in X-linked disorders, cfDNA fetal sexing from about 9 weeks avoids invasive testing for female fetuses (who are not affected, though 50% are carriers); CVS at 11–14 weeks with DMD mutation analysis is then offered for male fetuses (50% affected).", "Unnecessary invasive testing if the fetus is female.", "Ultrasound cannot detect DMD.", "Maternal CK does not indicate fetal status."],
@@ -81,6 +89,7 @@ s: "حاملة دوشين → تحديد جنس الجنين بالحمض الن
 },
 {
 q: "At 12 weeks, the NT is 4.2 mm. CVS shows a normal microarray. What further assessment is recommended?",
+qa: "في الأسبوع 12، الشفافية القفوية 4.2 مم. تُظهر عينة الزغابات المشيمية مصفوفة دقيقة طبيعية. أي تقييم إضافي يوصى به؟",
 o: ["No further assessment, because a normal microarray excludes significant pathology", "Detailed scans, fetal echo and Noonan/RASopathy testing", "Repeat NT at 14 weeks", "Maternal TORCH serology only", "Elective delivery at 37 weeks"],
 a: 1,
 r: ["Increased NT with a normal karyotype still carries increased risks.", "Right: NT ≥3.5 mm with normal chromosomes is associated with cardiac defects, genetic syndromes (especially Noonan syndrome and other RASopathies) and skeletal dysplasias; offer early and 20-week detailed scans, fetal echocardiography and targeted gene panel or exome testing.", "NT is measured at 11+2 to 14+1 weeks; repeating adds little.", "Not the main association.", "Not indicated."],
@@ -91,6 +100,7 @@ s: "شفافية قفوية ≥3.5 ملم مع مصفوفة طبيعية → ت�
 },
 {
 q: "A 20-week scan shows short, bowed long bones (below the 1st centile), a narrow bell-shaped thorax, frontal bossing and polyhydramnios. What is the most likely diagnosis?",
+qa: "يُظهر تصوير الأسبوع 20 عظاماً طويلة قصيرة مقوسة (تحت المئين الأول)، وصدراً ضيقاً جرسي الشكل، وبروز الجبهة، واستسقاء السلى. ما التشخيص الأرجح؟",
 o: ["Achondroplasia", "Thanatophoric dysplasia", "Osteogenesis imperfecta type I", "Constitutional small fetus", "Trisomy 21"],
 a: 1,
 r: ["Achondroplasia limb shortening usually becomes apparent after about 24 weeks and the thorax is not lethally narrow.", "Right: thanatophoric dysplasia (FGFR3 mutation, usually de novo) causes severe micromelia, a narrow thorax causing lethal pulmonary hypoplasia, macrocephaly (cloverleaf skull in type II) and polyhydramnios. Molecular confirmation helps counselling; recurrence risk is low.", "OI type I usually has mild or no prenatal findings; type II shows fractures and poorly mineralised bones.", "Severe micromelia with narrow thorax is pathological.", "Not associated with severe micromelia."],
@@ -101,6 +111,7 @@ s: "قصر أطراف شديد + صدر ضيق جرسي + زيادة سائل �
 },
 {
 q: "At 32 weeks, a scan shows bilateral renal pelvis anteroposterior diameter of 12 mm with calyceal dilatation and a normal bladder in a male fetus. What is the most appropriate plan?",
+qa: "في الأسبوع 32، يُظهر التصوير لدى جنين ذكر قطراً أمامياً خلفياً للحويضة الكلوية 12 مم في الجانبين مع توسع الكؤيسات ومثانة طبيعية. ما الخطة الأنسب؟",
 o: ["No follow-up, as renal pelvis dilatation in the third trimester is usually physiological", "Neonatal renal ultrasound after 48 hours and urology follow-up", "Immediate delivery to prevent renal damage", "Fetal vesicoamniotic shunt", "Repeat scan at 40 weeks only"],
 a: 1,
 r: ["APD ≥7 mm in the third trimester warrants postnatal assessment.", "Right: third-trimester APD ≥7 mm (moderate–severe with calyceal dilatation) needs postnatal ultrasound (after 48–72 hours, as early scans underestimate dilatation due to neonatal oliguria), and follow-up for PUJ obstruction or vesicoureteric reflux; antibiotic prophylaxis may be considered.", "Not indicated.", "Shunts are for lower urinary tract obstruction (megacystis), not upper tract dilatation.", "Postnatal assessment is needed."],
@@ -111,6 +122,7 @@ s: "توسع حويضة ثنائي ≥7 ملم في الثلث الأخير → 
 },
 {
 q: "A Jordanian couple both carry β-thalassaemia trait (identified at premarital screening). They are now 10 weeks pregnant. They ask about testing; they would not consider termination but want to prepare. Which statement is most accurate?",
+qa: "زوجان أردنيان كلاهما حامل لسمة β-ثلاسيميا (اكتُشفت في فحص ما قبل الزواج). هما الآن في الأسبوع 10 من الحمل. يسألان عن الفحص؛ لن يفكرا في إنهاء الحمل لكنهما يريدان الاستعداد. أي عبارة هي الأدق؟",
 o: ["Prenatal diagnosis is not possible, as β-thalassaemia only manifests after birth", "CVS at 11–14 weeks can diagnose it; plan care for a 25% risk", "Fetal ultrasound at 20 weeks reliably diagnoses β-thalassaemia major", "Cell-free DNA screening is the standard first test", "Testing is only possible by cordocentesis at 20 weeks"],
 a: 1,
 r: ["CVS or amniocentesis with DNA analysis can diagnose it.", "Right: each pregnancy has a 25% risk of β-thalassaemia major; CVS (11–14 weeks) or amniocentesis (from 15 weeks) with mutation analysis provides diagnosis. Even without termination, the result informs neonatal planning (cord blood HLA typing for a sibling, early transfusion care) and future PGT-M.", "β-thalassaemia major is usually normal on ultrasound before birth (unlike α-thalassaemia major, which causes hydrops).", "Non-invasive prenatal diagnosis for β-thalassaemia exists in research and some centres but is not standard.", "Cordocentesis is rarely needed now."],
@@ -121,6 +133,7 @@ s: "زوجان حاملان للثلاسيميا بيتا → خطر 25%؛ خز�
 },
 {
 q: "A 20-week scan shows a unilateral complete cleft lip and palate with otherwise normal anatomy. What is the most appropriate counselling and management?",
+qa: "يُظهر تصوير الأسبوع 20 شقاً كاملاً وحيد الجانب في الشفة والحنك مع تشريح طبيعي عدا ذلك. ما المشورة والتدبير الأنسب؟",
 o: ["No referral, as an isolated cleft lip and palate has no association with other conditions", "Cleft team referral, feeding advice and offer genetic testing", "Plan elective caesarean section", "Offer termination as the outcome is poor", "Repeat scan at 36 weeks before any discussion"],
 a: 1,
 r: ["Cleft lip and palate can be associated with chromosomal anomalies and syndromes, especially when other anomalies are present.", "Right: refer antenatally to the regional cleft team (specialist nurse for feeding advice; surgery typically lip at about 3 months and palate at 6–12 months); offer genetic testing, particularly if other anomalies are found or the cleft is bilateral/midline. Outcomes after repair are good.", "Not indicated.", "Outcome after repair is good; termination for anomaly is also not permitted in Jordan.", "Early counselling helps the family prepare."],
@@ -131,6 +144,7 @@ s: "شق شفة وحنك معزول → إحالة لفريق الشق + نصح 
 },
 {
 q: "At 23 weeks, an anomaly scan in a woman with a low-chance screening result shows an isolated echogenic intracardiac focus in the left ventricle. What is the recommended action under the NHS Fetal Anomaly Screening Programme?",
+qa: "في الأسبوع 23، يُظهر تصوير التشوهات لدى امرأة نتيجة مسحها منخفضة الاحتمال بؤرة صدوية معزولة داخل القلب في البطين الأيسر. ما الإجراء الموصى به وفق NHS Fetal Anomaly Screening Programme؟",
 o: ["Offer amniocentesis", "No further action; it is a normal variant when isolated", "Fetal echocardiography", "Repeat scan at 28 weeks", "Offer cfDNA screening"],
 a: 1,
 r: ["Not indicated for an isolated soft marker with low-chance screening.", "Right: FASP: isolated echogenic foci, choroid plexus cysts and two-vessel cord (with normal anatomy) are not reported as markers or are not used to adjust the chance of trisomy 21 when screening is low-chance.", "Not indicated for an isolated echogenic focus.", "Not needed.", "Not recommended."],
@@ -141,6 +155,7 @@ s: "بؤرة صدوية داخل القلب معزولة مع تحرٍ منخف�
 },
 {
 q: "At 12 weeks, an anembryonic-appearing scan shows a large placenta with multiple cystic spaces and a live but growth-restricted fetus. Maternal hCG is very high. Karyotype is 69,XXY. Which statement is correct?",
+qa: "في الأسبوع 12، يُظهر تصوير يبدو بلا مضغة مشيمة كبيرة بمسافات كيسية متعددة وجنيناً حياً متحدد النمو. hCG لدى الأم مرتفع جداً. النمط النووي 69,XXY. أي عبارة صحيحة؟",
 o: ["This is a complete mole and the fetus is euploid", "Digynic triploidy; it carries no maternal risk", "Diandric triploidy; risk of early pre-eclampsia and GTN", "This is mosaic trisomy 13 confined to the placenta, with a normal fetus", "The pregnancy will likely reach term with a normal outcome"],
 a: 2,
 r: ["Complete moles have no fetus and are diploid.", "Digynic triploidy (extra maternal set) shows a small placenta and severe asymmetric FGR, with low hCG.", "Right: diandric triploidy (extra paternal set) produces a partial mole: large cystic placenta and high hCG, with risks of early-onset pre-eclampsia, hyperthyroidism and GTN; hCG follow-up is needed after the pregnancy ends.", "The karyotype shows triploidy, not trisomy 13.", "Triploidy is lethal; most end in miscarriage or stillbirth."],

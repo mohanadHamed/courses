@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-11", [
 {
 q: "Two hours after hysteroscopic myomectomy using 1.5% glycine, a 42-year-old is confused and vomiting and has a brief seizure. Serum sodium is 117 mmol/L; it was 139 mmol/L before surgery. What is the most appropriate treatment?",
+qa: "بعد ساعتين من استئصال ورم ليفي بالتنظير الرحمي باستخدام الغليسين 1.5%، امرأة عمرها 42 عاماً مشوشة وتتقيأ وأصيبت باختلاج قصير. صوديوم المصل 117 mmol/L؛ وكان 139 mmol/L قبل الجراحة. ما العلاج الأنسب؟",
 o: ["Fluid restriction to 1 litre a day and recheck sodium in 12 hours", "150-mL boluses of 3% saline; aim for a 5 mmol/L rise", "1 litre of 0.9% saline over 1 hour", "Furosemide", "Correct sodium to 135 mmol/L within 6 hours with continuous hypertonic saline"],
 a: 1,
 r: ["Fluid restriction is too slow for severe symptoms such as seizures.", "Right: acute hyponatraemia with severe symptoms (seizure, confusion, vomiting) is treated with 150 mL of 3% saline over about 20 minutes, repeated (usually up to three times) with sodium checks, until symptoms improve or sodium has risen by about 5 mmol/L. The total rise should not exceed 10 mmol/L in the first 24 hours, to avoid osmotic demyelination. Management is in a high-dependency setting with input from senior clinicians.", "Isotonic saline raises sodium too little and adds volume.", "Furosemide alone does not correct severe symptomatic hyponatraemia.", "Rapid full correction risks osmotic demyelination."],
@@ -11,6 +12,7 @@ s: "نقص صوديوم عرضي شديد بعد تنظير بالغلايسين
 },
 {
 q: "During abdominal hysterectomy for a large cervical fibroid, the right ureter is found to be completely transected about 3 cm above the bladder. The woman is stable. What is the most appropriate repair?",
+qa: "خلال استئصال رحم بطني لورم ليفي عنقي كبير، وُجد الحالب الأيمن مقطوعاً تماماً على بعد نحو 3 سم فوق المثانة. المرأة مستقرة. ما الإصلاح الأنسب؟",
 o: ["End-to-end ureteroureterostomy over a stent at the site of injury", "Reimplantation into the bladder with a psoas hitch", "Ligate the ureter and place a nephrostomy", "Leave it", "Transureteroureterostomy to the left ureter as the routine first choice"],
 a: 1,
 r: ["End-to-end repair is preferred for upper and mid-ureteric injuries; close to the bladder, the distal stump has a poor blood supply and anastomosis is under tension.", "Right: injuries to the distal ureter (within about 4–5 cm of the bladder) are best repaired by ureteroneocystostomy: reimplanting the ureter into the bladder, with a psoas hitch (or Boari flap) to give a tension-free repair, over a double-J stent and with a urinary catheter. A urologist should be called. Recognising the injury at the time of surgery gives much better results than delayed diagnosis.", "Ligation with nephrostomy is a damage-control measure only for an unstable patient.", "An unrepaired ureter leads to urinoma, fistula or loss of the kidney.", "Transureteroureterostomy puts the other kidney at risk and is rarely used."],
@@ -21,6 +23,7 @@ s: "قطع الحالب البعيد قرب المثانة: زرعه في الم
 },
 {
 q: "At closed laparoscopic entry, the Veress needle is inserted at the umbilicus. Aspiration produces faeculent fluid, and the opening pressure is high. What is the most appropriate action?",
+qa: "عند الدخول المغلق بالمنظار، تُدخل إبرة Veress عند السرة. يعطي الشفط سائلاً برازياً، وضغط الفتح مرتفع. ما الإجراء الأنسب؟",
 o: ["Withdraw the needle at once and try again at the same site", "Leave the needle; enter at Palmer's point and inspect", "Convert to laparotomy and resect the affected bowel", "Insufflate", "Abandon the procedure, start antibiotics and observe for peritonitis on the ward"],
 a: 1,
 r: ["Withdrawing at once loses the site of injury and repeats the risk.", "Right: if the Veress needle enters bowel, it is left in place to mark the injury, and entry is made at an alternative site such as Palmer's point (left upper quadrant), usually by an open or direct-vision approach. The injury is then inspected. A small needle puncture without a tear or leakage often needs no repair, whereas a trocar injury or tear needs suturing, by laparoscopy or laparotomy, with a general surgeon if necessary.", "Laparotomy and resection are not needed for most needle punctures.", "Insufflating into bowel causes distension and contamination.", "Abandoning without inspection risks missed injury and peritonitis."],
@@ -31,6 +34,7 @@ s: "إبرة Veress في الأمعاء: اتركها مكانها، ادخل م
 },
 {
 q: "Four months after abdominal hysterectomy through a Pfannenstiel incision, a 45-year-old has burning pain at the lateral end of the scar, radiating to the labium majus and inner thigh. It is worse on standing upright and hip extension. Pressing a point medial to the anterior superior iliac spine reproduces it. What is the most appropriate next step?",
+qa: "بعد أربعة أشهر من استئصال رحم بطني عبر شق Pfannenstiel، لدى امرأة عمرها 45 عاماً ألم حارق في الطرف الجانبي للندبة ينتشر إلى الشفر الكبير والفخذ من الداخل. يسوء بالوقوف منتصبة وبمد الورك. الضغط على نقطة إنسية للشوك الحرقفي الأمامي العلوي يعيد الألم. ما الخطوة التالية الأنسب؟",
 o: ["CT of the abdomen and pelvis to look for an abscess before any treatment", "Ultrasound-guided ilioinguinal nerve block", "Re-explore the wound at once and excise the scar", "Reassure", "Long-term opioids, as postoperative pain always settles by 12 months"],
 a: 1,
 r: ["Imaging is not the first step when the clinical picture is of nerve entrapment.", "Right: burning pain at the lateral end of a Pfannenstiel scar, radiating to the labium majus, mons and inner thigh, with a trigger point and worse with hip extension, suggests ilioinguinal or iliohypogastric nerve entrapment (by suture or scar). The lateral fascial closure can catch these nerves. An ultrasound-guided nerve block with local anaesthetic (with or without steroid) both confirms and treats it; neuropathic agents can help, and neurectomy is reserved for refractory cases.", "Surgery is for cases that fail nerve blocks.", "The pain is real and treatable.", "Opioids are not suitable for neuropathic pain long-term."],
@@ -41,6 +45,7 @@ s: "ألم حارق عند طرف ندبة Pfannenstiel إلى الشفر وال
 },
 {
 q: "A 63-year-old with an implantable cardioverter-defibrillator (ICD) is listed for laparoscopic hysterectomy. Which perioperative plan is most appropriate?",
+qa: "امرأة عمرها 63 عاماً لديها مزيل رجفان قلبي قابل للزرع (ICD) مدرجة لاستئصال رحم بالمنظار. أي خطة حول الجراحة هي الأنسب؟",
 o: ["No precautions; modern ICDs are fully shielded from diathermy", "Suspend ICD shocks, use bipolar energy, then recheck", "Use monopolar diathermy with the return electrode on the chest near the device", "Remove the ICD", "Avoid all energy devices and tie every vessel, because any current reprograms the ICD permanently"],
 a: 1,
 r: ["Electromagnetic interference from monopolar diathermy can still trigger inappropriate shocks.", "Right: monopolar diathermy can be sensed by an ICD as ventricular fibrillation and trigger an inappropriate shock. Before surgery, the cardiac device team suspends tachy-therapies (by reprogramming or a magnet, as advised), with external defibrillator pads on and monitoring. Bipolar or ultrasonic energy is preferred; if monopolar is needed, use short bursts with the return electrode placed so the current path runs away from the device. The ICD is rechecked and reactivated after surgery.", "This would draw the current path through the device.", "The device does not need removal.", "Energy devices can be used safely with precautions."],
@@ -51,6 +56,7 @@ s: "مزيل رجفان مزروع وجراحة: علّق الصدمات مع ل
 },
 {
 q: "Eight weeks after total laparoscopic hysterectomy, a 44-year-old has sudden pelvic pain and a feeling of 'something coming down' after intercourse. Examination shows small bowel protruding through the vaginal vault. What is the most appropriate management?",
+qa: "بعد ثمانية أسابيع من استئصال الرحم الكامل بالمنظار، لدى امرأة عمرها 44 عاماً ألم حوضي مفاجئ وإحساس بأن «شيئاً ينزل» بعد الجماع. يُظهر الفحص أمعاء دقيقة بارزة عبر قبوة المهبل. ما التدبير الأنسب؟",
 o: ["Reduce the bowel, pack the vagina and review in clinic in a week", "Cover with warm moist packs; urgent surgical repair", "Antibiotics and bed rest", "Pessary", "Repair the vault under local anaesthetic in the clinic without inspecting the bowel"],
 a: 1,
 r: ["Blind reduction without inspection risks missing ischaemic or injured bowel.", "Right: vaginal vault dehiscence with evisceration is a surgical emergency. The bowel is covered with warm, moist packs, she is placed supine, resuscitated and given antibiotics, and she goes to theatre urgently. The bowel is inspected (by laparoscopy or laparotomy, sometimes vaginally) and resected if non-viable, and the vault is repaired. It is more common after total laparoscopic hysterectomy (thermal damage at colpotomy) and is often triggered by intercourse.", "Conservative treatment ignores the risk of bowel ischaemia.", "A pessary has no place here.", "The bowel must be inspected for viability."],
@@ -61,6 +67,7 @@ s: "تفزر قبة المهبل مع خروج الأمعاء: كمادات رط
 },
 {
 q: "At the end of an abdominal hysterectomy, the closing count shows one small swab missing. The scrub team has searched the floor, bins and drapes, and the surgeon has examined the wound and abdomen without finding it. What should happen next?",
+qa: "في نهاية استئصال رحم بطني، يُظهر العد الختامي فقدان شاش صغير واحد. بحث فريق التعقيم في الأرض والسلال والأغطية، وفحص الجراح الجرح والبطن دون أن يجده. ماذا يجب أن يحدث بعد ذلك؟",
 o: ["Close the abdomen and X-ray only if she develops symptoms", "Intraoperative X-ray before she leaves theatre", "Close and record the discrepancy; no further action", "CT in 6 weeks", "Assume a counting error, since swabs cannot be lost in a closed abdomen"],
 a: 1,
 r: ["Waiting for symptoms risks a retained swab, with abscess, fistula or obstruction.", "Right: when a count discrepancy persists after a full search, an X-ray (swabs contain a radio-opaque marker) is taken before the patient leaves theatre, and the incident is recorded and reported. A retained foreign object after surgery is an NHS 'never event'. If the item is seen, it is retrieved before the patient leaves.", "Recording alone does not exclude a retained swab.", "Delaying imaging risks complications and further surgery.", "Counting errors must not be assumed."],
@@ -71,6 +78,7 @@ s: "نقص عد الشاش بعد بحث كامل: صورة أشعة أثناء 
 },
 {
 q: "A 6-year-old girl has spotting of blood on her underwear for 2 days. Examination shows a soft, red-purple, doughnut-shaped mass around the urethral meatus, separate from the hymen and vagina, with a central opening through which she passes urine. What is the most likely diagnosis and treatment?",
+qa: "طفلة عمرها 6 سنوات لديها تبقيع دموي على ملابسها الداخلية منذ يومين. يُظهر الفحص كتلة طرية حمراء أرجوانية على شكل حلقة حول الصماخ الإحليلي، منفصلة عن غشاء البكارة والمهبل، لها فتحة مركزية تتبول منها. ما التشخيص الأرجح والعلاج؟",
 o: ["Sarcoma botryoides; examination under anaesthesia and biopsy", "Urethral prolapse; sitz baths and topical oestrogen", "Genital injury from sexual abuse; police referral before any treatment", "Ureterocele", "Vaginal foreign body; vaginoscopy and removal under general anaesthesia"],
 a: 1,
 r: ["Sarcoma botryoides arises from the vaginal wall as grape-like clusters, not a ring around the urethra.", "Right: urethral prolapse is a circumferential eversion of urethral mucosa that forms a doughnut-shaped mass around the meatus, with the urethral opening at its centre. It is most common in prepubertal girls (especially of African heritage) and presents with bleeding or spotting. Treatment is sitz baths and topical oestrogen cream for about 2 weeks; excision is needed if the tissue is necrotic or the prolapse persists.", "Abuse should always be considered, but this appearance has a specific benign cause.", "A ureterocele prolapses through the meatus as a cystic mass but does not form a ring with the urethra at the centre.", "A foreign body does not cause a mass around the urethra."],
@@ -81,6 +89,7 @@ s: "كتلة حمراء على شكل كعكة حول صماخ الإحليل ف
 },
 {
 q: "A 38-year-old consented to laparoscopic ovarian cystectomy for a presumed 6-cm endometrioma. At laparoscopy, the cyst has surface papillary excrescences and there are omental nodules and ascites. What is the most appropriate action?",
+qa: "امرأة عمرها 38 عاماً وافقت على استئصال كيس مبيضي بالمنظار لكيس بطانة رحم مفترض بقطر 6 سم. في التنظير، على سطح الكيس نتوءات حليمية، وتوجد عقيدات في الثرب وحبن. ما الإجراء الأنسب؟",
 o: ["Proceed to bilateral salpingo-oophorectomy and omentectomy now, since cancer surgery is in her interest", "Washings and biopsies, then refer to gynae-oncology", "Remove the cyst laparoscopically as consented", "Stop", "Drain the cyst to confirm the diagnosis, then complete the cystectomy"],
 a: 1,
 r: ["Extensive surgery was not consented to and should be planned by a gynae-oncology team after full staging.", "Right: when unexpected suspected malignancy is found, the surgeon should avoid rupturing the cyst, take peritoneal washings or ascites for cytology, biopsy an omental deposit for histology, photograph and document the findings, and close. She is then counselled and referred to the gynae-oncology MDT for staging and planned surgery. This respects her consent and gives the best oncological outcome.", "Cystectomy risks rupture and spill of a probable cancer.", "Stopping without washings and biopsy loses a chance to confirm the diagnosis.", "Draining a suspected malignant cyst spills tumour cells."],
@@ -91,6 +100,7 @@ s: "خباثة مشتبهة غير متوقعة بالمنظار: غسالة و�
 },
 {
 q: "A 7-year-old girl disclosed sexual abuse by a relative 3 weeks ago. Examination by a trained paediatrician shows a normal hymen and normal anogenital findings. What is the correct interpretation?",
+qa: "كشفت طفلة عمرها 7 سنوات عن اعتداء جنسي من أحد الأقارب قبل 3 أسابيع. يُظهر الفحص من طبيب أطفال مدرب غشاء بكارة طبيعياً وموجودات شرجية تناسلية طبيعية. ما التفسير الصحيح؟",
 o: ["Abuse is excluded, because penetration always leaves a hymenal tear", "Normal findings do not exclude abuse", "A speculum examination under anaesthesia is needed to confirm", "Unknown", "Measuring the hymenal opening diameter can prove or disprove penetration"],
 a: 1,
 r: ["Many children with confirmed abuse, including penetration, have normal examinations.", "Right: most children who have been sexually abused have normal anogenital examinations, especially when examined days or weeks later, because injuries heal quickly and many forms of abuse leave no injury. The child's disclosure is the most important evidence. Safeguarding referral, forensic and STI testing as appropriate, and support proceed whatever the examination shows (RCPCH guidance).", "Speculum examination is not used in prepubertal children to look for abuse.", "Normal findings have a clear interpretation: they neither confirm nor exclude abuse.", "Hymenal opening size varies widely and does not prove or disprove penetration."],
@@ -101,6 +111,7 @@ s: "الفحص الطبيعي لا ينفي الإساءة الجنسية للط
 },
 {
 q: "A 15-year-old asks for labiaplasty because she dislikes the appearance of her labia minora, which extend beyond the labia majora. She has no pain, infection or functional problems. What is the most appropriate response?",
+qa: "فتاة عمرها 15 عاماً تطلب رأب الشفرين لأنها لا تحب مظهر شفريها الصغيرين اللذين يمتدان خارج الشفرين الكبيرين. لا ألم ولا عدوى ولا مشكلات وظيفية لديها. ما الاستجابة الأنسب؟",
 o: ["Refer for labiaplasty, as cosmetic surgery is safe at any age with parental consent", "Explain normal variation and do not operate before 18", "Offer surgery once she is 16", "Topical steroid", "Advise surgery now, before the labia grow further during puberty"],
 a: 1,
 r: ["Parental consent does not make cosmetic genital surgery appropriate in an adolescent.", "Right: labia minora vary widely, and genital development continues through adolescence. RCOG and BritSPAG advise against labiaplasty in girls under 18, except for rare functional problems. Management is information about normal anatomy (including images of the range of normal), reassurance, and assessment of distress, with psychological support or screening for body dysmorphic disorder where needed. In the UK, cosmetic genital surgery on under-18s also raises legal concerns.", "Sixteen is not a threshold for this surgery.", "There is no skin disease to treat.", "Operating during development is not advised."],
@@ -111,6 +122,7 @@ s: "طلب رأب الشفرين في سن 15 دون مشكلة وظيفية: ا
 },
 {
 q: "A woman is under general anaesthesia for laparoscopic hysterectomy. A medical student asks to perform a bimanual pelvic examination for teaching. The consent form mentions only the hysterectomy. What is correct?",
+qa: "امرأة تحت التخدير العام لاستئصال رحم بالمنظار. يطلب طالب طب إجراء فحص حوضي ثنائي اليد للتعلم. نموذج الموافقة لا يذكر إلا استئصال الرحم. ما الصحيح؟",
 o: ["It is allowed, because teaching examinations are covered by general consent to surgery", "Only with her explicit prior consent for this", "Allowed if the consultant supervises", "Allowed", "Allowed if a chaperone is present and it is recorded in the notes afterwards"],
 a: 1,
 r: ["General consent to surgery does not cover examinations for teaching.", "Right: GMC guidance requires explicit, prior consent for any intimate examination under anaesthesia that is not part of the planned procedure, including examinations by students for training. The woman must have been told who would examine her and why, and been free to refuse. Without that consent the examination must not happen, whatever the supervision.", "Supervision does not replace consent.", "Without consent it is not allowed.", "A chaperone and documentation do not make an unconsented examination lawful."],
@@ -121,6 +133,7 @@ s: "الفحص الحميم تحت التخدير للتعليم: يحتاج م�
 },
 {
 q: "A woman with a BMI of 48 kg/m² needs a diagnostic laparoscopy. The surgeon plans closed umbilical entry. How should the Veress needle be inserted?",
+qa: "امرأة BMI لديها 48 kg/m² تحتاج إلى تنظير بطن تشخيصي. يخطط الجراح للدخول المغلق عبر السرة. كيف يجب إدخال إبرة Veress؟",
 o: ["At 45 degrees towards the pelvis, as for women of normal weight", "Vertically (about 90 degrees) at the umbilicus", "Suprapubically in the midline", "Laterally", "At 30 degrees from the lowest point of the pannus, below the umbilicus"],
 a: 1,
 r: ["A 45-degree angle in a very obese woman often fails to reach the peritoneal cavity, causing pre-peritoneal insufflation.", "Right: in very obese women, the abdominal wall is thinnest at the umbilicus, where skin, fascia and peritoneum come together, but the umbilicus lies lower relative to the aortic bifurcation. RCOG guidance advises inserting the Veress needle vertically (about 90 degrees) at the umbilicus, which reaches the cavity with the shortest path. Palmer's point or an open technique are alternatives; a longer needle may be needed.", "Suprapubic entry risks the bladder and goes through thick tissue.", "Lateral entry risks the inferior epigastric vessels.", "The pannus is the thickest part of the wall and displaces the anatomy."],
@@ -131,6 +144,7 @@ s: "مدخل المنظار مع البدانة الشديدة: إبرة Veress 
 },
 {
 q: "A 12-year-old has a ruptured haemorrhagic ovarian cyst with ongoing intra-abdominal bleeding. Her haemoglobin is 58 g/L and she is hypotensive. Her parents are Jehovah's Witnesses and refuse blood transfusion. What is the correct approach?",
+qa: "فتاة عمرها 12 عاماً لديها كيس مبيضي نزفي متمزق مع نزف مستمر داخل البطن. خضابها 58 g/L وضغطها منخفض. والداها من شهود يهوه ويرفضان نقل الدم. ما النهج الصحيح؟",
 o: ["Respect the parents' refusal; give only crystalloids, whatever the outcome", "Give blood to save her life; seek legal advice", "Wait for a court order before any transfusion, even if she deteriorates", "Ask her alone", "Transfer her to another hospital whose doctors accept the parents' wishes"],
 a: 1,
 r: ["Parents cannot refuse life-saving treatment for their child.", "Right: in an emergency where transfusion is needed to prevent death or serious harm to a child, clinicians can give blood in the child's best interests despite parental refusal, documenting the reasons. When time allows, the hospital's legal team seeks a court order (a specific issue order). Blood-sparing measures (cell salvage, tranexamic acid) should be used, and the family treated with respect and kept informed.", "Treatment should not wait for a court when her life is at risk.", "A child of 12 is unlikely to have competence to refuse life-saving treatment, and her refusal could be overridden anyway.", "Transfer delays care and does not solve the issue."],
@@ -141,6 +155,7 @@ s: "طفلة تحتاج نقل دم منقذاً والوالدان يرفضان
 },
 {
 q: "During hysterectomy for a 20-week-size fibroid uterus, a 47-year-old has massive haemorrhage. After 10 units of red cells, she has diffuse oozing from all raw surfaces, temperature 34.6 °C, pH 7.08 and INR 2.3. What is the most appropriate surgical strategy?",
+qa: "خلال استئصال رحم ليفي بحجم حمل 20 أسبوعاً، تصاب امرأة عمرها 47 عاماً بنزف كثيف. بعد 10 وحدات من الكريات الحمر، لديها نز منتشر من كل السطوح المكشوفة، وحرارة 34.6 °م، وpH 7.08 وINR 2.3. ما الاستراتيجية الجراحية الأنسب؟",
 o: ["Continue until every bleeding point has been found and ligated, whatever the time taken", "Pack, close temporarily, ICU; relook in 24–48 hours", "Bilateral internal iliac artery ligation, then close the abdomen definitively", "Stop", "Give recombinant factor VIIa and continue the dissection as planned"],
 a: 1,
 r: ["Prolonged surgery worsens the 'lethal triad' of hypothermia, acidosis and coagulopathy.", "Right: hypothermia, acidosis and coagulopathy (the lethal triad) mean that further surgery will worsen bleeding. Damage-control surgery is indicated: control major bleeding, pack the pelvis firmly, close temporarily, and transfer to ICU for warming, correction of acidosis and coagulopathy (blood products in fixed ratio, fibrinogen, calcium). She returns to theatre for pack removal and definitive repair in 24–48 hours. Interventional radiology can help.", "Internal iliac ligation is unlikely to stop diffuse coagulopathic oozing, and definitive closure is premature.", "Stopping without haemostasis is not acceptable.", "Recombinant factor VIIa does not work well in acidosis and hypothermia and is not first-line."],

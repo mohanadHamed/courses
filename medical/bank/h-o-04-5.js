@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-04", [
 {
 q: "A 31-year-old with obesity has taken tirzepatide for weight loss for 3 months, with recent dose increases. She uses the combined oral contraceptive pill and plans to try for a baby in about 6 months. What is the most appropriate advice?",
+qa: "امرأة عمرها 31 عاماً لديها بدانة تتناول التيرزيباتيد لإنقاص الوزن منذ 3 أشهر، مع زيادات حديثة في الجرعة. تستخدم الحبوب الفموية المركبة وتخطط لمحاولة الحمل بعد نحو 6 أشهر. ما النصيحة الأنسب؟",
 o: ["The pill is fully effective with tirzepatide, and she can conceive while on it", "Non-oral or added barrier method; stop it ≥1 month before trying", "Stop the pill now; tirzepatide itself prevents ovulation", "Nothing needed", "Continue tirzepatide in pregnancy, as weight loss reduces pre-eclampsia"],
 a: 1,
 r: ["Tirzepatide can reduce the effectiveness of oral contraceptives.", "Right: tirzepatide slows gastric emptying and can reduce absorption of oral contraceptives, especially after starting and after each dose increase. The MHRA advises women with overweight or obesity to switch to a non-oral method or add a barrier method for 4 weeks after starting and after each dose increase. GLP-1 based drugs are not used in pregnancy because of limited safety data; tirzepatide should be stopped at least 1 month, and semaglutide at least 2 months, before trying to conceive.", "Tirzepatide is not a contraceptive, and weight loss may restore fertility.", "Advice is needed for both contraception and conception.", "These drugs are not recommended in pregnancy."],
@@ -11,6 +12,7 @@ s: "تيرزيباتيد: قد يقلل فعالية الحبوب الفموية
 },
 {
 q: "A woman receives radioactive iodine for Graves' disease. A pregnancy test before treatment was negative, but she is later found to have been 6 weeks pregnant at the time. She wants to continue the pregnancy. What is the most accurate counselling?",
+qa: "تلقت امرأة اليود المشع لداء غريفز. كان اختبار الحمل قبل العلاج سلبياً، لكن تبين لاحقاً أنها كانت حاملاً في الأسبوع 6 حينها. تريد استمرار الحمل. ما المشورة الأدق؟",
 o: ["The fetal thyroid will certainly be destroyed, and the baby will be hypothyroid", "Low fetal thyroid risk before 10–12 weeks; check baby's thyroid", "The radiation dose to the fetus causes major malformations in most cases", "No follow-up", "Give the mother high-dose potassium iodide for 6 months to protect the fetus"],
 a: 1,
 r: ["The fetal thyroid does not trap iodine until about 10–12 weeks.", "Right: the fetal thyroid begins to concentrate iodine at about 10–12 weeks, so radioactive iodine given before then carries a low risk of fetal thyroid ablation. The whole-body fetal radiation dose from a therapeutic dose is small and does not usually justify concern about malformations. After 12 weeks, fetal hypothyroidism is a real risk. Neonatal thyroid function should be checked, and the mother's thyroid status and TRAb monitored.", "The fetal radiation dose is low and not associated with major malformations at this stage.", "The baby's thyroid function should be checked.", "Potassium iodide given much later has no role and may cause fetal goitre."],
@@ -21,6 +23,7 @@ s: "يود مشع في الأسبوع 6 دون معرفة الحمل: خطر م�
 },
 {
 q: "At her booking visit at 10 weeks, a 36-year-old with a BMI of 34 kg/m² and a family history of type 2 diabetes has an HbA1c of 52 mmol/mol. She has no known diabetes. What is the most appropriate management?",
+qa: "في زيارة الحجز في الأسبوع 10، HbA1c لدى امرأة عمرها 36 عاماً BMI لديها 34 kg/m² وفي عائلتها سكري نوع 2 هو 52 mmol/mol. لا سكري معروف لديها. ما التدبير الأنسب؟",
 o: ["Repeat HbA1c at 28 weeks before deciding on treatment", "Manage as pre-existing (overt) diabetes now", "OGTT at 24–28 weeks as for gestational diabetes", "Diet only", "Reassure; HbA1c is unreliable in pregnancy and this level is normal"],
 a: 1,
 r: ["Waiting delays treatment of a woman with probable pre-existing diabetes.", "Right: an HbA1c of 48 mmol/mol (6.5%) or more early in pregnancy indicates overt (pre-existing) diabetes, usually undiagnosed type 2 diabetes. She should be managed as for pre-existing diabetes: joint diabetes antenatal care, glucose monitoring and treatment, retinal and renal assessment, folic acid 5 mg, aspirin from 12 weeks, a detailed fetal cardiac scan and serial growth scans. Her risk of congenital anomalies is higher than in gestational diabetes.", "An OGTT later would only confirm what is already known and delay care.", "Diet alone may not be enough, and she needs full pre-existing diabetes care.", "HbA1c falls slightly in pregnancy; 52 mmol/mol is clearly abnormal."],
@@ -31,6 +34,7 @@ s: "HbA1c ≥48 ملمول/مول في بداية الحمل: سكري صريح 
 },
 {
 q: "A woman with type 1 diabetes has good glucose control, a normally grown fetus and no complications. According to NICE NG3, when should birth be advised?",
+qa: "امرأة لديها سكري نوع 1 مع ضبط جيد للسكر، وجنين طبيعي النمو، ودون مضاعفات. حسب NICE NG3، متى يجب النصح بالولادة؟",
 o: ["At 40+0 to 41+0 weeks, as for women without diabetes", "Between 37+0 and 38+6 weeks", "At 34 weeks after steroids", "Spontaneous labour only", "At 36 weeks for every woman with type 1 diabetes"],
 a: 1,
 r: ["Waiting until 40–41 weeks increases the risk of stillbirth in pre-existing diabetes.", "Right: NICE NG3 advises women with type 1 or type 2 diabetes and no other complications to have elective birth by induction of labour, or caesarean section if indicated, between 37+0 and 38+6 weeks. Earlier birth is considered if there are metabolic or other maternal or fetal complications. Women with gestational diabetes and no complications can give birth up to 40+6 weeks.", "34 weeks is too early without a specific indication.", "Awaiting spontaneous labour exposes her to rising stillbirth risk.", "36 weeks adds prematurity without benefit when all is well."],
@@ -41,6 +45,7 @@ s: "سكري نوع 1 أو 2 دون مضاعفات: ولادة مخططة بين
 },
 {
 q: "A woman with type 1 diabetes is in threatened preterm labour at 30 weeks. Steroids are planned. Which tocolytic should be avoided, and why?",
+qa: "امرأة لديها سكري نوع 1 في مخاض باكر مهدد في الأسبوع 30. الستيرويدات مخططة. أي مثبط للمخاض يجب تجنبه، ولماذا؟",
 o: ["Nifedipine, because it causes hyperglycaemia and ketoacidosis", "Beta-agonists such as terbutaline: hyperglycaemia and DKA", "Atosiban, because it is unsafe in diabetes", "Magnesium", "Indometacin, because it raises maternal insulin requirements"],
 a: 1,
 r: ["Nifedipine is an appropriate choice in diabetes.", "Right: beta-agonists such as terbutaline and ritodrine cause marked hyperglycaemia and can precipitate diabetic ketoacidosis, especially when combined with antenatal corticosteroids. NICE advises against beta-agonists for tocolysis; nifedipine (or atosiban) is used. When steroids are given to a woman with insulin-treated diabetes, additional insulin is given according to an agreed protocol, with close glucose monitoring.", "Atosiban is safe and an alternative to nifedipine.", "Magnesium sulfate is given for neuroprotection, not avoided.", "Indometacin does not raise insulin requirements in this way."],
@@ -51,6 +56,7 @@ s: "تثبيط المخاض في السكري: تجنب ناهضات بيتا (�
 },
 {
 q: "A woman with mild gestational diabetes (fasting 5.4 mmol/L, 2-hour 8.2 mmol/L) asks whether treatment makes any real difference, as she feels well. What did the ACHOIS trial show?",
+qa: "امرأة لديها سكري حمل خفيف (صيامي 5.4 mmol/L، وبعد ساعتين 8.2 mmol/L) تسأل هل يحدث العلاج فرقاً حقيقياً، لأنها تشعر بأنها بخير. ماذا أظهرت تجربة ACHOIS؟",
 o: ["No effect on any perinatal outcome, only on maternal anxiety", "Fewer serious perinatal complications, with more inductions", "Treatment increased stillbirth", "Better only for the mother", "Treatment reduced the caesarean rate by half"],
 a: 1,
 r: ["Treatment did improve perinatal outcomes.", "Right: ACHOIS (Crowther, NEJM 2005) randomised women with mild gestational diabetes to treatment (diet, glucose monitoring and insulin as needed) or routine care. Serious perinatal complications (death, shoulder dystocia, fracture, nerve palsy) fell from 4% to 1%, with more inductions and neonatal unit admissions. Landon's US trial (2009) showed fewer large babies, less shoulder dystocia, less pre-eclampsia and fewer caesareans with treatment.", "There was no increase in stillbirth.", "Benefits were mainly for the baby, as well as maternal quality of life.", "ACHOIS did not show a halving of caesarean sections."],
@@ -61,6 +67,7 @@ s: "ACHOIS: علاج سكري الحمل الخفيف قلل المضاعفات 
 },
 {
 q: "A 31-year-old had a total thyroidectomy and radioactive iodine for papillary thyroid cancer 3 years ago. She has had an excellent response (undetectable thyroglobulin and a clear neck ultrasound) and takes levothyroxine 150 µg daily. She is now 6 weeks pregnant. Which statement about her care is correct?",
+qa: "أُجري لامرأة عمرها 31 عاماً استئصال درق كامل ويود مشع لسرطان درق حليمي قبل 3 سنوات. كانت استجابتها ممتازة (ثيروغلوبولين غير قابل للكشف وتصوير عنق سليم) وتتناول الليفوثيروكسين 150 µg يومياً. هي الآن حامل في الأسبوع 6. أي عبارة عن رعايتها صحيحة؟",
 o: ["TSH must be fully suppressed (<0.1) throughout pregnancy", "Keep her usual TSH target; recurrence risk unchanged", "Stop levothyroxine in the first trimester", "Measure thyroglobulin monthly to detect recurrence", "Avoid pregnancy for 5 years after thyroid cancer"],
 a: 1,
 r: ["TSH suppression below 0.1 is kept for persistent structural disease; it is not needed after an excellent response.", "Right: ATA guidance is that pregnancy does not increase the risk of recurrence in women with differentiated thyroid cancer and no evidence of disease. The TSH target in pregnancy stays the same as before, based on her risk and response to treatment; after an excellent response a low-normal TSH (about 0.5–2.0 mU/L) is appropriate. Women without a thyroid usually need a 30–50% dose increase early in pregnancy, with TSH checked about every 4 weeks until mid-pregnancy.", "Stopping levothyroxine without a thyroid causes severe hypothyroidism, harming mother and fetus.", "With no evidence of disease, extra thyroglobulin or ultrasound monitoring is not needed in pregnancy.", "Pregnancy is not discouraged; only a delay of 6–12 months after radioactive iodine is advised."],
@@ -71,6 +78,7 @@ s: "سرطان درق حليمي معالج باستجابة ممتازة ثم �
 },
 {
 q: "A woman with active Graves' disease had a TRAb level 4 times the upper limit at 30 weeks. She took carbimazole 15 mg daily until delivery. Her baby is well and euthyroid on day 1. What follow-up does the baby need?",
+qa: "امرأة لديها داء غريفز نشط كان مستوى TRAb لديها 4 أضعاف الحد الأعلى في الأسبوع 30. تناولت الكاربيمازول 15 ملغ يومياً حتى الولادة. طفلها بحالة جيدة وسوي الدرق في اليوم الأول. أي متابعة يحتاجها الطفل؟",
 o: ["None, since the baby is euthyroid at birth", "Thyroid tests around days 3–5 and 10–14", "Thyroid tests only at the 6-week check", "Carbimazole for the baby now", "Cord TSH only, as late thyrotoxicosis does not occur"],
 a: 1,
 r: ["A euthyroid baby at birth can still develop thyrotoxicosis.", "Right: maternal TRAb crosses the placenta and can cause neonatal thyrotoxicosis in about 1–5% of babies of mothers with Graves' disease, especially with high TRAb. Maternal antithyroid drugs protect the baby at first but are cleared within days, so thyrotoxicosis often appears at 5–10 days. Thyroid function is checked around days 3–5 and 10–14, and the baby is watched for tachycardia, irritability, poor weight gain and goitre.", "The 6-week check is too late; neonatal thyrotoxicosis can cause heart failure.", "Treatment is only for confirmed thyrotoxicosis.", "Late-onset neonatal thyrotoxicosis is the typical pattern here."],
@@ -81,6 +89,7 @@ s: "مولود أم بغريفز وTRAb مرتفع: افحص الدرقية في
 },
 {
 q: "A woman with Graves' disease on a 'block-and-replace' regimen (carbimazole 40 mg plus levothyroxine 100 µg) has a positive pregnancy test at 5 weeks. What is the most appropriate change?",
+qa: "امرأة لديها داء غريفز على نظام «الحجب والتعويض» (الكاربيمازول 40 ملغ مع الليفوثيروكسين 100 µg) لديها اختبار حمل إيجابي في الأسبوع 5. ما التغيير الأنسب؟",
 o: ["Continue block-and-replace, as levothyroxine protects the fetus from hypothyroidism", "Stop levothyroxine; use the lowest dose of PTU alone", "Stop both drugs", "Add propranolol", "Increase carbimazole to 60 mg and continue levothyroxine"],
 a: 1,
 r: ["Levothyroxine crosses the placenta poorly, so it does not protect the fetus from the high antithyroid dose.", "Right: block-and-replace needs high antithyroid drug doses, which cross the placenta and can cause fetal hypothyroidism and goitre, while the levothyroxine added for the mother crosses poorly. In pregnancy it should be replaced by the lowest effective dose of antithyroid drug alone, keeping maternal free T4 at or just above the upper limit of normal. PTU is preferred in the first trimester because carbimazole is linked to embryopathy (aplasia cutis, choanal or oesophageal atresia).", "Stopping both risks a relapse of thyrotoxicosis, unless she is in long remission.", "Propranolol only treats symptoms.", "Higher doses increase fetal risk."],
@@ -91,6 +100,7 @@ s: "'الحصر والتعويض' عند الحمل: أوقف الليفوثير
 },
 {
 q: "A euthyroid woman is found to have high thyroid peroxidase (TPO) antibodies at booking. Her pregnancy is uncomplicated. What follow-up is advised after the birth?",
+qa: "وُجد لدى امرأة سوية الدرق أضداد بيروكسيداز الدرق (TPO) مرتفعة في زيارة الحجز. حملها غير مختلط. أي متابعة يُنصح بها بعد الولادة؟",
 o: ["None, as TPO antibodies matter only in pregnancy", "TSH at 6–12 weeks postpartum and if symptomatic", "Start levothyroxine at birth to prevent thyroiditis", "Radioiodine uptake scan", "Repeat TPO antibodies every month for a year"],
 a: 1,
 r: ["TPO antibodies predict postpartum thyroid disease.", "Right: about 30–50% of women with TPO antibodies develop postpartum thyroiditis, typically a transient thyrotoxic phase at 1–4 months, then a hypothyroid phase at 4–8 months, before recovery; about a fifth to a third remain permanently hypothyroid. Guidelines (ATA) advise checking TSH at about 6–12 weeks after birth, and if symptoms such as palpitations, fatigue or low mood develop. Annual TSH is advisable in the long term.", "Prophylactic levothyroxine does not prevent thyroiditis.", "Uptake scans are not needed and are avoided while breastfeeding.", "Antibody levels do not need repeated measurement."],
@@ -101,6 +111,7 @@ s: "أضداد TPO إيجابية: خطر التهاب درقية بعد الو�
 },
 {
 q: "A woman with type 1 diabetes using a hybrid closed-loop insulin system is in spontaneous labour at 38 weeks. She is alert and confident with her system. What do UK guidelines (JBDS-IP) advise about glucose management in labour?",
+qa: "امرأة لديها سكري نوع 1 تستخدم نظام أنسولين بحلقة مغلقة هجينة في مخاض عفوي في الأسبوع 38. هي يقظة وواثقة من نظامها. بماذا تنصح الإرشادات البريطانية (JBDS-IP) بشأن تدبير السكر في المخاض؟",
 o: ["Remove the system on admission and start a variable-rate insulin infusion in every case", "Continue it if she can manage it, with hourly glucose; switch to IV insulin if not", "Stop all insulin in labour, as contractions lower glucose", "Double basal", "Switch to subcutaneous insulin injections every 2 hours"],
 a: 1,
 r: ["A routine switch is not needed for a woman who can safely manage her own system.", "Right: joint UK guidance supports continuing a hybrid closed-loop system in labour and after birth if the woman is able and wishes to manage it, with capillary glucose checked hourly and a target of 5–8 mmol/L. If she cannot manage it (for example under general anaesthesia, when very unwell or if glucose stays outside target), staff switch to a variable-rate IV insulin infusion with glucose. Settings are reduced after birth because insulin needs fall sharply.", "Stopping insulin in type 1 diabetes risks ketoacidosis.", "Increasing basal insulin risks hypoglycaemia.", "Two-hourly injections are not a recognised labour regimen."],
@@ -111,6 +122,7 @@ s: "حلقة مغلقة هجينة في المخاض: تُتابع إن استط
 },
 {
 q: "A woman with gestational diabetes at 30 weeks has post-meal glucose readings within target, but her fasting glucose is consistently 6.0–6.4 mmol/L despite metformin 1 g twice daily and diet. What is the most appropriate change?",
+qa: "امرأة لديها سكري حمل في الأسبوع 30 قراءات سكرها بعد الوجبات ضمن الهدف، لكن سكرها الصيامي 6.0–6.4 mmol/L باستمرار رغم الميتفورمين 1 غ مرتين يومياً والحمية. ما التغيير الأنسب؟",
 o: ["Add rapid-acting insulin with each meal", "Bedtime isophane (NPH) insulin", "Increase metformin to 3 g daily", "Glibenclamide", "Ask her to skip her evening meal"],
 a: 1,
 r: ["Mealtime insulin treats post-meal rises, which are already in target.", "Right: raised fasting glucose with good post-meal readings reflects overnight hepatic glucose output. NICE advises adding insulin when targets are not met on metformin; bedtime intermediate-acting (isophane, NPH) insulin, or a long-acting analogue such as detemir, targets fasting glucose. The dose is titrated every few days against fasting readings.", "Metformin's maximum dose in this setting is usually 2.5 g daily, and more is unlikely to help.", "Glibenclamide is an option only if insulin is declined, and it carries more neonatal hypoglycaemia.", "Skipping meals risks ketosis and does not treat fasting hyperglycaemia."],
@@ -121,6 +133,7 @@ s: "سكر صيام مرتفع وما بعد الأكل جيد في سكري ا�
 },
 {
 q: "Why does WHO recommend a higher iodine intake (250 µg/day) in pregnancy and breastfeeding than in non-pregnant women (150 µg/day)?",
+qa: "لماذا توصي WHO بمدخول يود أعلى (250 µg/يوم) في الحمل والإرضاع منه لدى غير الحوامل (150 µg/يوم)؟",
 o: ["Because hCG blocks iodine uptake by the maternal thyroid", "Higher T4 output, renal iodine loss and fetal transfer", "Because iodine prevents gestational diabetes", "No reason", "Because the placenta stores iodine for release after birth"],
 a: 1,
 r: ["hCG stimulates rather than blocks the maternal thyroid.", "Right: in pregnancy, maternal T4 production rises by about 50% (raised thyroxine-binding globulin and hCG stimulation), renal iodine clearance increases with the higher glomerular filtration rate, and iodine is transferred to the fetus, whose thyroid starts working at 10–12 weeks. Iodine deficiency can impair fetal neurodevelopment and cause goitre. Jordan uses iodised salt, but women who avoid salt or dairy may still need supplements.", "Iodine has no role in gestational diabetes.", "There is a clear physiological reason.", "The placenta does not store iodine for later."],
@@ -131,6 +144,7 @@ s: "حاجة اليود في الحمل 250 ميكروغرام يومياً: ز�
 },
 {
 q: "A woman with primary adrenal insufficiency (Addison's disease) takes hydrocortisone 10/5/5 mg and fludrocortisone 100 µg daily. She is 26 weeks pregnant and well. How should her glucocorticoid dose be managed in the third trimester?",
+qa: "امرأة لديها قصور كظر أولي (داء أديسون) تتناول الهيدروكورتيزون 10/5/5 ملغ والفلودروكورتيزون 100 µg يومياً. هي حامل في الأسبوع 26 وبحالة جيدة. كيف يجب تدبير جرعة الغلوكوكورتيكويد في الثلث الثالث؟",
 o: ["Keep exactly the same dose throughout pregnancy", "Raise hydrocortisone by 20–40% in the third trimester", "Switch to dexamethasone, which is better in pregnancy", "Halve it", "Adjust the dose using serum cortisol levels every 2 weeks"],
 a: 1,
 r: ["Cortisol requirements rise in late pregnancy, so an unchanged dose may be too little.", "Right: free cortisol rises physiologically in the third trimester, and the Endocrine Society advises increasing hydrocortisone by about 20–40% from around 24 weeks onwards, guided by symptoms. Serum cortisol is not useful for monitoring because cortisol-binding globulin rises. Fludrocortisone is adjusted by BP and potassium, since renin rises in pregnancy. Stress doses are needed for hyperemesis, illness and labour.", "Dexamethasone crosses the placenta and is not used.", "Halving the dose risks adrenal crisis.", "Cortisol levels are misleading in pregnancy."],
@@ -141,6 +155,7 @@ s: "داء أديسون في الحمل: زد الهيدروكورتيزون 20�
 },
 {
 q: "A woman with Graves' disease takes carbimazole 15 mg daily and wants to breastfeed her newborn. What is the correct advice?",
+qa: "امرأة لديها داء غريفز تتناول الكاربيمازول 15 ملغ يومياً وتريد إرضاع وليدها. ما النصيحة الصحيحة؟",
 o: ["Breastfeeding is contraindicated with any antithyroid drug", "Breastfeed; carbimazole up to 20 mg daily is safe", "Switch to PTU, as it is safest for the mother", "Stop carbimazole while breastfeeding", "Breastfeed only if the baby has weekly thyroid tests for 6 months"],
 a: 1,
 r: ["Antithyroid drugs at moderate doses are compatible with breastfeeding.", "Right: only small amounts of carbimazole (methimazole) and PTU pass into breast milk. Guidelines (ATA) consider carbimazole up to about 20 mg/day (methimazole 20 mg) or PTU up to 300 mg/day safe in breastfeeding, taken after a feed. Carbimazole is preferred after the first trimester because PTU carries a risk of severe hepatotoxicity. Routine infant thyroid testing is not needed at these doses.", "PTU is not preferred because of liver toxicity.", "Stopping risks relapse of thyrotoxicosis.", "Routine weekly infant testing is not needed."],

@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-01", [
 {
 q: "A 15-year-old with short stature and no breast development has a mosaic karyotype of 45,X/46,XY. She has normal female external genitalia, a small uterus and streak gonads on MRI. What is recommended?",
+qa: "فتاة عمرها 15 عاماً قصيرة القامة ولا يوجد لديها نمو للثديين، نمطها النووي فسيفسائي 45,X/46,XY. أعضاؤها التناسلية الخارجية أنثوية طبيعية، ويُظهر الرنين رحماً صغيراً وغدداً تناسلية شريطية. بماذا يوصى؟",
 o: ["Monitor the gonads with annual ultrasound", "Prophylactic bilateral gonadectomy", "Gonadectomy only if a tumour marker rises", "Remove the uterus as well", "No action, as the Y cell line is too small to matter"],
 a: 1,
 r: ["Imaging cannot reliably detect early gonadoblastoma, so surveillance is not enough.", "Right: in Turner syndrome with Y-chromosome material (a few per cent of Turner karyotypes), dysgenetic gonads carry a high risk of gonadoblastoma (about 10–30%), which can progress to invasive germ cell tumours such as dysgerminoma. The streak gonads have no fertility value, so prophylactic bilateral gonadectomy (usually laparoscopic) is recommended once Y material is found. She still needs puberty induction with oestrogen, and cardiac, renal and hearing assessment. The uterus is kept, as pregnancy with donated eggs may be possible later.", "Waiting for a tumour marker to rise means a malignancy may already have developed.", "The uterus is normal and may allow a future pregnancy with donated eggs.", "Even a small Y cell line carries the gonadoblastoma risk."],
@@ -11,6 +12,7 @@ s: "تيرنر مع مادة Y (45,X/46,XY) ومناسل شريطية: استئ�
 },
 {
 q: "A 5-year-old girl has had breast development and two episodes of painless vaginal bleeding over 3 months. She has large café-au-lait patches with irregular, jagged borders. LH and FSH are suppressed, oestradiol is high, and ultrasound shows a 4 cm unilateral ovarian cyst. What is the most likely diagnosis?",
+qa: "طفلة عمرها 5 سنوات حدث لديها نمو ثديين ونوبتا نزف مهبلي غير مؤلم خلال 3 أشهر. لديها بقع كبيرة بلون القهوة بالحليب بحواف غير منتظمة مسننة. LH وFSH مثبطان، والإستراديول مرتفع، ويُظهر التصوير كيساً مبيضياً وحيد الجانب بقطر 4 سم. ما التشخيص الأرجح؟",
 o: ["Central precocious puberty", "McCune–Albright syndrome (GNAS variant)", "Neurofibromatosis type 1 with optic glioma", "Granulosa cell tumour; oophorectomy now", "Premature thelarche"],
 a: 1,
 r: ["Central precocious puberty has raised, pubertal LH and FSH.", "Right: McCune–Albright syndrome is caused by a post-zygotic activating GNAS variant, which switches on cAMP signalling without hormone stimulation. Autonomous ovarian cysts produce oestrogen, causing gonadotrophin-independent (peripheral) precocious puberty, often with vaginal bleeding. Other features are café-au-lait patches with jagged ('coast of Maine') borders and polyostotic fibrous dysplasia; hyperthyroidism and growth hormone excess can also occur. The cysts often resolve, so surgery is avoided; an aromatase inhibitor (letrozole) or tamoxifen is used.", "NF1 café-au-lait patches have smooth borders, and an optic glioma causes central puberty with raised gonadotrophins.", "With typical skin signs, this is a functional cyst; unnecessary oophorectomy should be avoided.", "Premature thelarche does not cause bleeding, high oestradiol or an ovarian cyst."],
@@ -21,6 +23,7 @@ s: "بلوغ مبكر محيطي مع نزف مهبلي وكيس مبيضي وب
 },
 {
 q: "A 29-year-old has regular 28-day cycles, no hirsutism or acne, and a normal testosterone. A pelvic ultrasound done for pain reports 24 follicles in each ovary. She is worried she has PCOS. What is the correct interpretation?",
+qa: "امرأة عمرها 29 عاماً دوراتها منتظمة كل 28 يوماً، دون شعرانية أو حب شباب، والتستوستيرون طبيعي. يذكر تصوير حوضي أُجري بسبب ألم وجود 24 جريباً في كل مبيض. تخشى أن تكون مصابة بتكيس المبايض. ما التفسير الصحيح؟",
 o: ["She has PCOS, as she meets the follicle threshold", "Not PCOS: polycystic morphology alone is common", "PCOS should be confirmed with AMH", "Start metformin", "She has PCOS and needs annual glucose tolerance tests"],
 a: 1,
 r: ["Polycystic ovarian morphology is only one of three criteria; two are needed.", "Right: the 2023 International PCOS Guideline uses the Rotterdam criteria: two of ovulatory dysfunction, clinical or biochemical hyperandrogenism, and polycystic ovarian morphology (at least 20 follicles of 2–9 mm per ovary, or an ovarian volume of at least 10 mL, with a modern transvaginal probe), after excluding other causes. Isolated polycystic morphology is common in young women with regular cycles and normal androgens. It is not PCOS and needs no treatment.", "AMH is an alternative to ultrasound for polycystic morphology, not a confirmatory test; she would still meet only one criterion.", "There is no indication for metformin.", "Without a diagnosis of PCOS, extra metabolic screening is not needed."],
@@ -31,6 +34,7 @@ s: "دورات منتظمة وأندروجينات طبيعية مع 24 جريب
 },
 {
 q: "A 31-year-old taking a combined pill has weight gain, easy bruising, proximal muscle weakness and wide purple striae. An overnight 1 mg dexamethasone suppression test gives a 9 am cortisol of 110 nmol/L (normal suppression is below 50). What is the best interpretation?",
+qa: "امرأة عمرها 31 عاماً تتناول حبوب منع الحمل المركبة لديها زيادة وزن وسهولة تكدم وضعف عضلي قريب وخطوط بنفسجية عريضة. يعطي اختبار التثبيط الليلي بـ 1 ملغ ديكساميثازون كورتيزول الساعة 9 صباحاً 110 nmol/L (التثبيط الطبيعي أقل من 50). ما أفضل تفسير؟",
 o: ["Cushing's syndrome is confirmed; arrange pituitary MRI", "Possible false positive: the pill raises CBG", "The test is invalid because dexamethasone is not absorbed", "The pill suppresses cortisol, so the result is falsely low", "Start metyrapone"],
 a: 1,
 r: ["One screening test does not confirm Cushing's syndrome, and imaging comes after biochemical confirmation and ACTH measurement.", "Right: oestrogen raises cortisol-binding globulin (CBG), which increases measured total cortisol and causes false-positive dexamethasone suppression tests in many women on oral oestrogen. The Endocrine Society advises stopping the oestrogen-containing pill for about 6 weeks before retesting, or using tests not affected by CBG, such as 24-hour urinary free cortisol or late-night salivary cortisol. Her features are strongly suggestive, so further testing is needed rather than dismissing the result.", "Absorption is usually normal; enzyme-inducing drugs such as carbamazepine can speed dexamethasone metabolism and also cause false positives.", "The pill raises total cortisol; it does not lower it.", "Treatment is not started before the diagnosis is confirmed."],
@@ -41,6 +45,7 @@ s: "اختبار كبت ديكساميثازون إيجابي لدى امرأة 
 },
 {
 q: "A 27-year-old stopped her combined pill 6 months ago to try to conceive and has had no period since. Pregnancy tests are negative. Her GP calls this 'post-pill amenorrhoea' and advises waiting. What is the most appropriate action?",
+qa: "امرأة عمرها 27 عاماً أوقفت حبوب منع الحمل المركبة قبل 6 أشهر لتحاول الحمل ولم تأتها أي دورة منذ ذلك. اختبارات الحمل سلبية. يسمي طبيبها ذلك «انقطاع طمث ما بعد الحبوب» وينصح بالانتظار. ما الإجراء الأنسب؟",
 o: ["Wait another 6 months, as the pill suppresses the ovaries", "Investigate as secondary amenorrhoea now", "Restart the pill to 'reset' her cycles", "Start clomifene without tests", "Endometrial biopsy"],
 a: 1,
 r: ["The combined pill does not cause prolonged ovarian suppression after stopping.", "Right: ovulation usually returns within weeks of stopping the combined pill, and 'post-pill amenorrhoea' is not a valid diagnosis. Amenorrhoea lasting 3 months or more should be investigated like any secondary amenorrhoea: pregnancy test, FSH, LH, oestradiol, prolactin, TSH and testosterone, with a history of weight change, exercise and stress. The pill often masked a condition that was already present, such as PCOS, hypothalamic amenorrhoea, hyperprolactinaemia or premature ovarian insufficiency.", "Restarting the pill delays diagnosis and prevents conception.", "Ovulation induction should not be started without a diagnosis.", "Endometrial biopsy is not part of the initial investigation of amenorrhoea in a young woman."],
@@ -51,6 +56,7 @@ s: "انقطاع الطمث 6 أشهر بعد إيقاف الحبة المركب
 },
 {
 q: "A 30-year-old with PCOS and moderate facial hirsutism is actively trying to conceive with letrozole. She is distressed by her facial hair. Which treatment is most appropriate now?",
+qa: "امرأة عمرها 30 عاماً مصابة بتكيس المبايض وشعرانية وجهية متوسطة تحاول الحمل بنشاط على الليتروزول. يزعجها شعر وجهها. أي علاج هو الأنسب الآن؟",
 o: ["Spironolactone 100 mg daily", "Laser or electrolysis for facial hair", "Finasteride 5 mg daily", "Combined pill with cyproterone acetate", "Topical eflornithine twice daily through pregnancy"],
 a: 1,
 r: ["Spironolactone is an antiandrogen that can feminise a male fetus and must not be used when pregnancy is possible.", "Right: antiandrogens (spironolactone, finasteride, cyproterone) can cause under-virilisation of a male fetus, so they need reliable contraception and are unsuitable while trying to conceive; the combined pill would prevent conception. Direct hair removal, such as laser photoepilation or electrolysis, is safe and effective; laser works best on dark hair and lighter skin. Eflornithine cream is not recommended in pregnancy.", "Finasteride is a 5α-reductase inhibitor that can feminise a male fetus.", "The pill would stop her conceiving, and cyproterone is an antiandrogen.", "Eflornithine is not recommended in pregnancy, and its effect stops when it is stopped."],
@@ -61,6 +67,7 @@ s: "شعرانية وجهية لدى امرأة تحاول الحمل: ليزر 
 },
 {
 q: "A 24-year-old with PCOS and a BMI of 36 kg/m² has a total testosterone at the upper limit of normal, but a raised free androgen index and marked hirsutism. Which mechanism best explains her high free testosterone?",
+qa: "امرأة عمرها 24 عاماً مصابة بتكيس المبايض ومؤشر كتلة جسمها 36 كغ/م² لديها تستوستيرون كلي في الحد الأعلى الطبيعي، لكن مؤشر الأندروجين الحر مرتفع والشعرانية واضحة. أي آلية تفسر ارتفاع التستوستيرون الحر لديها على أفضل وجه؟",
 o: ["Increased adrenal DHEAS output", "Hyperinsulinaemia lowers hepatic SHBG production", "High oestrogen raises SHBG", "Increased 5α-reductase in the liver", "Reduced clearance of testosterone by the fatty liver"],
 a: 1,
 r: ["DHEAS is usually only mildly raised in PCOS and does not explain a raised free fraction with normal total testosterone.", "Right: insulin suppresses hepatic production of sex hormone-binding globulin (SHBG), so with obesity and insulin resistance more testosterone is unbound, raising free testosterone even when the total is normal. Insulin also acts with LH on ovarian theca cells to increase androgen production. Weight loss and metformin raise SHBG. Oestrogen and thyroid hormone raise SHBG; androgens and insulin lower it.", "Oestrogen raises SHBG, which would lower free testosterone.", "5α-reductase in the skin converts testosterone to DHT; it does not raise free testosterone in the blood.", "Hepatic clearance is not the main reason for the high free fraction."],
@@ -71,6 +78,7 @@ s: "تستوستيرون حر مرتفع مع كلي طبيعي في تكيس ا
 },
 {
 q: "In a normal menstrual cycle, what causes the rise in FSH in the late luteal phase that recruits the next cohort of follicles?",
+qa: "في الدورة الشهرية الطبيعية، ما سبب ارتفاع FSH في أواخر الطور الأصفري الذي يجنّد الفوج التالي من الجريبات؟",
 o: ["The mid-cycle LH surge acting on the pituitary", "Fall in oestradiol, progesterone and inhibin A", "Rising inhibin B from the dominant follicle", "Rising prolactin from the anterior pituitary in the luteal phase", "Increasing AMH secretion from small antral follicles"],
 a: 1,
 r: ["The LH surge occurs mid-cycle and triggers ovulation; it does not drive the late luteal FSH rise.", "Right: without hCG from a pregnancy, the corpus luteum regresses. The fall in oestradiol, progesterone and inhibin A removes negative feedback, and GnRH pulse frequency increases, so FSH rises in the luteal–follicular transition and recruits a cohort of antral follicles. The follicle most sensitive to FSH becomes dominant; its rising oestradiol and inhibin B then lower FSH, and the other follicles become atretic.", "Inhibin B from the dominant follicle suppresses FSH; it does not raise it.", "Prolactin does not drive FSH, and high prolactin suppresses GnRH.", "AMH restrains FSH-dependent recruitment; it does not raise FSH."],
@@ -81,6 +89,7 @@ s: "ارتفاع FSH في آخر الطور الأصفري: تراجع الجس�
 },
 {
 q: "A 34-year-old has irregular cycles, bloating and pelvic pain. Ultrasound shows bilaterally enlarged multicystic ovaries, each about 10 cm. Oestradiol is very high, FSH is in the normal-to-high range and LH is suppressed. She has had no fertility treatment and TSH is normal. MRI shows a 2.5 cm pituitary macroadenoma. What is the most appropriate treatment?",
+qa: "امرأة عمرها 34 عاماً لديها دورات غير منتظمة وانتفاخ وألم حوضي. يُظهر التصوير مبيضين متضخمين متعددي الكيسات في الجانبين، كل منهما نحو 10 سم. الإستراديول مرتفع جداً، وFSH في المدى الطبيعي إلى المرتفع، وLH مثبط. لم تتلقَّ علاجاً للخصوبة وTSH طبيعي. يُظهر الرنين ورماً غدياً نخامياً كبيراً بقطر 2.5 سم. ما العلاج الأنسب؟",
 o: ["Bilateral oophorectomy", "Transsphenoidal surgery for the adenoma", "Cabergoline as first-line medical therapy", "Combined pill to suppress the ovaries", "Ovarian cyst drainage and observation"],
 a: 1,
 r: ["Removing the ovaries does not treat the cause and ends her fertility.", "Right: a functioning gonadotroph adenoma secreting FSH can cause spontaneous ovarian hyperstimulation in premenopausal women, with very high oestradiol, multicystic ovaries, menstrual disturbance and a thick endometrium. Clues are hyperstimulation without fertility drugs, an inappropriately normal or high FSH despite very high oestradiol, and a suppressed LH. Transsphenoidal surgery is the treatment of choice and usually resolves the ovarian hyperstimulation; medical treatments have limited effect.", "Dopamine agonists have limited and inconsistent effects on these tumours.", "The pill does not suppress autonomous FSH secretion from a tumour.", "Drainage does not treat the cause, and the cysts recur."],
@@ -91,6 +100,7 @@ s: "فرط تنبيه مبيض عفوي مع FSH غير مكبوت وLH مكبو
 },
 {
 q: "A 6-year-old girl has had pubic hair and body odour for 6 months. She has no breast development or clitoromegaly, her height is on the 50th centile with normal growth velocity, and her bone age is 6.5 years. DHEAS is mildly raised for her age and 17-OHP is normal. What is the most appropriate management?",
+qa: "طفلة عمرها 6 سنوات ظهر لديها شعر عانة ورائحة جسم منذ 6 أشهر. لا نمو للثديين ولا تضخم بظر، وطولها على المئين 50 مع سرعة نمو طبيعية، وعمرها العظمي 6.5 سنوات. DHEAS مرتفع قليلاً بالنسبة لعمرها و17-OHP طبيعي. ما التدبير الأنسب؟",
 o: ["Start a GnRH agonist", "Reassure and review growth", "Adrenal CT to exclude a tumour", "ACTH stimulation test and hydrocortisone", "Pelvic MRI for an ovarian tumour"],
 a: 1,
 r: ["A GnRH agonist treats central precocious puberty; there is no breast development here.", "Right: premature adrenarche is an early rise in adrenal androgens (mainly DHEAS), causing pubic or axillary hair and body odour before 8 years in girls, without breast development. It is benign when growth velocity and bone age are normal and there is no virilisation. Rapid growth, advanced bone age, clitoromegaly, or very high DHEAS or testosterone would suggest non-classic CAH or a tumour. It is linked to later PCOS and insulin resistance, so follow-up and lifestyle advice are sensible.", "An adrenal tumour causes rapid virilisation, fast growth and very high DHEAS.", "Non-classic CAH is unlikely with a normal 17-OHP; an ACTH test is needed only if 17-OHP is borderline or signs progress.", "Nothing suggests an ovarian tumour."],
@@ -101,6 +111,7 @@ s: "شعر عانة ورائحة جسم قبل 8 سنوات دون ثدي، مع
 },
 {
 q: "A 24-year-old has taken sodium valproate since age 14 for generalised epilepsy. She now has hirsutism, irregular cycles, weight gain and polycystic ovaries. She does not plan pregnancy for some years and uses no contraception. What is the most important step?",
+qa: "امرأة عمرها 24 عاماً تتناول فالبروات الصوديوم منذ عمر 14 عاماً لصرع معمم. لديها الآن شعرانية ودورات غير منتظمة وزيادة وزن ومبيضان متكيسان. لا تخطط للحمل لعدة سنوات ولا تستخدم مانع حمل. ما أهم خطوة؟",
 o: ["Add spironolactone for the hirsutism and continue valproate unchanged", "Neurology review of valproate; effective contraception", "Stop valproate immediately", "Prescribe metformin only", "Reassure; valproate has no reproductive effects"],
 a: 1,
 r: ["Spironolactone is teratogenic to a male fetus, she has no contraception, and the valproate issue is not addressed.", "Right: valproate is linked to PCOS-like features (hyperandrogenism, irregular cycles, weight gain and insulin resistance), especially when started in adolescence, and these may improve after switching. Valproate is also highly teratogenic. The MHRA Pregnancy Prevention Programme requires highly effective contraception, at least annual specialist review, and consideration of alternatives such as levetiracetam or lamotrigine. It must not be stopped suddenly.", "Stopping suddenly risks seizures and status epilepticus.", "Metformin does not address the teratogenic risk or the underlying cause.", "Valproate does have reproductive effects."],
@@ -111,6 +122,7 @@ s: "مظاهر تكيس مبايض مع الفالبروات ودون منع ح�
 },
 {
 q: "In PCOS, the ratio of LH to FSH is often raised. Which hypothalamic change best explains this?",
+qa: "في تكيس المبايض تكون نسبة LH إلى FSH مرتفعة غالباً. أي تغير وطائي يفسر ذلك على أفضل وجه؟",
 o: ["Slower GnRH pulses, which favour FSH", "Faster GnRH pulses favouring LH", "Loss of GnRH pulsatility", "Reduced kisspeptin signalling", "Raised prolactin suppressing FSH"],
 a: 1,
 r: ["Slow GnRH pulses favour FSH, as in the luteal phase; this would lower the LH:FSH ratio.", "Right: fast GnRH pulse frequency favours transcription of the LH β-subunit, while slow pulses favour FSH. In PCOS, persistently rapid pulses result largely from reduced sensitivity of the GnRH pulse generator to progesterone negative feedback, linked to hyperandrogenism. High LH drives androgen production by theca cells, and relatively low FSH impairs follicle maturation, leading to anovulation.", "Continuous, non-pulsatile GnRH exposure desensitises the pituitary and lowers both gonadotrophins.", "Kisspeptin drives GnRH release; reduced signalling would lower LH.", "Prolactin is usually normal in PCOS."],
@@ -121,6 +133,7 @@ s: "ارتفاع نسبة LH إلى FSH في تكيس المبايض: نبضات
 },
 {
 q: "A 35-year-old has taken cabergoline 0.5 mg twice weekly for 4 years for a microprolactinoma. She asks whether the drug can damage her heart valves. What does current UK guidance advise?",
+qa: "امرأة عمرها 35 عاماً تتناول الكابرغولين 0.5 ملغ مرتين أسبوعياً منذ 4 سنوات لورم برولاكتيني صغير. تسأل هل يمكن أن يضر الدواء صمامات قلبها. بماذا تنصح الإرشادات البريطانية الحالية؟",
 o: ["No monitoring is needed at any dose", "Echo surveillance, less often at low doses", "Stop cabergoline now and switch to surgery", "Monthly echocardiography", "Valve damage occurs only with bromocriptine"],
 a: 1,
 r: ["Some echocardiographic surveillance is advised, even though the risk at these doses is low.", "Right: cabergoline stimulates 5-HT2B receptors on valve cells and can cause fibrotic valve disease at the high doses once used for Parkinson's disease. At the doses used for hyperprolactinaemia the risk is very low. A UK joint position statement (2019) advises an echocardiogram at the start of treatment, then every 5 years if the dose is 2 mg/week or less, and every year if it is higher. She takes 1 mg/week.", "Low-dose cabergoline is safe and remains first-line treatment.", "Monthly scans are not needed.", "The valve concern relates mainly to cabergoline (and pergolide), not bromocriptine."],
@@ -131,6 +144,7 @@ s: "كابرغولين لورم برولاكتيني: تخطيط صدى قلب �
 },
 {
 q: "A 20-year-old with anorexia nervosa (BMI 15.2 kg/m²) has amenorrhoea, fatigue and cold intolerance. TSH is 1.4 mU/L, free T4 is at the lower limit of normal and free T3 is low. Her GP suggests levothyroxine. What is the best advice?",
+qa: "امرأة عمرها 20 عاماً مصابة بفقدان الشهية العصبي (مؤشر كتلة الجسم 15.2 كغ/م²) لديها انقطاع طمث وتعب وعدم تحمل البرد. TSH بقيمة 1.4 mU/L، وT4 الحر في الحد الأدنى الطبيعي، وT3 الحر منخفض. يقترح طبيبها الليفوثيروكسين. ما أفضل نصيحة؟",
 o: ["Start levothyroxine for central hypothyroidism", "Do not treat; adaptive low T3 recovers", "Start liothyronine (T3)", "Check thyroid antibodies and treat if positive", "Pituitary MRI"],
 a: 1,
 r: ["This pattern reflects starvation, not central hypothyroidism needing thyroxine.", "Right: in starvation, peripheral conversion of T4 to T3 falls and more reverse T3 is made, giving a low T3 with a normal TSH (non-thyroidal illness or 'low T3 syndrome'). This is an adaptive, energy-saving response. Giving thyroid hormone increases catabolism and weight loss, can cause arrhythmias, and may be misused for weight control. Thyroid tests return to normal with weight restoration, which is also the main treatment for her amenorrhoea.", "T3 would increase catabolism and is harmful here.", "Thyroid antibodies would not change management of this adaptive picture.", "The clinical context explains the results; imaging is not indicated."],
@@ -141,6 +155,7 @@ s: "قهم عصبي مع T3 منخفض وTSH طبيعي: تكيف مع التج�
 },
 {
 q: "A 14.5-year-old girl has no breast development. Her height is on the 3rd centile, which she has followed since early childhood, and her mother had her first period at 15.5 years. Bone age is 12 years. LH, FSH and oestradiol are prepubertal, her sense of smell is normal and other tests are normal. What is the most likely diagnosis?",
+qa: "فتاة عمرها 14.5 عاماً لا يوجد لديها نمو للثديين. طولها على المئين الثالث الذي تتبعه منذ الطفولة المبكرة، وجاءت والدتها أول دورة بعمر 15.5 عاماً. العمر العظمي 12 عاماً. LH وFSH والإستراديول بمستويات ما قبل البلوغ، وحاسة الشم طبيعية، والتحاليل الأخرى طبيعية. ما التشخيص الأرجح؟",
 o: ["Turner syndrome", "Constitutional delay of growth and puberty", "Kallmann syndrome", "Premature ovarian insufficiency", "Functional hypothalamic hypogonadism from overtraining"],
 a: 1,
 r: ["Turner syndrome causes ovarian failure, so FSH and LH would be high at this age.", "Right: constitutional delay of growth and puberty is suggested by a long-standing low but steady height centile, delayed bone age, low gonadotrophins and a family history of late puberty. It is a diagnosis of exclusion and is less common in girls than in boys, so pathology must be ruled out, and she should be followed up. Low-dose oestrogen can be given for a few months if she is distressed, and then stopped to see whether puberty progresses on its own.", "Kallmann syndrome is possible with low gonadotrophins, but normal smell, delayed bone age and a family history of late puberty make constitutional delay more likely; lack of progression would prompt further tests.", "Premature ovarian insufficiency would cause high FSH.", "There is no history of overtraining or low weight."],

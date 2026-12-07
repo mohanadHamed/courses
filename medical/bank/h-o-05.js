@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-05", [
 {
 q: "A 31-year-old at 8 weeks had a single DVT 5 years ago after a hip operation, with no other risk factors. Thrombophilia screening was negative. According to RCOG Green-top Guideline 37a, what thromboprophylaxis is recommended?",
+qa: "امرأة عمرها 31 عاماً في الأسبوع 8 أصيبت بخثار أوردة عميقة واحد قبل 5 سنوات بعد عملية في الورك، دون عوامل خطورة أخرى. كان فحص أهبة الخثار سلبياً. حسب RCOG Green-top Guideline 37a، أي وقاية من الخثار يوصى بها؟",
 o: ["LMWH from now until 6 weeks after birth", "Consider LMWH from 28 weeks; 6 weeks postnatally", "No antenatal LMWH; 10 days of LMWH after birth", "Aspirin 75 mg daily throughout pregnancy alone", "Therapeutic-dose LMWH from now until after birth"],
 a: 1,
 r: ["Antenatal LMWH from the first trimester is for women with previous unprovoked, oestrogen-related or recurrent VTE (high risk).", "Right: a single previous VTE related to major surgery with no other risk factors is intermediate risk: consider LMWH from 28 weeks; all women with previous VTE get 6 weeks of postnatal LMWH.", "Previous VTE always merits 6 weeks of postnatal prophylaxis.", "Aspirin is not recommended for VTE prophylaxis in pregnancy.", "Therapeutic dose is for current VTE or very high risk (e.g. long-term anticoagulation)."],
@@ -11,6 +12,7 @@ s: "خثار سابق واحد بعد جراحة كبرى دون عوامل أخ
 },
 {
 q: "A 28-year-old at 30 weeks presents with pleuritic chest pain and breathlessness. SpO₂ is 95% on air, pulse 104/min, BP 118/72. There are no leg symptoms. What is the most appropriate immediate management?",
+qa: "امرأة عمرها 28 عاماً في الأسبوع 30 تراجع بألم صدري جنبي وضيق نفس. SpO₂ بقيمة 95% على هواء الغرفة، ونبضها 104/دقيقة، وضغطها 118/72. لا أعراض في الساقين. ما التدبير الفوري الأنسب؟",
 o: ["Measure D-dimer; if it is normal, PE is excluded", "Start LMWH now; chest X-ray, then V/Q or CTPA", "Arrange CTPA and start anticoagulation only if positive", "Start warfarin with an INR target of 2–3", "Give systemic thrombolysis on clinical suspicion"],
 a: 1,
 r: ["D-dimer rises in normal pregnancy and should not be used to exclude PE (RCOG).", "Right: RCOG GTG 37b: start LMWH while awaiting imaging. A chest X-ray first; if normal, either V/Q or CTPA (V/Q gives a lower breast dose; CTPA a slightly higher maternal cancer risk but lower fetal dose). If leg symptoms are present, compression duplex first.", "Delay in treating PE increases mortality.", "Warfarin is teratogenic and not used antenatally (except selected mechanical valves).", "Thrombolysis is reserved for massive PE with haemodynamic compromise."],
@@ -21,6 +23,7 @@ s: "شك بالانصمام الرئوي في الحمل: ابدئي الهيب�
 },
 {
 q: "A 34-year-old at 36 weeks collapses with sudden breathlessness. BP is 70/40, pulse 130/min, SpO₂ 82%. Bedside echocardiography shows a dilated, hypokinetic right ventricle. She has not had a cardiac arrest. What is the treatment of choice?",
+qa: "امرأة عمرها 34 عاماً في الأسبوع 36 تنهار مع ضيق نفس مفاجئ. الضغط 70/40، والنبض 130/دقيقة، وSpO₂ بقيمة 82%. يُظهر تخطيط صدى القلب بجانب السرير بطيناً أيمن متوسعاً ناقص الحركة. لم تُصب بتوقف قلب. ما العلاج المختار؟",
 o: ["Therapeutic-dose LMWH and close observation", "Immediate caesarean section", "Systemic thrombolysis", "Insertion of an inferior vena cava filter", "Oral apixaban"],
 a: 2,
 r: ["Massive PE with shock needs reperfusion.", "Delivery does not treat the PE; perimortem caesarean is for cardiac arrest.", "Right: pregnancy is not an absolute contraindication to thrombolysis for massive life-threatening PE; bleeding risk is acceptable. UFH is preferred around this time because it can be reversed.", "IVC filters are used only when anticoagulation is contraindicated or for recurrent PE despite it.", "Not used in pregnancy."],
@@ -31,6 +34,7 @@ s: "انصمام رئوي كبير مع صدمة في الحمل → حل خثر
 },
 {
 q: "A 30-year-old with a mechanical mitral valve takes warfarin 7 mg daily (INR 3.0) and wants to conceive. Which statement is correct?",
+qa: "امرأة عمرها 30 عاماً لديها صمام تاجي معدني تتناول الوارفارين 7 ملغ يومياً (INR بقيمة 3.0) وتريد الحمل. أي عبارة صحيحة؟",
 o: ["Warfarin is safe throughout pregnancy at any dose", "Embryopathy risk is dose-related; switch to monitored LMWH at 6–12 weeks", "Prophylactic-dose LMWH is adequate for a mechanical mitral valve", "Aspirin alone is a safe alternative to anticoagulation in pregnancy", "Anticoagulation can safely stop during the first trimester"],
 a: 1,
 r: ["Warfarin causes embryopathy (6–12 weeks), fetal intracranial haemorrhage later, and is replaced before birth.", "Right: ESC guidance: warfarin has the lowest valve-thrombosis risk; with a dose ≤5 mg/day it may continue (with informed consent), otherwise LMWH in weeks 6–12. LMWH needs weekly anti-Xa monitoring (peak about 1.0–1.2 IU/mL for mitral valves). Switch to UFH or LMWH at about 36 weeks.", "Mechanical valves need therapeutic, monitored anticoagulation; underdosing causes fatal valve thrombosis.", "Aspirin alone is inadequate.", "Stopping anticoagulation risks valve thrombosis."],
@@ -41,6 +45,7 @@ s: "صمام ميكانيكي: الوارفارين >5 ملغ → هيبارين
 },
 {
 q: "At 28 weeks, a woman with rheumatic mitral stenosis (valve area 0.9 cm²) develops breathlessness on mild exertion and a resting heart rate of 112/min in sinus rhythm. What is the first-line management?",
+qa: "في الأسبوع 28، أصيبت امرأة لديها تضيق تاجي رثوي (مساحة الصمام 0.9 cm²) بضيق نفس عند جهد خفيف ونبض في الراحة 112/دقيقة بنظم جيبي. ما التدبير الأول؟",
 o: ["Immediate delivery", "A β-blocker, with a diuretic if congested", "Digoxin as first-line rate control in sinus rhythm", "Surgical mitral valve replacement on cardiopulmonary bypass", "IV fluids to correct the tachycardia and improve output"],
 a: 1,
 r: ["Delivery is not the treatment of maternal heart disease at 28 weeks.", "Right: tachycardia shortens diastole and raises left atrial pressure, causing pulmonary oedema. Rate control is the key; balloon valvotomy (ideally after 20 weeks) is preferred over open surgery in pregnancy, which carries high fetal loss.", "Digoxin is for atrial fibrillation rate control, not sinus tachycardia.", "Cardiopulmonary bypass carries a fetal loss rate of about 20–30%.", "Fluid overload precipitates pulmonary oedema."],
@@ -51,6 +56,7 @@ s: "تضيق تاجي شديد مع أعراض في الحمل → حاصر بي
 },
 {
 q: "Which woman is in modified WHO class IV, for whom pregnancy is contraindicated and termination should be discussed if pregnant?",
+qa: "أي امرأة في الفئة IV من تصنيف WHO المعدل، حيث يُمنع الحمل ويجب مناقشة الإنهاء إن حملت؟",
 o: ["Repaired tetralogy of Fallot with mild pulmonary regurgitation", "A small uncomplicated ventricular septal defect", "Marfan syndrome with an aortic root diameter of 47 mm", "A mechanical aortic valve with normal ventricular function", "Previous peripartum cardiomyopathy with full recovery of ventricular function"],
 a: 2,
 r: ["mWHO class II.", "mWHO class I.", "Right: Marfan syndrome with aortic dilatation >45 mm is mWHO IV (high risk of dissection). Other class IV: pulmonary arterial hypertension, severe systemic ventricular dysfunction (EF <30% or NYHA III–IV), previous PPCM with residual impairment, severe mitral stenosis, severe symptomatic aortic stenosis, severe coarctation, Fontan with complications.", "mWHO class III.", "Full recovery puts her at lower (though not zero) risk; residual impairment would be class IV."],
@@ -61,6 +67,7 @@ s: "mWHO IV (الحمل ممنوع): ارتفاع ضغط رئوي، EF <30%، PP
 },
 {
 q: "A woman developed peripartum cardiomyopathy 2 years ago. Her left ventricular ejection fraction remains 35% despite treatment. She asks about another pregnancy. What is the correct advice?",
+qa: "أصيبت امرأة باعتلال عضلة القلب حول الولادة قبل سنتين. ما زال الكسر القذفي للبطين الأيسر لديها 35% رغم العلاج. تسأل عن حمل آخر. ما النصيحة الصحيحة؟",
 o: ["Pregnancy is safe after 2 years", "Pregnancy is strongly discouraged", "Pregnancy is safe if she takes bromocriptine from conception", "The recurrence risk is under 5% whatever the ejection fraction", "She may conceive if she keeps taking ACE inhibitors throughout"],
 a: 1,
 r: ["Time alone does not reduce risk; ventricular function determines it.", "Right: with persistent dysfunction (EF <50%), a subsequent pregnancy carries a high risk of further LV deterioration (about 50%) and mortality; with full recovery the risk is lower but still present, and stress echocardiography helps counselling.", "Bromocriptine is an adjunct for acute PPCM, not a protective measure.", "Recurrence is much higher with residual dysfunction.", "ACE inhibitors are contraindicated in pregnancy."],
@@ -71,6 +78,7 @@ s: "PPCM سابق مع EF ما زال 35% → الحمل غير منصوح به 
 },
 {
 q: "A woman with epilepsy controlled on lamotrigine has had two seizures at 24 weeks after being seizure-free for 3 years. She reports good adherence and no sleep deprivation. What is the most likely reason?",
+qa: "امرأة لديها صرع مضبوط على اللاموتريجين أصيبت بنوبتين في الأسبوع 24 بعد أن كانت بلا نوبات 3 سنوات. تذكر التزاماً جيداً ولا حرمان من النوم. ما السبب الأرجح؟",
 o: ["Iron supplements are blocking lamotrigine absorption", "Falling lamotrigine levels from increased clearance", "Eclampsia", "A pregnancy-induced change in the type of her epilepsy", "Folic acid is interfering with the action of lamotrigine"],
 a: 1,
 r: ["Iron does not significantly block lamotrigine.", "Right: lamotrigine levels can fall by 50% or more in pregnancy (oestrogen-induced glucuronidation); doses usually need increasing, with a reduction after birth to avoid toxicity.", "Eclampsia must be considered for any seizure after 20 weeks, but in a known epileptic with normal BP and no proteinuria, falling drug levels are more likely; still check BP and urine.", "Not the usual explanation.", "Folic acid does not lower lamotrigine levels."],
@@ -81,6 +89,7 @@ s: "نوبات على اللاموتريجين في الحمل → انخفاض 
 },
 {
 q: "A woman with generalized myasthenia gravis on pyridostigmine develops severe pre-eclampsia at 34 weeks with headache and visual disturbance. Seizure prophylaxis is being considered. What is the correct choice?",
+qa: "امرأة لديها وهن عضلي وبيل معمم على البيريدوستيغمين أصيبت بما قبل إرجاج شديد في الأسبوع 34 مع صداع واضطراب رؤية. يُنظر في الوقاية من الاختلاج. ما الخيار الصحيح؟",
 o: ["The standard magnesium sulfate regimen (Collaborative trial)", "Avoid magnesium; use another anticonvulsant", "A double-dose magnesium regimen with calcium gluconate ready", "Gentamicin for any associated infection before delivery", "Stop pyridostigmine on the day of delivery"],
 a: 1,
 r: ["Magnesium blocks neuromuscular transmission and is relatively contraindicated in myasthenia.", "Right: magnesium can provoke respiratory failure in myasthenia; other drugs to avoid include aminoglycosides, β-blockers (caution), and some anaesthetic agents.", "Increases risk.", "Aminoglycosides worsen myasthenia.", "Pyridostigmine should continue (parenterally if needed) in labour."],
@@ -91,6 +100,7 @@ s: "وهن عضلي وبيل مع ما قبل الارتعاج → تجنبي ا
 },
 {
 q: "A woman with antiphospholipid syndrome and a previous DVT is on long-term warfarin. A pregnancy test is positive at 5 weeks. What is the most appropriate management?",
+qa: "امرأة لديها متلازمة أضداد الفوسفوليبيد وخثار أوردة عميقة سابق على الوارفارين طويل الأمد. اختبار الحمل إيجابي في الأسبوع 5. ما التدبير الأنسب؟",
 o: ["Continue warfarin until 12 weeks, then switch to LMWH", "Switch to therapeutic LMWH before 6 weeks, plus aspirin", "Switch to prophylactic-dose LMWH and low-dose aspirin", "Stop all anticoagulants until the end of the first trimester", "Switch to a direct oral anticoagulant such as rivaroxaban"],
 a: 1,
 r: ["Warfarin embryopathy risk begins at 6 weeks.", "Right: women on long-term anticoagulation for thrombosis with APS need therapeutic (or high intermediate) LMWH; low-dose aspirin is usually added. They should be counselled before conception to do early pregnancy tests and switch promptly.", "Prophylactic dose is used for obstetric APS without previous thrombosis.", "Stopping risks recurrent thrombosis.", "DOACs are contraindicated in pregnancy, and rivaroxaban performs poorly in triple-positive APS."],
@@ -101,6 +111,7 @@ s: "APS مع خثار سابق على الوارفارين وحامل → هيب
 },
 {
 q: "A woman with SLE in remission on hydroxychloroquine 200 mg twice daily is 7 weeks pregnant. She is anti-Ro positive and asks whether to stop hydroxychloroquine 'to protect the baby'. What is the correct advice?",
+qa: "امرأة لديها ذئبة حمامية جهازية في هدأة على الهيدروكسي كلوروكين 200 ملغ مرتين يومياً حامل في الأسبوع 7. هي إيجابية لـ anti-Ro وتسأل هل توقف الهيدروكسي كلوروكين «لحماية الطفل». ما النصيحة الصحيحة؟",
 o: ["Stop it, as it is retinotoxic", "Continue it throughout pregnancy", "Switch to methotrexate, which is safer in pregnancy", "Switch to mycophenolate", "Stop it in the third trimester only, before birth"],
 a: 1,
 r: ["There is no convincing evidence of fetal toxicity at standard doses.", "Right: hydroxychloroquine is safe in pregnancy and breastfeeding. Anti-Ro: congenital heart block risk about 2% (about 16–20% if a previous child was affected); fetal PR-interval/heart rate surveillance from 16 to 26 weeks is often offered.", "Methotrexate is teratogenic (stop 3 months before conception).", "Mycophenolate is teratogenic (stop at least 6 weeks before conception).", "Stopping at any stage risks a flare."],
@@ -111,6 +122,7 @@ s: "الذئبة: استمري بالهيدروكسي كلوروكين في ال
 },
 {
 q: "A woman with a renal transplant 3 years ago (creatinine 105 µmol/L, no proteinuria, normotensive) on tacrolimus, mycophenolate mofetil and prednisolone wants to conceive. What is the key pre-conception change?",
+qa: "امرأة أُجري لها زرع كلية قبل 3 سنوات (كرياتينين 105 µmol/L، بلا بيلة بروتينية، ضغط طبيعي) على التاكروليموس والميكوفينولات موفيتيل والبريدنيزولون تريد الحمل. ما التغيير الأساسي قبل الحمل؟",
 o: ["Stop tacrolimus, because calcineurin inhibitors are teratogenic", "Switch mycophenolate to azathioprine 6+ weeks before trying", "Stop all immunosuppression for the first trimester only", "Stop prednisolone, because it causes cleft lip in most cases", "No change is needed, as the graft function is good"],
 a: 1,
 r: ["Calcineurin inhibitors (tacrolimus, ciclosporin) are used in pregnancy; levels need monitoring as they fall.", "Right: mycophenolate causes miscarriage and characteristic malformations (ear, cleft lip/palate, limb, heart); it should be stopped at least 6 weeks before conception. Pregnancy is advised once the graft has been stable for 1–2 years.", "Stopping risks rejection.", "Low-dose prednisolone is acceptable; the cleft risk is small, if any.", "Mycophenolate must be changed."],
@@ -121,6 +133,7 @@ s: "زرع كلية: بدّلي الميكوفينولات بالأزاثيوب�
 },
 {
 q: "Which statement about the antenatal care of a woman with sickle cell disease (HbSS) is correct according to RCOG Green-top Guideline 61?",
+qa: "أي عبارة عن رعاية ما قبل الولادة لامرأة لديها داء الخلايا المنجلية (HbSS) صحيحة حسب RCOG Green-top Guideline 61؟",
 o: ["Routine prophylactic transfusion throughout pregnancy for all", "Stop hydroxycarbamide 3 months before; aspirin; growth scans", "ACE inhibitors should be continued for the proteinuria", "Iron supplements should be given routinely to every woman", "Prophylactic LMWH is contraindicated during antenatal admissions"],
 a: 1,
 r: ["Routine prophylactic transfusion is not recommended; transfusion is for specific indications (e.g. acute anaemia, acute chest syndrome, previous complications).", "Right: hydroxycarbamide is teratogenic in animals; the woman also needs partner testing, vaccinations (pneumococcal, Hib, meningococcal, hepatitis B, influenza), renal and retinal assessment, and growth scans from 24 weeks every 4 weeks.", "ACE inhibitors are stopped before conception.", "Iron is given only if deficiency is confirmed (ferritin), as iron overload is possible.", "LMWH is recommended during antenatal admissions and for 10 days postpartum (6 weeks after caesarean in some guidance)."],
@@ -131,6 +144,7 @@ s: "المنجلي في الحمل: أوقفي الهيدروكسي كاربام
 },
 {
 q: "At 33 weeks, a woman develops a sudden severe 'thunderclap' headache, vomiting and neck stiffness. BP is 132/84 and urine is clear of protein. What is the most appropriate first investigation?",
+qa: "في الأسبوع 33، تصاب امرأة بصداع مفاجئ شديد «كالرعد» وإقياء وصلابة رقبة. الضغط 132/84 والبول خالٍ من البروتين. ما الاستقصاء الأول الأنسب؟",
 o: ["Lumbar puncture", "Non-contrast CT head", "MRI of the brain with gadolinium contrast", "Treat as migraine with a triptan and review if it persists", "Magnesium sulfate as for eclampsia, then imaging"],
 a: 1,
 r: ["LP is done after imaging if CT is negative (xanthochromia after 12 hours).", "Right: a thunderclap headache suggests subarachnoid haemorrhage; CT is the first test and the fetal radiation dose from head CT is negligible. Other causes: reversible cerebral vasoconstriction syndrome, cerebral venous thrombosis, pituitary apoplexy.", "Gadolinium should be avoided in pregnancy unless essential; MRI/MRV without contrast is used for venous thrombosis.", "Red-flag headaches must be investigated.", "BP and urine are normal; this pattern suggests a vascular event."],

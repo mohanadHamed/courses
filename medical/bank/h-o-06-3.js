@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-06", [
 {
 q: "A shepherd's wife at 24 weeks in rural Jordan has had 3 weeks of night sweats, arthralgia and fever after drinking raw goat's milk. Blood culture grows Brucella melitensis. What is the most appropriate treatment?",
+qa: "زوجة راعٍ في الأسبوع 24 في ريف الأردن لديها منذ 3 أسابيع تعرق ليلي وألم مفاصل وحرارة بعد شرب حليب ماعز نيء. تنمو في مزرعة الدم Brucella melitensis. ما العلاج الأنسب؟",
 o: ["Doxycycline plus streptomycin for 6 weeks", "Rifampicin, with co-trimoxazole plus folic acid before 36 weeks", "Ciprofloxacin monotherapy for 2 weeks", "No treatment until after delivery, as antibiotics add fetal risk", "Gentamicin alone for 7 days"],
 a: 1,
 r: ["Doxycycline (tooth and bone effects) and streptomycin (fetal ototoxicity) are avoided in pregnancy, although this is the standard regimen outside pregnancy.", "Right: brucellosis in pregnancy causes miscarriage, preterm birth and fetal death, and treatment reduces these. Rifampicin is the backbone, usually for 6 weeks, often combined with co-trimoxazole (given with folic acid and avoided near term because of kernicterus).", "Quinolones are avoided in pregnancy, and monotherapy relapses often.", "Untreated brucellosis carries a high rate of pregnancy loss.", "Short aminoglycoside monotherapy is inadequate and aminoglycosides carry ototoxic risk."],
@@ -11,6 +12,7 @@ s: "بروسيلا في الحمل: ريفامبيسين ± كوتريموكسا
 },
 {
 q: "A woman at 14 weeks must travel to rural Nigeria for 3 weeks for a family emergency. After advice against travel, she still plans to go. Which antimalarial chemoprophylaxis is recommended?",
+qa: "امرأة في الأسبوع 14 مضطرة للسفر إلى ريف نيجيريا 3 أسابيع لطارئ عائلي. بعد نصحها بعدم السفر ما زالت تخطط للذهاب. أي وقاية كيميائية من الملاريا يوصى بها؟",
 o: ["Doxycycline 100 mg daily, starting 2 days before travel", "Mefloquine weekly, starting 2–3 weeks before travel", "Atovaquone-proguanil daily as first choice in pregnancy", "Chloroquine and proguanil, which are effective in West Africa", "No chemoprophylaxis; rely on bite avoidance and standby treatment"],
 a: 1,
 r: ["Doxycycline is contraindicated in pregnancy.", "Right: UK guidance recommends mefloquine in all trimesters where chemoprophylaxis is needed for chloroquine-resistant falciparum areas. Start 2–3 weeks before travel to check tolerance, and continue for 4 weeks after return. Bite avoidance is essential as well.", "Atovaquone-proguanil is not recommended in pregnancy because of limited data, though it may be considered if no alternative is suitable.", "Chloroquine-proguanil is not effective in West Africa because of resistance.", "Pregnant women are at high risk of severe falciparum malaria; chemoprophylaxis is strongly advised."],
@@ -21,6 +23,7 @@ s: "وقاية ملاريا في الحمل (مقاوم للكلوروكين): �
 },
 {
 q: "A term baby has microcephaly, petechiae and hepatosplenomegaly. Urine CMV PCR taken on day 3 is positive and the hearing screen is abnormal. What is the most appropriate treatment?",
+qa: "طفل مولود في تمام الحمل لديه صغر رأس وحبرات وضخامة كبد وطحال. PCR لـ CMV في البول المأخوذ في اليوم الثالث إيجابي ومسح السمع شاذ. ما العلاج الأنسب؟",
 o: ["IV ganciclovir for 14 days only", "Oral valganciclovir for 6 months", "No antiviral treatment, as damage is established at birth", "CMV hyperimmune globulin to the baby", "Oral valaciclovir for 6 weeks"],
 a: 1,
 r: ["Short IV courses are used only if the baby cannot take oral medication; 6 months of treatment gives better hearing and developmental outcomes than 6 weeks.", "Right: symptomatic congenital CMV (diagnosed on a sample taken within 21 days of birth) is treated with oral valganciclovir for 6 months, started in the first month. It improves hearing and neurodevelopmental outcomes. Monitor neutrophil count.", "Treatment reduces progression of hearing loss, which often worsens after birth.", "Hyperimmune globulin has no proven role in treating the infected baby.", "Valaciclovir is used in pregnancy to reduce transmission, not to treat the infected newborn."],
@@ -31,6 +34,7 @@ s: "CMV خلقي عرضي: فالغانسيكلوفير فموي 6 أشهر يب
 },
 {
 q: "A woman from the Caribbean is found to be HTLV-1 antibody positive (confirmed by PCR) at 20 weeks. She is well. What is the most effective step to prevent transmission to her baby?",
+qa: "امرأة من الكاريبي وُجد أنها إيجابية لأضداد HTLV-1 (مؤكدة بـ PCR) في الأسبوع 20. هي بحالة جيدة. ما الخطوة الأكثر فعالية لمنع الانتقال إلى طفلها؟",
 o: ["Planned caesarean section at 39 weeks", "Avoid breastfeeding entirely", "Zidovudine during labour", "Combination antiretroviral therapy from 28 weeks until birth, as in HIV", "Immunoglobulin to the baby at birth"],
 a: 1,
 r: ["Caesarean section has not been shown to reduce transmission in a way that justifies it.", "Right: most mother-to-child HTLV-1 transmission is through breast milk, especially with prolonged breastfeeding. Avoiding breastfeeding lowers transmission from about 20% to under 5%. Where formula is not safe, short-term breastfeeding (under 3 months) is an alternative.", "Intrapartum antiretrovirals are part of HIV prevention, not HTLV-1.", "Antiretrovirals have no proven role in preventing HTLV-1 transmission.", "No immunoglobulin exists for HTLV-1."],
@@ -41,6 +45,7 @@ s: "HTLV-1 في الحمل: الانتقال أساساً عبر الإرضاع 
 },
 {
 q: "A baby born vaginally 2 days ago has bilateral swollen eyelids with profuse purulent discharge. The mother had no antenatal care. Gram stain shows Gram-negative intracellular diplococci. What is the most appropriate management?",
+qa: "لدى طفل وُلد مهبلياً قبل يومين أجفان متورمة في الجانبين مع إفراز قيحي غزير. لم تتلقَّ الأم رعاية قبل الولادة. تُظهر صبغة غرام مكورات مزدوجة سلبية الغرام داخل الخلايا. ما التدبير الأنسب؟",
 o: ["Topical chloramphenicol drops four times daily", "Systemic third-generation cephalosporin", "Oral erythromycin for 14 days, as for neonatal conjunctivitis of any cause", "Clean the eyes with saline and review in 48 hours", "Topical gentamicin drops and discharge home"],
 a: 1,
 r: ["Topical treatment alone is inadequate for gonococcal ophthalmia, which can perforate the cornea within days.", "Right: gonococcal ophthalmia neonatorum is an emergency. A single systemic dose of a third-generation cephalosporin is given (cefotaxime if the baby is jaundiced or on calcium-containing fluids), with frequent saline irrigation and screening for disseminated infection. Mother and partner are tested and treated, and the baby is also tested for chlamydia.", "Erythromycin is the treatment for chlamydial conjunctivitis, which presents later (5–14 days).", "Delay risks corneal ulceration and blindness.", "Topical treatment alone is inadequate."],
@@ -51,6 +56,7 @@ s: "رمد وليد صديدي يوم 2 مع مكورات مزدوجة سلبي�
 },
 {
 q: "A woman at 30 weeks is admitted with COVID-19 pneumonia and needs oxygen to keep saturation above 94%. The obstetric team also wants to give antenatal corticosteroids for fetal lung maturation. Which steroid plan is recommended?",
+qa: "امرأة في الأسبوع 30 قُبلت بذات رئة COVID-19 وتحتاج إلى الأكسجين لإبقاء الإشباع فوق 94%. يريد فريق التوليد أيضاً إعطاء الكورتيكوستيرويدات قبل الولادة لإنضاج رئة الجنين. أي خطة ستيرويد يوصى بها؟",
 o: ["Dexamethasone 6 mg daily for 10 days, as for non-pregnant adults", "IM dexamethasone ×2, then prednisolone to day 10", "No maternal steroids, as they increase fetal harm", "Betamethasone 12 mg IM weekly until delivery", "High-dose IV methylprednisolone for 3 days"],
 a: 1,
 r: ["Prolonged dexamethasone crosses the placenta, so repeated fetal exposure over 10 days is avoided.", "Right: RCOG advice is to give the usual 2 doses of IM dexamethasone for fetal lung maturation, then switch to oral prednisolone 40 mg daily or IV hydrocortisone 80 mg twice daily to complete 10 days. These are largely metabolised by the placenta. If fetal steroids are not needed, prednisolone or hydrocortisone is used from the start.", "Steroids reduce mortality in hypoxic COVID-19 and should not be withheld in pregnancy.", "Repeated weekly courses are not recommended and do not treat maternal disease.", "Pulse methylprednisolone is not the recommended regimen."],
@@ -61,6 +67,7 @@ s: "COVID-19 مع نقص أكسجة في الحمل: ديكساميثازون ع
 },
 {
 q: "On day 3 after a vaginal birth, a woman is admitted to ITU with invasive group A streptococcal sepsis. Her baby is well and breastfeeding at home with her partner and a 4-year-old. What is the recommended action for her contacts?",
+qa: "في اليوم الثالث بعد ولادة مهبلية، قُبلت امرأة في العناية المركزة بإنتان غازٍ بالمكورات العقدية من المجموعة A. طفلها بحالة جيدة ويرضع في البيت مع زوجها وطفل عمره 4 سنوات. ما الإجراء الموصى به لمخالطيها؟",
 o: ["No action unless any contact develops symptoms", "Prophylaxis for the baby only", "Antibiotic prophylaxis for all household contacts, including the 4-year-old", "Throat swabs for the whole household, treating only positives", "Stop breastfeeding"],
 a: 1,
 r: ["The baby is a close contact at high risk; waiting for symptoms is not recommended.", "Right: UKHSA guidance is that when the mother or baby has invasive GAS in the neonatal period (first 28 days), the other in the pair receives antibiotic prophylaxis. Other household contacts are not routinely given prophylaxis but are told about symptoms of iGAS and to seek care quickly.", "Routine prophylaxis for all household contacts is not recommended unless there is a cluster or specific risk.", "Screening contacts by throat swab is not recommended.", "Breastfeeding can continue; the baby is protected by prophylaxis."],
@@ -71,6 +78,7 @@ s: "iGAS نفاسي: وقاية بالمضادات للوليد (زوج الأم
 },
 {
 q: "A baby born to a woman with high-risk hepatitis B (HBeAg positive) received the vaccine and HBIG within 12 hours, then completed the infant schedule. What follow-up is required for the baby?",
+qa: "طفل وُلد لامرأة لديها التهاب كبد B عالي الخطورة (HBeAg إيجابي) تلقى اللقاح وHBIG خلال 12 ساعة، ثم أكمل برنامج الرضع. أي متابعة يحتاجها الطفل؟",
 o: ["Hepatitis B surface antibody at 6 weeks", "Testing for HBsAg at 12 months to detect infection", "No testing, as the vaccine with HBIG is fully protective", "HBV DNA in cord blood at birth", "Repeat HBIG every 3 months for the first year"],
 a: 1,
 r: ["Antibody at 6 weeks largely reflects passively given HBIG.", "Right: in the UK, babies of HBsAg-positive mothers are tested for HBsAg at 12 months (often by dried blood spot) to identify the few infected despite prophylaxis, who need referral to hepatology. A positive result means infection and the need for long-term follow-up.", "Despite vaccine and HBIG, a few percent of babies of high-viral-load mothers become infected; maternal tenofovir reduces this further.", "Cord blood can be contaminated by maternal blood and is not used.", "HBIG is given once at birth."],
@@ -81,6 +89,7 @@ s: "طفل أم HBsAg+: لقاح ± HBIG عند الولادة، ثم فحص HBs
 },
 {
 q: "At 28 weeks a woman has loin pain, fever and rigors. Two years ago she had an ESBL-producing E. coli urinary infection. She is haemodynamically stable. Pending culture, which IV antibiotic is most appropriate?",
+qa: "في الأسبوع 28 لدى امرأة ألم خاصرة وحرارة ونوافض. أصيبت قبل سنتين بعدوى بولية بـ E. coli منتجة لـ ESBL. هي مستقرة الدوران. ريثما تصدر المزرعة، أي مضاد حيوي وريدي هو الأنسب؟",
 o: ["IV co-amoxiclav", "IV meropenem or ertapenem", "Oral nitrofurantoin", "IV cefuroxime alone, as ESBL strains remain sensitive to second-generation cephalosporins", "Oral fosfomycin single dose"],
 a: 1,
 r: ["ESBL organisms usually resist co-amoxiclav.", "Right: with a known ESBL history and pyelonephritis, empirical cover needs a carbapenem (or local equivalent per microbiology), narrowed once sensitivities are known. Aminoglycosides are used cautiously in pregnancy because of fetal ototoxicity.", "Nitrofurantoin does not reach adequate tissue levels in the kidney and is avoided near term.", "ESBL enzymes hydrolyse cephalosporins such as cefuroxime.", "A single oral dose of fosfomycin treats cystitis, not pyelonephritis."],
@@ -91,6 +100,7 @@ s: "التهاب حويضة بالحمل مع سابقة ESBL: كاربابين�
 },
 {
 q: "An asymptomatic woman at 16 weeks, with a normal chest X-ray, has a positive interferon-gamma release assay on migrant screening. She is HIV negative and has no recent TB contact. What is the most appropriate plan?",
+qa: "امرأة بلا أعراض في الأسبوع 16، صورة صدرها طبيعية، لديها اختبار إطلاق الإنترفيرون غاما إيجابي في مسح المهاجرين. هي سلبية لـ HIV ولا مخالطة حديثة للسل. ما الخطة الأنسب؟",
 o: ["Start 12 weeks of weekly isoniazid and rifapentine now, to finish before the birth", "Defer treatment of latent TB until about 2–3 months after birth", "Start 4-drug treatment for active TB", "No treatment at any time, as latent TB never progresses", "Start isoniazid now without pyridoxine"],
 a: 1,
 r: ["Rifapentine regimens are not recommended in pregnancy because of limited data.", "Right: in low-risk women, treatment of latent TB is usually deferred until 2–3 months after birth, when hepatotoxicity risk from isoniazid is lower. Treatment in pregnancy is considered for those at high risk of progression, such as HIV infection or recent contact with infectious TB.", "Active TB has been excluded by symptoms and chest X-ray.", "About 5–10% of people with latent TB develop active disease over their lifetime.", "When isoniazid is used in pregnancy, pyridoxine is given to prevent neuropathy."],
@@ -101,6 +111,7 @@ s: "سل كامن في الحمل منخفض الخطر: أجّل العلاج �
 },
 {
 q: "A woman at 12 weeks has her third episode of symptomatic vulvovaginal candidiasis in this pregnancy. What is the most appropriate treatment?",
+qa: "امرأة في الأسبوع 12 لديها النوبة الثالثة من داء المبيضات الفرجي المهبلي العرضي في هذا الحمل. ما العلاج الأنسب؟",
 o: ["Oral fluconazole 150 mg every 72 hours for three doses", "Clotrimazole pessary for 7 days", "Oral itraconazole for 7 days", "Boric acid vaginal capsules for 14 days", "No treatment, as candida in pregnancy is harmless"],
 a: 1,
 r: ["Oral fluconazole is avoided in pregnancy. Observational data link it to miscarriage, and high doses in the first trimester to congenital anomalies.", "Right: topical imidazoles are the treatment of choice in pregnancy. A longer 7-day course is needed because short courses work less well in pregnancy. Recurrent episodes can be treated with repeat topical courses, deferring maintenance oral therapy until after pregnancy.", "Oral azoles are avoided in pregnancy.", "Boric acid is avoided in pregnancy.", "Symptomatic candidiasis should be treated; it causes significant discomfort."],
@@ -111,6 +122,7 @@ s: "مبيضات مهبلية في الحمل: إيميدازول موضعي 7 �
 },
 {
 q: "A woman at 20 weeks has a 9-cm expanding erythematous rash with central clearing on her thigh, 10 days after a hiking trip with a tick bite. What is the most appropriate management?",
+qa: "امرأة في الأسبوع 20 لديها طفح حمامي متوسع بقطر 9 سم مع شحوب مركزي على فخذها، بعد 10 أيام من رحلة مشي مع لدغة قرادة. ما التدبير الأنسب؟",
 o: ["Doxycycline 100 mg twice daily for 21 days", "Amoxicillin for 21 days", "Serology first, treating only if positive", "No treatment until after delivery", "IV ceftriaxone for 28 days"],
 a: 1,
 r: ["Doxycycline is avoided in pregnancy.", "Right: erythema migrans is a clinical diagnosis of Lyme disease and should be treated without testing (serology is often negative early). In pregnancy NICE recommends amoxicillin for 21 days, or azithromycin if allergic to penicillin.", "Early serology is often negative; erythema migrans is diagnosed clinically.", "Delay risks disseminated disease.", "IV ceftriaxone is reserved for neurological or cardiac involvement, not isolated erythema migrans."],
@@ -121,6 +133,7 @@ s: "حمامى مهاجرة في الحمل: أموكسيسيلين 21 يوما�
 },
 {
 q: "A goat farmer's wife at 18 weeks has acute Q fever confirmed by PCR and phase II serology. She is otherwise well. What is the most appropriate management?",
+qa: "زوجة مزارع ماعز في الأسبوع 18 لديها حمى Q حادة مؤكدة بـ PCR ومصليات الطور II. هي بحالة جيدة عدا ذلك. ما التدبير الأنسب؟",
 o: ["Doxycycline and hydroxychloroquine for 18 months", "Long-term co-trimoxazole with folic acid", "No treatment unless she has symptoms", "Clarithromycin for 14 days", "Ciprofloxacin until delivery"],
 a: 1,
 r: ["Doxycycline-hydroxychloroquine is used for chronic Q fever outside pregnancy and is avoided during pregnancy.", "Right: untreated Q fever in pregnancy is linked with miscarriage, growth restriction, preterm birth and fetal death, and with progression to chronic infection. Long-term co-trimoxazole (with folic acid) through pregnancy reduces obstetric complications. After birth, she is assessed for chronic infection.", "Even asymptomatic infection in pregnancy carries obstetric risk and should be treated.", "Short courses do not prevent obstetric complications or chronic infection.", "Quinolones are avoided in pregnancy."],
@@ -131,6 +144,7 @@ s: "حمى Q في الحمل: كوتريموكسازول طويل مع فولي�
 },
 {
 q: "A woman with a first episode of genital herpes diagnosed at 37 weeks has a precipitate vaginal birth at 39 weeks before a planned caesarean. The baby is well. What is the most appropriate neonatal management?",
+qa: "امرأة لديها نوبة أولى من الهربس التناسلي شُخّصت في الأسبوع 37 وَلدت ولادة مهبلية سريعة في الأسبوع 39 قبل قيصرية مخططة. الطفل بحالة جيدة. ما التدبير الأنسب للوليد؟",
 o: ["Observe for 24 hours and discharge if feeding well", "Swabs and empirical IV aciclovir", "Oral aciclovir for 6 weeks without testing", "Swabs only", "Advise against breastfeeding until her lesions heal"],
 a: 1,
 r: ["The risk of neonatal herpes after primary infection near term is up to 40%; observation alone is inadequate.", "Right: when primary genital herpes occurs within 6 weeks of birth and the baby is born vaginally, neonatal infection risk is high. RCOG/BASHH advise informing the neonatologist, taking surface swabs, and starting empirical IV aciclovir.", "Oral aciclovir is used for suppression after treated neonatal disease, not as empirical treatment.", "Delaying treatment until signs appear worsens outcomes, especially with disseminated disease.", "Breastfeeding is fine unless there are lesions on the breast."],
@@ -141,6 +155,7 @@ s: "هربس أولي خلال 6 أسابيع من الولادة مع ولاد�
 },
 {
 q: "A woman at 26 weeks is well but ate a soft cheese that was recalled for Listeria contamination 5 days ago. She has no fever or symptoms. What is the most appropriate advice?",
+qa: "امرأة في الأسبوع 26 بحالة جيدة لكنها أكلت قبل 5 أيام جبناً طرياً سُحب من الأسواق لتلوثه بالليستيريا. لا حرارة ولا أعراض لديها. ما النصيحة الأنسب؟",
 o: ["Take blood cultures now and treat if positive", "No tests; report any fever", "Oral amoxicillin for 14 days as prophylaxis", "Amniocentesis", "Stool culture for Listeria, treating if positive"],
 a: 1,
 r: ["Blood cultures in an asymptomatic woman are of no use.", "Right: an asymptomatic exposed woman needs no testing or treatment. Listeria has a long incubation period (median about 3 weeks in pregnancy, up to 70 days), so she should seek care promptly if fever or flu-like illness occurs, when blood cultures and IV amoxicillin are given.", "Antibiotic prophylaxis after exposure is not recommended for asymptomatic women.", "Amniocentesis is not indicated in an asymptomatic woman.", "Stool carriage is common and does not predict invasive disease."],

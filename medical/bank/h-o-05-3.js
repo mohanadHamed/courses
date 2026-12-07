@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-05", [
 {
 q: "A woman at 22 weeks on therapeutic enoxaparin for a DVT diagnosed 8 days ago has a platelet count of 62 × 10⁹/L (baseline 240). Her leg is now more swollen and a repeat scan shows proximal extension. What is the most appropriate management?",
+qa: "امرأة في الأسبوع 22 على الإينوكسابارين العلاجي لخثار أوردة عميقة شُخّص قبل 8 أيام، تعداد صفائحها 62 × 10⁹/L (الأساسي 240). ساقها الآن أكثر تورماً ويُظهر التصوير المكرر امتداداً قريباً. ما التدبير الأنسب؟",
 o: ["Switch to an unfractionated heparin infusion, which causes HIT less often than LMWH and is easier to reverse", "Stop all heparin; start danaparoid or fondaparinux", "Halve the enoxaparin dose and repeat the platelet count in 48 hours before changing treatment", "Insert an IVC filter and withhold anticoagulation until platelets are above 100", "Give a platelet transfusion"],
 a: 1,
 r: ["Unfractionated heparin causes HIT more often than LMWH and cross-reacts completely.","Right: a fall of more than 50% 5–10 days after starting heparin with new thrombosis gives a high 4T score. Heparin must be stopped at once, before the result returns, and a non-heparin anticoagulant started. Danaparoid and fondaparinux are the agents used in pregnancy; warfarin is avoided acutely because it can cause venous limb gangrene.","Any heparin continues the immune process that drives thrombosis; dose reduction does not help.","HIT is prothrombotic: stopping anticoagulation leads to further thrombosis. A filter does not treat the underlying process.","Platelet transfusion may worsen thrombosis in HIT and bleeding is uncommon."],
@@ -11,6 +12,7 @@ s: "HIT مشتبه (هبوط >50% يوم 5–10 + خثار): أوقف كل هي�
 },
 {
 q: "A woman on rivaroxaban for recurrent VTE presents at 6+3 weeks with an unplanned pregnancy. She wishes to continue the pregnancy. What is the most appropriate advice?",
+qa: "امرأة على الريفاروكسابان لانصمام خثاري وريدي ناكس تراجع في الأسبوع 6+3 بحمل غير مخطط. ترغب في استمرار الحمل. ما النصيحة الأنسب؟",
 o: ["Stop rivaroxaban and give no anticoagulation until 12 weeks to limit fetal exposure during organogenesis", "Switch to treatment-dose LMWH; exposure is not grounds for termination", "Change to warfarin, which has far more pregnancy data than any direct oral anticoagulant", "Offer termination, because direct factor Xa inhibitors are established human teratogens", "Continue rivaroxaban until 14 weeks"],
 a: 1,
 r: ["Stopping anticoagulation in a woman with recurrent VTE in early pregnancy leaves her at high risk.","Right: DOACs cross the placenta and are avoided in pregnancy, but registry data have not shown a clear pattern of malformation. She should switch at once to LMWH and have a detailed anomaly scan. In Jordan, DOAC exposure would not be grounds for termination, which is limited to threat to the mother's life or health.","Warfarin at 6–12 weeks carries the risk of warfarin embryopathy.","DOACs are not proven teratogens; termination is not indicated on the basis of exposure.","Continuing a DOAC through organogenesis exposes the fetus without benefit when LMWH is available."],
@@ -21,6 +23,7 @@ s: "حمل مع DOAC: انتقل فوراً إلى LMWH + فحص تشوهات م
 },
 {
 q: "A woman with type I antithrombin deficiency (activity 45%) and a previous DVT is on LMWH at 30 weeks. Anti-Xa levels are low despite weight-adjusted dosing. What is the most appropriate plan for delivery?",
+qa: "امرأة لديها عوز مضاد الثرومبين من النمط I (نشاط 45%) وخثار أوردة عميقة سابق على الهيبارين منخفض الوزن الجزيئي في الأسبوع 30. مستويات anti-Xa منخفضة رغم الجرعة المعدلة بالوزن. ما الخطة الأنسب للولادة؟",
 o: ["Switch to fondaparinux at 36 weeks, because it acts directly on factor Xa without needing antithrombin", "Antithrombin concentrate to cover delivery", "Stop LMWH at 36 weeks and give fresh frozen plasma only if bleeding occurs after delivery", "Double the LMWH dose until delivery and plan general anaesthesia for any caesarean section", "Temporary IVC filter at 37 weeks"],
 a: 1,
 r: ["Fondaparinux also acts through antithrombin, so it does not overcome the deficiency.","Right: antithrombin deficiency carries the highest VTE risk of the inherited thrombophilias. Heparin needs antithrombin to act, which explains the low anti-Xa. Plan delivery with haematology and give antithrombin concentrate (or recombinant antithrombin) to cover labour, when LMWH is withheld, and the early postnatal period.","Leaving her without cover at the highest-risk time is unsafe; FFP is a poor and volume-heavy source of antithrombin.","Doubling LMWH without replacing antithrombin raises bleeding risk without reliable benefit.","Filters are rarely used in pregnancy and do not replace anticoagulation."],
@@ -31,6 +34,7 @@ s: "نقص مضاد الثرومبين: LMWH بجرعة عالية مع مراق
 },
 {
 q: "A woman with congenital long QT syndrome type 2 is on nadolol and has an uneventful pregnancy. She asks when her risk of a cardiac event is highest. What is the correct answer?",
+qa: "امرأة لديها متلازمة QT الطويلة الخلقية النمط 2 على النادولول وحملها دون أحداث. تسأل متى يكون خطر الحدث القلبي لديها أعلى. ما الإجابة الصحيحة؟",
 o: ["In the third trimester, when the resting heart rate reaches its peak", "In the 9 months after birth", "During the second stage", "In the first trimester, from hyperemesis-related hypokalaemia", "Risk is constant throughout, so nadolol may be stopped after delivery"],
 a: 1,
 r: ["The faster heart rate in pregnancy is protective in long QT.","Right: cardiac events in long QT fall during pregnancy (the faster heart rate shortens the QT) and rise sharply in the 9 months after birth, especially in LQT2, where sudden noise such as a crying baby or alarm can trigger arrhythmia. Beta-blockers must continue through pregnancy and after birth.","Labour is a lower-risk time than the postnatal months.","Hypokalaemia is a risk to correct, but the first trimester is not the peak period.","Risk is not constant; stopping the beta-blocker after birth is dangerous."],
@@ -41,6 +45,7 @@ s: "QT طويل: الخطر الأعلى في 9 أشهر بعد الولادة (
 },
 {
 q: "At 31 weeks a woman has palpitations. ECG shows a regular narrow-complex tachycardia at 190 bpm. BP is 112/70 and she is alert. A modified Valsalva manoeuvre has failed. What is the next step?",
+qa: "في الأسبوع 31، لدى امرأة خفقان. يُظهر تخطيط القلب تسرع قلب منتظماً ضيق المركب بمعدل 190 نبضة/دقيقة. الضغط 112/70 وهي يقظة. فشلت مناورة فالسالفا المعدلة. ما الخطوة التالية؟",
 o: ["Synchronised DC cardioversion under general anaesthesia on the delivery suite", "IV adenosine, 6 mg then 12 mg", "Oral amiodarone loading followed by a maintenance dose", "IV verapamil first, because adenosine is unsafe in pregnancy", "Immediate caesarean section to protect the fetus from hypoperfusion"],
 a: 1,
 r: ["Cardioversion is for unstable patients. It is safe in pregnancy, but she is stable.","Right: adenosine is safe in pregnancy and is the first-line drug for stable SVT after vagal manoeuvres fail. Its very short half-life limits fetal exposure. If it fails, a beta-blocker such as metoprolol is the next choice.","Amiodarone causes fetal thyroid problems and is reserved for life-threatening arrhythmia that does not respond to other drugs.","Adenosine is preferred; verapamil is a second-line option and can cause maternal hypotension.","The fetus is best protected by treating the mother's arrhythmia; delivery is not indicated."],
@@ -51,6 +56,7 @@ s: "SVT مستقر في الحمل: مناورة مبهمية ← أدينوزي
 },
 {
 q: "A woman on haemodialysis three times weekly (4 hours each session) has a positive pregnancy test at 8 weeks. What change to her dialysis most improves the chance of a live birth?",
+qa: "امرأة على الديال الدموي ثلاث مرات أسبوعياً (4 ساعات كل جلسة) لديها اختبار حمل إيجابي في الأسبوع 8. أي تغيير في الديال يحسن أكثر فرصة الولادة الحية؟",
 o: ["Start erythropoietin only", "Dialyse at least 36 hours a week", "Switch to peritoneal dialysis to reduce fluid shifts and hypotension", "Reduce dialysis to twice weekly to limit intradialytic hypotension", "Aim for a pre-dialysis urea of about 25 mmol/L to avoid over-dialysis"],
 a: 1,
 r: ["Erythropoietin needs are higher in pregnancy, but leaving dialysis unchanged gives poor outcomes.","Right: intensified haemodialysis of 36 hours a week or more (usually 6 sessions) is linked with markedly higher live birth rates, longer gestation and better birthweight. The aim is a pre-dialysis urea below about 12.5–17 mmol/L, with careful fluid removal to avoid hypotension.","Peritoneal dialysis becomes harder as the uterus grows and does not achieve the clearance of intensified haemodialysis.","Less dialysis raises urea, which causes polyhydramnios and preterm birth.","A urea of 25 mmol/L is far too high and is linked with fetal death."],
@@ -61,6 +67,7 @@ s: "حمل على غسيل دموي: كثّف إلى ≥36 ساعة/أسبوع (
 },
 {
 q: "A woman with a complete spinal cord injury at T5 is in labour at 38 weeks. She develops a pounding headache, BP 196/112, heart rate 48 and flushing above the injury level. What is the most appropriate first action?",
+qa: "امرأة لديها أذية نخاع شوكي تامة عند T5 في المخاض في الأسبوع 38. أصيبت بصداع نابض، وضغط 196/112، ونبض 48، وتوهج فوق مستوى الإصابة. ما الإجراء الأول الأنسب؟",
 o: ["Give magnesium sulphate for presumed eclampsia and start an IV labetalol infusion", "Sit up, empty bladder, epidural", "IV labetalol, then category 1 caesarean section under general anaesthesia", "IV atropine", "Lie her flat, give an IV fluid bolus and request a CT head"],
 a: 1,
 r: ["Pre-eclampsia must be excluded, but the pattern of hypertension with bradycardia during contractions points to dysreflexia.","Right: this is autonomic dysreflexia, which occurs with lesions at or above T6. Labour itself is the trigger. Sit her up, remove triggers such as a full bladder, and give epidural analgesia, which blocks the afferent stimulus and is the best treatment and prevention. If BP remains high, a short-acting antihypertensive such as nifedipine is used.","Antihypertensives help, but removing the stimulus is the key step and surgery is itself a strong trigger without anaesthesia.","The bradycardia is reflex; atropine does not treat the cause.","Lying flat raises BP further in dysreflexia; she should sit upright."],
@@ -71,6 +78,7 @@ s: "إصابة نخاع ≥T6 في المخاض: صداع + ضغط عالٍ + ب
 },
 {
 q: "A woman with diffuse cutaneous systemic sclerosis at 24 weeks has a BP of 178/104, creatinine rising from 70 to 190 µmol/L over 5 days, no proteinuria, and microangiopathic haemolysis. What is the most appropriate treatment?",
+qa: "امرأة لديها تصلب جهازي جلدي منتشر في الأسبوع 24 ضغطها 178/104، والكرياتينين يرتفع من 70 إلى 190 µmol/L خلال 5 أيام، دون بيلة بروتينية، مع انحلال دم باعتلال الأوعية الدقيقة. ما العلاج الأنسب؟",
 o: ["IV magnesium sulphate and delivery within 24 hours for presumed pre-eclampsia", "Captopril despite the pregnancy", "Plasma exchange for TTP", "Pulse IV methylprednisolone for a lupus-like overlap flare", "Nifedipine alone, as ACE inhibitors are contraindicated in pregnancy"],
 a: 1,
 r: ["Delivery does not treat renal crisis, which will continue after birth.","Right: scleroderma renal crisis is life-threatening and ACE inhibitors are the only treatment shown to improve survival. Here the maternal benefit outweighs the fetal risk, and ACE inhibitors are used even in pregnancy. Pre-eclampsia is less likely with no proteinuria at 24 weeks, though the two can coexist.","MAHA occurs in renal crisis too; the rapid renal decline with very high BP in diffuse disease points to renal crisis, not TTP.","High-dose steroids are a known trigger of scleroderma renal crisis and should be avoided.","Calcium channel blockers can be added but do not replace an ACE inhibitor."],
@@ -81,6 +89,7 @@ s: "أزمة كلوية في تصلب الجلد أثناء الحمل: مثبط
 },
 {
 q: "A woman with primary antiphospholipid syndrome at 28 weeks, on aspirin and prophylactic LMWH, develops renal failure, digital ischaemia and confusion over 4 days. Platelets are 45 × 10⁹/L. MRI shows multiple small infarcts. What is the most appropriate treatment?",
+qa: "امرأة لديها متلازمة أضداد الفوسفوليبيد الأولية في الأسبوع 28، على الأسبرين والهيبارين منخفض الوزن الجزيئي الوقائي، أصيبت خلال 4 أيام بفشل كلوي ونقص تروية الأصابع وتخليط. الصفائح 45 × 10⁹/L. يُظهر الرنين احتشاءات صغيرة متعددة. ما العلاج الأنسب؟",
 o: ["Immediate caesarean delivery followed by low-dose aspirin alone", "Heparin, steroids and plasma exchange or IVIG", "Stop all anticoagulation because of the thrombocytopenia and transfuse platelets", "Rituximab alone", "Switch to warfarin with an INR target of 3–4 and continue aspirin"],
 a: 1,
 r: ["Delivery alone does not stop the thrombotic storm.","Right: rapid failure of three or more organs within a week with small-vessel thrombosis in APS is catastrophic APS. Mortality is high. First-line 'triple therapy' is therapeutic anticoagulation (usually IV unfractionated heparin), high-dose glucocorticoids, and plasma exchange and/or IVIG. Delivery may also be needed but does not replace treatment.","Thrombocytopenia is part of CAPS; stopping anticoagulation worsens thrombosis.","Rituximab or eculizumab are used for refractory cases, not as sole first-line treatment.","Warfarin has no role in the acute phase and is avoided in pregnancy."],
@@ -91,6 +100,7 @@ s: "CAPS: ≥3 أعضاء خلال أسبوع ← هيبارين علاجي + س
 },
 {
 q: "A woman with type 1 von Willebrand disease (baseline VWF:Ag 0.35 IU/mL) has VWF activity of 0.85 IU/mL at 34 weeks. She asks about epidural analgesia and bleeding after birth. What is the most appropriate advice?",
+qa: "امرأة لديها داء فون ويلبراند النمط 1 (VWF:Ag الأساسي 0.35 IU/mL) نشاط VWF لديها 0.85 IU/mL في الأسبوع 34. تسأل عن التسكين فوق الجافية والنزف بعد الولادة. ما النصيحة الأنسب؟",
 o: ["Neuraxial block is contraindicated in every type of von Willebrand disease", "Epidural is acceptable; watch for delayed PPH", "VWF concentrate before birth", "Give desmopressin routinely at delivery and repeat it daily for one week", "No further precautions are needed, because the third-trimester level is normal"],
 a: 1,
 r: ["Type 1 disease with normalised levels does not contraindicate neuraxial anaesthesia.","Right: VWF rises in pregnancy in type 1 disease. When activity is at least 0.5 IU/mL in late pregnancy (many centres use 0.5 or above), neuraxial block is usually acceptable and factor cover is not needed. Levels fall back to baseline over 1–3 weeks after birth, so she remains at risk of secondary PPH; tranexamic acid is commonly given for 1–2 weeks.","Concentrate is needed only when levels stay below about 0.5 IU/mL.","Repeated desmopressin causes hyponatraemia, especially with oxytocin and IV fluids.","The postnatal fall in VWF still puts her at risk of delayed bleeding."],
@@ -101,6 +111,7 @@ s: "vWD نمط 1: افحص VWF في الثلث الثالث؛ ≥0.5 ← تخد�
 },
 {
 q: "A woman with Crohn's disease received infliximab every 8 weeks until 32 weeks of pregnancy. Her baby is now 6 weeks old. What is the correct advice about the infant's immunisation?",
+qa: "امرأة لديها داء كرون تلقت الإنفليكسيماب كل 8 أسابيع حتى الأسبوع 32 من الحمل. طفلها الآن بعمر 6 أسابيع. ما النصيحة الصحيحة بشأن تمنيع الرضيع؟",
 o: ["Give all vaccines on schedule, including rotavirus, because breastfeeding protects her", "Inactivated on schedule; defer BCG", "Defer all vaccines until infliximab is undetectable in the infant's blood", "Give rotavirus now, but defer the inactivated vaccines until 6 months", "Defer all vaccines, live and inactivated, until 12 months of age"],
 a: 1,
 r: ["Breastfeeding transfers only tiny amounts; the concern is infliximab crossing the placenta in late pregnancy, which can remain detectable in the infant for months.","Right: infliximab crosses the placenta actively in the third trimester. Live vaccines can cause disseminated infection (fatal disseminated BCG has been reported), so BCG is deferred (UK advice: until at least 6 months, or later after specialist review). Rotavirus is generally withheld or given only after specialist review. Inactivated vaccines are given on schedule.","Inactivated vaccines are safe and should not be delayed.","This reverses the correct approach.","Delaying all vaccines leaves the infant unprotected against pertussis and other infections."],
@@ -111,6 +122,7 @@ s: "رضيع تعرض لـinfliximab في الثلث الثالث: لقاحات 
 },
 {
 q: "A woman with idiopathic intracranial hypertension has stable vision and mild papilloedema at 36 weeks. She asks about labour. What is the most appropriate advice?",
+qa: "امرأة لديها ارتفاع ضغط داخل القحف مجهول السبب مع رؤية مستقرة ووذمة حليمة خفيفة في الأسبوع 36. تسأل عن المخاض. ما النصيحة الأنسب؟",
 o: ["Planned caesarean section", "Obstetric indications only; epidural is safe", "Vaginal birth with a routinely assisted second stage to limit Valsalva", "General anaesthesia for any operative delivery, as neuraxial block is unsafe", "Induce labour at 37 weeks so that acetazolamide can be started after birth"],
 a: 1,
 r: ["IIH is not an indication for caesarean section.","Right: IIH alone is not an indication for caesarean birth or for limiting pushing. Since there is no mass lesion, the pressure is communicating and neuraxial analgesia is safe; spinal anaesthesia may even lower pressure. Mode of delivery follows obstetric reasons, with ophthalmology follow-up for vision.","There is no need to shorten the second stage routinely when vision is stable.","Neuraxial techniques are preferred; IIH does not mandate general anaesthesia.","Acetazolamide can be used in pregnancy after the first trimester if vision is threatened; it is not a reason for early delivery."],
@@ -121,6 +133,7 @@ s: "IIH في الحمل: ولادة حسب الأسباب التوليدية، �
 },
 {
 q: "A woman with Takayasu arteritis affecting both subclavian arteries is at 30 weeks. Her arm BP has been 105/65 throughout pregnancy. She has new proteinuria and headache. What is the most important next step?",
+qa: "امرأة لديها التهاب شرايين تاكاياسو يصيب الشريانين تحت الترقوة كليهما في الأسبوع 30. كان ضغط ذراعها 105/65 طوال الحمل. لديها بيلة بروتينية جديدة وصداع. ما الخطوة التالية الأهم؟",
 o: ["Reassure her: arm BP has been normal throughout, so pre-eclampsia is unlikely", "Measure BP in the legs or invasively", "Start high-dose prednisolone for a presumed flare of large-vessel vasculitis", "Arrange CT angiography for renal artery stenosis before any other step", "Start nifedipine now"],
 a: 1,
 r: ["The arm reading is unreliable, so a normal value does not exclude pre-eclampsia.","Right: with subclavian stenosis, arm BP is falsely low and hypertension and pre-eclampsia can be missed. Measure BP in the least affected limb (often the leg) or invasively, and treat pre-eclampsia on the true values. Hypertension and pre-eclampsia are common complications of Takayasu arteritis in pregnancy.","A flare should be assessed, but missing severe hypertension is the immediate danger.","Imaging can wait; the urgent need is accurate BP.","Treatment should be based on reliable measurement."],
@@ -131,6 +144,7 @@ s: "Takayasu: ضغط الذراع منخفض كاذباً ← قس في السا
 },
 {
 q: "A woman with hereditary angioedema (C1-inhibitor deficiency) is at 37 weeks. She has had two attacks in pregnancy. Labour is planned. What is the most appropriate preparation?",
+qa: "امرأة لديها وذمة وعائية وراثية (عوز مثبط C1) في الأسبوع 37. أصيبت بنوبتين في الحمل. المخاض مخطط. ما التحضير الأنسب؟",
 o: ["Oral danazol from 36 weeks to raise C1-inhibitor levels before labour", "C1-inhibitor concentrate", "Adrenaline auto-injector and IV chlorphenamine ready on the delivery ward", "Tranexamic acid as long-term prophylaxis, which is first line in late pregnancy", "Routine elective caesarean section to avoid the trauma of labour"],
 a: 1,
 r: ["Danazol is an androgen and is contraindicated in pregnancy (virilisation of a female fetus).","Right: plasma-derived C1-inhibitor is the treatment of choice in pregnancy for acute attacks and for short-term prophylaxis. It should be available in labour, and given before caesarean or instrumental birth and intubation. Attacks in vaginal birth itself are uncommon.","Hereditary angioedema is bradykinin-mediated and does not respond to adrenaline, antihistamines or steroids.","Tranexamic acid is less effective and is not the first-line treatment.","Vaginal birth is preferred; surgery and intubation are themselves triggers."],
@@ -141,6 +155,7 @@ s: "وذمة وعائية وراثية: مركز مثبط C1 متوفر وقائ
 },
 {
 q: "A woman with hypertrophic cardiomyopathy and an implantable cardioverter-defibrillator (ICD) is booked for caesarean section. What is the correct plan for the device?",
+qa: "امرأة لديها اعتلال عضلة قلب ضخامي ومزيل رجفان قابل للزرع (ICD) محجوزة لقيصرية. ما الخطة الصحيحة للجهاز؟",
 o: ["Remove the ICD generator before pregnancy because of the fetal risk of shocks", "Suspend tachy-therapies during surgery", "Leave the ICD fully active and use bipolar diathermy only during the caesarean", "Avoid neuraxial anaesthesia", "Deactivate the ICD from 36 weeks until 6 weeks after birth"],
 a: 1,
 r: ["ICDs are safe in pregnancy and should not be removed.","Right: monopolar diathermy can be sensed as ventricular fibrillation and trigger shocks. Tachy-therapies are turned off (programming or a magnet) for the operation, with defibrillator pads attached and continuous monitoring, and the device is reactivated and checked afterwards. For vaginal birth the ICD stays active.","Even bipolar diathermy may be sensed as arrhythmia and cause an inappropriate shock.","An ICD is not a contraindication to neuraxial anaesthesia.","Deactivating for weeks leaves her unprotected from sudden death."],

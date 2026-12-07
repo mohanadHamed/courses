@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-09", [
 {
 q: "Shoulder dystocia is diagnosed. Help has been called, McRoberts' manoeuvre and suprapubic pressure have failed, and there is no progress. According to RCOG Green-top Guideline 42, what is the next step?",
+qa: "شُخّص عسر ولادة الكتف. طُلبت المساعدة، وفشلت مناورة McRoberts والضغط فوق العانة، ولا تقدم. حسب RCOG Green-top Guideline 42، ما الخطوة التالية؟",
 o: ["Fundal pressure to dislodge the impacted anterior shoulder from behind the symphysis", "Internal manoeuvres: posterior arm or rotation", "Zavanelli manoeuvre to replace the head and perform caesarean", "Symphysiotomy as the next step", "Repeat McRoberts with stronger lateral traction"],
 a: 1,
 r: ["Fundal pressure worsens impaction and increases brachial plexus injury and uterine rupture.", "Right: after McRoberts and suprapubic pressure, proceed to internal manoeuvres (posterior arm delivery or internal rotation such as Rubin II/Woods' screw); all-fours position can be considered. An episiotomy may help access but does not release the shoulder.", "Zavanelli and symphysiotomy are third-line, used only if all else fails.", "Third-line only.", "Excessive or lateral traction causes brachial plexus injury."],
@@ -11,6 +12,7 @@ s: "عسر ولادة الكتف: ماكروبرتس + ضغط فوق العان�
 },
 {
 q: "A multiparous woman at 37 weeks in early labour at home has spontaneous rupture of membranes and the community midwife sees a loop of cord at the introitus. The ambulance will take 25 minutes. What is the most appropriate measure during transfer?",
+qa: "امرأة متعددة الولادات في الأسبوع 37 في بداية المخاض في البيت تمزقت أغشيتها عفوياً وترى قابلة المجتمع عروة من الحبل السري عند المدخل المهبلي. ستستغرق سيارة الإسعاف 25 دقيقة. ما الإجراء الأنسب أثناء النقل؟",
 o: ["Push the cord back into the vagina above the head and wrap the introitus in warm swabs", "Fill the bladder; knee–chest or head-down lateral", "Give oxytocin to speed labour so birth occurs at home", "Have her walk to the ambulance to save time", "Apply fundal pressure to bring the head down"],
 a: 1,
 r: ["Handling the cord causes vasospasm; replacing it is not recommended.", "Right: RCOG GTG 50: elevate the presenting part, ideally by bladder filling for prolonged transfer, with the knee–chest position or exaggerated Sims (left lateral, head down, pillow under the hip); tocolysis can be considered.", "Oxytocin would worsen compression.", "Upright positions increase cord compression.", "Fundal pressure compresses the cord further."],
@@ -21,6 +23,7 @@ s: "تدلي الحبل أثناء النقل → ملء المثانة 500–75
 },
 {
 q: "After a vaginal birth, a woman with severe pre-eclampsia and asthma has a postpartum haemorrhage of 1,200 mL from uterine atony despite oxytocin 5 IU IV and an oxytocin infusion. Which uterotonic is most appropriate next?",
+qa: "بعد ولادة مهبلية، لدى امرأة مصابة بما قبل الإرجاج الشديد والربو نزف بعد الولادة 1,200 مل من ونى الرحم رغم oxytocin 5 IU وريدياً وتسريب أوكسيتوسين. أي مقبض رحمي هو الأنسب بعد ذلك؟",
 o: ["Ergometrine 0.5 mg IM", "Carboprost 0.25 mg IM", "Misoprostol 800 micrograms sublingually", "Syntometrine 1 ampoule IM", "A second oxytocin 5 IU bolus every 5 minutes up to five doses"],
 a: 2,
 r: ["Ergometrine is contraindicated in hypertension and pre-eclampsia.", "Carboprost (PGF2α) can cause bronchospasm and is relatively contraindicated in asthma.", "Right: misoprostol has no bronchoconstrictor or hypertensive effect; tranexamic acid 1 g IV should also be given, and surgical/mechanical measures (balloon tamponade) prepared if bleeding continues.", "Contains ergometrine.", "Repeated boluses add little and cause hypotension; move to second-line agents."],
@@ -31,6 +34,7 @@ s: "نزف بعد الولادة مع ما قبل الارتعاج والربو 
 },
 {
 q: "In the WOMAN trial of tranexamic acid for postpartum haemorrhage, what was the key finding?",
+qa: "في تجربة WOMAN لحمض الترانيكساميك في نزف ما بعد الولادة، ما النتيجة الرئيسية؟",
 o: ["No effect on death from bleeding at any time", "Fewer bleeding deaths when given within 3 hours", "A large increase in thromboembolic events, including stroke and myocardial infarction", "Benefit only when given more than 6 hours after birth", "A reduction in hysterectomy as the main effect"],
 a: 1,
 r: ["There was a significant reduction in death due to bleeding.", "Right: tranexamic acid 1 g IV (repeated after 30 minutes if bleeding continues) reduced death from bleeding by about one third when given within 3 hours; no benefit was seen after 3 hours.", "No increase in thromboembolic events was found.", "Benefit was confined to early administration.", "Hysterectomy rates were not reduced."],
@@ -41,6 +45,7 @@ s: "تجربة WOMAN: الترانيكساميك يقلل وفيات النزف 
 },
 {
 q: "Immediately after controlled cord traction on an apparently adherent placenta, a woman collapses with hypotension and bradycardia, and a mass is felt in the vagina with no uterine fundus palpable abdominally. The placenta is still attached. What is the most appropriate immediate action?",
+qa: "مباشرة بعد الشد المضبوط على الحبل لمشيمة تبدو ملتصقة، تنهار امرأة مع انخفاض ضغط وبطء قلب، وتُجس كتلة في المهبل دون جس قاع الرحم بطنياً. المشيمة ما زالت ملتصقة. ما الإجراء الفوري الأنسب؟",
 o: ["Remove the placenta first, then replace the uterus", "Immediate manual replacement with the placenta in situ", "Start an oxytocin infusion before attempting replacement", "Transfer to theatre for laparotomy as the first step", "Pack the vagina and wait for anaesthetic support"],
 a: 1,
 r: ["Removing the placenta before replacement increases haemorrhage.", "Right: acute uterine inversion: call for help, attempt immediate manual replacement (Johnson manoeuvre) leaving the placenta attached, with resuscitation; uterine relaxants (terbutaline, GTN, or general anaesthesia) may be needed. Oxytocin is given only after replacement.", "Oxytocin before replacement causes a contraction ring and makes replacement harder.", "Laparotomy (Huntington or Haultain) is used if manual and hydrostatic methods fail.", "Delay worsens shock and cervical ring formation."],
@@ -51,6 +56,7 @@ s: "انقلاب الرحم الحاد → إرجاع يدوي فوري مع ت�
 },
 {
 q: "During a vaginal birth, a woman suddenly becomes breathless, cyanosed and hypotensive, and then has a seizure. Soon after, there is profuse bleeding from the uterus and venepuncture sites with non-clotting blood. What is the most likely diagnosis?",
+qa: "أثناء ولادة مهبلية، تصبح امرأة فجأة ضيقة النفس، مزرقة ومنخفضة الضغط، ثم تصيبها نوبة اختلاج. بعد قليل، يحدث نزف غزير من الرحم ومواضع سحب الدم بدم لا يتخثر. ما التشخيص الأرجح؟",
 o: ["Eclampsia", "Amniotic fluid embolism", "Massive pulmonary embolism", "Local anaesthetic toxicity", "Anaphylaxis to oxytocin"],
 a: 1,
 r: ["Eclampsia does not cause sudden cardiorespiratory collapse with immediate DIC.", "Right: AFE presents with acute hypoxia, hypotension or cardiac arrest, altered consciousness/seizures and DIC, during labour, caesarean or soon after birth. Management is supportive (resuscitation, perimortem caesarean if arrest, aggressive correction of coagulopathy). UKOSS data show maternal mortality of about 20%.", "PE rarely causes early DIC.", "Would not cause DIC.", "Anaphylaxis to oxytocin is extremely rare and causes urticaria/bronchospasm rather than DIC."],
@@ -61,6 +67,7 @@ s: "انهيار مفاجئ + نقص أكسجة + نوبات + تخثر منتش
 },
 {
 q: "A woman at 34 weeks has a cardiac arrest on the antenatal ward. CPR has started with manual left uterine displacement. There is no return of spontaneous circulation. When should a resuscitative hysterotomy (perimortem caesarean) be performed?",
+qa: "امرأة في الأسبوع 34 أصابها توقف قلب في جناح ما قبل الولادة. بُدئ الإنعاش القلبي الرئوي مع إزاحة الرحم يدوياً إلى اليسار. لا عودة للدوران العفوي. متى يجب إجراء فتح الرحم الإنعاشي (قيصرية عند الوفاة)؟",
 o: ["Only after 15 minutes of failed CPR, if there is still no output", "Started by 4 minutes, birth by 5 minutes", "Only if the fetus is confirmed alive on bedside ultrasound", "After rapid transfer to the obstetric theatre with CPR ongoing", "It is not indicated before 37 weeks"],
 a: 1,
 r: ["Too late for maternal benefit.", "Right: the main purpose is to improve maternal resuscitation by relieving aortocaval compression. It should be performed where the arrest occurred, beginning by 4 minutes and with birth by 5 minutes, in women with a uterus at or above the umbilicus (about 20 weeks or more).", "Fetal viability does not determine the decision; it is done for the mother.", "Transfer wastes critical time; perform it at the site of the arrest.", "It applies from about 20 weeks."],
@@ -71,6 +78,7 @@ s: "توقف قلب الحامل ≥20 أسبوعاً → قيصرية إنعا�
 },
 {
 q: "A few minutes after an epidural top-up of 15 mL 0.25% bupivacaine, a woman reports perioral tingling and tinnitus, becomes agitated, then has a seizure followed by ventricular arrhythmia. Besides standard resuscitation, what specific treatment is indicated?",
+qa: "بعد دقائق من جرعة إضافية فوق الجافية 15 mL من bupivacaine 0.25%، تذكر امرأة تنميلاً حول الفم وطنيناً، وتصبح مهتاجة، ثم تصيبها نوبة اختلاج يتبعها اضطراب نظم بطيني. إلى جانب الإنعاش القياسي، أي علاج نوعي مستطب؟",
 o: ["Naloxone 400 micrograms IV, repeated every 2–3 minutes up to 2 mg", "IV 20% lipid emulsion", "Magnesium sulfate 4 g IV", "Flumazenil 200 micrograms IV", "Calcium gluconate 10 mL of 10%"],
 a: 1,
 r: ["Naloxone reverses opioids, not local anaesthetic toxicity.", "Right: local anaesthetic systemic toxicity (inadvertent IV injection) is treated with Intralipid 20%: 1.5 mL/kg over 1 minute, then 15 mL/kg/hour, with repeat boluses if needed; prolonged CPR may be needed. Seizures are treated with benzodiazepines.", "Not the antidote, though it may be used for arrhythmias in some settings.", "Reverses benzodiazepines, irrelevant here.", "Antidote for magnesium toxicity."],
@@ -81,6 +89,7 @@ s: "سمية المخدر الموضعي (طنين، تنميل، نوبة، ا�
 },
 {
 q: "After vaginal birth of the first twin at 37 weeks, the second twin (estimated 2.6 kg, smaller than twin one) is in a transverse lie with intact membranes and a normal heart rate. An experienced obstetrician is present. What is the most appropriate management?",
+qa: "بعد الولادة المهبلية للتوأم الأول في الأسبوع 37، التوأم الثاني (المقدّر 2.6 kg، أصغر من التوأم الأول) بوضعية معترضة مع أغشية سليمة ومعدل قلب طبيعي. طبيب توليد خبير حاضر. ما التدبير الأنسب؟",
 o: ["Immediate caesarean section for the second twin", "Internal podalic version and breech extraction", "Amniotomy at once, then wait for spontaneous version to cephalic", "Oxytocin infusion and expectant management for 2 hours", "Fundal pressure to bring the head into the pelvis"],
 a: 1,
 r: ["Caesarean for the second twin is reserved for failure of vaginal manoeuvres or fetal compromise.", "Right: with intact membranes, internal podalic version (grasping a foot) followed by breech extraction, or external cephalic version, is appropriate in skilled hands; intact membranes make version easier.", "Amniotomy with a transverse lie risks cord prolapse and arm prolapse.", "Waiting with a transverse lie is unsafe.", "Not appropriate for a transverse lie."],
@@ -91,6 +100,7 @@ s: "توأم ثانٍ مستعرض بأغشية سليمة → تدوير داخ
 },
 {
 q: "Postpartum haemorrhage from uterine atony continues despite all uterotonics and tranexamic acid. Estimated blood loss is 2,200 mL. The woman is stable after transfusion. According to RCOG, what is the most appropriate first-line surgical or mechanical intervention?",
+qa: "يستمر نزف ما بعد الولادة من ونى الرحم رغم كل المقبضات الرحمية وحمض الترانيكساميك. فقدان الدم المقدّر 2,200 مل. المرأة مستقرة بعد نقل الدم. حسب RCOG، ما التدخل الجراحي أو الميكانيكي الأول الأنسب؟",
 o: ["Hysterectomy", "Intrauterine balloon tamponade", "Bilateral internal iliac artery ligation", "B-Lynch suture via laparotomy as the first step", "Uterine artery embolisation before any other step"],
 a: 1,
 r: ["Hysterectomy is the last resort, though it should not be delayed too long.", "Right: RCOG GTG 52: intrauterine balloon tamponade is an appropriate first-line 'surgical' intervention for most women where atony is the main cause; it also acts as a test (a positive tamponade test means no further surgery is needed).", "Internal iliac ligation is less successful and needs expertise.", "Compression sutures follow a failed tamponade or are used at caesarean.", "Interventional radiology is useful where available, but not usually before tamponade."],
@@ -101,6 +111,7 @@ s: "نزف بالوهن رغم الأدوية → بالون الدك داخل �
 },
 {
 q: "A Jehovah's Witness at 38 weeks who has documented refusal of blood components is having an elective caesarean for placenta praevia. Which measure is most likely to be acceptable to her and is recommended?",
+qa: "امرأة من شهود يهوه في الأسبوع 38 لديها رفض موثق لمكونات الدم تخضع لقيصرية اختيارية لمشيمة منزاحة. أي إجراء هو الأرجح أن تقبله ويوصى به؟",
 o: ["Transfusion of allogeneic red cells if haemoglobin falls below 70 g/L", "Intraoperative cell salvage, if she consents", "Fresh frozen plasma to correct coagulopathy", "Platelet transfusion if the count falls below 50 × 10⁹/L", "Cryoprecipitate as a fibrinogen source"],
 a: 1,
 r: ["Allogeneic red cells are refused by most Jehovah's Witnesses; her advance decision must be respected.", "Right: many Jehovah's Witnesses accept cell salvage (blood remains in continuity with the circulation), recombinant factors, fibrinogen concentrate and tranexamic acid; the individual's choices should be documented antenatally, haemoglobin optimised (IV iron), and senior staff involved.", "FFP is a primary blood component usually refused.", "Platelets are usually refused.", "Cryoprecipitate is a plasma fraction; acceptance varies, but cell salvage is the more established option."],
@@ -111,6 +122,7 @@ s: "شاهدة يهوه ترفض الدم → استعادة الدم الذات
 },
 {
 q: "At 32 weeks, a woman develops sudden severe chest pain radiating to the back, BP 170/100 in the right arm and 135/80 in the left. She has a family history of sudden death. What is the most likely diagnosis?",
+qa: "في الأسبوع 32، يصيب امرأة ألم صدري شديد مفاجئ ينتشر إلى الظهر، والضغط 170/100 في الذراع اليمنى و135/80 في اليسرى. لديها قصة عائلية لموت مفاجئ. ما التشخيص الأرجح؟",
 o: ["Pulmonary embolism", "Aortic dissection", "Acute coronary syndrome", "Severe pre-eclampsia with epigastric pain", "Musculoskeletal chest pain"],
 a: 1,
 r: ["PE causes pleuritic pain and hypoxia, not inter-arm BP differences.", "Right: pregnancy increases dissection risk (haemodynamic and hormonal changes), especially in Marfan, Loeys–Dietz, Ehlers–Danlos (vascular), Turner syndrome, bicuspid aortic valve and hypertension. MBRRACE reports dissection as a leading cardiac cause of maternal death. CT angiography should not be withheld because of pregnancy.", "Possible in pregnancy (often spontaneous coronary artery dissection), but an inter-arm difference suggests aortic dissection.", "Epigastric pain in pre-eclampsia does not cause inter-arm BP differences.", "Not with these features."],
@@ -121,6 +133,7 @@ s: "ألم صدر شديد يمتد للظهر + فرق ضغط بين الذرا
 },
 {
 q: "A woman's placenta has not delivered 45 minutes after a vaginal birth with active management of the third stage. She is not bleeding heavily and is haemodynamically stable. What is the recommended management?",
+qa: "لم تخرج مشيمة امرأة بعد 45 دقيقة من ولادة مهبلية مع تدبير فعال للمرحلة الثالثة. لا تنزف بغزارة وهي مستقرة الدوران. ما التدبير الموصى به؟",
 o: ["Wait a further 2 hours before considering manual removal", "Manual removal in theatre under effective anaesthesia", "Controlled cord traction with maximal force until delivery", "Intravenous ergometrine to expel the placenta", "Discharge with oral antibiotics and review in 24 hours"],
 a: 1,
 r: ["Retained placenta is defined as not delivered within 30 minutes of birth with active management (60 minutes with physiological management); further waiting increases PPH risk.", "Right: NICE/RCOG: arrange manual removal under regional or general anaesthesia with a single dose of prophylactic antibiotic; if bleeding becomes heavy, proceed urgently.", "Excessive traction risks cord avulsion and uterine inversion.", "Ergometrine causes cervical closure and is not used to expel a retained placenta.", "Unsafe."],
@@ -131,6 +144,7 @@ s: "مشيمة محتبسة (>30 دقيقة مع التدبير الفعال) �
 },
 {
 q: "Four days after a caesarean section, a woman becomes acutely unwell with fever 39 °C, tachycardia 128/min, respiratory rate 26/min and confusion. Lactate is 4.6 mmol/L. According to sepsis management principles adopted by RCOG, which set of actions should be completed within the first hour?",
+qa: "بعد أربعة أيام من قيصرية، تصبح امرأة مريضة بشدة مع حرارة 39 °C، وتسرع قلب 128/دقيقة، ومعدل تنفس 26/دقيقة وتشوش. اللاكتات 4.6 mmol/L. حسب مبادئ تدبير الإنتان التي تبنتها RCOG، أي مجموعة إجراءات يجب إكمالها خلال الساعة الأولى؟",
 o: ["Oral antibiotics and review the next day", "Oxygen, cultures, IV antibiotics, fluids, lactate, urine output", "CT abdomen and pelvis before any antibiotic is given, so the source can be identified first", "IV fluids alone, with antibiotics only if cultures are positive", "Paracetamol and observation every 4 hours"],
 a: 1,
 r: ["She has severe sepsis; oral treatment and delay are dangerous.", "Right: the 'Sepsis Six' within the first hour: oxygen, blood cultures, IV antibiotics, IV fluid resuscitation, measure lactate and haemoglobin, and monitor urine output, with early critical care involvement and source control.", "Imaging should not delay antibiotics.", "Antibiotics should not wait for culture results.", "Inadequate response to life-threatening sepsis."],

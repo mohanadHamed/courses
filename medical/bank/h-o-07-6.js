@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-07", [
 {
 q: "At 30 weeks, a woman reports a gush of clear fluid. A sterile speculum shows a pool of liquor in the posterior fornix. She has no contractions, the CTG is normal and she is apyrexial. The registrar wants to do a digital examination to check the cervix. What does RCOG Green-top Guideline 73 advise?",
+qa: "في الأسبوع 30، تذكر امرأة تدفقاً مفاجئاً لسائل صافٍ. يُظهر المنظار المعقم تجمعاً للسائل الأمنيوسي في القبو الخلفي. لا تقلصات لديها، وCTG طبيعي وهي بلا حرارة. يريد الطبيب المقيم إجراء فحص إصبعي لتقييم العنق. بماذا تنصح RCOG Green-top Guideline 73؟",
 o: ["Digital examination is needed to plan steroids and tocolysis", "Avoid digital examination unless she is in labour", "Digital examination once, with sterile gloves, is safe and expected", "A digital examination is better than ultrasound for checking cervical change", "Amniocentesis instead"],
 a: 1,
 r: ["Steroids and erythromycin are given on the diagnosis of PPROM; a digital examination does not change this plan.", "Right: GTG73 advises that digital vaginal examination should be avoided in PPROM unless she appears to be in established labour or birth seems imminent. Digital examination shortens the latency period and may introduce infection. A sterile speculum examination can assess the cervix, and transvaginal ultrasound of cervical length is not harmful if needed.", "Even with sterile gloves, a digital examination shortens latency.", "Speculum or ultrasound gives the information needed without the risks of a digital examination.", "Amniocentesis is not routine in PPROM."],
@@ -11,6 +12,7 @@ s: "تمزق أغشية باكر في 30 أسبوعاً → لا فحص إصبع
 },
 {
 q: "At 29 weeks, a woman with a previous spontaneous birth at 32 weeks has tightenings. Her cervix is closed, transvaginal cervical length is 24 mm and quantitative fetal fibronectin is 38 ng/mL. The QUiPP app gives a 1.5% chance of birth within 7 days. What is the most appropriate management?",
+qa: "في الأسبوع 29، لدى امرأة سبقت لها ولادة عفوية في الأسبوع 32 شدّات. عنقها مغلق، وطوله بالتصوير المهبلي 24 مم وقيمة fibronectin الجنيني الكمية 38 ng/mL. يعطي تطبيق QUiPP فرصة 1.5% للولادة خلال 7 أيام. ما التدبير الأنسب؟",
 o: ["Steroids, magnesium sulfate and in-utero transfer, because of her history", "No steroids or transfer; she can go home with advice", "Nifedipine tocolysis for 48 hours and a course of steroids", "Admit for 7 days, as her history makes the QUiPP result unreliable", "Cerclage"],
 a: 1,
 r: ["Treating every woman with symptoms leads to many unneeded steroid courses and transfers; most do not give birth soon.", "Right: QUiPP combines history, cervical length and quantitative fFN (it already includes previous preterm birth) to estimate the chance of birth within set times. With a very low risk of birth within 7 days and no signs of labour, steroids, tocolysis and transfer can be avoided, and she can go home with clear advice to return. Steroids given too early lose much of their benefit and have possible long-term harms.", "Tocolysis is for suspected preterm labour, which is very unlikely here.", "QUiPP includes her history and is validated in high-risk women.", "Cerclage is not done in a woman with symptoms of possible preterm labour."],
@@ -21,6 +23,7 @@ s: "QUiPP منخفض (1.5% خلال 7 أيام) → لا ستيرويدات ول
 },
 {
 q: "A woman with a singleton pregnancy and no previous preterm birth has a cervical length of 16 mm at 20 weeks. She asks about an Arabin cervical pessary, which she read about online. What did the TOPS randomised trial (2023) show?",
+qa: "امرأة بحمل مفرد بلا ولادة باكرة سابقة طول عنقها 16 مم في الأسبوع 20. تسأل عن الفرزجة العنقية Arabin التي قرأت عنها على الإنترنت. ماذا أظهرت تجربة TOPS العشوائية (2023)؟",
 o: ["The pessary halved preterm birth before 34 weeks and is now the first-line choice", "No reduction in preterm birth, and possibly more fetal or neonatal deaths", "The pessary worked only when combined with cerclage", "Benefit in nulliparous women only, so it is offered to her", "Benefit in twins"],
 a: 1,
 r: ["Early single-centre trials suggested benefit, but larger trials have not confirmed it.", "Right: TOPS, a large US multicentre trial in singletons with a cervical length of 20 mm or less, was stopped early for futility: the pessary did not reduce preterm birth or neonatal morbidity, and fetal or neonatal deaths were more common in the pessary group. Vaginal progesterone is the evidence-based option for her, as recommended by NICE.", "Pessary combined with cerclage was not tested in TOPS and is not standard care.", "No subgroup showed a clear benefit.", "Trials in twins have also not shown a consistent benefit."],
@@ -31,6 +34,7 @@ s: "عنق قصير ومفرد → لا حلقة عنقية (TOPS)، بروجس�
 },
 {
 q: "A baby is about to be born at 26 weeks. The neonatal team plans to give placental transfusion before cord clamping. The registrar suggests cord milking, as it is quicker than waiting. Which statement is best supported by trial evidence?",
+qa: "طفل على وشك الولادة في الأسبوع 26. يخطط فريق حديثي الولادة لنقل دم مشيمي قبل قطع الحبل. يقترح الطبيب المقيم حلب الحبل السري لأنه أسرع من الانتظار. أي عبارة يدعمها دليل التجارب أكثر؟",
 o: ["Cord milking is preferred at all gestations because it gives more blood faster", "Avoid cord milking before 28 weeks; it raises severe IVH risk", "Clamp the cord at once, as any delay causes hypothermia in extremely preterm babies", "Cord milking and delayed clamping are equivalent at all gestations", "Clamp at 10 seconds"],
 a: 1,
 r: ["Faster transfusion may be the problem: rapid changes in cerebral blood flow can harm the immature brain.", "Right: in the PREMOD2 trial, umbilical cord milking compared with delayed cord clamping in babies born at 23–27 weeks led to more severe intraventricular haemorrhage, and the trial was stopped early. Cord milking is therefore avoided before 28 weeks; delayed clamping of at least 60 seconds (with the baby kept warm) is preferred where the baby is stable.", "Delayed clamping can be done with the baby wrapped and kept warm, so hypothermia is not a reason to clamp at once.", "The two are not equivalent in extremely preterm babies.", "Ten seconds is not delayed clamping and gives little placental transfusion."],
@@ -41,6 +45,7 @@ s: "ولادة قبل 28 أسبوعاً → لا حلب للحبل السري، 
 },
 {
 q: "At 34 weeks, an RhD-positive woman has abdominal pain, a small dark bleed and a slightly tender uterus with frequent small contractions. The registrar sends a Kleihauer test 'to confirm or exclude abruption'. Which statement about this test is correct?",
+qa: "في الأسبوع 34، لدى امرأة إيجابية RhD ألم بطني، ونزف داكن قليل، ورحم مؤلم قليلاً مع تقلصات صغيرة متكررة. يطلب الطبيب المقيم اختبار Kleihauer \"لتأكيد الانفصال أو نفيه\". أي عبارة عن هذا الاختبار صحيحة؟",
 o: ["A positive Kleihauer confirms abruption, and a negative one excludes it", "It cannot diagnose or exclude abruption; it is for anti-D dosing", "It is the most sensitive test for abruption, better than ultrasound", "It should be repeated every 6 hours to monitor the size of the abruption", "It predicts fetal death"],
 a: 1,
 r: ["Fetomaternal haemorrhage is neither sensitive nor specific for abruption.", "Right: the Kleihauer–Betke test measures fetal red cells in maternal blood. Most abruptions do not cause a measurable fetomaternal haemorrhage, and a positive test can occur without abruption, so it neither confirms nor excludes the diagnosis, which is clinical. Its role is to size the bleed and guide the anti-D dose in RhD-negative women; in an RhD-positive woman it adds nothing here.", "Neither the Kleihauer test nor ultrasound is sensitive; abruption is a clinical diagnosis.", "Serial Kleihauer tests do not track abruption.", "It does not predict fetal outcome; the CTG and clinical picture guide care."],
@@ -51,6 +56,7 @@ s: "كلايهاور لا يشخص الانفكاك → لتحديد جرعة an
 },
 {
 q: "At the 20-week anomaly scan, a transabdominal scan reports a 'low-lying placenta reaching the internal os'. The woman has had no bleeding. According to RCOG Green-top Guideline 27a, what is the next step?",
+qa: "في تصوير التشوهات في الأسبوع 20، يذكر التصوير عبر البطن \"مشيمة منخفضة تصل إلى الفوهة الداخلية\". لم يحدث نزف للمرأة. حسب RCOG Green-top Guideline 27a، ما الخطوة التالية؟",
 o: ["Transvaginal scan now and caesarean booking if it confirms praevia", "Transvaginal scan at 32 weeks", "MRI at 24 weeks to confirm the placental site and depth", "No further scans unless she bleeds, as most resolve", "Admit at 28 weeks"],
 a: 1,
 r: ["Most placentas that are low at 20 weeks move away from the os as the lower segment forms, so booking a caesarean now is premature.", "Right: GTG27a advises that if the placenta is low-lying or praevia at the routine fetal anomaly scan, a follow-up scan, ideally transvaginal, is done at 32 weeks to confirm the diagnosis. If it persists at 32 weeks and she has had no bleeding, a further transvaginal scan at about 36 weeks guides the mode of birth. Transvaginal scanning is safe and more accurate than transabdominal scanning.", "MRI is not needed to diagnose placenta praevia; it may be used for suspected placenta accreta.", "A follow-up scan is advised even without bleeding, because persistence changes birth planning.", "Admission is not routine for an asymptomatic low-lying placenta at 28 weeks."],
@@ -61,6 +67,7 @@ s: "مشيمة منخفضة في فحص 20 أسبوعاً → إيكو مهبل�
 },
 {
 q: "At 14 weeks, a woman with moderate periodontitis asks whether treating her gums will lower her risk of preterm birth, as her sister had a baby at 30 weeks. What is the most accurate advice?",
+qa: "في الأسبوع 14، تسأل امرأة لديها التهاب دواعم سن متوسط هل يُنقص علاج لثتها خطر الولادة الباكرة، لأن أختها ولدت طفلاً في الأسبوع 30. ما النصيحة الأدق؟",
 o: ["Defer dental treatment until after birth, as it can trigger preterm labour", "Treat for her oral health; it has not been shown to reduce preterm birth", "Periodontal treatment halves preterm birth and should be done before 20 weeks", "Take metronidazole for 7 days, which treats both the gums and the preterm risk", "Chlorhexidine mouthwash only"],
 a: 1,
 r: ["Periodontal treatment (scaling and root planing) is safe in pregnancy, ideally in the second trimester.", "Right: periodontitis is linked with preterm birth in observational studies, but randomised trials and Cochrane reviews show that periodontal treatment in pregnancy does not reduce preterm birth. Treatment is still advised for her own oral health and is safe in pregnancy.", "This is the hope that trials tested; they did not confirm it.", "Antibiotics have not been shown to reduce preterm birth in this setting.", "Mouthwash alone is not adequate treatment for periodontitis and does not change preterm risk."],
@@ -71,6 +78,7 @@ s: "علاج اللثة في الحمل → آمن لكنه لا يقلل الو
 },
 {
 q: "A woman with an ultrasound-indicated McDonald cerclage placed at 19 weeks has a breech baby and has chosen a planned caesarean at 39 weeks. She is now 36 weeks with no symptoms. According to RCOG Green-top Guideline 75, when should the suture be removed?",
+qa: "امرأة وُضع لها تطويق McDonald مستطب بالتصوير في الأسبوع 19 جنينها بمجيء مقعدي واختارت قيصرية مخططة في الأسبوع 39. هي الآن في الأسبوع 36 بلا أعراض. حسب RCOG Green-top Guideline 75، متى يجب إزالة الغرزة؟",
 o: ["It must be removed at 36–37 weeks in every woman, whatever the mode of birth", "It may be left until the caesarean, accepting labour risk", "Leave it in place permanently for future pregnancies", "Remove it only if labour starts", "Remove it at 34 weeks"],
 a: 1,
 r: ["Removal at 36–37 weeks is standard before labour, but the guideline allows a different plan with a planned caesarean.", "Right: GTG75 advises removal of a transvaginal cerclage at 36+0 to 37+0 weeks, before labour. When birth is by planned caesarean, removal can be delayed until the operation, but she should know that about 10% of women go into labour before a planned caesarean at 39 weeks, so labouring with the suture in place is a risk. Either option is reasonable after discussion.", "A McDonald (transvaginal) suture is not left in permanently; only an abdominal cerclage stays for future pregnancies.", "Waiting for labour risks cervical tearing and uterine rupture if contractions continue against the suture.", "Removal at 34 weeks is earlier than needed without a clinical reason."],
@@ -81,6 +89,7 @@ s: "طوق مهبلي مع قيصرية مخططة → يمكن تأجيل ال�
 },
 {
 q: "A woman had a severe placental abruption at 33 weeks in her first pregnancy, with an emergency caesarean. She does not smoke, is normotensive and has no thrombophilia. She asks how likely it is to happen again. What is the most accurate answer?",
+qa: "حدث لامرأة انفصال مشيمة شديد في الأسبوع 33 في حملها الأول، مع قيصرية إسعافية. لا تدخن، وضغطها طبيعي وليس لديها أهبة تخثرية. تسأل ما احتمال أن يتكرر. ما الإجابة الأدق؟",
 o: ["The same as any woman, about 1 in 200, as it was a chance event", "About 1 in 10, roughly ten times the background risk", "About 1 in 2, so caesarean at 34 weeks is advised next time", "Almost nil if she has a caesarean before labour", "It depends only on her blood group"],
 a: 1,
 r: ["A previous abruption is one of the strongest risk factors for another.", "Right: the recurrence risk after one abruption is about 5–15% (often quoted as about 10%), roughly ten times the background risk of about 0.5–1%; after two abruptions it is about 20–25%. In the next pregnancy she should have consultant-led care, aspirin is often advised because of shared placental pathology, and serial growth scans are offered.", "The risk is raised, but most women do not have another abruption, and early planned birth is not routine.", "Abruption often happens before labour, so a planned caesarean does not prevent it.", "Blood group does not determine abruption risk."],
@@ -91,6 +100,7 @@ s: "خطر تكرار الانفكاك نحو 10%."
 },
 {
 q: "At the 20-week scan of an IVF singleton pregnancy, the cord is found to insert into the membranes (velamentous insertion) near the lower edge of a low-lying placenta. There has been no bleeding. Which additional test is most important?",
+qa: "في تصوير الأسبوع 20 لحمل مفرد بالتلقيح الصناعي (IVF)، وُجد أن الحبل يدخل في الأغشية (انغراس غشائي) قرب الحافة السفلية لمشيمة منخفضة. لم يحدث نزف. أي فحص إضافي هو الأهم؟",
 o: ["MRI of the placenta at 24 weeks to look for placenta accreta", "Transvaginal colour Doppler over the internal os", "Weekly CTG from 28 weeks", "Uterine artery Doppler at 24 weeks", "Amniocentesis"],
 a: 1,
 r: ["Accreta is a risk after previous uterine surgery; here the concern is unprotected fetal vessels.", "Right: velamentous cord insertion, a low-lying placenta, a bilobed or succenturiate placenta and IVF are risk factors for vasa praevia, in which unprotected fetal vessels run over or near the cervix. Transvaginal colour Doppler over the os is the diagnostic test. If vasa praevia is confirmed, RCOG GTG27b advises steroids, consideration of admission from about 30–32 weeks and a planned caesarean at 34–36 weeks.", "CTG does not detect vasa praevia before the vessels rupture.", "Uterine artery Doppler predicts placental dysfunction, not vasa praevia.", "Amniocentesis has no role and could be dangerous if vessels lie near the entry site."],
@@ -101,6 +111,7 @@ s: "ارتكاز غشائي للحبل قرب مشيمة منخفضة → دوب
 },
 {
 q: "At 21 weeks, a transvaginal scan in a woman with a previous mid-trimester loss shows a total cervical length of 34 mm, but the upper part is funnelled: the closed (functional) part of the canal is 17 mm long. What is the correct interpretation?",
+qa: "في الأسبوع 21، يُظهر التصوير المهبلي لدى امرأة سبق لها فقدان حمل في منتصف الثلث الثاني طولاً كلياً للعنق 34 مم، لكن الجزء العلوي متقمّع: الجزء المغلق (الوظيفي) من القناة طوله 17 مم. ما التفسير الصحيح؟",
 o: ["Normal, as the total length of 34 mm is above 25 mm", "Short cervix: the closed length of 17 mm is what counts", "Funnelling alone means cervical insufficiency and needs a rescue cerclage", "The scan is invalid and must be repeated with a full bladder", "Normal funnel"],
 a: 1,
 r: ["The funnelled part is open to the amniotic sac and should not be counted in the cervical length.", "Right: cervical length is measured transvaginally along the closed part of the canal, from the funnel tip (functional internal os) to the external os. Here that is 17 mm, which is short (25 mm or less). With her history, she should be offered vaginal progesterone or cerclage, as NICE NG25 advises. Funnelling adds little prediction beyond the closed length.", "A rescue cerclage is for a dilated cervix with exposed membranes on examination, not for funnelling on scan.", "Transvaginal measurement is done with an empty bladder; a full bladder can falsely lengthen the cervix.", "A funnel with a short closed length is not a normal finding."],
@@ -111,6 +122,7 @@ s: "تقمع مع طول مغلق 17 ملم → عنق قصير."
 },
 {
 q: "A woman at 28 weeks with threatened preterm labour received betamethasone 12 mg IM 24 and 48 hours ago. Her contractions have settled. Today her white cell count is 19.8 × 10⁹/L (it was 10.1 on admission), with a neutrophilia. She is apyrexial, with a normal pulse, a soft uterus, a normal CTG and a CRP of 6 mg/L. What is the most likely explanation?",
+qa: "امرأة في الأسبوع 28 لديها مخاض باكر مهدد تلقت betamethasone 12 mg عضلياً قبل 24 و48 ساعة. هدأت تقلصاتها. اليوم تعداد الكريات البيض لديها 19.8 × 10⁹/L (كان 10.1 عند القبول)، مع زيادة العدلات. هي بلا حرارة، ونبضها طبيعي، والرحم رخو، وCTG طبيعي وCRP 6 mg/L. ما التفسير الأرجح؟",
 o: ["Early chorioamnionitis: start IV antibiotics and expedite birth", "A normal effect of the corticosteroids", "A urinary infection that needs empirical treatment", "A leukaemoid reaction that needs a blood film and haematology review", "Placental abruption"],
 a: 1,
 r: ["Without fever, tachycardia, uterine tenderness, a raised CRP or fetal tachycardia, a raised white count alone does not mean infection.", "Right: corticosteroids cause a neutrophilia by releasing cells from the marrow and reducing their movement into tissues. The white cell count can rise by about 30% or more within 24 hours and stay high for about 3 days. With no clinical or biochemical signs of infection, this is the most likely cause; she should still be observed.", "There are no urinary symptoms, and treating a white count alone is not justified.", "A leukaemoid reaction is far more extreme and has a clear cause; this rise matches the steroids.", "Abruption presents with pain, bleeding or a tender uterus, not an isolated rise in white cells."],
@@ -121,6 +133,7 @@ s: "كريات بيض 19.8 بعد البيتاميثازون دون علامات
 },
 {
 q: "A woman had a spontaneous preterm birth at 31 weeks 4 months ago. She and her husband would like another baby soon. What interpregnancy interval does WHO advise, and why?",
+qa: "حدثت لامرأة ولادة باكرة عفوية في الأسبوع 31 قبل 4 أشهر. هي وزوجها يرغبان في طفل آخر قريباً. ما الفاصل بين الحملين الذي تنصح به WHO، ولماذا؟",
 o: ["No wait is needed, as the risk of preterm birth falls with a short interval", "At least 24 months before conceiving again", "At least 6 months, and only after a normal hysteroscopy", "At least 5 years, as the uterus needs time to remodel", "3 months"],
 a: 1,
 r: ["Short intervals are linked with a higher, not lower, risk of preterm birth.", "Right: WHO advises an interval of at least 24 months from a live birth to the next conception. Short intervals (especially under 6–18 months) are associated with preterm birth, low birth weight and small-for-gestational-age babies, possibly from maternal nutrient depletion and incomplete recovery. She should be offered contraception and preconception care, including planning for cervical surveillance in the next pregnancy.", "Routine hysteroscopy is not needed after a preterm birth.", "Very long intervals (over 5 years) are also linked with pre-eclampsia and poor outcomes; there is no reason to wait this long.", "Three months is too short."],
@@ -131,6 +144,7 @@ s: "بعد ولادة مبكرة → فاصل 24 شهراً على الأقل ق
 },
 {
 q: "A baby is born at 26+3 weeks by vaginal birth. The room is at 25 °C. Cord clamping is delayed for 60 seconds while the baby is cared for. According to Resuscitation Council UK newborn life support guidance, how should heat loss be prevented?",
+qa: "وُلد طفل في الأسبوع 26+3 بولادة مهبلية. حرارة الغرفة 25 °C. أُخّر قطع الحبل 60 ثانية أثناء رعاية الطفل. حسب إرشادات Resuscitation Council UK لإنعاش حديثي الولادة، كيف يجب منع فقدان الحرارة؟",
 o: ["Dry the baby thoroughly, then wrap in warm towels under a radiant heater", "Place the baby, undried, in a plastic bag under a radiant heater", "Immerse the baby in a warm water bath at 37 °C", "Skin-to-skin contact with the mother is enough at this gestation", "Hat only"],
 a: 1,
 r: ["Drying increases evaporative loss through the very thin skin of extremely preterm babies; for those under 32 weeks, the body is not dried.", "Right: babies born before 32 weeks should have the body (not the face) placed, without drying, in a food-grade plastic bag or wrap under a radiant heater, with a hat, in a warm room (23–25 °C), aiming for a temperature of 36.5–37.5 °C. Hypothermia on admission is linked with higher mortality and morbidity in preterm babies. Warmed, humidified gases are used if breathing support is needed.", "Water immersion is not a recognised method for preterm thermal care.", "Skin-to-skin alone does not reliably keep an extremely preterm baby warm in the first minutes.", "A hat helps but is not enough alone."],
@@ -141,6 +155,7 @@ s: "خديج 26 أسبوعاً → كيس بلاستيكي دون تجفيف ت�
 },
 {
 q: "A woman with two previous caesareans has a posterior placenta praevia at 32 weeks. Transvaginal ultrasound by an expert is inconclusive for placenta accreta spectrum because the posterior lower segment is poorly seen. What is the most appropriate next step?",
+qa: "امرأة لها قيصريتان سابقتان لديها مشيمة منزاحة خلفية في الأسبوع 32. التصوير المهبلي من خبير غير حاسم لطيف المشيمة الملتصقة لأن القطعة السفلية الخلفية لا تُرى جيداً. ما الخطوة التالية الأنسب؟",
 o: ["Repeat the same ultrasound at 36 weeks before deciding", "MRI to assess invasion and lateral or posterior extension", "Cystoscopy to look for bladder invasion", "Assume there is no accreta, as only anterior placentas invade", "CT abdomen"],
 a: 1,
 r: ["Delaying until 36 weeks leaves too little time to plan a multidisciplinary delivery if PAS is present.", "Right: specialist ultrasound is the first-line test for placenta accreta spectrum. RCOG GTG27b says MRI can complement it, especially for posterior placentas and to assess the depth and lateral or parametrial extension of invasion, when ultrasound is inconclusive. Women with suspected PAS should be cared for and give birth in a specialist centre.", "Cystoscopy is rarely helpful for diagnosis and is kept for suspected bladder invasion with haematuria.", "Posterior placentas can also invade, particularly over a previous scar or surgery.", "CT uses radiation and gives poor soft tissue detail for placental invasion."],

@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-03", [
 {
 q: "A 68-kg woman with severe pre-eclampsia had an eclamptic seizure 2 hours ago. She received a magnesium sulfate loading dose of 4 g IV and is on a maintenance infusion of 1 g/hour. She now has a second seizure. What is the next step?",
+qa: "امرأة وزنها 68 كغ لديها ما قبل الإرجاج الشديد أصيبت بنوبة إرجاج قبل ساعتين. تلقت جرعة تحميل من سلفات المغنيسيوم 4 غ وريدياً وهي على تسريب صيانة 1 غ/ساعة. أصيبت الآن بنوبة ثانية. ما الخطوة التالية؟",
 o: ["Diazepam 10 mg IV, then continue the magnesium infusion", "A further 2 g bolus of magnesium sulfate over 5–15 minutes", "A phenytoin loading dose, keeping the magnesium running", "Immediate caesarean section under general anaesthesia", "Stop magnesium, which has failed, and start levetiracetam"],
 a: 1,
 r: ["Benzodiazepines are second-line, used only if seizures continue despite magnesium.", "Right: the Collaborative Eclampsia Trial regimen gives a further 2–4 g bolus for recurrent seizures; magnesium halves recurrence compared with diazepam and is better than phenytoin.", "Phenytoin is inferior to magnesium for eclampsia.", "Stabilise the mother first; never deliver during a seizure.", "Recurrence is treated with a further bolus, not by stopping."],
@@ -11,6 +12,7 @@ s: "نوبة متكررة على المغنيسيوم → جرعة إضافية 
 },
 {
 q: "Six hours into a magnesium sulfate infusion for severe pre-eclampsia, a woman's urine output has been 15 mL/hour for 4 hours. Her patellar reflexes are absent, her respiratory rate is 9/min and she is drowsy. What should be done first?",
+qa: "بعد ست ساعات من تسريب سلفات المغنيسيوم لما قبل الإرجاج الشديد، كان نتاج البول لدى امرأة 15 مل/ساعة لمدة 4 ساعات. منعكساتها الرضفية غائبة، ومعدل تنفسها 9/دقيقة، وهي نعسانة. ماذا يجب فعله أولاً؟",
 o: ["Reduce the infusion to 0.5 g/hour and recheck reflexes hourly", "Stop the infusion; give 10 mL of 10% calcium gluconate IV", "Give furosemide 40 mg IV to restore the urine output", "Give a 1-litre crystalloid bolus to correct the oliguria", "Send serum magnesium and act on the result when it returns"],
 a: 1,
 r: ["With respiratory depression the infusion must be stopped.", "Right: oliguria causes magnesium accumulation. Loss of reflexes occurs at about 5 mmol/L, respiratory depression above about 6 mmol/L and cardiac arrest above about 12 mmol/L. Calcium gluconate is the antidote.", "Diuretics are not the immediate treatment and may worsen intravascular depletion.", "Fluid boluses risk pulmonary oedema in pre-eclampsia (limit to about 80 mL/hour).", "Clinical toxicity is treated at once."],
@@ -21,6 +23,7 @@ s: "سمية المغنيسيوم (غياب المنعكسات + تثبيط ال
 },
 {
 q: "A woman at 31 weeks has HELLP syndrome: platelets 62 × 10⁹/L, ALT 240 U/L, LDH 900 U/L, with haemolysis on the film. Her blood pressure is controlled and she is on magnesium sulfate. Which statement is correct?",
+qa: "امرأة في الأسبوع 31 لديها متلازمة HELLP: صفائح 62 × 10⁹/L، وALT بقيمة 240 U/L، وLDH بقيمة 900 U/L، مع انحلال في اللطاخة. ضغطها مضبوط وهي على سلفات المغنيسيوم. أي عبارة صحيحة؟",
 o: ["High-dose dexamethasone should be given to treat the HELLP itself", "Spinal anaesthesia is generally considered safe at this platelet count", "Fetal-lung steroids are appropriate; delivery after stabilisation is the cure", "Platelet transfusion is required before vaginal birth at this count", "Expectant management to 34 weeks is the standard of care"],
 a: 2,
 r: ["Trials show steroids raise platelets but do not improve maternal outcomes; NICE and RCOG do not recommend them for HELLP.", "Most anaesthetists regard ≥75 × 10⁹/L (with a stable count and normal coagulation) as the usual threshold for neuraxial block; at 62 general anaesthesia is often chosen.", "Right: HELLP is an indication for delivery once the mother is stable, after fetal steroids if time allows.", "Platelets are given for counts <50 × 10⁹/L before caesarean, or <20 × 10⁹/L for vaginal birth, or for active bleeding.", "HELLP generally progresses; expectant management is not standard."],
@@ -31,6 +34,7 @@ s: "HELLP: لا ستيرويدات لعلاجها (فقط لرئة الجنين)
 },
 {
 q: "A 30-year-old at 26 weeks presents with confusion, fever, purpura and dark urine. Platelets are 12 × 10⁹/L, haemoglobin 78 g/L with schistocytes, LDH 1,800 U/L, creatinine 110 µmol/L. Blood pressure is 128/80, liver enzymes and coagulation screen are normal. What is the most likely diagnosis and urgent treatment?",
+qa: "امرأة عمرها 30 عاماً في الأسبوع 26 تراجع بتخليط وحرارة وفرفرية وبول داكن. الصفائح 12 × 10⁹/L، والخضاب 78 g/L مع خلايا مجزأة، وLDH بقيمة 1,800 U/L، والكرياتينين 110 µmol/L. الضغط 128/80، وإنزيمات الكبد وفحص التخثر طبيعية. ما التشخيص الأرجح والعلاج العاجل؟",
 o: ["HELLP syndrome; stabilise and deliver within 24 hours", "TTP; urgent plasma exchange", "ITP; IV immunoglobulin", "Acute fatty liver of pregnancy; correct coagulopathy and deliver", "Sepsis with DIC; antibiotics and platelet transfusion"],
 a: 1,
 r: ["HELLP has hypertension and raised transaminases in most cases, and coagulation may be abnormal.", "Right: TTP (severe ADAMTS13 deficiency, <10%) presents with microangiopathic haemolysis, severe thrombocytopenia, neurological features, fever and renal impairment; normal coagulation and liver tests point away from HELLP/AFLP/DIC. Untreated mortality is about 90%.", "ITP does not cause haemolysis with schistocytes.", "AFLP causes liver failure, hypoglycaemia and coagulopathy.", "DIC causes prolonged clotting times; platelet transfusion in TTP may worsen thrombosis."],
@@ -41,6 +45,7 @@ s: "انحلال دم اعتلالي + صفائح شديدة الانخفاض + 
 },
 {
 q: "A woman at 34 weeks with itching has a peak random total bile acid concentration of 112 µmol/L, with normal fetal growth and liquor. According to the RCOG guideline on intrahepatic cholestasis of pregnancy (2022), what is the recommended plan?",
+qa: "امرأة في الأسبوع 34 لديها حكة وأعلى تركيز عشوائي للأحماض الصفراوية الكلية 112 µmol/L، مع نمو جنيني وسائل طبيعيين. حسب إرشادات RCOG حول الركودة الصفراوية داخل الكبد في الحمل (2022)، ما الخطة الموصى بها؟",
 o: ["Ursodeoxycholic acid will lower the stillbirth risk, so delivery can wait until 40 weeks", "Planned birth at 35–36 weeks", "Planned birth at 38–39 weeks", "Planned birth at 40 weeks", "Weekly CTG to guide timing of delivery"],
 a: 1,
 r: ["The PITCHES trial showed ursodeoxycholic acid does not reduce adverse perinatal outcomes; it may be offered for itch but should not be used to justify delay.", "Right: with peak bile acids ≥100 µmol/L, the stillbirth risk is clearly increased (about 3%), so birth at 35–36 weeks is advised.", "This is for peak bile acids of 40–99 µmol/L.", "For bile acids 19–39 µmol/L (no added stillbirth risk before 40 weeks).", "CTG does not predict sudden fetal death in cholestasis."],
@@ -51,6 +56,7 @@ s: "ركود صفراوي حملي: أحماض ≥100 → ولادة 35–36؛ 4
 },
 {
 q: "A 28-year-old primigravida at 35 weeks has nausea, vomiting, abdominal pain and jaundice. Blood glucose is 2.6 mmol/L, ALT 310 U/L, bilirubin 120 µmol/L, INR 2.1, creatinine 160 µmol/L, ammonia raised and urate high. Blood pressure is 142/90. After delivery and maternal stabilisation, which investigation should be offered for the baby?",
+qa: "امرأة عمرها 28 عاماً في حملها الأول في الأسبوع 35 لديها غثيان وإقياء وألم بطني ويرقان. سكر الدم 2.6 mmol/L، وALT بقيمة 310 U/L، والبيليروبين 120 µmol/L، وINR بقيمة 2.1، والكرياتينين 160 µmol/L، والأمونيا مرتفعة واليورات مرتفعة. الضغط 142/90. بعد الولادة واستقرار الأم، أي استقصاء يجب أن يُعرض للطفل؟",
 o: ["Hepatitis B surface antigen and core antibody", "Screening for a fatty acid oxidation defect (LCHAD)", "Karyotype for trisomy 21 because of the maternal age group", "Sweat test for cystic fibrosis because of the jaundice", "Neonatal thyroid function tests at 72 hours of age"],
 a: 1,
 r: ["Not related to this condition.", "Right: this is acute fatty liver of pregnancy (Swansea criteria). A fetal LCHAD deficiency (or other fatty acid oxidation defect) is found in some cases; affected babies risk hypoglycaemia, cardiomyopathy and sudden death, and the mother faces recurrence.", "No association.", "No association.", "No association."],
@@ -61,6 +67,7 @@ s: "الكبد الدهني الحاد للحمل: نقص سكر + اعتلال 
 },
 {
 q: "Which pregnant woman should be advised to take aspirin 75–150 mg nightly from 12 weeks to reduce the risk of pre-eclampsia, according to NICE (NG133)?",
+qa: "أي امرأة حامل يجب نصحها بتناول الأسبرين 75–150 ملغ ليلاً من الأسبوع 12 لتقليل خطر ما قبل الإرجاج، حسب NICE (NG133)؟",
 o: ["A 33-year-old nulliparous woman with a BMI of 31 kg/m²", "A 41-year-old nulliparous woman with no other risk factors", "A 25-year-old para 1 woman whose mother had pre-eclampsia", "A 30-year-old para 2 woman with a 6-year pregnancy interval", "A 37-year-old para 1 woman with a BMI of 33 kg/m²"],
 a: 1,
 r: ["Nulliparity is one moderate factor; BMI 31 is below the 35 threshold.", "Right: nulliparity and age ≥40 are two moderate risk factors; two or more moderate factors (or one high factor) indicate aspirin.", "A family history is one moderate factor only.", "Neither multiparity nor a 6-year interval (threshold >10 years) counts.", "No moderate factor is met (age <40, BMI <35, not nulliparous)."],
@@ -71,6 +78,7 @@ s: "أسبرين: عامل عالٍ واحد أو عاملان متوسطان (�
 },
 {
 q: "A woman of Black African family origin is 4 days postpartum after pre-eclampsia. She is breastfeeding and her blood pressure is 155/100 mmHg on no treatment. Which antihypertensive does NICE recommend first?",
+qa: "امرأة من أصل أفريقي أسود في اليوم الرابع بعد الولادة بعد ما قبل الإرجاج. ترضع طفلها وضغطها 155/100 mmHg دون علاج. أي خافض ضغط توصي به NICE أولاً؟",
 o: ["Methyldopa", "Enalapril 5 mg once daily", "Nifedipine or amlodipine", "Losartan 50 mg once daily", "Bendroflumethiazide 2.5 mg once daily"],
 a: 2,
 r: ["Methyldopa should be stopped within 2 days of birth because of the risk of postnatal depression.", "Enalapril is the usual first choice postnatally, but for women of Black African or Caribbean family origin NICE advises a calcium-channel blocker first.", "Right: nifedipine or amlodipine is first-line in this group, adding enalapril if needed; both are compatible with breastfeeding.", "Angiotensin receptor blockers lack breastfeeding safety data and are avoided.", "Diuretics may reduce milk supply and are avoided."],
@@ -81,6 +89,7 @@ s: "ضغط بعد الولادة لامرأة من أصل أفريقي ترضع 
 },
 {
 q: "A woman with pre-eclampsia at 37+2 weeks has blood pressure controlled at 145/95 on labetalol, normal blood tests and a normal CTG. What does NICE recommend about timing of birth?",
+qa: "امرأة لديها ما قبل الإرجاج في الأسبوع 37+2 ضغطها مضبوط عند 145/95 على اللابيتالول، مع فحوص دم طبيعية وCTG طبيعي. بماذا توصي NICE بشأن توقيت الولادة؟",
 o: ["Continue surveillance until 40 weeks", "Recommend birth within 24–48 hours", "Immediate caesarean section", "Birth at 39 weeks", "Birth only if blood pressure exceeds 160/110"],
 a: 1,
 r: ["Beyond 37 weeks, continuing has no fetal benefit and increases maternal risk.", "Right: NICE recommends initiating birth within 24–48 hours for pre-eclampsia at or after 37+0 weeks.", "Mode of birth follows obstetric indications; induction is usually appropriate.", "Not the guideline.", "Severe hypertension is an indication at any gestation, but delivery is already recommended here."],
@@ -91,6 +100,7 @@ s: "ما قبل الارتعاج عند ≥37 أسبوعاً → الولادة 
 },
 {
 q: "A woman with chronic hypertension on lisinopril and indapamide has a positive pregnancy test at 6 weeks. Her BP is 138/86. What is the correct advice?",
+qa: "امرأة لديها ارتفاع ضغط مزمن على الليزينوبريل والإنداباميد لديها اختبار حمل إيجابي في الأسبوع 6. ضغطها 138/86. ما النصيحة الصحيحة؟",
 o: ["Continue both until 20 weeks", "Stop both now and start labetalol", "Continue lisinopril for renal protection but stop indapamide", "Stop all antihypertensives because her BP is below 140/90", "Refer for termination because of ACE inhibitor exposure"],
 a: 1,
 r: ["Women should stop ACE inhibitors within 2 days of a pregnancy being confirmed; second/third-trimester exposure causes fetal renal failure, oligohydramnios, skull hypoplasia and death.", "Right: NICE: stop ACE inhibitors, ARBs and thiazide/thiazide-like diuretics, and offer alternatives; first-trimester exposure carries at most a small increase in congenital malformation risk.", "ACE inhibitors are contraindicated in pregnancy.", "With chronic hypertension the target is 135/85; treatment usually continues.", "First-trimester exposure is not an indication for termination."],
@@ -101,6 +111,7 @@ s: "ضغط مزمن على ACEi ومدر وحامل → أوقفيهما فور�
 },
 {
 q: "A woman with severe pre-eclampsia at 33 weeks becomes breathless after receiving 3 litres of IV fluid over 12 hours. SpO₂ is 89% on air with bilateral crackles. What is the most important preventive principle that was not followed?",
+qa: "امرأة لديها ما قبل الإرجاج الشديد في الأسبوع 33 أصبحت تعاني ضيق نفس بعد تلقي 3 لترات من السوائل الوريدية خلال 12 ساعة. SpO₂ بقيمة 89% على هواء الغرفة مع خراخر ثنائية. ما أهم مبدأ وقائي لم يُتبع؟",
 o: ["Limiting fluid to about 80 mL/hour", "Giving 250 mL/hour of crystalloid to protect renal perfusion", "A fluid preload", "Using albumin rather than crystalloid for maintenance", "Fluid boluses to keep urine output above 100 mL/hour"],
 a: 0,
 r: ["Right: women with pre-eclampsia have leaky capillaries and low oncotic pressure; NICE advises limiting maintenance fluid to 80 mL/hour and not treating oliguria with boluses. Pulmonary oedema was a leading cause of death in pre-eclampsia before fluid restriction.", "Too much.", "Routine preloading is not recommended before hydralazine in all cases; at most a 500 mL bolus may be considered at or before the first dose of IV hydralazine in the antenatal period.", "Not indicated.", "Chasing urine output causes pulmonary oedema."],
@@ -111,6 +122,7 @@ s: "ما قبل الارتعاج: قيّدي السوائل إلى 80 مل/سا�
 },
 {
 q: "A woman at 32 weeks with headache and BP 150/95 has 1+ proteinuria on dipstick; urine protein:creatinine ratio is 25 mg/mmol. Platelets, creatinine and liver enzymes are normal. The PlGF level is 250 pg/mL. How should these results be interpreted?",
+qa: "امرأة في الأسبوع 32 لديها صداع وضغط 150/95 وبروتين 1+ في الشريط؛ ونسبة البروتين إلى الكرياتينين في البول 25 mg/mmol. الصفائح والكرياتينين وإنزيمات الكبد طبيعية. مستوى PlGF بقيمة 250 pg/mL. كيف تُفسَّر هذه النتائج؟",
 o: ["Dipstick 1+ with hypertension confirms pre-eclampsia", "Pre-eclampsia is unlikely; continue surveillance as gestational hypertension", "A PlGF above 100 pg/mL confirms placental pre-eclampsia", "Headache with any proteinuria mandates delivery today", "PlGF results cannot be interpreted before 37 weeks"],
 a: 1,
 r: ["Dipstick is a screening test; quantification (PCR ≥30 mg/mmol or ACR ≥8 mg/mmol) is needed.", "Right: NICE recommends PlGF-based testing (e.g. PlGF or sFlt-1/PlGF ratio) between 20+0 and 36+6 weeks to help rule out pre-eclampsia; a normal result has a high negative predictive value. Symptoms must still be reassessed.", "Low PlGF (<100, especially <12 pg/mL) suggests pre-eclampsia.", "Headache alone with normal tests does not mandate delivery, though it needs careful review.", "It is validated from 20+0 to 36+6 (or 34+6 for some tests) weeks."],
@@ -121,6 +133,7 @@ s: "PCR <30 ملغ/ملمول + PlGF >100 بين 20 و36+6 أسبوعاً → م
 },
 {
 q: "A woman at 35 weeks with gestational hypertension and asthma requires antihypertensive treatment for BP 155/102. Which oral drug is most appropriate first-line?",
+qa: "امرأة في الأسبوع 35 لديها ارتفاع ضغط حملي وربو تحتاج إلى علاج خافض للضغط لضغط 155/102. أي دواء فموي هو الأنسب خطاً أول؟",
 o: ["Labetalol 100 mg twice daily", "Modified-release nifedipine", "Atenolol 50 mg once daily", "Enalapril 5 mg once daily", "Furosemide 40 mg once daily"],
 a: 1,
 r: ["Labetalol is the usual first-line, but it is a non-selective β-blocker and is contraindicated in asthma.", "Right: NICE offers nifedipine when labetalol is unsuitable; methyldopa is the third option.", "Atenolol is associated with fetal growth restriction and is not used.", "ACE inhibitors are contraindicated antenatally.", "Diuretics are not used for hypertension in pregnancy (except for pulmonary oedema)."],

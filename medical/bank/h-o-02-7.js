@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-02", [
 {
 q: "A unit is choosing a fetal growth chart. A colleague says the INTERGROWTH-21st fetal growth standards differ in principle from a 'customised' chart. Which statement best describes INTERGROWTH-21st?",
+qa: "تختار وحدة مخطط نمو للجنين. يقول زميل إن معايير نمو الجنين INTERGROWTH-21st تختلف من حيث المبدأ عن المخطط «المخصص». أي عبارة تصف INTERGROWTH-21st أفضل وصف؟",
 o: ["It adjusts each fetus's centiles for maternal height, weight, parity and ethnicity", "A prescriptive standard from healthy, low-risk women in eight countries", "It is a descriptive reference built from all births in one UK region, including complicated pregnancies", "It applies only to twin pregnancies and conception by IVF", "A birthweight-only chart"],
 a: 1,
 r: ["This describes customised (GROW) charts, which adjust for maternal characteristics.", "Right: INTERGROWTH-21st is a prescriptive international standard. It was built from healthy, well-nourished women with low-risk pregnancies and accurate dating in eight countries, and it describes how fetuses should grow under optimal conditions. Customised charts (such as GROW) instead adjust the expected weight for maternal height, weight, parity and ethnicity and fetal sex. The two approaches classify different babies as SGA.", "A descriptive reference from an unselected population is a different type of chart.", "It is a singleton standard.", "It includes fetal ultrasound biometry, not only birthweight."],
@@ -11,6 +12,7 @@ s: "INTERGROWTH-21st = معيار توجيهي من حمول سليمة في ث�
 },
 {
 q: "At 39 weeks, an ultrasound estimated fetal weight (Hadlock formula) is 4,200 g. The woman asks how precise this is. What is the most accurate answer?",
+qa: "في الأسبوع 39، الوزن المقدر للجنين بالأمواج فوق الصوتية (معادلة Hadlock) هو 4,200 غ. تسأل المرأة عن دقة هذا التقدير. ما الإجابة الأدق؟",
 o: ["Accurate to within about 50 g, as the formula has been validated on many babies", "Around ±10–15%: roughly 3.6–4.8 kg, less accurate for big babies", "Accurate to within about 500 g only before 28 weeks; at term it is exact", "Ultrasound always overestimates, so the true weight is less than 4.2 kg", "It is a guess"],
 a: 1,
 r: ["No ultrasound formula is accurate to within 50 g.", "Right: ultrasound estimated fetal weight has a typical error of about ±10–15% (95% limits up to about ±20%), and it is less accurate at the extremes. For macrosomic fetuses, errors are larger and tend towards underestimation at the highest weights. This uncertainty is one reason why induction or caesarean based on a suspected large baby alone gives limited benefit.", "Accuracy does not improve near term; the absolute error is larger with bigger babies.", "The error can go either way.", "It is a validated estimate with known error, not a guess."],
@@ -21,6 +23,7 @@ s: "تقدير 4.2 كغ بالأمواج → الدقة نحو ±10–15%."
 },
 {
 q: "Which single fetal biometric measurement is most sensitive for detecting a small-for-gestational-age fetus, and why?",
+qa: "أي قياس حيوي جنيني منفرد هو الأكثر حساسية لكشف الجنين الصغير لعمره الحملي، ولماذا؟",
 o: ["Femur length, because skeletal growth is the first to slow", "Abdominal circumference, since it reflects liver size and glycogen", "Biparietal diameter, because the head is easiest to measure accurately", "Head circumference, because brain growth falls first in placental insufficiency", "Humerus length"],
 a: 1,
 r: ["Femur length is relatively spared in placental FGR, although it is short in skeletal dysplasias and aneuploidy.", "Right: in placental insufficiency, glycogen stores in the fetal liver fall and blood flow is redistributed towards the brain. The abdominal circumference therefore falls earliest, while the head is relatively spared. AC (or EFW) below the 10th centile is the main screening measurement for SGA, and a falling AC growth velocity suggests FGR.", "The BPD is affected by head shape and is relatively spared in FGR.", "The head is spared ('brain sparing') until late.", "Humerus length is not used to screen for SGA."],
@@ -31,6 +34,7 @@ s: "أفضل قياس منفرد لكشف صغر الحجم = محيط البط�
 },
 {
 q: "A woman books for the first time at an estimated 26 weeks. She is unsure of her last period and had no earlier scan. The fetus appears small. Which measurement is most useful for estimating gestational age when fetal growth restriction is possible?",
+qa: "امرأة تحجز لأول مرة في الأسبوع 26 تقديراً. هي غير متأكدة من آخر دورة ولم تُجرِ تصويراً مبكراً. يبدو الجنين صغيراً. أي قياس هو الأفيد لتقدير العمر الحملي عند احتمال تحدد نمو الجنين؟",
 o: ["Abdominal circumference, as it is the most reproducible measurement", "Transverse cerebellar diameter, which is relatively spared in FGR", "Femur length alone, as it is unaffected by any pathology", "Estimated fetal weight, compared with the 50th centile", "Fundal height"],
 a: 1,
 r: ["AC is the measurement most affected by FGR and would underestimate gestation.", "Right: the transverse cerebellar diameter (TCD) grows at a predictable rate (in mm it roughly equals the gestational age in weeks between about 14 and 22–24 weeks). It is relatively preserved in placental growth restriction, so it is useful for dating late bookers when FGR is suspected, together with head circumference. Serial scans 2–3 weeks apart then show the growth trajectory.", "Femur length can be affected by FGR, aneuploidy and skeletal dysplasia.", "EFW reflects size, not age, and would misclassify a small fetus as younger.", "Fundal height is too imprecise for dating."],
@@ -41,6 +45,7 @@ s: "حجز متأخر وجنين صغير → التأريخ بالقطر الم
 },
 {
 q: "A unit's protocol suggests repeating a growth scan after 7 days whenever the EFW is near the 10th centile, 'to catch FGR early'. Why do guidelines recommend an interval of at least 2 (usually 3) weeks between growth scans?",
+qa: "يقترح بروتوكول وحدة تكرار تصوير النمو بعد 7 أيام كلما كان الوزن المقدر قرب المئين العاشر «لكشف تحدد النمو مبكراً». لماذا توصي الإرشادات بفاصل أسبوعين على الأقل (وعادة 3 أسابيع) بين تصويرات النمو؟",
 o: ["More frequent scans are harmful to the fetus because of ultrasound heating", "Measurement error can exceed true growth over a shorter interval", "Fetal growth stops for a week after each scan", "Insurance and cost rules require at least 3 weeks between scans", "Habit"],
 a: 1,
 r: ["Diagnostic ultrasound at normal settings is not the reason for the interval.", "Right: each biometric measurement has an intra-observer and inter-observer error. Over a short interval, the expected true growth may be smaller than this error, so growth velocity cannot be judged reliably. This gives high false-positive rates for 'falling growth' and leads to unnecessary intervention. RCOG and ISUOG advise at least 2 weeks, and ideally 3 weeks, between growth scans. Doppler surveillance in a known FGR fetus can be more frequent.", "Fetal growth is continuous.", "The interval is based on measurement science, not cost.", "There is a clear evidence-based reason."],
@@ -51,6 +56,7 @@ s: "فحص النمو بعد أسبوع واحد → خطأ القياس أكب�
 },
 {
 q: "What does absent end-diastolic flow in the umbilical artery indicate about the placenta in early-onset fetal growth restriction?",
+qa: "على ماذا يدل غياب الجريان في نهاية الانبساط في الشريان السري بشأن المشيمة في تحدد نمو الجنين المبكر البدء؟",
 o: ["Compression of the umbilical vein by oligohydramnios", "Loss of about 60–70% of the villous vessels", "Fetal anaemia with a hyperdynamic circulation", "Fetal heart failure with tricuspid regurgitation", "A normal finding before 30 weeks"],
 a: 1,
 r: ["Venous compression does not explain absent arterial diastolic flow.", "Right: umbilical artery end-diastolic flow depends on low resistance in the fetoplacental circulation. In placental FGR there is defective villous angiogenesis and obliteration of tertiary stem villous arterioles. Experimental and pathological studies suggest that end-diastolic flow becomes absent once about 60–70% of the villous vascular tree is lost. AEDF and REDF therefore indicate severe placental disease and a high risk of hypoxaemia.", "Fetal anaemia raises MCA velocity; it does not cause absent umbilical diastolic flow.", "Abnormal venous Doppler reflects cardiac decompensation, which comes later in the sequence.", "Positive end-diastolic flow is present from the late first trimester onwards."],
@@ -61,6 +67,7 @@ s: "غياب الجريان الانبساطي السري → فقد نحو 60�
 },
 {
 q: "A woman whose baby died at 37 weeks has placental histology showing chronic villitis of unknown etiology (VUE), with lymphocytic infiltration of the villi and no organisms. The baby was growth restricted. What is the most accurate counselling for a future pregnancy?",
+qa: "امرأة توفي طفلها في الأسبوع 37 يُظهر الفحص النسيجي لمشيمتها التهاب الزغابات المزمن مجهول السبب (VUE)، مع ارتشاح لمفاوي في الزغابات دون عوامل ممرضة. كان الطفل متحدد النمو. ما المشورة الأدق للحمل القادم؟",
 o: ["VUE is an infection; treat with antibiotics in the next pregnancy", "A maternal immune reaction that often recurs; close checks", "It is a random finding with no link to the fetal growth restriction", "It always means maternal SLE, so start hydroxychloroquine", "No risk"],
 a: 1,
 r: ["Despite the name 'villitis', no organism is found; it is not treated with antibiotics.", "Right: VUE is thought to be a maternal T-cell immune response against fetal (allogeneic) villous tissue, similar to host-versus-graft rejection. High-grade VUE is associated with FGR, stillbirth and neurodevelopmental problems. It recurs in a substantial proportion of later pregnancies (estimates range from about 10% to over 30%). A future pregnancy needs specialist care with aspirin and serial growth and Doppler surveillance. Immunomodulation is not proven.", "High-grade VUE is a recognised cause of FGR.", "VUE is not specific for SLE.", "It carries a recurrence risk."],
@@ -71,6 +78,7 @@ s: "التهاب زغابات مجهول السبب مع تقيد نمو → ت�
 },
 {
 q: "Monochorionic twins were treated by fetoscopic laser for stage III twin–twin transfusion syndrome at 20 weeks. Both survive to birth at 33 weeks. Which cardiac problem is the former recipient twin most at risk of?",
+qa: "عولج توأمان أحاديا المشيماء بالليزر بالتنظير الجنيني لمتلازمة نقل الدم بين التوأمين من المرحلة III في الأسبوع 20. نجا كلاهما حتى الولادة في الأسبوع 33. لأي مشكلة قلبية يتعرض التوأم المتلقي سابقاً أكثر؟",
 o: ["Hypoplastic left heart from reduced flow through the left ventricle", "Right ventricular outflow obstruction (pulmonary stenosis)", "Congenital complete heart block from maternal antibodies", "Coarctation of the aorta from donor hypovolaemia", "Ebstein anomaly"],
 a: 1,
 r: ["The left heart is not typically affected in the recipient.", "Right: the recipient twin is volume-overloaded and exposed to vasoactive mediators (endothelin, renin–angiotensin from the donor). This causes ventricular hypertrophy, cardiomyopathy and raised afterload. Right ventricular outflow tract obstruction (functional or anatomical pulmonary stenosis or atresia) develops in about 5–10% of recipients and can persist after laser. Both twins need a neonatal echocardiogram, with cardiology follow-up for the recipient.", "Heart block is linked to anti-Ro antibodies, not to TTTS.", "The donor is hypovolaemic; coarctation is not a typical TTTS sequela.", "Ebstein anomaly is linked to lithium and genetic causes, not TTTS."],
@@ -81,6 +89,7 @@ s: "التوأم المتلقي بعد الليزر → خطر تضيق الشر
 },
 {
 q: "A woman with an uncomplicated dichorionic twin pregnancy at 37 weeks, with twin A cephalic, plans a vaginal birth. She asks about pain relief. What does NICE (NG137) advise about epidural analgesia?",
+qa: "امرأة لديها حمل توأم ثنائي المشيماء غير مختلط في الأسبوع 37، التوأم A بمجيء رأسي، تخطط لولادة مهبلية. تسأل عن تسكين الألم. بماذا تنصح NICE (NG137) بشأن التسكين فوق الجافية؟",
 o: ["Epidural should be avoided, because it increases the chance of twin B becoming transverse", "Offer it, as it helps if twin B needs manipulation or instrumental birth", "Epidural is mandatory for all twin births, whatever her wishes", "Only remifentanil PCA is suitable in twin labour", "It is not discussed"],
 a: 1,
 r: ["Epidural analgesia does not cause malpresentation of twin B.", "Right: NICE advises discussing pain relief and offering epidural analgesia to women having a vaginal twin birth. A working epidural allows rapid extension for internal podalic version, breech extraction, instrumental birth or emergency caesarean section for the second twin, without the need for general anaesthesia. It is recommended, not compulsory.", "It is recommended, not compulsory; the woman's choice is respected.", "PCA is an option if an epidural is contraindicated, but it is not the only suitable method.", "NICE specifically addresses analgesia."],
@@ -91,6 +100,7 @@ s: "ولادة توأم مهبلية → اعرض التسكين فوق الجا
 },
 {
 q: "An RhD-negative woman with no immune antibodies received routine antenatal anti-D 1,500 IU at 28 weeks. She gives birth at 39 weeks to an RhD-positive baby. The baby's cord direct antiglobulin test (DAT) is weakly positive, with a normal haemoglobin and bilirubin. What is the most appropriate interpretation and action?",
+qa: "امرأة سلبية RhD بلا أضداد مناعية تلقت anti-D الروتيني قبل الولادة 1,500 IU في الأسبوع 28. وَلدت في الأسبوع 39 طفلاً إيجابي RhD. اختبار الغلوبولين المضاد المباشر (DAT) لدم الحبل إيجابي ضعيف، مع خضاب وبيليروبين طبيعيين. ما التفسير والإجراء الأنسب؟",
 o: ["Haemolytic disease of the newborn from maternal alloimmunisation; give no postnatal anti-D", "Passive anti-D crossing the placenta; still give postnatal anti-D", "ABO incompatibility, which explains every positive DAT in a newborn", "A laboratory error; repeat the DAT and delay anti-D until it is negative", "Exchange transfusion"],
 a: 1,
 r: ["She has no immune antibodies, and the baby has no haemolysis; the positive DAT reflects prophylaxis.", "Right: anti-D IgG given in pregnancy crosses the placenta and can coat fetal RhD-positive red cells. This causes a weakly positive DAT without significant haemolysis. It does not mean she is sensitised. She still needs postnatal anti-D within 72 hours, with a Kleihauer test to check whether more is needed. The baby needs routine observation only.", "ABO incompatibility is possible, but here the weakly positive DAT is explained by antenatal anti-D.", "Delaying anti-D risks sensitisation; it should be given within 72 hours.", "The baby is well, with a normal Hb and bilirubin."],
@@ -101,6 +111,7 @@ s: "كومبس ضعيف عند الوليد بعد مضاد D في الحمل �
 },
 {
 q: "At 24 weeks, a fetus has an estimated weight below the 3rd centile with symmetric growth restriction and polyhydramnios. Uterine artery Doppler is normal. The hands are persistently clenched with overlapping fingers. What is the most likely cause?",
+qa: "في الأسبوع 24، وزن الجنين المقدر تحت المئين الثالث مع تحدد نمو متناظر واستسقاء السلى. دوبلر الشريان الرحمي طبيعي. اليدان مقبوضتان باستمرار مع تراكب الأصابع. ما السبب الأرجح؟",
 o: ["Placental insufficiency from early-onset pre-eclampsia", "Trisomy 18 (Edwards syndrome)", "Constitutional smallness in a healthy fetus", "Maternal smoking and poor nutrition", "Gestational diabetes"],
 a: 1,
 r: ["Placental FGR usually has oligohydramnios and abnormal uterine or umbilical Doppler, not polyhydramnios.", "Right: FGR with polyhydramnios (rather than the oligohydramnios of placental disease) and normal uterine artery Doppler suggests a fetal cause. Clenched hands with overlapping fingers point to trisomy 18. Other features include a strawberry-shaped skull, choroid plexus cysts, heart defects, exomphalos and rocker-bottom feet. Amniocentesis with QF-PCR and microarray should be offered.", "Constitutional smallness does not cause polyhydramnios or abnormal hand posture.", "Smoking causes placental-type FGR without these anomalies.", "Gestational diabetes tends to cause macrosomia with polyhydramnios, not FGR."],
@@ -111,6 +122,7 @@ s: "تقيد نمو + كثرة سائل + يد مقبوضة → تثلث 18."
 },
 {
 q: "A woman with anti-c antibodies (now 30 IU/mL) is at 36+2 weeks. She has had no intrauterine transfusions. The MCA peak systolic velocity is 1.55 MoM, with no hydrops and a normal CTG. What is the most appropriate management?",
+qa: "امرأة لديها أضداد anti-c (الآن 30 IU/mL) في الأسبوع 36+2. لم تتلقَّ نقل دم داخل الرحم. السرعة الانقباضية القصوى في الشريان الدماغي الأوسط 1.55 MoM، دون استسقاء ومع CTG طبيعي. ما التدبير الأنسب؟",
 o: ["Intrauterine transfusion now, then aim to continue the pregnancy to 39 weeks", "Plan birth now, with the neonatal team ready to treat anaemia", "Repeat the MCA Doppler in 4 weeks", "Start maternal IVIG and plasmapheresis to lower the antibody level", "Cordocentesis only"],
 a: 1,
 r: ["The risks of intrauterine transfusion late in pregnancy usually outweigh those of birth, and the baby is mature.", "Right: a raised MCA PSV (above 1.5 MoM) suggests moderate to severe fetal anaemia, but its false-positive rate rises after about 35 weeks. At this gestation, the risk of birth is lower than the risk of fetal blood sampling or transfusion. Planned birth with neonatal preparation (cord blood Hb, bilirubin, DAT, blood for top-up or exchange transfusion and phototherapy) is usually preferred.", "Waiting 4 weeks risks severe anaemia and hydrops.", "IVIG and plasmapheresis are used early in severe disease, not at term.", "Fetal blood sampling has risks and is not needed when birth is the plan."],
@@ -121,6 +133,7 @@ s: "MCA مرتفع بعمر 36 أسبوعاً مع أضداد → الولادة
 },
 {
 q: "A scan at 32 weeks for reduced fetal movements shows normal growth and liquor. The cord is seen to form a loop around itself (a 'hanging noose' sign on colour Doppler), suggesting a true knot. Umbilical artery Doppler and CTG are normal. Which statement is most accurate?",
+qa: "يُظهر تصوير في الأسبوع 32 لنقص حركات الجنين نمواً وسائلاً طبيعيين. يُرى الحبل يشكل عروة حول نفسه (علامة «حبل المشنقة» بالدوبلر الملون)، مما يشير إلى عقدة حقيقية. دوبلر الشريان السري وCTG طبيعيان. أي عبارة هي الأدق؟",
 o: ["A true knot requires immediate caesarean section at diagnosis", "A true knot raises stillbirth risk; plan monitoring and timely birth", "True knots are always seen easily on ultrasound, so absence on a scan excludes one", "True knots occur only in monoamniotic twins", "No significance"],
 a: 1,
 r: ["Immediate delivery at 32 weeks is not indicated if fetal surveillance is reassuring.", "Right: true knots occur in about 1% of pregnancies. They are associated with a long cord, polyhydramnios, multiparity, male fetuses and monoamniotic twins. If the knot tightens, it can cause hypoxia and stillbirth (risk increased about four-fold). Prenatal diagnosis is uncertain (with both false positives and false negatives). Management is individualised, with advice on fetal movements, regular CTG or Doppler surveillance and consideration of birth at term (often around 37–38 weeks).", "Ultrasound detection is unreliable.", "They occur in singletons too, although they are especially common in MCMA twins.", "They carry an increased risk of stillbirth."],
@@ -131,6 +144,7 @@ s: "عقدة حقيقية في الحبل بالدوبلر → مراقبة وو
 },
 {
 q: "At a 20-week scan, the umbilical cord appears very tightly coiled, with an umbilical coiling index above the 90th centile. Growth and Doppler are normal. What is the significance of a hypercoiled cord?",
+qa: "في تصوير الأسبوع 20، يبدو الحبل السري ملتفاً بإحكام شديد، مع مؤشر التفاف سري فوق المئين 90. النمو والدوبلر طبيعيان. ما أهمية الحبل مفرط الالتفاف؟",
 o: ["It protects against cord compression and is a reassuring sign", "Linked to FGR, fetal distress and stillbirth; consider growth scans", "It is caused by maternal diabetes and needs a glucose tolerance test only", "It indicates trisomy 21 and needs invasive testing", "It is normal"],
 a: 1,
 r: ["Normal coiling may protect the cord, but abnormal coiling (too much or too little) is linked to adverse outcomes.", "Right: the umbilical coiling index is the number of complete coils per centimetre of cord (normal about 0.2–0.3). Hypercoiling (above the 90th centile) is associated with FGR, fetal heart rate abnormalities, thrombosis of fetal vessels, cord stenosis and stillbirth. Hypocoiling is also linked to adverse outcomes. Antenatal significance is less certain than postnatal, but a growth surveillance plan is reasonable.", "Diabetes is linked more to hypocoiling and is not the main concern here.", "Abnormal coiling is not a marker for trisomy 21.", "Coiling above the 90th centile is abnormal."],
@@ -141,6 +155,7 @@ s: "حبل مفرط الالتفاف → خطر تقيد النمو والإمل
 },
 {
 q: "A 33-year-old's mother and maternal aunt both had non-identical twins. She asks whether she is more likely to have twins, and of which type. What is the most accurate answer?",
+qa: "أنجبت أم امرأة عمرها 33 عاماً وخالتها توائم غير متماثلة. تسأل هل هي أكثر عرضة لإنجاب توأم، ومن أي نوع. ما الإجابة الأدق؟",
 o: ["Yes, identical (monozygotic) twins, because twinning runs in families", "Yes, non-identical (dizygotic) twins, which run in the maternal line", "No: neither type of twinning is influenced by family history", "Only her partner's family history matters for twinning", "Twins are random"],
 a: 1,
 r: ["Monozygotic twinning occurs at a fairly constant rate (about 3–4 per 1,000) and is not generally inherited.", "Right: dizygotic twinning results from release of more than one egg. It is influenced by maternal family history (a heritable tendency to higher FSH and multiple ovulation), older maternal age, higher parity, taller stature or higher BMI, ethnicity (highest in West Africa, lowest in East Asia) and ovulation induction. The father's family history does not affect her ovulation. Monozygotic twinning is mostly random, although ART increases it.", "Family history in the maternal line does increase dizygotic twinning.", "The father's genes do not affect how many eggs she releases.", "DZ twinning has known risk factors."],

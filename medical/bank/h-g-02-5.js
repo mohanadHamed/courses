@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-02", [
 {
 q: "A 32-year-old man with non-mosaic Klinefelter syndrome (47,XXY) has azoospermia, small firm testes, a high FSH and a low-normal testosterone. He has never taken testosterone. He and his wife want a genetically related child. What is the most appropriate advice?",
+qa: "رجل عمره 32 عاماً مصاب بمتلازمة كلاينفلتر غير الفسيفسائية (47,XXY) لديه انعدام نطاف وخصيتان صغيرتان قاسيتان وFSH مرتفع وتستوستيرون في الحد الأدنى الطبيعي. لم يتناول التستوستيرون قط. يريد هو وزوجته طفلاً مرتبطاً بهما وراثياً. ما النصيحة الأنسب؟",
 o: ["Start testosterone to boost sperm production", "Micro-TESE with ICSI; sperm found in about 40–50%", "Sperm retrieval is never successful in Klinefelter syndrome", "Donor sperm is the only option", "Clomifene for 6 months will restore sperm in the ejaculate"],
 a: 1,
 r: ["Exogenous testosterone suppresses FSH and LH and lowers spermatogenesis further; it should be avoided before sperm retrieval.", "Right: although most men with Klinefelter syndrome are azoospermic, small foci of spermatogenesis often remain. Microdissection testicular sperm extraction (micro-TESE) finds sperm in about 40–50%, with better results in younger men, and the sperm are used for ICSI. Most children born are chromosomally normal, but the small extra risk of sex chromosome aneuploidy should be discussed, with PGT or prenatal testing offered.", "Sperm retrieval succeeds in a large minority of men.", "Donor sperm is an option, but surgical retrieval should be offered first if he wants a genetic child.", "Clomifene does not restore sperm in the ejaculate in Klinefelter syndrome."],
@@ -11,6 +12,7 @@ s: "كلاينفلتر (47,XXY) مع انعدام النطاف: micro-TESE مع 
 },
 {
 q: "A man with non-obstructive azoospermia has Y-chromosome microdeletion testing, which shows a complete deletion of the AZFb region. What is the main implication?",
+qa: "رجل لديه انعدام نطاف غير انسدادي أجرى فحص الحذف الدقيق في الصبغي Y، فأظهر حذفاً كاملاً لمنطقة AZFb. ما الدلالة الرئيسية؟",
 o: ["Micro-TESE has a good chance of finding sperm", "Sperm retrieval is very unlikely to succeed", "The deletion will not pass to his children", "Testosterone therapy will restore spermatogenesis", "Only AZFc deletions prevent sperm production"],
 a: 1,
 r: ["Complete AZFb deletions are linked to maturation arrest, and sperm are almost never found.", "Right: complete deletions of AZFa or AZFb (or AZFb+c) are associated with a near-zero chance of finding sperm at testicular sperm extraction, so surgical retrieval is generally not advised and the couple should be counselled about donor sperm or adoption. With AZFc deletions, sperm are found in about half of men, in the ejaculate or by TESE. Any son conceived by ICSI inherits the deletion and is likely to be infertile.", "Y-chromosome deletions pass to all sons conceived with his sperm.", "Testosterone suppresses spermatogenesis and cannot overcome a genetic deletion.", "AZFc deletions often still allow sperm retrieval; AZFa and AZFb deletions do not."],
@@ -21,6 +23,7 @@ s: "حذف AZFa أو AZFb كامل: استخراج النطاف شبه مستح�
 },
 {
 q: "A 34-year-old about to start IVF has a single 4 cm intramural fibroid that does not distort the uterine cavity on saline infusion sonography. She has no symptoms. What is the most appropriate advice?",
+qa: "امرأة عمرها 34 عاماً على وشك البدء بأطفال الأنابيب لديها ورم ليفي واحد داخل الجدار بقطر 4 سم لا يشوه جوف الرحم في التصوير بحقن المحلول الملحي. لا أعراض لديها. ما النصيحة الأنسب؟",
 o: ["Myomectomy before IVF to improve live birth", "Proceed with IVF and no myomectomy first", "Uterine artery embolisation before IVF", "Three months of GnRH agonist before transfer", "Hysteroscopic resection of the intramural fibroid"],
 a: 1,
 r: ["There is no good evidence that myomectomy for an intramural fibroid that does not distort the cavity improves live birth.", "Right: submucosal fibroids reduce implantation and should be removed, and subserosal fibroids have no effect. Intramural fibroids that do not distort the cavity may slightly lower IVF success in observational studies, but there is no evidence that removing them improves live birth. Myomectomy delays treatment and risks adhesions and later uterine rupture, so IVF should proceed, with surgery considered only case by case.", "Embolisation is not recommended for women who want pregnancy, as it is linked to more miscarriage and placental problems.", "GnRH agonist pretreatment shrinks fibroids only temporarily and has no proven benefit here.", "An intramural fibroid cannot be reached hysteroscopically."],
@@ -31,6 +34,7 @@ s: "ورم ليفي داخل الجدار 4 سم لا يشوه الجوف قبل
 },
 {
 q: "At a baseline scan before IVF, a 33-year-old has a 15 mm endometrial polyp confirmed on saline infusion sonography. What is the most appropriate management?",
+qa: "في التصوير الأساسي قبل أطفال الأنابيب، لدى امرأة عمرها 33 عاماً سليلة في بطانة الرحم بقطر 15 مم مؤكدة بالتصوير بحقن المحلول الملحي. ما التدبير الأنسب؟",
 o: ["Proceed with embryo transfer; polyps do not affect implantation", "Hysteroscopic polypectomy before embryo transfer", "Hysterectomy", "A 3-month course of progestogen to shrink it", "Cancel IVF permanently"],
 a: 1,
 r: ["Polyps may impair implantation, and removal is simple.", "Right: endometrial polyps may interfere with implantation. A randomised trial in women having IUI found higher pregnancy rates after hysteroscopic polypectomy, and removal is a quick, low-risk outpatient procedure that also gives histology. Most clinics therefore remove polyps found before IVF and then transfer embryos. Polyps found during stimulation can be managed by freezing all embryos and transferring them after polypectomy.", "Hysterectomy is never needed for a benign polyp in a woman seeking pregnancy.", "Progestogens do not reliably remove polyps.", "A polyp is easily treated and is no reason to stop IVF."],
@@ -41,6 +45,7 @@ s: "سليلة بطانة رحم 15 مم قبل أطفال الأنابيب: ا�
 },
 {
 q: "A woman carries a high level of a pathogenic mitochondrial DNA variant, and her first child died of Leigh syndrome. She wants a genetically related child without the disease. Which option is licensed in the UK for this situation?",
+qa: "امرأة تحمل مستوى عالياً من متغير ممرض في DNA المتقدرات، وتوفي طفلها الأول بمتلازمة لي (Leigh). تريد طفلاً مرتبطاً بها وراثياً دون المرض. أي خيار مرخص في المملكة المتحدة لهذه الحالة؟",
 o: ["Germline gene editing of the embryo's nuclear DNA", "Mitochondrial donation (pronuclear transfer)", "PGT-M, which always eliminates the risk", "Cloning", "Sex selection of female embryos"],
 a: 1,
 r: ["Germline gene editing for reproduction is illegal in the UK.", "Right: the UK legalised mitochondrial donation in 2015, and the HFEA licenses it case by case (at Newcastle). In pronuclear transfer, the parents' nuclear DNA is moved from their fertilised egg into a donor egg with healthy mitochondria, so the child inherits the parents' nuclear DNA and donor mitochondria. A small number of babies have been born this way. PGT can help when embryos vary in their mutant load, but it cannot reliably exclude disease when the mother carries high levels.", "PGT measures the mutant load in an embryo biopsy, but it may not find a suitable embryo and cannot guarantee freedom from disease.", "Reproductive cloning is illegal and irrelevant here.", "Mitochondrial DNA passes from mother to all children, so selecting girls does not help."],
@@ -51,6 +56,7 @@ s: "مرض الحمض النووي المتقدري بمستوى عالٍ لدى
 },
 {
 q: "A 30-year-old and her partner have had regular unprotected intercourse for 8 months without conceiving. Neither has any known risk factor. According to NICE, what proportion of couples like them would be expected to conceive within 1 year and within 2 years?",
+qa: "امرأة عمرها 30 عاماً وزوجها يمارسان الجماع المنتظم دون وقاية منذ 8 أشهر دون حمل. لا توجد لدى أي منهما عوامل خطر معروفة. وفق NICE، ما نسبة الأزواج المماثلين المتوقع حملهم خلال سنة وخلال سنتين؟",
 o: ["About 50% within 1 year and 70% within 2 years", "Over 80% in 1 year; over 90% in 2 years", "About 30% within 1 year and 50% within 2 years", "Almost all within 6 months", "About 95% within 1 year"],
 a: 1,
 r: ["These figures are too low for couples under 40 with regular intercourse.", "Right: NICE states that over 80% of couples in the general population will conceive within 1 year if the woman is under 40 and they have regular unprotected intercourse (every 2–3 days), and of those who do not, about half will conceive in the second year (a cumulative rate over 90%). This is why couples without risk factors are usually investigated after 1 year, or after 6 months if the woman is 36 or older or there is a known cause.", "These figures greatly underestimate normal fertility.", "Many normally fertile couples take longer than 6 months.", "This overestimates conception within 1 year."],
@@ -61,6 +67,7 @@ s: "أزواج دون 40 مع جماع منتظم: أكثر من 80% يحملو�
 },
 {
 q: "A 26-year-old man has a testicular mass that is very likely a germ cell tumour and is booked for radical inguinal orchidectomy in 5 days. He has no children and would like them in future. When should sperm cryopreservation be offered?",
+qa: "رجل عمره 26 عاماً لديه كتلة خصوية يُرجح جداً أنها ورم من الخلايا المنتشة، ومحجوز لاستئصال الخصية الجذري عبر المغبن بعد 5 أيام. لا أطفال لديه ويريدهم مستقبلاً. متى يجب أن يُعرض عليه تجميد النطاف؟",
 o: ["Only after chemotherapy, if his semen stays abnormal", "Before the orchidectomy, at diagnosis", "Only if he needs radiotherapy", "It is not needed, as one testis is enough", "One year after treatment ends"],
 a: 1,
 r: ["Chemotherapy can damage sperm DNA and cause long-term azoospermia, so banking afterwards may be impossible.", "Right: many men with testicular germ cell tumours already have impaired semen quality at diagnosis, and orchidectomy removes half of their testicular tissue; chemotherapy or radiotherapy may then cause temporary or permanent azoospermia. European urology and ASCO guidance therefore advise offering sperm banking before orchidectomy. If he is azoospermic, testicular sperm extraction from the healthy tissue can be done at the time of orchidectomy (onco-TESE).", "Fertility risk comes from the surgery, the tumour and chemotherapy, not only radiotherapy.", "The remaining testis may be affected by the tumour, by treatment, or by a second tumour.", "Waiting until after treatment risks losing the chance to store sperm."],
@@ -71,6 +78,7 @@ s: "ورم خلايا منتشة خصوي قبل استئصال الخصية: ا
 },
 {
 q: "A couple have had 2 years of infertility. The man's semen analysis shows a normal concentration with clumping (agglutination) of sperm. They ask about antisperm antibody testing and steroid treatment. What does NICE advise?",
+qa: "زوجان لديهما عقم منذ سنتين. يُظهر تحليل السائل المنوي للرجل تركيزاً طبيعياً مع تكتل النطاف (تراص). يسألان عن فحص الأضداد المضادة للنطاف والعلاج بالستيرويدات. بماذا تنصح NICE؟",
 o: ["Prednisolone for 3 months to suppress the antibodies", "No antisperm antibody tests or systemic steroids", "Test both partners and treat both with steroids", "Sperm washing with IUI is proven to remove antibodies", "Vasectomy reversal"],
 a: 1,
 r: ["Systemic steroids have not been shown to improve fertility and carry significant side effects.", "Right: NICE advises that women should not be offered screening for antisperm antibodies, because there is no evidence of effective treatment, and that men with antisperm antibodies should not be offered systemic corticosteroids, which have not been shown to improve pregnancy rates and can cause side effects such as avascular necrosis. If the antibodies are thought to impair fertilisation, ICSI overcomes the problem.", "Testing and treating both partners with steroids has no proven benefit.", "There is no proven benefit of IUI for antisperm antibodies.", "This is irrelevant; he has not had a vasectomy."],
@@ -81,6 +89,7 @@ s: "أضداد النطاف: لا فحص روتيني ولا ستيرويدات 
 },
 {
 q: "A 28-year-old had whole-abdominal radiotherapy for Wilms tumour at age 4. She conceives with IVF. Which pregnancy risk is most increased because of her past treatment?",
+qa: "امرأة عمرها 28 عاماً تلقت علاجاً شعاعياً للبطن كاملاً لورم ويلمز بعمر 4 سنوات. حملت بأطفال الأنابيب. أي خطر في الحمل يزداد أكثر من غيره بسبب علاجها السابق؟",
 o: ["Gestational diabetes", "Miscarriage, preterm birth and growth restriction", "Placenta praevia only", "Pre-eclampsia only", "Congenital anomalies in the baby from her radiation exposure"],
 a: 1,
 r: ["Gestational diabetes is not the main risk from uterine irradiation.", "Right: radiation to the uterus, especially before puberty, damages the myometrium and its blood supply, leaving a small, less elastic uterus with reduced blood flow. Pregnancies have higher rates of miscarriage, preterm birth, low birthweight and growth restriction, and abnormal placentation such as placenta accreta. Higher childhood uterine doses may make pregnancy inadvisable. She needs consultant-led care with growth surveillance.", "Praevia alone is not the characteristic risk.", "Pre-eclampsia is not the main recognised risk.", "Large studies of childhood cancer survivors show no increase in congenital anomalies in their children."],
@@ -91,6 +100,7 @@ s: "تشعيع البطن أو الحوض في الطفولة ثم حمل: زي�
 },
 {
 q: "A 37-year-old with an antral follicle count of 6 is starting her first IVF cycle. She asks for the highest possible FSH dose (450 IU daily) to get more eggs. What does the evidence show?",
+qa: "امرأة عمرها 37 عاماً عدد جريباتها الغارية 6 تبدأ أول دورة أطفال أنابيب. تطلب أعلى جرعة ممكنة من FSH (450 وحدة يومياً) للحصول على مزيد من البويضات. ماذا يُظهر الدليل؟",
 o: ["Higher doses double the live birth rate in predicted poor responders", "Higher doses do not improve live birth; 150–225 IU is usual", "450 IU is the standard dose for everyone over 35", "Doses above 150 IU cause OHSS in poor responders", "A higher dose guarantees at least 10 oocytes"],
 a: 1,
 r: ["Randomised trials have not shown higher live birth rates with higher doses in predicted poor responders.", "Right: in predicted poor responders, randomised trials (including the Dutch OPTIMIST trial) found that raising the FSH dose above 150 IU did not improve live birth rates, and gave at most a small rise in oocyte numbers. ESHRE's ovarian stimulation guideline (2019) does not recommend increasing the dose for predicted low responders. Higher doses add cost without benefit.", "There is no standard 450 IU dose; doses are usually 150–225 IU.", "OHSS is uncommon in poor responders; the problem is lack of benefit.", "Ovarian reserve limits the number of eggs, whatever the dose."],
@@ -101,6 +111,7 @@ s: "ضعيفة استجابة متوقعة: رفع جرعة FSH فوق 150 وح�
 },
 {
 q: "A woman with a BMI of 35 kg/m² asks whether losing weight before IVF will improve her chance of a live birth. What did randomised trials of lifestyle weight-loss programmes before fertility treatment show?",
+qa: "امرأة مؤشر كتلة جسمها 35 كغ/م² تسأل هل يحسّن إنقاص الوزن قبل أطفال الأنابيب فرصتها في ولادة حية. ماذا أظهرت التجارب العشوائية لبرامج إنقاص الوزن بتعديل نمط الحياة قبل علاج الخصوبة؟",
 o: ["They doubled the live birth rate from IVF in all women", "No clear increase in live births from treatment", "They increased the miscarriage rate", "They reduced the number of eggs collected", "They were unsafe"],
 a: 1,
 r: ["No trial has shown a doubling of live births.", "Right: in the LIFEstyle trial (2016), a 6-month lifestyle programme before fertility treatment in obese women did not increase healthy term births within 24 months, although more women conceived naturally. A Nordic trial (2017) of weight reduction before IVF also found no improvement in live birth. Weight loss still benefits pregnancy health (lower risk of gestational diabetes and pre-eclampsia), so it is encouraged, but long delays may cost more through rising age.", "The trials did not show more miscarriages.", "The trials did not show fewer eggs.", "The programmes were safe."],
@@ -111,6 +122,7 @@ s: "إنقاص الوزن قبل أطفال الأنابيب (LIFEstyle، 2016):
 },
 {
 q: "A 33-year-old froze her eggs in the UK in 2023 for non-medical reasons. Under the law in force since July 2022, how long can her eggs be stored?",
+qa: "امرأة عمرها 33 عاماً جمّدت بويضاتها في المملكة المتحدة عام 2023 لأسباب غير طبية. وفق القانون النافذ منذ يوليو 2022، كم يمكن تخزين بويضاتها؟",
 o: ["Up to 10 years only, with no option to extend", "Up to 55 years, renewing every 10 years", "Until she reaches age 45", "Indefinitely, without renewing consent", "Up to 5 years"],
 a: 1,
 r: ["The old 10-year limit for non-medical storage was replaced in 2022.", "Right: since July 2022 (Health and Care Act 2022), eggs, sperm and embryos can be stored in the UK for up to 55 years, for medical and non-medical reasons alike, as long as consent is renewed every 10 years. Before this, storage for social reasons was usually limited to 10 years. Clinics must contact patients before each renewal date.", "There is no age-based limit on storage.", "Consent must be renewed every 10 years.", "There is no 5-year limit."],
@@ -121,6 +133,7 @@ s: "تخزين البويضات في بريطانيا منذ 2022: حتى 55 ع�
 },
 {
 q: "A healthy 44-year-old is pregnant with a singleton after IVF using donated eggs. Compared with an IVF pregnancy using her own eggs, which risk is most notably increased?",
+qa: "امرأة سليمة عمرها 44 عاماً حامل بجنين واحد بعد أطفال الأنابيب ببويضات متبرع بها. مقارنة بحمل أطفال الأنابيب ببويضاتها هي، أي خطر يزداد بشكل ملحوظ أكثر من غيره؟",
 o: ["Fetal aneuploidy related to her own age of 44 years", "Hypertensive disorders, including pre-eclampsia", "Placenta praevia", "Neural tube defects", "Gestational trophoblastic disease"],
 a: 1,
 r: ["The chance of aneuploidy reflects the egg donor's age, not hers.", "Right: pregnancies from oocyte donation have about two to three times the risk of hypertensive disorders, including pre-eclampsia, compared with IVF using the woman's own eggs. This is thought to reflect an immune response to a fetus that is genetically unrelated to the mother, on top of the effect of older maternal age. Low-dose aspirin from 12 weeks and closer BP surveillance are reasonable.", "Placenta praevia is linked to IVF in general but is not the main extra risk of donor eggs.", "There is no specific increase in neural tube defects.", "Trophoblastic disease is not increased in this way."],
@@ -131,6 +144,7 @@ s: "حمل ببويضات متبرع بها: خطر اضطرابات ارتفا�
 },
 {
 q: "A healthy 36-year-old asks how many mature eggs she should freeze to have a good chance of one future live birth. Which statement is most accurate?",
+qa: "امرأة سليمة عمرها 36 عاماً تسأل كم بويضة ناضجة يجب أن تجمد لتكون لديها فرصة جيدة لولادة حية واحدة مستقبلاً. أي عبارة هي الأدق؟",
 o: ["5 eggs give a 90% chance at any age", "About 15–20 eggs for roughly a 70% chance", "Egg freezing guarantees a future baby", "Age at freezing has no effect on outcomes", "Frozen eggs lose quality each year in storage"],
 a: 1,
 r: ["Five eggs give a much lower chance, especially in the mid-30s.", "Right: modelling from vitrified egg outcomes suggests that a woman in her mid-30s needs roughly 15–20 mature eggs for about a 70–75% chance of at least one live birth, while women under 35 need fewer and women over 38 need many more. This often means more than one stimulation cycle. Outcomes depend on her age at freezing, not her age at thawing.", "No number of eggs guarantees a live birth.", "Age at freezing is the main factor determining success.", "Vitrified eggs do not lose quality with longer storage."],
@@ -141,6 +155,7 @@ s: "تجميد البويضات في 36 عاماً: نحو 15–20 بويضة ن
 },
 {
 q: "At 8 weeks of an IVF pregnancy, a woman who had moderate ovarian hyperstimulation syndrome after egg collection develops painful swelling of the left side of her neck and her left arm. What is the most likely diagnosis?",
+qa: "في الأسبوع 8 من حمل بأطفال الأنابيب، تظهر لدى امرأة أصيبت بفرط تنبيه مبيض متوسط بعد سحب البويضات تورمات مؤلمة في الجانب الأيسر من العنق والذراع اليسرى. ما التشخيص الأرجح؟",
 o: ["Cervical lymphadenitis", "Jugular or arm vein thrombosis after OHSS", "Thyroiditis", "Superior vena cava compression by enlarged ovaries", "Allergic reaction to progesterone injections"],
 a: 1,
 r: ["Lymphadenitis does not cause arm swelling.", "Right: OHSS raises the risk of venous thrombosis, which in OHSS pregnancies affects the upper body veins (internal jugular and subclavian) unusually often, sometimes weeks after the OHSS has settled, typically in the first trimester. One explanation is drainage of oestrogen-rich peritoneal fluid through the thoracic duct into the left subclavian region. Doppler ultrasound confirms the diagnosis, and therapeutic LMWH is started.", "Thyroiditis does not cause one-sided neck and arm swelling.", "The ovaries cannot compress the superior vena cava.", "An allergic reaction would not cause this one-sided venous swelling."],

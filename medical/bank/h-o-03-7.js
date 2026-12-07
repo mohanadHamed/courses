@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-03", [
 {
 q: "A woman at 35 weeks with jaundice, vomiting, hypoglycaemia and coagulopathy dies of liver failure despite delivery. The autopsy is reviewed alongside that of a woman who died of HELLP syndrome. Which liver histology is characteristic of acute fatty liver of pregnancy (AFLP)?",
+qa: "تتوفى امرأة في الأسبوع 35 لديها يرقان وإقياء ونقص سكر واعتلال تخثر بفشل كبدي رغم الولادة. يُراجع تشريح الجثة إلى جانب تشريح امرأة توفيت بمتلازمة HELLP. أي صورة نسيجية كبدية مميزة للكبد الدهني الحاد في الحمل (AFLP)؟",
 o: ["Periportal haemorrhage and fibrin deposition with hepatocyte necrosis", "Microvesicular fat in swollen hepatocytes, mainly centrilobular", "Bile plugs in canaliculi with no hepatocyte injury", "Interface hepatitis with plasma cells and rosettes", "Granulomas"],
 a: 1,
 r: ["Periportal (zone 1) haemorrhage, fibrin deposition and necrosis are the lesions of HELLP and pre-eclampsia.", "Right: AFLP shows microvesicular fatty infiltration. Hepatocytes are swollen with tiny fat droplets around a central nucleus, mainly in zone 3, and the droplets stain with Oil Red O on frozen sections. Inflammation and necrosis are minimal. This reflects impaired mitochondrial fatty acid β-oxidation, often linked to fetal LCHAD deficiency. Liver biopsy is rarely needed, as the diagnosis is clinical (Swansea criteria).", "Bland canalicular cholestasis is the pattern of intrahepatic cholestasis of pregnancy.", "Interface hepatitis with plasma cells is the pattern of autoimmune hepatitis.", "Granulomas suggest infection, drugs or sarcoidosis."],
@@ -11,6 +12,7 @@ s: "الكبد الدهني الحاد في الحمل → تنكس دهني ب�
 },
 {
 q: "The sFlt-1/PlGF ratio is used in suspected pre-eclampsia. What does soluble fms-like tyrosine kinase-1 (sFlt-1) do?",
+qa: "تُستخدم نسبة sFlt-1/PlGF عند الاشتباه بما قبل الإرجاج. ماذا يفعل sFlt-1 (soluble fms-like tyrosine kinase-1)؟",
 o: ["It is a pro-angiogenic growth factor that the placenta makes to increase uterine blood flow", "A decoy VEGF receptor that binds free VEGF and PlGF", "It is a marker of liver cell damage released in HELLP syndrome", "It is a platelet-activating enzyme that causes thrombocytopenia directly", "A renal hormone"],
 a: 1,
 r: ["PlGF is the pro-angiogenic factor; sFlt-1 opposes its action.", "Right: sFlt-1 is a soluble splice variant of the VEGF receptor-1 (Flt-1). It circulates and binds free VEGF and PlGF, so they cannot act on endothelial receptors. VEGF maintains fenestrated endothelium (glomerulus, liver, choroid plexus). Its loss causes endothelial dysfunction, glomerular endotheliosis with proteinuria, hypertension and cerebral oedema. In pre-eclampsia, sFlt-1 rises and free PlGF falls, so a high ratio supports the diagnosis.", "It is not a marker of liver damage.", "Thrombocytopenia comes from endothelial activation and consumption, not from sFlt-1 acting directly.", "It is produced mainly by the placenta, not the kidney."],
@@ -21,6 +23,7 @@ s: "sFlt-1 = مستقبل خادع يحتجز VEGF وPlGF."
 },
 {
 q: "A 36-year-old with a BMI of 38 develops pre-eclampsia at 38 weeks. Her uterine artery Doppler at 20 weeks was normal, and the baby is on the 60th centile. How does the mechanism of late-onset pre-eclampsia mainly differ from early-onset disease?",
+qa: "امرأة عمرها 36 عاماً BMI لديها 38 أصيبت بما قبل الإرجاج في الأسبوع 38. كان دوبلر الشريان الرحمي في الأسبوع 20 طبيعياً، والطفل على المئين 60. بماذا تختلف آلية ما قبل الإرجاج متأخر البدء أساساً عن المرض مبكر البدء؟",
 o: ["It is caused by severe failure of spiral artery remodelling, worse than in early-onset disease", "Placental stress near term, with maternal cardiovascular factors", "It is a viral infection of the placenta that occurs only after 37 weeks", "It has no placental component and is simply chronic hypertension", "There is no difference"],
 a: 1,
 r: ["Severe remodelling failure is typical of early-onset disease, which usually has abnormal uterine Doppler and FGR.", "Right: in late-onset pre-eclampsia, spiral artery remodelling is often near normal. Syncytiotrophoblast stress arises as the term placenta outgrows the capacity of the uterine circulation (villous crowding and placental ageing). This combines with maternal susceptibility (obesity, metabolic syndrome, chronic hypertension, cardiovascular risk). Fetal growth and uterine artery Doppler are often normal, and the angiogenic imbalance is less marked.", "It is not an infection.", "Pre-eclampsia still has a placental (syncytiotrophoblast) component and resolves after birth.", "The two forms differ in mechanism, fetal growth and Doppler findings."],
@@ -31,6 +34,7 @@ s: "ما قبل إرجاج بعمر 38 أسبوعاً مع جنين طبيعي �
 },
 {
 q: "Six weeks after a pregnancy complicated by pre-eclampsia, a 34-year-old has a normal BP off treatment and no proteinuria. She asks whether the pre-eclampsia has any effect on her long-term health. What is the most accurate advice?",
+qa: "بعد ستة أسابيع من حمل تعقد بما قبل الإرجاج، امرأة عمرها 34 عاماً ضغطها طبيعي دون علاج ولا بيلة بروتينية. تسأل هل لما قبل الإرجاج أي أثر في صحتها على المدى الطويل. ما النصيحة الأدق؟",
 o: ["None: once BP and urine are normal, her future risk is the same as other women's", "Higher lifelong CVD and hypertension risk; regular BP and risk checks", "Her only future risk is pre-eclampsia in another pregnancy", "She needs lifelong low-dose aspirin from now to prevent stroke", "Annual echocardiograms"],
 a: 1,
 r: ["The risk persists even when BP returns to normal.", "Right: pre-eclampsia is associated with about a 2-fold higher lifetime risk of ischaemic heart disease, stroke and venous thromboembolism. It also brings a 3–4-fold higher risk of chronic hypertension and a higher risk of chronic kidney disease. NICE advises telling women about this risk and encouraging a healthy lifestyle (weight, exercise, not smoking). Regular checks of blood pressure and cardiovascular risk factors (lipids, glucose) are advised through primary care.", "Recurrence matters, but there are also long-term cardiovascular risks.", "Aspirin is not recommended for primary prevention on the basis of a history of pre-eclampsia alone.", "Routine echocardiograms are not recommended."],
@@ -41,6 +45,7 @@ s: "سوابق ما قبل إرجاج → خطر قلبي وعائي مدى ال
 },
 {
 q: "A woman at 37 weeks with pre-eclampsia in active labour has a generalised tonic–clonic seizure lasting 90 seconds. During and after the seizure the fetal heart rate falls to 80 bpm. What is the most appropriate immediate management?",
+qa: "امرأة في الأسبوع 37 لديها ما قبل الإرجاج في المخاض النشط أصيبت بنوبة اختلاج توترية رمعية معممة استمرت 90 ثانية. خلال النوبة وبعدها هبط نبض الجنين إلى 80 نبضة/دقيقة. ما التدبير الفوري الأنسب؟",
 o: ["Immediate category 1 caesarean section under general anaesthesia", "Stabilise the mother first; the heart rate usually recovers", "Give IV diazepam and then assess the fetus by ultrasound", "Perform a fetal blood sample before deciding on the mode of birth", "Give tocolysis"],
 a: 1,
 r: ["Operating on an unstable, hypoxic, hypertensive mother is dangerous, and the bradycardia usually resolves.", "Right: during an eclamptic seizure, maternal hypoxaemia, hypercapnia and uterine hypertonus commonly cause fetal bradycardia. It usually recovers within 3–10 minutes once the seizure ends and the mother is oxygenated. Priorities are left lateral position, airway and oxygen, magnesium sulfate (4 g loading then infusion), control of severe hypertension and assessment of fluid and coagulation status. The decision on mode of birth is made once she is stable. Persisting bradycardia after this suggests abruption or another cause.", "Magnesium, not diazepam, is the anticonvulsant of choice.", "Fetal blood sampling is not appropriate in this setting.", "Tocolysis is not indicated."],
@@ -51,6 +56,7 @@ s: "نوبة إرجاج وبطء قلب الجنين → ثبّت الأم أو�
 },
 {
 q: "At 22+3 weeks in Amman, a woman has severe pre-eclampsia with BP 170/115 mmHg despite two agents, platelets falling to 65 × 10⁹/L, rising ALT and epigastric pain. The fetus has an EFW of 380 g with absent end-diastolic flow. What is the most appropriate management?",
+qa: "في الأسبوع 22+3 في عمّان، لدى امرأة ما قبل إرجاج شديد مع ضغط 170/115 mmHg رغم دواءين، وصفائح تهبط إلى 65 × 10⁹/L، وALT يرتفع، وألم شرسوفي. وزن الجنين المقدر 380 غ مع غياب الجريان في نهاية الانبساط. ما التدبير الأنسب؟",
 o: ["Expectant management until 28 weeks to allow the fetus to reach viability", "End the pregnancy for her life and health, usually by medical induction", "Immediate classical caesarean section to give the fetus the best chance", "Platelet transfusion and high-dose steroids only, then continue the pregnancy", "Aspirin"],
 a: 1,
 r: ["Expectant management of severe pre-eclampsia before viability has high maternal morbidity (eclampsia, abruption, HELLP, renal failure, stroke) and very poor perinatal survival.", "Right: the pregnancy is causing life-threatening maternal disease, and the fetus is previable with severe FGR. Ending the pregnancy is the only definitive treatment. In Jordan, termination is permitted to protect the mother's life or health, and this is such a case. After stabilisation (magnesium, BP control, blood products as needed), medical induction (mifepristone and misoprostol) is usually preferred to hysterotomy. A hysterotomy would leave a uterine scar with risks in later pregnancies.", "A classical caesarean at this gestation adds maternal risk with almost no fetal benefit.", "Steroids and platelets do not treat the underlying disease.", "Aspirin is for prevention, not treatment."],
@@ -61,6 +67,7 @@ s: "ما قبل إرجاج شديد بعمر 22 أسبوعاً → إنهاء ا
 },
 {
 q: "A 30-year-old who is 10 weeks pregnant had an ultrasound for abdominal pain that showed a 4-cm well-defined, uniformly echogenic lesion in the right lobe of the liver. MRI confirms a typical cavernous haemangioma. Her LFTs are normal. What is the most appropriate advice?",
+qa: "أُجري لامرأة عمرها 30 عاماً حامل في الأسبوع 10 تصوير لألم بطني أظهر آفة محددة جيداً صدوية متجانسة بقطر 4 سم في الفص الأيمن للكبد. يؤكد الرنين ورماً وعائياً كهفياً نموذجياً. وظائف الكبد طبيعية. ما النصيحة الأنسب؟",
 o: ["Resect it before 20 weeks, because pregnancy hormones make it rupture", "Reassure: usually stable; no change to care or mode of birth", "Plan an elective caesarean at 37 weeks to avoid rupture in labour", "Biopsy it to exclude hepatocellular carcinoma", "Embolise it"],
 a: 1,
 r: ["Resection is not needed for an asymptomatic haemangioma of this size.", "Right: haemangiomas are the most common benign liver tumours. They may enlarge slightly under oestrogen, but spontaneous rupture is extremely rare, even in pregnancy and labour. A small, typical, asymptomatic lesion needs no specific follow-up during pregnancy and does not change the mode of birth. Very large or symptomatic lesions (or Kasabach–Merritt phenomenon) need specialist input. This differs from hepatocellular adenoma, which carries a real risk of bleeding.", "Labour does not increase the risk enough to justify caesarean.", "Percutaneous biopsy of a haemangioma risks bleeding and is unnecessary with typical MRI features.", "Embolisation is not indicated."],
@@ -71,6 +78,7 @@ s: "ورم وعائي كبدي 4 سم في الحمل → طمأنة دون تغ
 },
 {
 q: "A baby is born at 30 weeks by caesarean section for severe early-onset pre-eclampsia with fetal growth restriction. On day 1, the full blood count shows a neutrophil count of 0.8 × 10⁹/L. CRP is normal and the baby is clinically well. What is the most likely explanation?",
+qa: "وُلد طفل في الأسبوع 30 بقيصرية لما قبل إرجاج شديد مبكر البدء مع تحدد نمو جنيني. في اليوم الأول يُظهر تعداد الدم الكامل عدلات 0.8 × 10⁹/L. CRP طبيعي والطفل بحالة سريرية جيدة. ما التفسير الأرجح؟",
 o: ["Early-onset sepsis; the low count proves infection and needs 14 days of antibiotics", "Neonatal neutropenia from maternal pre-eclampsia, usually transient", "Severe congenital neutropenia (ELANE), needing G-CSF and bone marrow testing", "Alloimmune neonatal neutropenia from maternal anti-HNA antibodies", "Laboratory error"],
 a: 1,
 r: ["Neutropenia can accompany sepsis, but this well baby with a normal CRP has a typical non-infective cause. Sepsis should still be assessed clinically.", "Right: neutropenia occurs in about 40–50% of preterm babies born to mothers with pre-eclampsia, especially early-onset disease with FGR. It is thought to be caused by reduced neutrophil production from placental inhibitory factors. It usually resolves within a few days. It may slightly increase the risk of nosocomial infection, so the baby needs monitoring, but G-CSF is not routinely needed.", "Severe congenital neutropenia is rare and is not suspected until the neutropenia persists.", "Alloimmune neutropenia is possible but much less likely in this setting.", "A typical pattern is present and fits the clinical picture."],
@@ -81,6 +89,7 @@ s: "خديج لأم بما قبل إرجاج مبكر مع عدلات منخفض
 },
 {
 q: "A 27-year-old primigravida develops new hypertension (BP 146/94 mmHg) at 29 weeks, with no proteinuria and normal blood tests. She asks how likely it is that she will develop pre-eclampsia. What is the most accurate answer?",
+qa: "امرأة عمرها 27 عاماً في حملها الأول أصيبت بارتفاع ضغط جديد (146/94 mmHg) في الأسبوع 29، دون بيلة بروتينية ومع فحوص دم طبيعية. تسأل ما احتمال إصابتها بما قبل الإرجاج. ما الإجابة الأدق؟",
 o: ["Very unlikely (under 5%), since there is no proteinuria now", "About half, as onset before 32 weeks carries a high risk", "Certain: all gestational hypertension becomes pre-eclampsia", "The risk is the same as for women who develop hypertension at 39 weeks", "No risk"],
 a: 1,
 r: ["The absence of proteinuria now does not predict a low risk when the onset is early.", "Right: overall, about 15–25% of women with gestational hypertension progress to pre-eclampsia. The earlier the onset, the higher the risk: when it starts before about 30–32 weeks, around half progress. Early-onset gestational hypertension therefore needs closer surveillance (BP, urine, bloods, PlGF-based testing and growth scans) and a low threshold for reassessment.", "Many women do not progress.", "Onset at term carries a much lower risk of progression.", "The risk of progression is substantial."],
@@ -91,6 +100,7 @@ s: "ارتفاع ضغط حملي بعمر 29 أسبوعاً → نحو نصفه�
 },
 {
 q: "The Magpie trial (2002) randomised over 10,000 women with pre-eclampsia to magnesium sulfate or placebo. What was its main finding?",
+qa: "وزعت تجربة Magpie (2002) عشوائياً أكثر من 10,000 امرأة لديهن ما قبل الإرجاج على سلفات المغنيسيوم أو الدواء الوهمي. ما نتيجتها الرئيسية؟",
 o: ["Magnesium had no effect on eclampsia but reduced the need for caesarean section", "Magnesium about halved eclampsia, with no clear harm to the baby", "Magnesium reduced eclampsia but significantly increased perinatal death", "Magnesium was inferior to phenytoin for preventing seizures", "No benefit"],
 a: 1,
 r: ["Magnesium clearly reduced eclampsia; caesarean rates were not the main finding.", "Right: in Magpie, magnesium sulfate reduced the risk of eclampsia by 58% (relative risk about 0.42). Maternal death was lower, although not statistically significantly. There was no difference in perinatal death or short-term neonatal morbidity. About 63 women with severe pre-eclampsia (about 109 with non-severe disease) need treatment to prevent one seizure. Side effects (flushing) were common but serious toxicity was rare. Earlier, the Collaborative Eclampsia Trial showed that magnesium is better than diazepam and phenytoin for treating eclampsia.", "There was no increase in perinatal death.", "Magnesium is superior to phenytoin.", "There was a clear benefit."],
@@ -101,6 +111,7 @@ s: "Magpie → المغنيسيوم يخفض الإرجاج إلى النصف ت
 },
 {
 q: "A medical student notes from an epidemiology paper that women who smoke in pregnancy have a lower incidence of pre-eclampsia. How should this finding be interpreted?",
+qa: "يلاحظ طالب طب من بحث وبائي أن النساء المدخنات في الحمل لديهن حدوث أقل لما قبل الإرجاج. كيف يجب تفسير هذه الملاحظة؟",
 o: ["Smoking should be allowed in women at high risk of pre-eclampsia", "Real but lower risk; smoking still worsens outcomes overall", "It is entirely due to confounding, as smokers are older and multiparous", "Smoking reduces pre-eclampsia only in twin pregnancies", "It is false"],
 a: 1,
 r: ["Smoking is never advised; its harms far outweigh this effect.", "Right: across many cohorts, smoking in pregnancy is associated with a roughly 30–50% lower risk of pre-eclampsia. Proposed mechanisms include carbon monoxide effects on the angiogenic balance (lower sFlt-1, higher PlGF) and haem oxygenase. However, smokers who do develop pre-eclampsia have worse outcomes, and smoking greatly increases abruption, FGR, preterm birth, stillbirth and sudden infant death. Stopping smoking remains essential.", "The association persists after adjustment for confounders.", "The finding is not limited to twins.", "The association is consistent across studies."],
@@ -111,6 +122,7 @@ s: "المدخنات أقل إصابة بما قبل الإرجاج، لكن ا�
 },
 {
 q: "At 35 weeks, routine bloods in a well woman show alkaline phosphatase (ALP) of 290 U/L (non-pregnant range 30–130). ALT, GGT, bilirubin and bile acids are normal, and albumin is slightly low. She has no itching or pain. What is the most likely explanation?",
+qa: "في الأسبوع 35، تُظهر الفحوص الروتينية لامرأة بحالة جيدة فوسفاتازاً قلوياً (ALP) بقيمة 290 U/L (المدى لغير الحامل 30–130). ALT وGGT والبيليروبين والأحماض الصفراوية طبيعية، والألبومين منخفض قليلاً. لا حكة ولا ألم لديها. ما التفسير الأرجح؟",
 o: ["Early intrahepatic cholestasis of pregnancy needing UDCA", "Placental ALP, a normal finding in the third trimester", "Primary biliary cholangitis needing antimitochondrial antibodies urgently", "Bone metastases, needing an isotope bone scan", "Hepatitis"],
 a: 1,
 r: ["ICP is defined by raised bile acids with itching; bile acids are normal here.", "Right: the placenta produces a heat-stable ALP isoenzyme, so total ALP commonly rises 2–4-fold in the third trimester. In pregnancy, GGT stays normal or falls, ALT, AST, bilirubin and bile acids are unchanged, and albumin falls from haemodilution. A raised ALP on its own with a normal GGT is therefore physiological. If needed, isoenzyme or GGT testing confirms the source.", "With a normal GGT and no symptoms, PBC is unlikely.", "Bone imaging is not indicated.", "The ALT is normal."],
@@ -121,6 +133,7 @@ s: "فوسفاتاز قلوية مرتفعة وحدها بعمر 35 أسبوعا
 },
 {
 q: "At 33 weeks, a woman has epigastric and right upper quadrant pain with nausea. Her BP is 128/82 mmHg and urine dipstick shows no protein. Platelets are 78 × 10⁹/L (180 two weeks ago), ALT 260 U/L and LDH 820 U/L, with fragmented cells on the film. What is the most likely diagnosis?",
+qa: "في الأسبوع 33، لدى امرأة ألم شرسوفي وفي الربع العلوي الأيمن مع غثيان. ضغطها 128/82 mmHg وشريط البول لا يُظهر بروتيناً. الصفائح 78 × 10⁹/L (180 قبل أسبوعين)، وALT بقيمة 260 U/L، وLDH بقيمة 820 U/L، مع خلايا مجزأة في اللطاخة. ما التشخيص الأرجح؟",
 o: ["Biliary colic; give analgesia and arrange an outpatient ultrasound", "HELLP syndrome, even without hypertension or proteinuria", "Gestational thrombocytopenia with incidental gastritis", "Immune thrombocytopenia, which needs IV immunoglobulin", "Hepatitis A"],
 a: 1,
 r: ["Biliary colic does not cause haemolysis and a falling platelet count.", "Right: HELLP syndrome (haemolysis, elevated liver enzymes, low platelets) presents with hypertension or proteinuria absent in about 10–20% of cases. Epigastric or RUQ pain with haemolysis, raised transaminases and falling platelets should be treated as HELLP. She needs magnesium sulfate, BP monitoring, corticosteroids for fetal lung maturity if appropriate, and delivery after stabilisation, while TTP, aHUS and AFLP are excluded.", "Gestational thrombocytopenia is mild and has no haemolysis or raised ALT.", "ITP does not cause haemolysis or raised liver enzymes.", "Viral hepatitis does not cause haemolysis with schistocytes and low platelets."],
@@ -131,6 +144,7 @@ s: "ضغط طبيعي + انحلال + ALT مرتفع + صفيحات تهبط �
 },
 {
 q: "A woman asks why a low dose of aspirin (75–150 mg) is used to prevent pre-eclampsia, rather than a higher anti-inflammatory dose. Which mechanism best explains the use of low-dose aspirin?",
+qa: "تسأل امرأة لماذا تُستخدم جرعة منخفضة من الأسبرين (75–150 ملغ) للوقاية من ما قبل الإرجاج بدلاً من جرعة أعلى مضادة للالتهاب. أي آلية تفسر أفضل تفسير استخدام الأسبرين بجرعة منخفضة؟",
 o: ["It blocks sFlt-1 production by the placenta directly", "Platelet COX-1 block cuts thromboxane, sparing prostacyclin", "It lowers blood pressure by blocking angiotensin II receptors", "It stimulates trophoblast invasion through a steroid-like effect", "It thins the blood like heparin"],
 a: 1,
 r: ["Aspirin does not act mainly by blocking sFlt-1 production.", "Right: aspirin irreversibly acetylates cyclo-oxygenase-1. Platelets have no nucleus and cannot make new enzyme, so thromboxane A2 (a vasoconstrictor and platelet aggregator) stays suppressed for the platelet's lifespan. Endothelial cells resynthesise COX and keep producing prostacyclin (a vasodilator). Pre-eclampsia involves an excess of thromboxane over prostacyclin, and low-dose aspirin restores this balance. It works best when started before 16 weeks and taken at night.", "Aspirin is not an angiotensin receptor blocker.", "It has no steroid-like effect.", "Aspirin is an antiplatelet agent, not an anticoagulant like heparin."],
@@ -141,6 +155,7 @@ s: "الأسبرين المنخفض → تثبيط الثرومبوكسان في
 },
 {
 q: "A woman at 34 weeks with severe hypertension (BP 168/112 mmHg) is given IV hydralazine. Twenty minutes later, her BP is 146/96 mmHg, but she has a throbbing headache, flushing, palpitations and a heart rate of 128/min. The CTG is normal. What is the most likely explanation?",
+qa: "امرأة في الأسبوع 34 لديها ارتفاع ضغط شديد (168/112 mmHg) أُعطيت الهيدرالازين وريدياً. بعد عشرين دقيقة ضغطها 146/96 mmHg، لكن لديها صداع نابض وتوهج وخفقان ونبض 128/دقيقة. CTG طبيعي. ما التفسير الأرجح؟",
 o: ["Worsening pre-eclampsia with impending eclampsia, needing immediate delivery", "Expected hydralazine effects: reflex tachycardia, headache, flushing", "Magnesium toxicity, needing calcium gluconate", "An allergic reaction to hydralazine, needing adrenaline", "Thyroid storm"],
 a: 1,
 r: ["Her BP has improved, and these features are typical drug effects. Neurological signs and bloods should still be checked.", "Right: hydralazine is a direct arteriolar vasodilator. The fall in resistance triggers baroreceptor-mediated reflex tachycardia, with palpitations, flushing and headache. The headache can be confused with worsening pre-eclampsia. Hydralazine can also cause precipitous hypotension and fetal compromise, which is why NICE suggests up to 500 mL of crystalloid with the first dose. Labetalol is often preferred and can control the tachycardia.", "Magnesium toxicity causes loss of reflexes and respiratory depression, not tachycardia and flushing.", "There is no rash, wheeze or hypotension to suggest anaphylaxis.", "There is no reason to suspect thyroid storm."],

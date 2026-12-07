@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-03", [
 {
 q: "A 30-year-old had coarctation of the aorta repaired in childhood. A pre-pregnancy MRI showed mild residual narrowing with a peak gradient of 20 mmHg and no aneurysm. At 24 weeks, her right arm BP is 152/98 mmHg on two readings, with no proteinuria. What is the most appropriate approach to her blood pressure?",
+qa: "امرأة عمرها 30 عاماً أُصلح لديها تضيق برزخ الأبهر في الطفولة. أظهر رنين ما قبل الحمل تضيقاً متبقياً خفيفاً مع فرق ضغط أقصى 20 mmHg ودون أم دم. في الأسبوع 24، ضغط ذراعها اليمنى 152/98 mmHg في قراءتين، دون بيلة بروتينية. ما النهج الأنسب لضغطها؟",
 o: ["No treatment, as BP falls with a residual narrowing", "Treat with labetalol, avoiding over-treatment", "Urgent stenting of the coarctation now", "Plan caesarean at 34 weeks", "Measure BP only in the left leg"],
 a: 1,
 r: ["Hypertension raises the risk of aortic dissection and should be treated.", "Right: women with repaired coarctation often have hypertension, and pregnancy carries a risk of aortic dissection, especially with residual narrowing or an aneurysm. ESC guidance advises treating hypertension, usually with a beta-blocker such as labetalol, but avoiding over-aggressive lowering: blood flow beyond a residual narrowing, including to the placenta, depends on pressure, and over-treatment can cause placental hypoperfusion. BP should be measured in the right arm. Vaginal birth is usually possible.", "Stenting in pregnancy is kept for severe hypertension or heart failure despite treatment, not a mild gradient.", "Repaired coarctation alone is not a reason for early caesarean birth.", "Right arm BP is used, as it reflects the pressure before the narrowing."],
@@ -11,6 +12,7 @@ s: "تضيق برزخ الأبهر المصلح مع ارتفاع الضغط ف�
 },
 {
 q: "A woman recovers from acute fatty liver of pregnancy after delivery at 35 weeks. Her baby boy is feeding well. Which investigation should be offered to the baby?",
+qa: "تعافت امرأة من الكبد الدهني الحاد في الحمل بعد الولادة في الأسبوع 35. طفلها الذكر يرضع جيداً. أي استقصاء يجب أن يُعرض على الطفل؟",
 o: ["None; AFLP is a maternal disease that does not affect the baby", "Testing for LCHAD (fatty acid oxidation) deficiency", "Hepatitis serology", "Liver biopsy", "Sweat test for cystic fibrosis, because of the link with fetal liver disease"],
 a: 1,
 r: ["AFLP can be the maternal sign of a fetal metabolic disorder.", "Right: AFLP is associated with fetal long-chain 3-hydroxyacyl-CoA dehydrogenase (LCHAD) deficiency, often the HADHA G1528C variant. Toxic fatty acid metabolites from the affected fetus overwhelm the heterozygous mother's liver. The baby should have an acylcarnitine profile and molecular testing, because undiagnosed LCHAD deficiency causes hypoglycaemia, cardiomyopathy and sudden death, and is managed by diet. If both parents are carriers, the recurrence risk for an affected fetus is 1 in 4.", "Hepatitis serology does not address the metabolic risk.", "Liver biopsy is not needed.", "Cystic fibrosis is not linked with AFLP."],
@@ -21,6 +23,7 @@ s: "بعد الكبد الدهني الحاد للحمل: افحص الوليد 
 },
 {
 q: "In the ASPRE trial, women at high risk of preterm pre-eclampsia on first-trimester screening were given aspirin. Which statement about the screening and the result is correct?",
+qa: "في تجربة ASPRE، أُعطي الأسبرين لنساء معرضات بشدة لما قبل الإرجاج المبكر في مسح الثلث الأول. أي عبارة عن المسح والنتيجة صحيحة؟",
 o: ["Screening used maternal history alone, and aspirin 75 mg halved all pre-eclampsia", "Combined screening; aspirin 150 mg cut preterm PE 62%", "Aspirin started at 24 weeks prevented term pre-eclampsia", "No benefit", "Aspirin reduced pre-eclampsia only when given in the morning with breakfast"],
 a: 1,
 r: ["ASPRE used a combined algorithm, not history alone, and the main effect was on preterm, not all, pre-eclampsia.", "Right: ASPRE (Rolnik, NEJM 2017) screened women at 11–13 weeks with the FMF algorithm, combining maternal factors, mean arterial pressure, uterine artery pulsatility index and PlGF (with PAPP-A). Women at high risk (above 1 in 100) took aspirin 150 mg at night from 11–14 weeks until 36 weeks. Preterm pre-eclampsia (before 37 weeks) fell from 4.3% to 1.6%, a 62% reduction; there was no significant effect on term pre-eclampsia.", "Aspirin must start before 16 weeks for most of its benefit.", "There was a large benefit for preterm pre-eclampsia.", "Aspirin was taken at night; timing with breakfast was not tested."],
@@ -31,6 +34,7 @@ s: "ASPRE: فحص مركب في 11–13 أسبوعاً، وأسبرين 150 مل
 },
 {
 q: "At 30 weeks, a woman with severe pre-eclampsia has BP 168/112 mmHg. Oral labetalol has failed, and IV hydralazine is to be given. According to NICE NG133, which measure should be considered with the first dose?",
+qa: "في الأسبوع 30، ضغط امرأة لديها ما قبل الإرجاج الشديد 168/112 mmHg. فشل اللابيتالول الفموي، وسيُعطى الهيدرالازين وريدياً. حسب NICE NG133، أي إجراء يجب النظر فيه مع الجرعة الأولى؟",
 o: ["Furosemide 40 mg IV to prevent pulmonary oedema", "Up to 500 mL crystalloid before or with the first dose", "Fluid restriction to 40 mL/hour before giving it", "Atropine", "A 2-litre crystalloid bolus to prevent any fall in blood pressure"],
 a: 1,
 r: ["Diuretics deplete the already reduced intravascular volume in pre-eclampsia.", "Right: hydralazine is a vasodilator, and in the antenatal period it can cause a sudden fall in maternal BP and placental perfusion, with fetal heart rate abnormalities. NICE NG133 advises considering up to 500 mL of crystalloid before or at the same time as the first dose of IV hydralazine. Overall fluid input is otherwise restricted (usually 80 mL/hour) to avoid pulmonary oedema.", "Restriction before a vasodilator increases the risk of hypotension.", "Atropine is not used.", "Large boluses risk pulmonary oedema."],
@@ -41,6 +45,7 @@ s: "هيدرالازين وريدي قبل الولادة: انظر في حتى 
 },
 {
 q: "A woman with severe pre-eclampsia at 33 weeks suddenly cannot see. Her pupils react normally to light and fundoscopy is normal. BP is 176/112 mmHg. What is the most likely cause and management?",
+qa: "امرأة لديها ما قبل الإرجاج الشديد في الأسبوع 33 فقدت فجأة القدرة على الرؤية. تتفاعل حدقتاها طبيعياً مع الضوء وفحص قعر العين طبيعي. الضغط 176/112 mmHg. ما السبب الأرجح والتدبير؟",
 o: ["Bilateral central retinal artery occlusion; urgent ocular massage", "Cortical blindness (PRES); BP control, magnesium, MRI", "Serous retinal detachment needing urgent retinal surgery", "Functional loss", "Pituitary apoplexy needing emergency neurosurgery"],
 a: 1,
 r: ["Retinal artery occlusion causes a pale retina with a cherry-red spot and abnormal pupil responses.", "Right: sudden visual loss with normal pupillary reflexes and normal fundi points to cortical blindness from posterior reversible encephalopathy syndrome (PRES), caused by vasogenic oedema in the occipital lobes. It is managed as severe pre-eclampsia: urgent BP control, magnesium sulfate for seizure prophylaxis, MRI to confirm and exclude haemorrhage or stroke, and delivery once stable. Vision usually recovers within days to weeks.", "Serous retinal detachment shows on fundoscopy and usually resolves without surgery after birth.", "This is an organic, dangerous complication.", "Apoplexy causes headache, ophthalmoplegia and field defects, not this picture."],
@@ -51,6 +56,7 @@ s: "عمى مفاجئ في ما قبل الارتعاج مع حدقات وقاع
 },
 {
 q: "At 27 weeks, a fetus has hydrops from parvovirus-induced anaemia (MCA PSV 1.8 MoM). The mother develops generalised oedema, BP 152/98 mmHg and proteinuria. Her haemoglobin has fallen from 118 to 92 g/L and albumin is low. What is the most likely maternal diagnosis and treatment?",
+qa: "في الأسبوع 27، لدى جنين استسقاء بسبب فقر دم ناجم عن الفيروس الصغير (MCA PSV بقيمة 1.8 MoM). تصاب الأم بوذمة معممة وضغط 152/98 mmHg وبيلة بروتينية. انخفض خضابها من 118 إلى 92 g/L والألبومين منخفض. ما التشخيص الأرجح لدى الأم والعلاج؟",
 o: ["Pre-eclampsia, which needs delivery today whatever the fetal state", "Mirror syndrome; treat the hydrops or deliver", "Nephrotic syndrome; renal biopsy now", "Heart failure", "Aplastic crisis from parvovirus in the mother; transfuse and observe"],
 a: 1,
 r: ["Delivery is not the only option, as treating the fetal cause can reverse the condition.", "Right: mirror (Ballantyne) syndrome is maternal oedema, hypertension and proteinuria that 'mirror' fetal hydrops. Unlike pre-eclampsia, it often shows haemodilution (falling haematocrit and albumin) rather than haemoconcentration. Treating the cause of hydrops (here intrauterine transfusion for anaemia) can resolve it; if the mother deteriorates, delivery is needed. It can progress to pulmonary oedema.", "Renal biopsy is not indicated; the cause is the hydrops.", "Cardiac failure does not explain the full picture.", "Maternal aplastic crisis does not cause hypertension and proteinuria."],
@@ -61,6 +67,7 @@ s: "متلازمة المرآة: وذمة وارتفاع ضغط وبروتين �
 },
 {
 q: "The CHIPS trial compared 'tight' control (target diastolic BP 85 mmHg) with 'less-tight' control (target diastolic 100 mmHg) in women with non-severe chronic or gestational hypertension. What did it show?",
+qa: "قارنت تجربة CHIPS الضبط «المحكم» (هدف الضغط الانبساطي 85 mmHg) بالضبط «الأقل إحكاماً» (هدف الانبساطي 100 mmHg) لدى نساء لديهن ارتفاع ضغط مزمن أو حملي غير شديد. ماذا أظهرت؟",
 o: ["Tight control increased growth restriction and stillbirth", "Less severe hypertension, no fetal harm", "Less-tight control reduced pre-eclampsia", "No differences", "Tight control reduced perinatal death by half"],
 a: 1,
 r: ["There was no increase in SGA or pregnancy loss with tight control.", "Right: CHIPS (Magee, NEJM 2015) found no difference in the primary outcome (pregnancy loss or high-level neonatal care) or in SGA between the groups, but severe maternal hypertension was less common with tight control (about 28% vs 41%). This supports treating to a target of about 135/85 mmHg, as in NICE NG133, without fear of fetal harm.", "Pre-eclampsia rates were similar.", "Severe hypertension differed between the groups.", "Perinatal death did not differ."],
@@ -71,6 +78,7 @@ s: "CHIPS: التحكم المشدد (انبساطي 85) قلل ارتفاع ا�
 },
 {
 q: "At 22 weeks, a woman has fever, rigors, jaundice and right upper quadrant pain. Ultrasound shows gallstones and a dilated common bile duct with a distal stone. Bilirubin is 98 µmol/L. She is started on IV antibiotics. What is the most appropriate next step?",
+qa: "في الأسبوع 22، لدى امرأة حرارة ونوافض ويرقان وألم في الربع العلوي الأيمن. يُظهر التصوير حصيات مرارية وقناة صفراوية مشتركة متوسعة مع حصاة بعيدة. البيليروبين 98 µmol/L. بدأت المضادات الحيوية الوريدية. ما الخطوة التالية الأنسب؟",
 o: ["Antibiotics alone until delivery, as ERCP is contraindicated in pregnancy", "ERCP with stone extraction, minimising fluoroscopy", "Open cholecystectomy with bile duct exploration now", "Percutaneous drainage", "Induce labour, then treat the bile duct after birth"],
 a: 1,
 r: ["Conservative management of cholangitis with a retained stone risks sepsis and relapse.", "Right: acute cholangitis from choledocholithiasis needs biliary decompression. ERCP with sphincterotomy and stone extraction is safe in pregnancy when done by an experienced endoscopist, with the patient positioned to avoid aortocaval compression, minimal fluoroscopy and shielding, and obstetric input. Laparoscopic cholecystectomy can follow in the second trimester or after birth, to prevent recurrence.", "Open bile duct exploration has more morbidity than ERCP.", "Percutaneous drainage is a fallback if ERCP fails.", "Inducing labour at 22 weeks is not an option, and delaying treatment is dangerous."],
@@ -81,6 +89,7 @@ s: "التهاب أقنية صفراوية من حصاة في الحمل: ERCP �
 },
 {
 q: "A woman at 14 weeks has had severe hyperemesis for 4 weeks and has lost 15% of her body weight. She has eaten almost nothing for 10 days. Nasogastric feeding is planned. Phosphate is 0.7 mmol/L and potassium 3.2 mmol/L. How should feeding be started?",
+qa: "امرأة في الأسبوع 14 لديها تقيؤ مفرط شديد منذ 4 أسابيع وفقدت 15% من وزنها. لم تأكل شيئاً تقريباً منذ 10 أيام. التغذية الأنفية المعدية مخططة. الفوسفات 0.7 mmol/L والبوتاسيوم 3.2 mmol/L. كيف يجب بدء التغذية؟",
 o: ["Full calorie requirements from day 1 to reverse weight loss quickly", "Slow start with thiamine; replace phosphate, K, Mg", "Delay feeding until electrolytes are normal", "Parenteral", "Start with high-carbohydrate feed and give thiamine only if confusion develops"],
 a: 1,
 r: ["Full feeding at once risks refeeding syndrome.", "Right: she is at high risk of refeeding syndrome, in which a rapid carbohydrate load drives phosphate, potassium and magnesium into cells and can cause arrhythmias, heart failure, respiratory failure and death. NICE advises starting at a low rate (about 10 kcal/kg/day in high-risk patients) and increasing over 4–7 days, giving thiamine and B vitamins before and during feeding, and checking and replacing phosphate, potassium and magnesium closely. Thiamine also prevents Wernicke's encephalopathy.", "Feeding should not wait for normal electrolytes; they are replaced while feeding starts.", "Enteral feeding is preferred to parenteral when the gut works.", "Thiamine must be given before carbohydrate, not after symptoms appear."],
@@ -91,6 +100,7 @@ s: "إقياء حملي شديد مع سوء تغذية: ابدأ التغذية
 },
 {
 q: "At 16 weeks, a woman with ulcerative colitis has 8 bloody stools a day, a pulse of 104 bpm and CRP 85 mg/L. She stopped her mesalazine when she found she was pregnant. What is the most appropriate management?",
+qa: "في الأسبوع 16، لدى امرأة لديها التهاب القولون التقرحي 8 مرات براز دموي يومياً، ونبض 104 نبضة/دقيقة، وCRP بقيمة 85 mg/L. أوقفت الميسالازين حين عرفت أنها حامل. ما التدبير الأنسب؟",
 o: ["Avoid steroids and endoscopy until after delivery to protect the fetus", "Admit: IV steroids, LMWH, sigmoidoscopy if needed", "Start methotrexate, as it acts quickly", "Loperamide", "Advise termination of pregnancy because colitis will worsen"],
 a: 1,
 r: ["Undertreated active disease is the main risk to the pregnancy.", "Right: active inflammatory bowel disease raises the risk of miscarriage, preterm birth and low birthweight more than its treatments do. A severe flare is treated as outside pregnancy: admission, IV hydrocortisone, LMWH thromboprophylaxis (high VTE risk), stool cultures and C. difficile testing, and unprepared flexible sigmoidoscopy, which is safe. Rescue therapy (infliximab or ciclosporin) and surgery may be needed. Mesalazine should be restarted as maintenance.", "Methotrexate is teratogenic and contraindicated.", "Antidiarrhoeal agents can precipitate toxic megacolon in severe colitis.", "Termination is not indicated, and the flare is treatable."],
@@ -101,6 +111,7 @@ s: "هجمة التهاب قولون تقرحي شديدة في الحمل: إد
 },
 {
 q: "A 29-year-old has a 6.5 cm hepatocellular adenoma on MRI. She stopped the combined pill and lost weight 6 months ago, but the adenoma has not shrunk. She plans a pregnancy. What is the most appropriate advice?",
+qa: "امرأة عمرها 29 عاماً لديها ورم غدي كبدي الخلايا بقطر 6.5 سم في الرنين. أوقفت الحبوب المركبة وفقدت وزناً قبل 6 أشهر، لكن الورم لم يصغر. تخطط للحمل. ما النصيحة الأنسب؟",
 o: ["Pregnancy is contraindicated lifelong", "Resect or embolise it before conception", "Conceive now, as adenomas shrink in pregnancy", "Start tamoxifen", "Conceive, and resect it in the third trimester if it grows"],
 a: 1,
 r: ["Pregnancy is not contraindicated once the adenoma is treated or small.", "Right: hepatocellular adenomas are oestrogen-sensitive and can grow, bleed or rupture in pregnancy, with high maternal and fetal mortality if they rupture. EASL advises that adenomas over 5 cm that persist after stopping hormonal contraception and losing weight should be treated, usually by resection or embolisation. For a woman planning pregnancy with a large adenoma, treatment before conception is preferred. Adenomas under 5 cm are not a reason to avoid pregnancy, but are monitored with ultrasound during it.", "Adenomas can grow in pregnancy, when oestrogen levels are high.", "Tamoxifen has no role and is not used in pregnancy.", "Planned treatment before pregnancy is safer than surgery during it."],
@@ -111,6 +122,7 @@ s: "ورم غدي كبدي أكثر من 5 سم مستمر بعد إيقاف ح�
 },
 {
 q: "A woman at 29 weeks has pre-eclampsia. The team wants to estimate her risk of a serious adverse maternal outcome within the next 48 hours to guide decisions on transfer and timing of birth. Which tool does NICE NG133 suggest?",
+qa: "امرأة في الأسبوع 29 لديها ما قبل الإرجاج. يريد الفريق تقدير خطر حدوث نتيجة سيئة خطيرة لدى الأم خلال الـ 48 ساعة القادمة لتوجيه قرارات النقل وتوقيت الولادة. أي أداة تقترحها NICE NG133؟",
 o: ["The Bishop score", "fullPIERS (or PREP-S)", "The sFlt-1/PlGF ratio alone, which predicts maternal death", "MEWS", "The Apgar score, which reflects placental reserve"],
 a: 1,
 r: ["The Bishop score assesses the cervix for induction.", "Right: NICE NG133 suggests using a validated risk model such as fullPIERS (within 48 hours) or PREP-S to help decide on the place of care and thresholds for intervention in women with pre-eclampsia. fullPIERS combines gestational age, chest pain or dyspnoea, oxygen saturation, platelet count, creatinine and AST or ALT. These models support but do not replace clinical judgement.", "PlGF-based tests help diagnose pre-eclampsia but are not validated to predict maternal death.", "Early warning scores detect deterioration but do not estimate this specific risk.", "The Apgar score assesses the baby after birth."],
@@ -121,6 +133,7 @@ s: "تقدير خطر المضاعفات الأمومية في ما قبل ال�
 },
 {
 q: "A woman had pre-eclampsia with delivery at 33 weeks. At her 6–8-week postnatal review she is off antihypertensives with normal BP, but urine dipstick still shows 2+ protein. What does NICE NG133 advise?",
+qa: "أصيبت امرأة بما قبل الإرجاج مع الولادة في الأسبوع 33. في مراجعتها بعد 6–8 أسابيع من الولادة هي دون خافضات ضغط وضغطها طبيعي، لكن شريط البول ما زال يُظهر بروتين 2+. بماذا تنصح NICE NG133؟",
 o: ["Reassure; proteinuria after pre-eclampsia always settles by 1 year", "Kidney review at 3 months; consider referral", "Start an ACE inhibitor and discharge", "Renal biopsy now", "Repeat the dipstick in 12 months"],
 a: 1,
 r: ["Persistent proteinuria may reveal underlying kidney disease and should not simply be watched.", "Right: NICE NG133 advises that women who had pre-eclampsia and still have proteinuria (1+ or more) at the 6–8-week review should have a further review at 3 months to assess kidney function, and should be considered for referral for specialist kidney assessment. Pre-eclampsia can unmask previously undiagnosed kidney disease. Long-term cardiovascular risk should also be discussed.", "Starting treatment and discharge skips assessment of the cause.", "Biopsy is not the first step; specialist assessment decides.", "A year's delay could miss treatable kidney disease."],
@@ -131,6 +144,7 @@ s: "بيلة بروتينية 1+ أو أكثر بعد 6–8 أسابيع من م
 },
 {
 q: "A woman at 33 weeks has intrahepatic cholestasis of pregnancy (bile acids 45 µmol/L). Her itching keeps her awake despite ursodeoxycholic acid 1.5 g daily and emollients. What does RCOG GTG 43 suggest next?",
+qa: "امرأة في الأسبوع 33 لديها ركودة صفراوية داخل الكبد في الحمل (أحماض صفراوية 45 µmol/L). تبقيها الحكة مستيقظة رغم حمض الأورسوديوكسيكوليك 1.5 غ يومياً والمطريات. ماذا تقترح RCOG GTG 43 بعد ذلك؟",
 o: ["Deliver at 34 weeks because of the itching", "Consider adding rifampicin; monitor LFTs", "Stop ursodeoxycholic acid, as it is harmful", "Cholestyramine", "Weekly plasmapheresis"],
 a: 1,
 r: ["Itching alone does not justify preterm birth at this bile acid level.", "Right: RCOG GTG 43 (2022) notes that rifampicin can be considered, alongside ursodeoxycholic acid, for severe itching that does not respond, usually after specialist advice, with monitoring of liver function because of hepatotoxicity. UDCA may ease itching, but PITCHES showed it does not reduce adverse perinatal outcomes. With bile acids of 40–99 µmol/L, birth is considered at 38–39 weeks.", "UDCA is safe; it can be continued for symptom relief.", "Cholestyramine is poorly tolerated, can reduce vitamin K absorption and is not recommended.", "Plasmapheresis is reserved for extreme, refractory cases."],
@@ -141,6 +155,7 @@ s: "حكة شديدة معندة في ركود صفراء الحمل: النظر
 },
 {
 q: "At 10 weeks, a woman with severe hyperemesis gravidarum (ketonuria 3+, 6% weight loss) has ALT 210 IU/L, AST 150 IU/L and bilirubin 24 µmol/L. A viral hepatitis screen and a liver ultrasound are normal. What is the most likely explanation and plan?",
+qa: "في الأسبوع 10، لدى امرأة لديها تقيؤ حملي مفرط شديد (كيتونات بولية 3+، فقدان وزن 6%) ALT بقيمة 210 IU/L وAST بقيمة 150 IU/L وبيليروبين 24 µmol/L. فحص التهاب الكبد الفيروسي وتصوير الكبد طبيعيان. ما التفسير الأرجح والخطة؟",
 o: ["Acute fatty liver of pregnancy; plan early birth", "Due to hyperemesis; rehydrate and recheck", "Autoimmune hepatitis; start prednisolone", "Liver biopsy", "Wilson disease; send serum caeruloplasmin first"],
 a: 1,
 r: ["Acute fatty liver of pregnancy occurs in the third trimester, not at 10 weeks.", "Right: abnormal liver tests occur in up to about half of women admitted with hyperemesis gravidarum, usually a modest transaminase rise with mild jaundice at most. They return to normal as the vomiting settles. Other causes, such as viral hepatitis, should be excluded. Treatment is rehydration, antiemetics, thiamine (to prevent Wernicke's encephalopathy) and VTE prophylaxis, with repeat liver tests. If the abnormality persists after the vomiting resolves, it should be investigated further.", "Nothing here suggests autoimmune hepatitis, and steroids are not started without a diagnosis.", "Biopsy is not needed for a typical, self-limiting picture.", "Wilson disease is rare and does not explain this clear clinical context."],

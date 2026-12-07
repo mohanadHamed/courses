@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-04", [
 {
 q: "A woman takes ulipristal acetate (UPA) 30 mg 60 hours after unprotected sex. She wants to start the combined pill. According to FSRH guidance, when should she start it?",
+qa: "تتناول امرأة يوليبريستال أسيتات (UPA) 30 ملغ بعد 60 ساعة من جماع دون وقاية. تريد البدء بحبوب منع الحمل المركبة. وفق إرشادات FSRH، متى يجب أن تبدأها؟",
 o: ["Immediately, on the same day as the UPA", "5 days after UPA, with condoms or abstinence until it is effective", "At her next period only", "After a negative pregnancy test 3 days later", "Only after a further 3 weeks of abstinence, because UPA permanently reduces the efficacy of hormonal contraception"],
 a: 1,
 r: ["Progestogen taken within 5 days of UPA can reduce its ability to delay ovulation.", "Right: wait 5 days after UPA before starting hormonal contraception, then use condoms or abstain for 7 days for a CHC (9 days for Qlaira, 2 days for POP). Take a pregnancy test 21 days after the last UPSI.", "Unnecessary delay; quick-starting after 5 days is recommended.", "A test at 3 days is too early to detect pregnancy from this episode.", "Not true."],
@@ -11,6 +12,7 @@ s: "بعد UPA → انتظري 5 أيام قبل بدء وسيلة هرموني
 },
 {
 q: "A woman taking carbamazepine for epilepsy had unprotected sex 2 days ago and declines an IUD. Which oral emergency contraception does FSRH advise?",
+qa: "امرأة تتناول الكاربامازيبين للصرع كان لديها جماع دون وقاية قبل يومين وترفض اللولب. أي مانع حمل إسعافي فموي تنصح به FSRH؟",
 o: ["Ulipristal acetate 30 mg", "Levonorgestrel 3 mg (double dose)", "Levonorgestrel 1.5 mg (standard dose)", "Ulipristal 60 mg (double dose)", "No oral method is effective, so she should be advised to wait for her period and do a pregnancy test"],
 a: 1,
 r: ["UPA is not recommended with enzyme-inducing drugs (or within 4 weeks of stopping them).", "Right: with liver enzyme inducers, the copper IUD is preferred; if declined, a double dose (3 mg) of levonorgestrel is advised (off-label).", "The standard dose is reduced in efficacy by enzyme inducers.", "Not recommended.", "An effective oral option exists."],
@@ -21,6 +23,7 @@ s: "محرض إنزيمات + طوارئ فموية → ليفونورجستري
 },
 {
 q: "Which of these women has a UKMEC 4 (unacceptable health risk) condition for combined hormonal contraception?",
+qa: "أي من هؤلاء النساء لديها حالة من فئة UKMEC 4 (خطر صحي غير مقبول) لموانع الحمل الهرمونية المركبة؟",
 o: ["A 30-year-old with a BMI of 36 kg/m²", "A 28-year-old with migraine with aura", "A 36-year-old smoking 10 cigarettes a day", "A 25-year-old with a family history of VTE in a first-degree relative aged 50", "A 40-year-old with controlled hypertension"],
 a: 1,
 r: ["BMI ≥35 is UKMEC 3.", "Right: migraine with aura at any age is UKMEC 4 for CHC because of the increased risk of ischaemic stroke. Other UKMEC 4 conditions include current breast cancer, history of VTE, known thrombogenic mutations, smoking ≥15 a day at age ≥35, and BP ≥160/100.", "Smoking <15/day at ≥35 years is UKMEC 3.", "A first-degree relative with VTE at ≥45 is UKMEC 2 (under 45 is UKMEC 3).", "Adequately controlled hypertension is UKMEC 3."],
@@ -31,6 +34,7 @@ s: "الشقيقة مع أورة → UKMEC 4 للوسائل المركبة."
 },
 {
 q: "A 52-year-old uses a desogestrel progestogen-only pill and has had no bleeding for a year. She asks when she can stop contraception. What does FSRH advise?",
+qa: "امرأة عمرها 52 عاماً تستخدم حبوب البروجستوجين وحده (ديسوجيستريل) ولم يحدث لديها نزف منذ سنة. تسأل متى يمكنها إيقاف منع الحمل. بماذا تنصح FSRH؟",
 o: ["Stop now, as she has had 1 year of amenorrhoea", "Check FSH; if ≥30 IU/L, stop after 1 more year", "Continue until age 60", "FSH is uninterpretable on the POP", "Stop immediately and use HRT instead, which also provides reliable contraception"],
 a: 1,
 r: ["Amenorrhoea on a progestogen-only method does not indicate menopause.", "Right: FSRH: women over 50 using the POP, implant or LNG-IUS who are amenorrhoeic can have FSH checked; if ≥30 IU/L, contraception can stop after 1 more year; if <30, recheck after a year. All women can stop contraception at 55.", "Contraception can stop at 55 for all women.", "FSH can be measured on progestogen-only methods (but not on CHC or reliably on DMPA).", "HRT is not contraceptive."],
@@ -41,6 +45,7 @@ s: "فوق 50 على وسيلة بروجستيرونية مع انقطاع طم�
 },
 {
 q: "A woman on lamotrigine monotherapy for epilepsy asks to start a combined pill. Which statement is correct?",
+qa: "امرأة تتناول اللاموتريجين وحده للصرع تطلب البدء بحبوب منع الحمل المركبة. أي عبارة صحيحة؟",
 o: ["No interaction exists, so the COC is UKMEC 1", "CHC lowers lamotrigine levels; it is UKMEC 3, with seizure risk", "Lamotrigine reduces the contraceptive efficacy of the COC", "She should use UPA as her regular contraception", "The COC must be taken continuously, which completely prevents any change in lamotrigine levels"],
 a: 1,
 r: ["There is a significant interaction.", "Right: oestrogen induces lamotrigine glucuronidation, lowering levels and risking seizures; levels rise in the pill-free interval (toxicity). Lamotrigine monotherapy with CHC is UKMEC 3. Lamotrigine is not an enzyme inducer, so contraceptive efficacy is not reduced.", "Lamotrigine does not reduce contraceptive efficacy.", "Emergency contraception is not regular contraception.", "Continuous use reduces fluctuation but does not prevent the fall in levels."],
@@ -51,6 +56,7 @@ s: "لاموتريجين + حبوب مركبة → تنخفض مستويات ا�
 },
 {
 q: "A woman who was treated for breast cancer 3 years ago (now disease-free) asks about intrauterine contraception. What are the UKMEC categories?",
+qa: "امرأة عولجت من سرطان الثدي قبل 3 سنوات (وهي الآن خالية من المرض) تسأل عن موانع الحمل داخل الرحم. ما فئات UKMEC؟",
 o: ["LNG-IUS 1 and copper IUD 1", "LNG-IUS 3 and copper IUD 1", "LNG-IUS 4 and copper IUD 4", "LNG-IUS 2 and copper IUD 3", "Both are UKMEC 4, so she should be advised to rely on condoms alone"],
 a: 1,
 r: ["Past breast cancer restricts hormonal methods.", "Right: past breast cancer (no evidence of disease for 5 years or less, or more) is UKMEC 3 for all hormonal methods (current breast cancer is UKMEC 4); the copper IUD is UKMEC 1 and is the method of choice. Decisions should involve her oncologist.", "Not correct.", "Not correct.", "Not correct."],
@@ -61,6 +67,7 @@ s: "سرطان ثدي سابق → اللولب النحاسي (فئة 1)؛ ال
 },
 {
 q: "A woman missed two consecutive combined pills in week 1 of the pack (days 2 and 3) and had unprotected sex during her pill-free interval. What does FSRH advise?",
+qa: "فوّتت امرأة حبتين متتاليتين من حبوب منع الحمل المركبة في الأسبوع الأول من العلبة (اليومين 2 و3)، وكان لديها جماع دون وقاية خلال فترة الاستراحة من الحبوب. بماذا تنصح FSRH؟",
 o: ["Take the last missed pill and continue; no further action", "Consider emergency contraception and use condoms for 7 days", "Discard the pack and start a new one after 7 days", "Pregnancy test now, as a negative result excludes any risk", "Stop the pill and use condoms only until her next period, then restart"],
 a: 1,
 r: ["Two or more missed pills in week 1 with UPSI in the hormone-free interval or week 1 needs EC.", "Right: take the most recent missed pill, continue the pack, use condoms or abstain until 7 consecutive active pills are taken, and consider EC if UPSI occurred in the hormone-free interval or week 1.", "Extending the hormone-free interval increases the risk of ovulation.", "Too early to detect pregnancy from this episode.", "Not the recommended advice."],
@@ -71,6 +78,7 @@ s: "حبتان منسيتان في الأسبوع الأول + جماع في ف�
 },
 {
 q: "A couple ask about permanent contraception. Which counselling is most accurate according to FSRH and RCOG?",
+qa: "يسأل زوجان عن منع الحمل الدائم. أي إرشاد هو الأدق وفق FSRH وRCOG؟",
 o: ["Female sterilisation failure is about 1 in 2,000", "Vasectomy failure is about 1 in 2,000 after clearance; sterilisation about 1 in 200", "Vasectomy is effective immediately", "Female sterilisation reduces ovarian cancer risk only after hysterectomy", "Female sterilisation by clips has a lower lifetime failure rate than vasectomy, and needs no other contraception"],
 a: 1,
 r: ["The lifetime failure rate of female sterilisation is about 1 in 200.", "Right: vasectomy: about 1 in 2,000 after clearance (semen test about 12 weeks later); female sterilisation: about 1 in 200 lifetime, with a higher proportion of ectopic pregnancy if it fails. Vasectomy is simpler and safer.", "Contraception is needed until azoospermia is confirmed.", "Tubal occlusion and salpingectomy reduce ovarian cancer risk.", "Vasectomy is more effective."],
@@ -81,6 +89,7 @@ s: "فشل قطع الأسهر نحو 1/2000 بعد التأكد؛ التعقي�
 },
 {
 q: "Which combined oral contraceptive progestogen is associated with the lowest risk of venous thromboembolism?",
+qa: "أي بروجستوجين في حبوب منع الحمل المركبة يرتبط بأقل خطر للانصمام الخثاري الوريدي؟",
 o: ["Desogestrel", "Levonorgestrel", "Drospirenone", "Gestodene", "Cyproterone acetate, with a VTE risk lower than any other preparation"],
 a: 1,
 r: ["Third-generation; VTE about 9–12 per 10,000 woman-years.", "Right: COCs with levonorgestrel, norethisterone or norgestimate have the lowest VTE risk (about 5–7 per 10,000 woman-years), compared with 2 in non-users and about 29 in pregnancy.", "About 9–12 per 10,000.", "About 9–12 per 10,000.", "Co-cyprindiol carries a higher VTE risk."],
@@ -91,6 +100,7 @@ s: "أقل خطر خثار من الحبوب المركبة: الليفونور�
 },
 {
 q: "A 17-year-old wants depot medroxyprogesterone acetate (DMPA). Which counselling is most accurate?",
+qa: "فتاة عمرها 17 عاماً تريد حقن ميدروكسي بروجسترون أسيتات المديدة (DMPA). أي إرشاد هو الأدق؟",
 o: ["UKMEC 4 under 18 due to bone loss", "UKMEC 2 under 18; review every 2 years", "Fertility returns within 1 month of the last injection", "DMPA is affected by enzyme-inducing drugs", "Bone loss on DMPA is permanent, so it must never be used for more than 1 year by anyone"],
 a: 1,
 r: ["Not UKMEC 4.", "Right: DMPA causes a small reduction in bone mineral density that is largely reversible after stopping. Under 18 is UKMEC 2; review the balance of risks and benefits every 2 years. Return of fertility can be delayed up to 1 year.", "Fertility can take up to a year to return.", "DMPA is not affected by enzyme inducers.", "Bone loss is largely recovered after stopping."],
@@ -101,6 +111,7 @@ s: "DMPA دون 18 → فئة 2، مراجعة كل سنتين؛ عودة الخ
 },
 {
 q: "A 30-year-old with severe pulmonary arterial hypertension (WHO class III) is found to be 7 weeks pregnant. She lives in Jordan. Which statement about termination is most accurate?",
+qa: "امرأة عمرها 30 عاماً مصابة بارتفاع ضغط الشريان الرئوي الشديد (الفئة III حسب WHO) وُجد أنها حامل في الأسبوع 7. تعيش في الأردن. أي عبارة عن إنهاء الحمل هي الأدق؟",
 o: ["Termination is prohibited in Jordan in all circumstances", "Termination is lawful where pregnancy endangers her life or health, with medical documentation", "Termination is allowed in Jordan on request up to 12 weeks", "Only a court order can authorise termination", "She must continue to term, as maternal mortality in pulmonary hypertension is now below 1%"],
 a: 1,
 r: ["Jordanian law allows termination to protect the mother's life or health.", "Right: Jordanian Public Health Law permits termination when continuing the pregnancy endangers the woman's life or health, documented by licensed physicians with consent. Maternal mortality in pulmonary arterial hypertension remains high (about 10–25%), and pregnancy is contraindicated (mWHO class IV).", "Termination on request is not lawful in Jordan.", "Not required by law; medical documentation is.", "Mortality is high."],
@@ -111,6 +122,7 @@ s: "الأردن: الإنهاء مسموح فقط لحماية حياة الأ�
 },
 {
 q: "A woman starts a desogestrel progestogen-only pill on day 10 of her cycle (quick start). She has had no unprotected sex since her last period. What advice is correct?",
+qa: "تبدأ امرأة حبوب البروجستوجين وحده (ديسوجيستريل) في اليوم 10 من دورتها (البدء السريع). لم يكن لديها جماع دون وقاية منذ آخر دورة. أي نصيحة صحيحة؟",
 o: ["She is protected immediately", "Use condoms or abstain for 2 days", "Use condoms for 7 days", "Use condoms for 9 days", "Start only on day 1 of her next period, because quick starting a POP is not permitted"],
 a: 1,
 r: ["Only if started on days 1–5 of the cycle.", "Right: the POP needs 2 days (48 hours) to thicken cervical mucus; extra precautions for 2 days after a quick start.", "Applies to the combined pill, implant and injection.", "Applies to Qlaira (estradiol valerate/dienogest).", "Quick starting is recommended when pregnancy can be reasonably excluded."],
@@ -121,6 +133,7 @@ s: "بدء سريع لحبوب البروجستيرون → احتياطات ي�
 },
 {
 q: "A woman with a 52-mg LNG-IUS (Mirena) inserted 6 years ago uses it for contraception and endometrial protection with oestrogen-only HRT. What advice is correct?",
+qa: "امرأة لديها لولب هرموني LNG-IUS بجرعة 52 ملغ (ميرينا) أُدخل قبل 6 سنوات، تستخدمه لمنع الحمل ولحماية بطانة الرحم مع العلاج الهرموني البديل بالإستروجين وحده. أي نصيحة صحيحة؟",
 o: ["Both uses are licensed for 8 years", "Contraception up to 8 years, but endometrial protection only 5 years: replace now", "Remove it now and use a COC instead", "It protects the endometrium for 10 years", "No action; it remains effective for both uses until she reaches the age of 55"],
 a: 1,
 r: ["Endometrial protection is licensed for 5 years.", "Right: the 52-mg LNG-IUS is licensed for up to 8 years for contraception (FSRH), but for only 5 years as the progestogen part of HRT; it should be replaced after 5 years when used for endometrial protection.", "Not necessary.", "Not correct.", "Only for contraception if inserted at age 45 or over."],

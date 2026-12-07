@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-04", [
 {
 q: "A woman with type 1 diabetes is 9 weeks pregnant. Her HbA1c is 88 mmol/mol (10.2%). She did not attend pre-pregnancy care. Which statement about her counselling is correct according to NICE NG3?",
+qa: "امرأة لديها سكري نوع 1 حامل في الأسبوع 9. HbA1c لديها 88 mmol/mol (10.2%). لم تحضر رعاية ما قبل الحمل. أي عبارة عن مشورتها صحيحة حسب NICE NG3؟",
 o: ["Her anomaly risk returns to background if she now achieves good control", "Urgent joint care, 5 mg folic acid, aspirin, retinal/renal checks, fetal echo", "Insulin should be stopped in the first trimester because of hypoglycaemia", "Metformin should replace insulin to lower the risk of congenital anomaly", "Retinal screening should wait until after birth, as laser is contraindicated"],
 a: 1,
 r: ["The anomaly risk is set by periconceptional glycaemia; improving control now cannot undo organogenesis already under way.", "Right: anomaly risk rises steeply with HbA1c (cardiac, neural tube, caudal regression). NICE: target <48 mmol/mol before conception; avoid pregnancy above 86. Booking care includes retinal assessment (repeat at 28 weeks, and at 16–20 weeks if retinopathy at booking), renal assessment, and a four-chamber view plus outflow tracts at the anomaly scan.", "Insulin must continue; hypoglycaemia awareness is reduced in the first trimester and glucagon should be supplied.", "Metformin does not replace insulin in type 1 diabetes.", "Retinopathy can worsen in pregnancy; screening and laser are indicated."],
@@ -11,6 +12,7 @@ s: "سكري نوع 1 وHbA1c >86: خطر تشوه عالٍ؛ رعاية مشت�
 },
 {
 q: "A woman with type 1 diabetes at 30 weeks receives two doses of betamethasone for threatened preterm labour. What does NICE recommend regarding her glucose control?",
+qa: "امرأة لديها سكري نوع 1 في الأسبوع 30 تلقت جرعتين من البيتاميثازون لمخاض باكر مهدد. بماذا توصي NICE بشأن ضبط سكرها؟",
 o: ["No change, as betamethasone has a negligible effect on glucose", "Withhold insulin for 24 hours to avoid steroid-related hypoglycaemia", "Extra insulin by an agreed protocol with closer glucose monitoring", "Avoid antenatal steroids in women with type 1 diabetes", "Switch to oral hypoglycaemic agents for 48 hours after the steroids"],
 a: 2,
 r: ["Steroids cause marked hyperglycaemia for several days.", "This would precipitate ketoacidosis.", "Right: steroid-induced hyperglycaemia is common; tocolysis with β-agonists (e.g. salbutamol/terbutaline) should be avoided in diabetes for the same reason. DKA in pregnancy can occur at modest glucose levels and carries a high fetal loss rate.", "Diabetes is not a contraindication to antenatal steroids.", "Oral agents are not used for acute control in type 1 diabetes."],
@@ -21,6 +23,7 @@ s: "ستيرويدات لسكرية: زيدي الأنسولين ببروتوك�
 },
 {
 q: "A woman with gestational diabetes diagnosed at 28 weeks has a fasting glucose of 7.2 mmol/L at diagnosis. What does NICE recommend as initial treatment?",
+qa: "امرأة شُخّص لديها سكري الحمل في الأسبوع 28 وكان سكرها الصيامي 7.2 mmol/L عند التشخيص. بماذا توصي NICE علاجاً أولياً؟",
 o: ["Diet and exercise for 1–2 weeks, then metformin if targets are not met", "Metformin alone", "Insulin (with or without metformin) immediately", "Glibenclamide as first-line", "Repeat the oral glucose tolerance test in 2 weeks"],
 a: 2,
 r: ["This is for fasting glucose below 7.0 mmol/L at diagnosis.", "Metformin alone is offered when diet fails and fasting is below 7.0.", "Right: NICE: if fasting glucose is ≥7.0 mmol/L at diagnosis, offer immediate insulin ± metformin plus diet/exercise. Also consider insulin if fasting is 6.0–6.9 with complications such as macrosomia or polyhydramnios.", "Glibenclamide is offered only if metformin is unsuitable and insulin is declined.", "The diagnosis is established; delay is inappropriate."],
@@ -31,6 +34,7 @@ s: "سكري حمل مع صائم ≥7.0 عند التشخيص → أنسولي�
 },
 {
 q: "A woman with gestational diabetes controlled with diet and metformin, with a normally grown fetus, asks when she should give birth. What does NICE recommend?",
+qa: "امرأة لديها سكري حمل مضبوط بالحمية والميتفورمين، مع جنين طبيعي النمو، تسأل متى يجب أن تلد. بماذا توصي NICE؟",
 o: ["At 37+0 weeks", "No later than 40+6 weeks", "Elective caesarean at 38 weeks because of shoulder dystocia risk", "Induction at 39 weeks only if she is treated with insulin", "At 36 weeks after a course of antenatal corticosteroids"],
 a: 1,
 r: ["The timing for type 1/2 diabetes is 37+0 to 38+6 weeks.", "Right: NICE NG3: women with uncomplicated GDM are advised to give birth no later than 40+6 weeks; elective early birth is offered for complications.", "Caesarean is not routine; it is discussed if the EFW is very large (e.g. >4.5 kg).", "Not the NICE rule.", "Not indicated."],
@@ -41,6 +45,7 @@ s: "سكري حمل غير معقد → الولادة بحد أقصى 40+6؛ ا
 },
 {
 q: "A woman with Graves' disease treated with radioactive iodine 3 years ago is now euthyroid on levothyroxine. She is 20 weeks pregnant. Which test is most important for the fetus at this stage?",
+qa: "امرأة لديها داء غريفز عولجت باليود المشع قبل 3 سنوات وهي الآن سوية الدرق على الليفوثيروكسين. هي حامل في الأسبوع 20. أي فحص هو الأهم للجنين في هذه المرحلة؟",
 o: ["Maternal free T4, aiming for the upper end of the normal range", "TSH receptor antibody (TRAb) level", "Fetal blood sampling", "No test, because she is euthyroid on levothyroxine", "Thyroid peroxidase antibodies to predict fetal thyroid disease"],
 a: 1,
 r: ["Maternal function does not reflect fetal risk after ablation.", "Right: after radioiodine or surgery, TRAb can persist although the mother needs levothyroxine. TRAb crosses the placenta (especially after 20 weeks) and can cause fetal or neonatal thyrotoxicosis; check at booking and, if raised, at 20–24 weeks and in the third trimester.", "Cordocentesis is reserved for rare diagnostic dilemmas.", "This is the trap: the mother is euthyroid but the antibodies may stimulate the fetal thyroid.", "TPO antibodies do not cause fetal hyperthyroidism."],
@@ -51,6 +56,7 @@ s: "بعد استئصال غريفز (يود مشع/جراحة): الأم سوي
 },
 {
 q: "A 26-year-old at 9 weeks with severe hyperemesis has a free T4 of 28 pmol/L (normal 10–22) and a suppressed TSH. She has no goitre, no eye signs, and TSH receptor antibodies are negative. What is the most appropriate management?",
+qa: "امرأة عمرها 26 عاماً في الأسبوع 9 لديها تقيؤ مفرط شديد وT4 الحر لديها 28 pmol/L (الطبيعي 10–22) مع TSH مثبط. لا سلعة ولا علامات عينية، وأضداد مستقبل TSH سلبية. ما التدبير الأنسب؟",
 o: ["Start carbimazole and repeat thyroid tests in four weeks", "Start propylthiouracil, as it is safest in the first trimester", "Supportive care only; recheck thyroid tests later", "Arrange a radioactive iodine uptake scan to confirm the cause", "Plan thyroidectomy in the second trimester"],
 a: 2,
 r: ["Antithyroid drugs are not indicated for hCG-mediated thyrotoxicosis.", "Same; PTU is not indicated and may harm the liver.", "Right: gestational transient thyrotoxicosis is caused by hCG stimulating the TSH receptor; it is associated with hyperemesis and twin/molar pregnancy, resolves by about 18–20 weeks and needs only supportive care (β-blocker briefly if symptomatic).", "Radioiodine scans are contraindicated in pregnancy.", "Not indicated."],
@@ -61,6 +67,7 @@ s: "فرط درق مع فرط قيء في الثلث الأول وTRAb سلبي 
 },
 {
 q: "A woman with type 2 diabetes on metformin, gliclazide and empagliflozin, with a BMI of 38, plans pregnancy. Her HbA1c is 58 mmol/mol. What is the correct pre-pregnancy advice?",
+qa: "امرأة لديها سكري نوع 2 على الميتفورمين والغليكلازيد والإمباغليفلوزين، BMI لديها 38، تخطط للحمل. HbA1c لديها 58 mmol/mol. ما النصيحة الصحيحة قبل الحمل؟",
 o: ["Continue all three drugs and stop them when pregnancy is confirmed", "Keep metformin, stop gliclazide and empagliflozin, 5 mg folic acid", "Stop metformin, as it is teratogenic, and start insulin instead", "Switch all oral agents to glibenclamide before conception", "Conceive now, as an HbA1c below 86 mmol/mol is acceptable"],
 a: 1,
 r: ["SGLT2 inhibitors and other non-insulin agents (except metformin) should be stopped before pregnancy.", "Right: NICE NG3: metformin can be used before and during pregnancy; other oral agents are replaced by insulin. Statins should be stopped before or as soon as pregnancy is confirmed, and ACE inhibitors/ARBs switched.", "Metformin is not teratogenic.", "Glibenclamide is not preferred.", "Pregnancy should be deferred until HbA1c approaches 48 mmol/mol if it can be done safely."],
@@ -71,6 +78,7 @@ s: "سكري نوع 2 قبل الحمل: استمري بالميتفورمين،
 },
 {
 q: "A woman with long-standing Addison's disease on hydrocortisone 20 mg/day and fludrocortisone is in established labour. What adjustment is required?",
+qa: "امرأة لديها داء أديسون قديم على الهيدروكورتيزون 20 ملغ/يوم والفلودروكورتيزون في مخاض ثابت. أي تعديل مطلوب؟",
 o: ["No change; continue her usual oral doses through labour", "Stop fludrocortisone and double the oral hydrocortisone", "Parenteral stress-dose hydrocortisone for labour and birth", "Dexamethasone 12 mg IM, repeated after 24 hours", "Give hydrocortisone only if she becomes hypotensive"],
 a: 2,
 r: ["Labour is a major physiological stress; without extra cover, adrenal crisis can occur.", "Doubling oral doses may be absorbed unreliably in labour (vomiting, delayed gastric emptying).", "Right: stress-dose parenteral hydrocortisone is given for labour and caesarean section (also for hyperemesis). Hydrocortisone requirements may rise modestly in the third trimester.", "Dexamethasone has no mineralocorticoid effect and crosses the placenta; it is not used for replacement.", "Prevention is required; waiting for hypotension risks crisis."],
@@ -81,6 +89,7 @@ s: "أديسون في المخاض → هيدروكورتيزون حقني بج�
 },
 {
 q: "A woman with type 1 diabetes at 36 weeks reports that her insulin requirements have fallen by 20% over the past week and she has had several hypoglycaemic episodes. What is the most important concern?",
+qa: "امرأة لديها سكري نوع 1 في الأسبوع 36 تذكر أن حاجتها إلى الأنسولين انخفضت بنسبة 20% خلال الأسبوع الماضي وأصيبت بعدة نوبات نقص سكر. ما أهم قلق؟",
 o: ["The normal fall in insulin need after 32 weeks; no action needed", "Possible placental dysfunction; assess fetal wellbeing", "Early Addison's disease, to be excluded before anything else", "Poor adherence to insulin; the dose should be doubled", "A sign of imminent preterm labour within the next week"],
 a: 1,
 r: ["A small plateau or slight fall after about 36 weeks can be normal, but a marked fall in requirements is a warning sign.", "Right: a significant fall in insulin requirements late in pregnancy may reflect declining placental hormone production (placental dysfunction) and is associated with adverse outcome, including stillbirth.", "Possible but much less likely; check if suggestive symptoms.", "Doubling insulin would worsen hypoglycaemia.", "Not linked."],
@@ -91,6 +100,7 @@ s: "انخفاض واضح في حاجة الأنسولين متأخراً = عل
 },
 {
 q: "A woman with subclinical hypothyroidism found at booking (TSH 5.8 mU/L, normal free T4, TPO antibodies positive) asks about treatment. Which statement best reflects current evidence?",
+qa: "امرأة وُجد لديها قصور درق تحت سريري في زيارة الحجز (TSH بقيمة 5.8 mU/L، وT4 حر طبيعي، وأضداد TPO إيجابية) تسأل عن العلاج. أي عبارة تعكس أفضل تعبير الأدلة الحالية؟",
 o: ["Levothyroxine clearly lowers miscarriage and preterm birth in this group", "Benefit is unproven, but treatment above the pregnancy TSH range is reasonable", "Levothyroxine is contraindicated in the first trimester", "She needs carbimazole to reduce the antibody level", "She should be screened for thyroid cancer"],
 a: 1,
 r: ["The TABLET trial in TPO-positive euthyroid women showed no improvement in live birth.", "Right: evidence of benefit is weak; the ATA suggests treatment when TPO-positive and TSH is above the pregnancy reference range (or >4 mU/L). It is reasonable to treat and monitor.", "Levothyroxine is safe in pregnancy.", "Carbimazole treats hyperthyroidism.", "No indication."],
@@ -101,6 +111,7 @@ s: "قصور درق تحت سريري مع TPO+: الدليل على الفائ�
 },
 {
 q: "A woman with gestational diabetes on insulin is in established labour at 39 weeks. Her capillary glucose during labour has been 8.5 and 9.2 mmol/L. According to NICE, what is the correct intrapartum target and action?",
+qa: "امرأة لديها سكري حمل على الأنسولين في مخاض ثابت في الأسبوع 39. كان سكرها الشعري خلال المخاض 8.5 و9.2 mmol/L. حسب NICE، ما الهدف الصحيح خلال الولادة والإجراء؟",
 o: ["Keep it at 4–7 mmol/L; IV insulin and dextrose if not", "Keep it below 11 mmol/L", "Keep it at 7–10 mmol/L to avoid maternal hypoglycaemia in labour", "Stop maternal monitoring in labour; check the baby after birth", "Continue her usual subcutaneous insulin doses throughout labour"],
 a: 0,
 r: ["Right: NICE: monitor capillary glucose hourly in labour and keep it at 4–7 mmol/L; use IV dextrose and insulin for women with type 1 diabetes from the onset of established labour, and for others whose glucose is not maintained in range. Maternal hyperglycaemia causes fetal hyperinsulinaemia and neonatal hypoglycaemia.", "Too permissive.", "Not the target.", "Intrapartum monitoring is required.", "Usual subcutaneous doses are unpredictable in labour."],
@@ -111,6 +122,7 @@ s: "سكر الأم أثناء المخاض 4–7 ملمول/ل؛ دكستروز
 },
 {
 q: "A woman 3 months postpartum presents with palpitations, weight loss and a small painless goitre. Free T4 is raised and TSH suppressed. Technetium uptake scan is low. TRAb is negative and TPO antibodies are strongly positive. What is the diagnosis and management?",
+qa: "امرأة بعد 3 أشهر من الولادة تراجع بخفقان وفقدان وزن وسلعة صغيرة غير مؤلمة. T4 الحر مرتفع وTSH مثبط. مسح التقاط التكنيشيوم منخفض. TRAb سلبي وأضداد TPO إيجابية بقوة. ما التشخيص والتدبير؟",
 o: ["Graves' disease; start carbimazole", "Postpartum thyroiditis; β-blocker only", "Toxic multinodular goitre; radioiodine after stopping breastfeeding", "Subacute (de Quervain) thyroiditis; high-dose prednisolone", "Factitious thyrotoxicosis; review for hidden levothyroxine use"],
 a: 1,
 r: ["Graves' gives high uptake and positive TRAb.", "Right: postpartum thyroiditis affects about 5–10% of women (more if TPO-positive or type 1 diabetic). Thyrotoxicosis at 1–4 months (destructive, low uptake) is followed by hypothyroidism at 4–8 months; about 20–30% develop permanent hypothyroidism later.", "Would show high uptake in nodules.", "De Quervain's is painful with raised ESR, usually after a viral illness.", "Possible with low uptake, but thyroglobulin would be low and positive TPO antibodies support thyroiditis."],
@@ -121,6 +133,7 @@ s: "فرط درق بعد الولادة بقبط منخفض وTPO+ → الته�
 },
 {
 q: "A 33-year-old with a known macroprolactinoma (2.2 cm) treated with cabergoline conceives. What is the appropriate management?",
+qa: "امرأة عمرها 33 عاماً لديها ورم برولاكتيني كبير معروف (2.2 سم) معالج بالكابرغولين حملت. ما التدبير المناسب؟",
 o: ["Stop cabergoline and measure serum prolactin monthly", "Continue cabergoline at the same dose in all such women", "Individualise treatment; visual fields each trimester", "Immediate trans-sphenoidal surgery before the second trimester", "Refer for termination because of the tumour size"],
 a: 2,
 r: ["Prolactin rises physiologically in pregnancy and is not a useful marker of tumour growth.", "Not all women need continued treatment; it is individualised.", "Right: microadenomas have a <3% risk of symptomatic growth and the agonist is usually stopped; macroadenomas (especially without prior surgery) carry a much higher risk, so treatment is individualised with visual field monitoring. Bromocriptine has the most pregnancy data; cabergoline also appears safe.", "Surgery is reserved for failure of medical therapy with visual loss.", "Not indicated."],
@@ -131,6 +144,7 @@ s: "ورم برولاكتيني كبير في الحمل: قرار فردي لا
 },
 {
 q: "A woman with pre-existing type 1 diabetes has a fetus whose abdominal circumference is above the 97th centile at 34 weeks, with polyhydramnios (deepest pool 10 cm). Glycaemic control has been poor. Which statement about counselling is correct?",
+qa: "امرأة لديها سكري نوع 1 سابق للحمل محيط بطن جنينها فوق المئين 97 في الأسبوع 34، مع استسقاء السلى (أعمق جيب 10 سم). كان ضبط السكر سيئاً. أي عبارة عن المشورة صحيحة؟",
 o: ["Induction for suspected macrosomia in diabetes is never appropriate", "Discuss shoulder dystocia; caesarean is discussed if EFW ≥4.5 kg", "Polyhydramnios in diabetes always indicates a fetal anomaly", "Amnioreduction is the first-line treatment for the polyhydramnios", "Ultrasound weight estimates in diabetes are accurate to within 2%"],
 a: 1,
 r: ["Planned birth is recommended in diabetes; macrosomia is part of the discussion of mode and timing.", "Right: NICE NG3: women with diabetes and a macrosomic fetus should be informed of the risks and benefits of vaginal birth, induction and caesarean section. Shoulder dystocia risk is higher at any given birthweight in diabetes because of the disproportionately large trunk.", "It usually reflects fetal hyperglycaemia and polyuria, though anomalies (e.g. GI atresia) should be excluded.", "Only for severe symptomatic polyhydramnios.", "Ultrasound estimated fetal weight has an error of about 10–15%, worse in macrosomia."],

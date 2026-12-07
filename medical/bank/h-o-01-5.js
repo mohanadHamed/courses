@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-01", [
 {
 q: "At 21 weeks, a fetal echocardiogram shows an interrupted aortic arch (type B) with a ventricular septal defect. The thymus appears small. QF-PCR for trisomies 13, 18 and 21 is normal. Which test is most appropriate next?",
+qa: "في الأسبوع 21، يُظهر تخطيط صدى قلب الجنين انقطاع قوس الأبهر (النمط B) مع عيب الحاجز البطيني. تبدو التوتة صغيرة. QF-PCR للتثلثات الصبغية 13 و18 و21 طبيعي. أي فحص هو الأنسب تالياً؟",
 o: ["G-banded karyotype, which detects all clinically important deletions", "Chromosomal microarray, which detects 22q11.2 deletion", "Repeat cell-free DNA screening for 22q11", "None", "Maternal serum calcium, because fetal hypocalcaemia causes the arch defect"],
 a: 1,
 r: ["The 22q11.2 deletion (about 3 Mb) is usually below the resolution of a standard karyotype.", "Right: interrupted aortic arch type B is strongly associated with 22q11.2 deletion syndrome (about half of cases), as are other conotruncal defects (truncus arteriosus, tetralogy of Fallot), especially with a small thymus. Chromosomal microarray on amniotic fluid detects the deletion. If confirmed, the baby needs calcium checks (hypoparathyroidism), immune assessment (thymic hypoplasia) and irradiated blood products, and parents are offered testing because about 10% inherit the deletion.", "Cell-free DNA screening for microdeletions is not diagnostic and has a low positive predictive value.", "Testing changes neonatal management and family counselling.", "Maternal calcium does not cause the defect."],
@@ -11,6 +12,7 @@ s: "انقطاع قوس الأبهر B أو عيوب المخرج مع زعتر�
 },
 {
 q: "A Jordanian couple who are first cousins have a 20-week scan showing an occipital encephalocele, bilateral enlarged cystic kidneys and postaxial polydactyly. QF-PCR and chromosomal microarray on amniotic fluid are normal. Which test is most appropriate next?",
+qa: "زوجان أردنيان أبناء عم من الدرجة الأولى يُظهر تصوير الأسبوع 20 لديهما قيلة دماغية قذالية، وكليتين كيسيتين متضخمتين ثنائياً، وزيادة أصابع خلف المحور. QF-PCR والمصفوفة الدقيقة على السائل الأمنيوسي طبيعيان. أي فحص هو الأنسب تالياً؟",
 o: ["Repeat the microarray at higher resolution on a fresh sample", "Rapid trio exome sequencing", "Fetal MRI only, as genetic tests add nothing further", "TORCH screen", "Wait for a postnatal examination before any further genetic testing"],
 a: 1,
 r: ["Repeating the microarray does not detect single-gene variants.", "Right: this triad suggests Meckel–Gruber syndrome, an autosomal recessive ciliopathy, more likely with consanguinity. When anomalies suggest a single-gene cause and microarray is normal, rapid prenatal exome sequencing of fetus and both parents (trio; NHS test R21) gives a diagnosis in about a third of selected cases, within about 2–3 weeks. A diagnosis allows accurate recurrence counselling (25% for recessive disorders) and PGT-M or early prenatal diagnosis in future pregnancies, which are available in Jordan.", "MRI helps describe the anomalies but does not identify the gene.", "Infection does not explain this pattern.", "Waiting loses the chance of a timely diagnosis that guides care and future pregnancies."],
@@ -21,6 +23,7 @@ s: "تشوهات متعددة تشير لسبب جيني مفرد مع مصفو�
 },
 {
 q: "At 12 weeks, a fetus has a longitudinal bladder diameter of 10 mm (megacystis). Anatomy is otherwise normal so far. What is the most appropriate counselling and management?",
+qa: "في الأسبوع 12، قطر مثانة الجنين الطولي 10 مم (مثانة ضخمة). التشريح طبيعي حتى الآن عدا ذلك. ما المشورة والتدبير الأنسب؟",
 o: ["Insert a vesicoamniotic shunt now, because obstruction is certain", "Offer CVS; if euploid, rescan, as many resolve", "Reassure; megacystis under 15 mm never matters", "Terminate", "Repeat the scan at 20 weeks only, as testing before then is unreliable"],
 a: 1,
 r: ["Shunting is not indicated for moderate megacystis at 12 weeks.", "Right: first-trimester megacystis of 7–15 mm carries a chromosomal abnormality risk of about 20% (mostly trisomies 13 and 18), so CVS is offered. If the karyotype is normal, about 90% resolve spontaneously, so serial scans are arranged. Megacystis over 15 mm has a lower aneuploidy risk but usually means progressive lower urinary tract obstruction with a poor outcome.", "This size carries a significant aneuploidy risk.", "Termination is not permitted in Jordan for this, and many cases resolve.", "Early testing gives useful information now."],
@@ -31,6 +34,7 @@ s: "تضخم المثانة 7–15 ملم في الأسبوع 12: خطر صبغ�
 },
 {
 q: "CVS at 12 weeks shows trisomy 15 in the cytotrophoblast and mesenchymal core. Amniocentesis at 16 weeks shows a normal 46,XX karyotype. What further test is most important?",
+qa: "تُظهر عينة الزغابات المشيمية في الأسبوع 12 تثلثاً صبغياً 15 في الأرومة الغاذية الخلوية واللب المتوسطي. يُظهر بزل السلى في الأسبوع 16 نمطاً نووياً طبيعياً 46,XX. أي فحص إضافي هو الأهم؟",
 o: ["None; a normal amniocentesis excludes any fetal problem", "Uniparental disomy testing for chromosome 15", "Repeat CVS at 14 weeks", "Fetal MRI", "Maternal cell-free DNA to confirm the placental result"],
 a: 1,
 r: ["A normal karyotype does not exclude uniparental disomy.", "Right: confined placental mosaicism for trisomy 15 can arise from 'trisomy rescue', in which the fetus loses one extra chromosome 15 and may keep two copies from the same parent (uniparental disomy). Maternal UPD15 causes Prader–Willi syndrome, and paternal UPD15 causes Angelman syndrome. UPD or methylation testing on amniocytes is therefore needed. Growth should also be monitored, as placental mosaicism can cause growth restriction.", "Repeating CVS samples the same placenta.", "MRI cannot detect imprinting disorders.", "Cell-free DNA reflects the placenta, which is already known to be trisomic."],
@@ -41,6 +45,7 @@ s: "فسيفسائية مشيمية لتثلث 15 مع سائل أمنيوسي �
 },
 {
 q: "Amniocentesis for an isolated ventricular septal defect shows a 600-kb duplication on chromosomal microarray. After review, the laboratory classes it as a variant of uncertain significance (VUS). What is the most appropriate next step?",
+qa: "يُظهر بزل السلى لعيب حاجز بطيني معزول تضاعفاً بطول 600 kb في المصفوفة الدقيقة. بعد المراجعة يصنفه المختبر متغيراً غير مؤكد الأهمية (VUS). ما الخطوة التالية الأنسب؟",
 o: ["Treat it as pathogenic and counsel for a severe outcome", "Test both parents for the duplication", "Ignore it", "Repeat the amniocentesis", "Recommend whole-genome sequencing of the fetus before any counselling"],
 a: 1,
 r: ["A VUS must not be treated as pathogenic; decisions should not rest on it.", "Right: a VUS is a copy number change whose clinical effect is unknown. Testing the parents helps: if inherited from a healthy parent, it is more likely benign; if de novo, it is more likely to be significant. Interpretation should involve clinical genetics, with clear counselling that uncertainty may remain. UK prenatal microarray practice limits reporting of VUS to reduce such dilemmas.", "Ignoring it removes information the parents were told about and may need.", "Another sample gives the same result.", "Further sequencing is not the first step and may add more uncertainty."],
@@ -51,6 +56,7 @@ s: "متغير غير مؤكد الأهمية في المصفوف: افحص ال
 },
 {
 q: "At 22 weeks, fetal echocardiography confirms hypoplastic left heart syndrome. The karyotype is normal. The parents, in Jordan, will continue the pregnancy. What is the most appropriate birth plan?",
+qa: "في الأسبوع 22، يؤكد تخطيط صدى قلب الجنين متلازمة نقص تنسج القلب الأيسر. النمط النووي طبيعي. سيستمر الوالدان في الأردن بالحمل. ما خطة الولادة الأنسب؟",
 o: ["Caesarean section at 37 weeks to protect the heart during labour", "Plan birth at or near a cardiac surgical centre", "Fetal aortic valvuloplasty now to grow the left ventricle", "Local birth", "Early delivery at 34 weeks so that surgery can start sooner"],
 a: 1,
 r: ["Mode of birth follows obstetric indications; vaginal birth is appropriate.", "Right: in hypoplastic left heart syndrome, the systemic circulation depends on the ductus arteriosus. Birth is planned at or near a centre with paediatric cardiac surgery, at term and usually vaginally. A prostaglandin infusion keeps the duct open after birth, followed by staged palliation (Norwood or hybrid procedure, then Glenn, then Fontan). Survival to 5 years is about 60–70%, with neurodevelopmental and long-term Fontan risks. A restrictive atrial septum needs immediate intervention.", "Fetal valvuloplasty is only for evolving HLHS from critical aortic stenosis, not established HLHS.", "Collapse after duct closure can occur within hours or days; local birth delays treatment.", "Preterm birth worsens surgical outcome."],
@@ -61,6 +67,7 @@ s: "نقص تنسج القلب الأيسر: ولادة في تمام الحمل
 },
 {
 q: "Amniocentesis, done because of a raised chance on combined screening, shows a normal QF-PCR for trisomies but a 47,XXY karyotype. The scan is normal. How should the parents be counselled?",
+qa: "يُظهر بزل السلى، المُجرى بسبب احتمال مرتفع في المسح المركب، QF-PCR طبيعياً للتثلثات الصبغية لكن نمطاً نووياً 47,XXY. التصوير طبيعي. كيف تكون مشورة الوالدين؟",
 o: ["Most have severe intellectual disability and need lifelong care", "Often mild; infertility; testosterone at puberty", "It is lethal in most cases", "No effect", "The baby will have female external genitalia and need surgery"],
 a: 1,
 r: ["Intelligence is usually in the normal range, though learning and speech difficulties are more common.", "Right: Klinefelter syndrome (47,XXY) affects about 1 in 600 males and has a variable, often mild phenotype; many men are never diagnosed. Features include tall stature, small testes with hypogonadism, infertility (sperm retrieval by micro-TESE succeeds in some), and higher rates of speech, learning and attention difficulties. Testosterone treatment from puberty helps. Balanced, accurate counselling with a genetics team is essential.", "It is not lethal.", "There are clinical effects that benefit from follow-up.", "External genitalia are male."],
@@ -71,6 +78,7 @@ s: "47,XXY: نمط متغير غالباً خفيف، عقم وقصور غدد،
 },
 {
 q: "At 30 weeks, a scan shows severe micrognathia with a receding chin, glossoptosis and polyhydramnios (absent stomach filling at times). There are no other anomalies. What is the most important part of birth planning?",
+qa: "في الأسبوع 30، يُظهر التصوير صغر فك شديداً مع ذقن متراجع، وتدلي اللسان، واستسقاء السلى (عدم امتلاء المعدة أحياناً). لا تشوهات أخرى. ما أهم جزء في التخطيط للولادة؟",
 o: ["Routine birth at the local hospital, with paediatric review the next day", "Tertiary birth with a neonatal airway team ready", "Elective caesarean section at 34 weeks", "Amnioreduction", "Fetal surgery to advance the jaw before birth"],
 a: 1,
 r: ["Severe micrognathia can cause airway obstruction at birth.", "Right: severe micrognathia (as in Pierre Robin sequence) can cause life-threatening airway obstruction at birth; polyhydramnios suggests impaired swallowing and a worse airway. Birth should be planned in a tertiary centre with neonatal, anaesthetic and ENT teams ready for airway management; in the most severe cases an EXIT procedure (ex-utero intrapartum treatment) is considered. Genetic testing (microarray, and testing for Stickler syndrome, 22q11.2 deletion or trisomy 18) is offered.", "Planned preterm caesarean adds prematurity without benefit.", "Amnioreduction treats symptoms of polyhydramnios but not the airway problem.", "There is no fetal jaw surgery."],
@@ -81,6 +89,7 @@ s: "صغر فك شديد مع موه سلى: ولادة في مركز ثالثي
 },
 {
 q: "At 12 weeks, a scan shows a single fused ventricle with fused thalami, absent midline falx and a proboscis. What are the most important next steps?",
+qa: "في الأسبوع 12، يُظهر التصوير بطيناً واحداً ملتحماً مع تلاحم المهادين، وغياب المنجل الناصف، وخرطوماً (proboscis). ما أهم الخطوات التالية؟",
 o: ["Repeat the scan at 20 weeks before any testing", "Offer CVS for aneuploidy and check maternal HbA1c", "Fetal MRI at 13 weeks", "TORCH", "Reassure; this is a normal early appearance of the developing ventricles"],
 a: 1,
 r: ["Waiting delays diagnosis; the finding is already definite.", "Right: this is alobar holoprosencephaly, a failure of forebrain division with midline facial defects. About 40% have a chromosomal abnormality, mainly trisomy 13, so CVS (QF-PCR and microarray) is offered. Other causes include maternal diabetes (check HbA1c) and single-gene variants (such as SHH), which matter for recurrence. Alobar holoprosencephaly is lethal or causes profound disability.", "MRI is not useful at 13 weeks; diagnosis is made on ultrasound.", "Infection is not a main cause.", "These are not normal appearances."],
@@ -91,6 +100,7 @@ s: "انعدام انقسام الدماغ الأمامي: ~40% صبغي (غال
 },
 {
 q: "At a 32-week growth scan, the fetal femur and humerus are below the 3rd centile, with a normal abdominal circumference, a large head with frontal bossing and a 'trident' hand. The 20-week anomaly scan was normal. Both parents are of average height and are not related. What is the most appropriate next step?",
+qa: "في تصوير النمو في الأسبوع 32، الفخذ والعضد تحت المئين الثالث، مع محيط بطن طبيعي، ورأس كبير مع بروز الجبهة، ويد «ثلاثية الشعب». كان تصوير التشوهات في الأسبوع 20 طبيعياً. الوالدان متوسطا الطول وليسا قريبين. ما الخطوة التالية الأنسب؟",
 o: ["Reassure, as this is constitutional short stature", "NIPD for FGFR3 variants from maternal blood", "Amniocentesis for a karyotype for trisomy 21", "Deliver now for growth restriction", "Fetal MRI to confirm a lethal skeletal dysplasia"],
 a: 1,
 r: ["Late, marked limb shortening with these features is not constitutional and needs a diagnosis.", "Right: achondroplasia typically shows normal limb lengths at 20 weeks, with shortening that becomes obvious after about 24–26 weeks, plus macrocephaly, frontal bossing and trident hands. About 80% of cases are de novo FGFR3 variants (Gly380Arg in over 95%), linked to older paternal age. In the UK, non-invasive prenatal diagnosis (NIPD) on maternal blood can detect FGFR3 variants, avoiding the risk of amniocentesis. A diagnosis guides counselling and neonatal care (foramen magnum stenosis, sleep apnoea).", "Trisomy 21 gives only mild shortening, and a karyotype cannot detect FGFR3 variants.", "The abdomen and head are not small, so this is not fetal growth restriction.", "The late onset, normal chest and normal fluid point away from a lethal dysplasia, and MRI does not give a molecular diagnosis."],
@@ -101,6 +111,7 @@ s: "قصر الأطراف بعد 24 أسبوعاً مع جبهة بارزة وي
 },
 {
 q: "Cell-free DNA screening reported a low chance of trisomies and detected Y-chromosome sequences. At 20 weeks, the scan shows clearly female external genitalia. What is the most appropriate next step?",
+qa: "أظهر مسح DNA الجنيني الحر احتمالاً منخفضاً للتثلثات الصبغية واكتشف تسلسلات الصبغي Y. في الأسبوع 20، يُظهر التصوير أعضاء تناسلية خارجية أنثوية بوضوح. ما الخطوة التالية الأنسب؟",
 o: ["Tell the parents to trust the scan and disregard the screening result", "Look for causes; detailed scan and offer amniocentesis", "Repeat cell-free DNA to settle the question", "Nothing", "Arrange neonatal gonadectomy, because a Y chromosome means a tumour"],
 a: 1,
 r: ["A sex discordance can reveal a disorder of sex development and should not be dismissed.", "Right: discordance between cfDNA sex and scan sex has several causes: laboratory error, a vanished male co-twin, a maternal organ or bone marrow transplant from a male donor, and fetal disorders of sex development such as 46,XY complete androgen insensitivity (female genitalia with testes). After taking the history, a detailed scan (gonads, uterus) and amniocentesis for karyotype and SRY are offered, with genetics input. The result guides neonatal care.", "Repeating screening does not tell sources apart.", "Discordance needs explanation.", "Management of gonads depends on the exact diagnosis and is not urgent at birth."],
@@ -111,6 +122,7 @@ s: "تعارض بين جنس الحمض النووي الحر والتصوير: 
 },
 {
 q: "At 23 weeks, a fetus has an open lumbosacral myelomeningocele (L5–S1) with a Chiari II malformation and a normal microarray. The mother's BMI is 28 kg/m². She asks about open fetal repair. Which finding would exclude her under the MOMS trial criteria?",
+qa: "في الأسبوع 23، لدى جنين قيلة نخاعية سحائية قطنية عجزية مفتوحة (L5–S1) مع تشوه Chiari II ومصفوفة دقيقة طبيعية. BMI لدى الأم 28 kg/m². تسأل عن الإصلاح الجنيني المفتوح. أي موجودة تستبعدها وفق معايير تجربة MOMS؟",
 o: ["Lesion level L5–S1, because only thoracic lesions qualify", "A cervical length of 15 mm", "Presence of a Chiari II malformation", "BMI 28", "A previous low transverse caesarean section with a well-healed scar on scan"],
 a: 1,
 r: ["MOMS included lesions from T1 to S1.", "Right: the MOMS trial enrolled singleton pregnancies at 19+0 to 25+6 weeks with a myelomeningocele from T1 to S1, hindbrain herniation and a normal karyotype. Exclusions included a short cervix (under 20 mm), previous spontaneous preterm birth, placenta praevia, BMI 35 or more, kyphosis of 30 degrees or more, other fetal anomalies and a previous hysterotomy in the active uterine segment. A short cervix raises the already increased risk of preterm birth after hysterotomy.", "Chiari II was an inclusion criterion, not an exclusion.", "BMI under 35 was acceptable.", "A previous low transverse caesarean was not an exclusion; a classical scar was."],
@@ -121,6 +133,7 @@ s: "معايير MOMS للإصلاح الجنيني: 19–25+6 أسبوعاً، 
 },
 {
 q: "At 20 weeks, a scan shows bilateral hyperechogenic kidneys of normal size with normal amniotic fluid. The mother was diagnosed with diabetes at 24 and has renal cysts. What is the most likely cause, and which test is appropriate?",
+qa: "في الأسبوع 20، يُظهر التصوير كليتين مفرطتي الصدى طبيعيتي الحجم في الجانبين مع سائل أمنيوسي طبيعي. شُخّص لدى الأم سكري في سن 24 ولديها أكياس كلوية. ما السبب الأرجح، وأي فحص هو المناسب؟",
 o: ["Autosomal recessive polycystic kidney disease; PKHD1 testing", "HNF1B disease; 17q12 microarray and HNF1B test", "Trisomy 13", "CMV", "Autosomal dominant polycystic kidney disease; PKD1 testing of the fetus"],
 a: 1,
 r: ["ARPKD typically causes large kidneys with oligohydramnios, and the mother's features point elsewhere.", "Right: HNF1B-related disease is the commonest cause of isolated fetal hyperechogenic kidneys of normal or slightly increased size with normal liquor. About half are due to a 17q12 microdeletion, detected by microarray, and the rest to HNF1B variants. It is autosomal dominant, and the mother's early-onset diabetes (MODY5) and renal cysts suggest she carries it. Prognosis for renal function in childhood is usually good but variable; neurodevelopmental issues occur with the 17q12 deletion.", "Trisomy 13 usually has multiple other anomalies.", "CMV causes other features such as calcification and growth restriction.", "ADPKD is less likely given the mother's diabetes; HNF1B explains both."],
@@ -131,6 +144,7 @@ s: "كلى جنينية مفرطة الصدى بحجم طبيعي مع سائل 
 },
 {
 q: "A second-trimester quadruple test shows unconjugated oestriol (uE3) of 0.12 MoM, with AFP, hCG and inhibin A all normal. The detailed scan shows a normally grown male fetus with no anomalies. What is the most likely explanation?",
+qa: "يُظهر الاختبار الرباعي في الثلث الثاني الإستريول غير المقترن (uE3) بقيمة 0.12 MoM، مع AFP وhCG والإنهيبين A طبيعية كلها. يُظهر التصوير المفصل جنيناً ذكراً طبيعي النمو بلا تشوهات. ما التفسير الأرجح؟",
 o: ["Trisomy 18, which lowers only oestriol", "X-linked ichthyosis (steroid sulfatase deficiency)", "Open neural tube defect", "Trisomy 21", "Smith–Lemli–Opitz syndrome, which is the only cause of very low oestriol"],
 a: 1,
 r: ["Trisomy 18 lowers AFP, hCG and uE3 together, and usually has scan findings.", "Right: very low uE3 alone in a normal male fetus suggests placental steroid sulfatase deficiency, usually from an Xp22.31 deletion (X-linked ichthyosis). The fetus cannot desulfate DHEA-S for oestrogen synthesis. It causes dry scaly skin in boys and can be confirmed by microarray or FISH; labour may need induction more often. Smith–Lemli–Opitz syndrome also lowers uE3, but usually with anomalies (genital, limb, cardiac) and growth restriction, in either sex.", "Neural tube defects raise AFP.", "Trisomy 21 raises hCG and inhibin A.", "SLOS is one cause, but the normal scan in a male fetus favours steroid sulfatase deficiency."],
@@ -141,6 +155,7 @@ s: "انخفاض uE3 الشديد وحده مع جنين ذكر طبيعي: نق
 },
 {
 q: "A couple are both found to carry α0-thalassaemia trait (a two-gene deletion on the same chromosome, --/αα). She is 9 weeks pregnant. What is the most appropriate advice?",
+qa: "وُجد أن الزوجين كليهما يحملان سمة α0-ثلاسيميا (حذف جينين على الصبغي نفسه، --/αα). هي حامل في الأسبوع 9. ما النصيحة الأنسب؟",
 o: ["Reassure; α-thalassaemia in the fetus is always mild", "Offer CVS at 11–13 weeks; 1 in 4 risk of Hb Bart's", "Wait for the 20-week scan and test only if hydrops appears", "Neonatal test", "Amniocentesis at 24 weeks, when fetal haemoglobin is easier to measure"],
 a: 1,
 r: ["Two α0 carriers have a 25% risk of a fetus with no functional α-globin genes.", "Right: when both parents carry α0-thalassaemia (--/αα), each pregnancy has a 1 in 4 risk of Hb Bart's hydrops fetalis (--/--), which is usually fatal and carries maternal risks: early pre-eclampsia (mirror syndrome), polyhydramnios, obstructed labour and PPH. Early prenatal diagnosis by CVS at 11–13 weeks is offered. Ultrasound signs (cardiomegaly, placental thickening, raised MCA peak systolic velocity) appear from late first trimester. PGT-M can be offered in future pregnancies.", "Waiting for hydrops exposes the mother to risk and delays diagnosis.", "Neonatal testing is too late for the main risks.", "Late amniocentesis delays diagnosis without benefit."],

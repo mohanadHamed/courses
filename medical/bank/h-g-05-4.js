@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-05", [
 {
 q: "At 28 weeks, a woman with known severe endometriosis who conceived by IVF has sudden severe abdominal pain, tachycardia and a falling haemoglobin. There is no vaginal bleeding, the CTG is normal and ultrasound shows free intraperitoneal fluid with a normal placenta. What is the most likely diagnosis?",
+qa: "في الأسبوع 28، تعاني امرأة معروف لديها انتباذ بطاني رحمي شديد وحملت بأطفال الأنابيب من ألم بطني شديد مفاجئ وتسرع قلب وانخفاض في الخضاب. لا يوجد نزف مهبلي، وتخطيط قلب الجنين طبيعي، ويُظهر التصوير سائلاً حراً داخل الصفاق مع مشيمة طبيعية. ما التشخيص الأرجح؟",
 o: ["Placental abruption, which always causes vaginal bleeding", "Spontaneous haemoperitoneum in pregnancy", "Ruptured endometrioma that can be managed conservatively in all cases", "Appendicitis", "Uterine rupture, which is common in unscarred uteri with endometriosis"],
 a: 1,
 r: ["Concealed abruption can occur without visible bleeding, but free intraperitoneal fluid with a normal placenta and CTG points to intra-abdominal bleeding.", "Right: spontaneous haemoperitoneum in pregnancy (SHiP) is a rare, life-threatening complication strongly linked to endometriosis. Decidualised endometriotic implants and adhesions can bleed, usually from utero-ovarian vessels or the uterine serosa, often in the third trimester. It needs urgent resuscitation and laparoscopy or laparotomy with a multidisciplinary team; delayed diagnosis increases maternal and fetal deaths.", "Bleeding with haemodynamic compromise needs surgery.", "Appendicitis does not cause a falling haemoglobin with free fluid.", "Rupture of an unscarred uterus is rare; endometriosis-related bleeding is more likely here."],
@@ -11,6 +12,7 @@ s: "النزف الصفاقي العفوي في الحمل: مضاعفة ناد�
 },
 {
 q: "A 30-year-old with chronic central pelvic pain and dysmenorrhoea is having laparoscopy. The surgeon suggests laparoscopic uterosacral nerve ablation (LUNA) to reduce her pain. What does the evidence show?",
+qa: "امرأة عمرها 30 عاماً لديها ألم حوضي مركزي مزمن وعسر طمث تخضع لتنظير البطن. يقترح الجراح قطع العصب الرحمي العجزي بالمنظار (LUNA) لتخفيف ألمها. ماذا يُظهر الدليل؟",
 o: ["LUNA halves pain at 5 years and is recommended for all women with dysmenorrhoea", "No benefit over laparoscopy alone (LUNA trial)", "LUNA cures endometriosis-associated infertility", "Recommended", "LUNA is effective only when combined with presacral neurectomy in every woman"],
 a: 1,
 r: ["This is not supported.", "Right: the LUNA trial (JAMA 2009) randomised 487 women with chronic pelvic pain to LUNA or no pelvic denervation at laparoscopy. There was no difference in pain, dysmenorrhoea, dyspareunia or quality of life at up to 5 years. NICE and ESHRE advise against LUNA. Presacral neurectomy may reduce midline pain from endometriosis, but it carries risks of constipation and urinary dysfunction and needs expertise.", "LUNA has no role in infertility.", "It is not recommended.", "Presacral neurectomy is a separate procedure with its own risks."],
@@ -21,6 +23,7 @@ s: "قطع العصب الرحمي العجزي بالتنظير (LUNA) لا ي�
 },
 {
 q: "At 20 weeks, a routine scan shows a 6-cm left ovarian cyst with ground-glass contents and smooth, rounded, vascular papillary projections. She had a known 5-cm endometrioma before pregnancy. What is the most likely explanation, and how should it be managed?",
+qa: "في الأسبوع 20، يُظهر تصوير روتيني كيساً مبيضياً أيسر بقطر 6 سم بمحتوى زجاجي مغبش ونتوءات حليمية ملساء مستديرة وعائية. كان لديها قبل الحمل كيس بطاني مبيضي معروف بقطر 5 سم. ما التفسير الأرجح وكيف يُدار؟",
 o: ["Ovarian cancer; urgent laparotomy and staging now", "Decidualised endometrioma; MRI and observe", "Dermoid cyst needing removal in the second trimester", "Torsion", "Borderline tumour requiring termination of pregnancy"],
 a: 1,
 r: ["Decidualisation can mimic malignancy, and unnecessary surgery in pregnancy carries risks.", "Right: in pregnancy, the endometrial stroma of an endometrioma can decidualise, producing solid, vascular papillary projections that mimic borderline or malignant tumours. Features that favour decidualisation are a known endometrioma, smooth rounded projections, and MRI signal similar to the decidua. Management is usually conservative, with MRI and ultrasound surveillance and reassessment after birth, when the changes regress.", "Dermoids contain fat and echogenic components and do not have vascular projections.", "There is no pain to suggest torsion.", "In Jordan, termination is permitted only to protect the mother's life or health, and a borderline tumour would not usually require it."],
@@ -31,6 +34,7 @@ s: "الكيسة البطانية المتساقطة في الحمل تحاكي 
 },
 {
 q: "A 17-year-old has had crampy lower abdominal pain on the first 2 days of her periods since menarche, with nausea and diarrhoea. Examination and ultrasound are normal. Which mechanism underlies her pain, and how should NSAIDs be used?",
+qa: "فتاة عمرها 17 عاماً تعاني منذ الحيضة الأولى من ألم مغصي أسفل البطن في أول يومين من دورتها مع غثيان وإسهال. الفحص والتصوير طبيعيان. ما الآلية المسببة لألمها، وكيف يجب استخدام مضادات الالتهاب غير الستيرويدية؟",
 o: ["Endometriosis; NSAIDs are of no value", "Prostaglandin F2α; start NSAIDs before pain", "Uterine ischaemia from fibroids; give tranexamic acid", "Anxiety", "Low progesterone; take NSAIDs only when pain is severe"],
 a: 1,
 r: ["Pain since menarche on the first days of bleeding, with a normal examination, is typical of primary dysmenorrhoea.", "Right: primary dysmenorrhoea results from the release of prostaglandins (mainly PGF2α) from the shedding secretory endometrium, causing strong uterine contractions, ischaemia and systemic effects such as nausea and diarrhoea. NSAIDs inhibit prostaglandin synthesis and work best when started at or just before the onset of bleeding or pain and taken regularly for 2–3 days. The combined pill, which prevents ovulation and thins the endometrium, is an alternative.", "There are no fibroids, and tranexamic acid treats heavy bleeding, not cramps.", "The pain has a clear physiological cause.", "Progesterone withdrawal triggers prostaglandin release, and NSAIDs work best taken regularly from the start."],
@@ -41,6 +45,7 @@ s: "عسر الطمث الأولي سببه البروستاغلاندين F2α�
 },
 {
 q: "A 47-year-old with a 14-cm fibroid uterus has a haemoglobin of 192 g/L and a haematocrit of 0.58. She has no lung or heart disease and does not smoke, JAK2 testing is negative, and serum erythropoietin is raised. What is the most likely cause, and what is the treatment?",
+qa: "امرأة عمرها 47 عاماً لديها رحم ليفي بحجم 14 سم، وخضابها 192 g/L والهيماتوكريت 0.58. لا مرض رئوي أو قلبي لديها ولا تدخن، وفحص JAK2 سلبي، والإريثروبويتين في المصل مرتفع. ما السبب الأرجح وما العلاج؟",
 o: ["Polycythaemia vera needing lifelong venesection and hydroxycarbamide", "Myomatous erythrocytosis; hysterectomy cures it", "Dehydration from heavy bleeding", "Smoking", "Renal cell carcinoma, which always explains raised erythropoietin with fibroids"],
 a: 1,
 r: ["A negative JAK2 with raised erythropoietin points to secondary erythrocytosis, not polycythaemia vera.", "Right: myomatous erythrocytosis syndrome is a rare paraneoplastic condition in which fibroids produce erythropoietin (or compress the ureters, prompting renal erythropoietin release). Other causes, including renal tumours and hypoxia, should be excluded with imaging. Removal of the fibroids normalises the blood count. Venesection may be needed before surgery to reduce the risk of thrombosis.", "Heavy bleeding causes anaemia, not erythrocytosis.", "She does not smoke.", "Renal imaging is needed to exclude it, but fibroids are the likely source here."],
@@ -51,6 +56,7 @@ s: "كثرة الحمر الورمية الليفية: الأورام الليف
 },
 {
 q: "A 32-year-old has had well-localised right lower abdominal pain for a year, which she can point to with one finger. Pelvic ultrasound and laparoscopy were normal. The pain gets worse when she tenses her abdominal muscles by lifting her head while lying flat (positive Carnett's sign). What is the most likely diagnosis and treatment?",
+qa: "امرأة عمرها 32 عاماً لديها منذ سنة ألم محدد جيداً أسفل البطن الأيمن تستطيع الإشارة إليه بإصبع واحد. كان التصوير الحوضي وتنظير البطن طبيعيين. يسوء الألم عندما تشد عضلات بطنها برفع رأسها وهي مستلقية (علامة كارنت إيجابية). ما التشخيص الأرجح والعلاج؟",
 o: ["Missed deep endometriosis needing repeat laparoscopy", "Nerve entrapment (ACNES); local injection", "Irritable bowel syndrome needing a low-FODMAP diet", "Hernia", "Pelvic congestion syndrome needing embolisation"],
 a: 1,
 r: ["Pain that increases when the abdominal wall is tensed suggests an abdominal wall source, not an intraperitoneal one.", "Right: a positive Carnett's sign (pain increases or stays the same when the abdominal muscles are tensed) points to the abdominal wall. Anterior cutaneous nerve entrapment syndrome (ACNES) causes localised pain at the lateral edge of the rectus sheath. It is diagnosed and treated by local anaesthetic injection (with or without steroid) at the trigger point; neurectomy helps if pain recurs. Ilioinguinal and iliohypogastric nerve entrapment after a Pfannenstiel incision is a related cause.", "IBS pain is not localised to one point and does not worsen with muscle tensing.", "There is no hernia on examination.", "Pelvic congestion causes a dull, positional pelvic ache."],
@@ -61,6 +67,7 @@ s: "علامة كارنيت الإيجابية تدل على ألم جدار ا�
 },
 {
 q: "During transvaginal ultrasound for deep dyspareunia and dyschezia, gentle pressure with the probe on the cervix shows that the anterior rectal wall does not glide over the posterior cervix and uterus (a negative sliding sign). What does this indicate?",
+qa: "أثناء التصوير المهبلي لعسر جماع عميق وألم عند التغوط، يُظهر الضغط الخفيف بالمسبار على العنق أن الجدار الأمامي للمستقيم لا ينزلق فوق العنق الخلفي والرحم (علامة انزلاق سلبية). علامَ يدل ذلك؟",
 o: ["A normal finding in most women", "Obliterated pouch of Douglas (deep disease)", "Adenomyosis confined to the uterus", "Ascites", "An ovarian endometrioma, which is the only cause"],
 a: 1,
 r: ["In most women the bowel glides freely over the uterus.", "Right: a negative sliding sign on transvaginal ultrasound indicates obliteration of the pouch of Douglas, usually by deep endometriosis with adhesions between the rectum and the posterior uterus or cervix. It predicts complex surgery, often involving the bowel, so she should be referred to a specialist endometriosis centre, with MRI to map the disease.", "Adenomyosis does not cause adhesions between the uterus and rectum.", "Free fluid would allow movement.", "Endometriomas often coexist, but the sign reflects pouch of Douglas obliteration."],
@@ -71,6 +78,7 @@ s: "علامة الانزلاق السلبية في الأمواج المهبل�
 },
 {
 q: "A 35-year-old who has never had surgery has a 1.5-cm bluish-brown nodule in her umbilicus that swells, becomes painful and sometimes bleeds during her periods. What is the most likely diagnosis and management?",
+qa: "امرأة عمرها 35 عاماً لم تخضع لأي جراحة لديها عقدة بنية مزرقة بقطر 1.5 سم في السرة تنتفخ وتؤلم وتنزف أحياناً أثناء دوراتها. ما التشخيص الأرجح والتدبير؟",
 o: ["Umbilical metastasis (Sister Mary Joseph nodule) from ovarian cancer, needing chemotherapy", "Primary umbilical endometriosis; excise it", "Umbilical hernia needing mesh repair", "Keloid", "Pyogenic granuloma needing silver nitrate"],
 a: 1,
 r: ["Sister Mary Joseph nodules do not vary with the menstrual cycle; a biopsy would exclude malignancy if there were doubt.", "Right: cyclical swelling, pain and bleeding of an umbilical nodule suggest umbilical endometriosis. The primary (spontaneous) form, also called Villar's nodule, occurs without previous surgery; secondary forms follow laparoscopy or other umbilical surgery. Treatment is complete surgical excision, often with umbilical reconstruction, which gives the lowest recurrence. Many women also have pelvic endometriosis, which should be assessed.", "A hernia does not cause cyclical bleeding.", "A keloid follows skin injury and does not bleed cyclically.", "A pyogenic granuloma does not change with menses."],
@@ -81,6 +89,7 @@ s: "عقدة سرية زرقاء تتورم وتنزف مع الحيض: انتب
 },
 {
 q: "A 44-year-old has heavy bleeding and a foul discharge. Speculum examination shows a 4-cm necrotic, pedunculated mass protruding through the cervical os, with a stalk that can be felt arising from the uterine cavity. She is stable, with Hb 98 g/L. What is the most appropriate management?",
+qa: "امرأة عمرها 44 عاماً لديها نزف غزير وإفرازات كريهة. يُظهر الفحص بالمنظار كتلة متنخرة معنقة بقطر 4 سم تبرز من فوهة العنق، ويمكن جس سويقتها تنشأ من جوف الرحم. حالتها مستقرة والخضاب 98 g/L. ما التدبير الأنسب؟",
 o: ["Emergency abdominal hysterectomy", "Vaginal myomectomy: twist or ligate the pedicle", "Uterine artery embolisation first", "GnRH agonist", "Leave it, as it will be expelled spontaneously within days"],
 a: 1,
 r: ["Hysterectomy is unnecessary for a prolapsed pedunculated fibroid that can be removed vaginally.", "Right: a prolapsed submucosal (pedunculated) fibroid can be removed vaginally by twisting it off or by ligating and dividing the pedicle, with hysteroscopy afterwards to check the cavity and the base. Antibiotics are given if it is infected, and the tissue is sent for histology to exclude sarcoma. Uterine inversion must be excluded before the stalk is divided, because a broad-based 'stalk' may be the inverted fundus.", "UAE for a necrotic, infected prolapsed fibroid increases the risk of sepsis.", "GnRH agonists act slowly and can make the fibroid degenerate and bleed.", "Waiting risks sepsis and further bleeding."],
@@ -91,6 +100,7 @@ s: "ورم ليفي معنق متدلٍّ عبر العنق: استئصال مه
 },
 {
 q: "During hysteroscopic resection of a type 1 fibroid with a monopolar loop, the distension fluid suddenly flows freely, the view is lost and bowel is seen through a defect in the fundus. The loop was activated at the moment of perforation. What is the most appropriate next step?",
+qa: "أثناء استئصال ورم ليفي من النمط 1 بالتنظير الرحمي بعروة أحادية القطب، يتدفق سائل التوسيع فجأة بحرية، وتُفقد الرؤية، وتُرى الأمعاء عبر عيب في قاع الرحم. كانت العروة مُفعّلة لحظة الانثقاب. ما الخطوة التالية الأنسب؟",
 o: ["Stop, and observe overnight, as fundal perforations heal without intervention", "Stop; laparoscopy to inspect the bowel", "Continue the resection carefully at a lower pressure", "Oxytocin", "Discharge with antibiotics and review in 6 weeks"],
 a: 1,
 r: ["Conservative management suits only simple perforations by a dilator or cold instrument, not by an active electrode.", "Right: perforation with an activated electrode, or by a sharp instrument, may cause thermal or mechanical injury to bowel, bladder or vessels that cannot be seen from inside the uterus. The procedure is stopped, and laparoscopy (or laparotomy) is done to inspect the bowel and pelvic organs and repair the defect. Thermal bowel injury may present days later with peritonitis.", "Continuing risks further injury and fluid absorption.", "Oxytocin does not treat a perforation.", "A missed bowel injury can be fatal."],
@@ -101,6 +111,7 @@ s: "انثقاب الرحم بقطب كهربائي نشط أثناء التنظ
 },
 {
 q: "A 25-year-old with MRKH syndrome (absent uterus) has cyclical pelvic pain, and laparoscopy shows peritoneal endometriosis. Which theory best explains endometriosis in this woman?",
+qa: "امرأة عمرها 25 عاماً مصابة بمتلازمة MRKH (غياب الرحم) لديها ألم حوضي دوري، ويُظهر تنظير البطن انتباذاً بطانياً رحمياً صفاقياً. أي نظرية تفسر الانتباذ لدى هذه المرأة على أفضل وجه؟",
 o: ["Sampson's retrograde menstruation through the tubes", "Coelomic metaplasia or Müllerian remnants", "Lymphatic spread from the endometrium", "Iatrogenic", "Haematogenous spread from the uterine endometrium"],
 a: 1,
 r: ["Retrograde menstruation needs a menstruating uterus, which she does not have.", "Right: endometriosis in women without a functioning uterus (as in MRKH, sometimes with rudimentary uterine horns containing active endometrium) is explained by coelomic metaplasia of peritoneal cells or by embryonic Müllerian remnants. Retrograde menstruation (Sampson) explains most pelvic endometriosis in menstruating women; lymphatic or blood spread explains distant sites such as the lungs; and implantation explains scar endometriosis.", "Lymphatic spread needs uterine endometrium as a source.", "Iatrogenic implantation follows surgery on the uterus, which she has not had.", "Haematogenous spread needs a uterine source."],
@@ -111,6 +122,7 @@ s: "الانتباذ البطاني لدى امرأة بلا رحم (MRKH): يف
 },
 {
 q: "A 45-year-old having a hysterectomy for fibroids asks whether keeping her cervix (subtotal hysterectomy) will give better sexual function and fewer bladder problems than a total hysterectomy. What does randomised trial evidence show?",
+qa: "امرأة عمرها 45 عاماً يُجرى لها استئصال رحم لأورام ليفية تسأل هل يعطي الإبقاء على عنق الرحم (استئصال الرحم الجزئي) وظيفة جنسية أفضل ومشاكل مثانة أقل من الاستئصال الكامل. ماذا يُظهر دليل التجارب العشوائية؟",
 o: ["Subtotal hysterectomy clearly improves sexual function and continence", "No difference in sexual or bladder function", "Total hysterectomy causes urinary incontinence in most women", "Better orgasm", "Subtotal hysterectomy removes the need for any further cervical screening"],
 a: 1,
 r: ["Randomised trials have not shown this.", "Right: randomised trials and a Cochrane review found no difference in sexual, urinary or bowel function between subtotal and total hysterectomy. Subtotal hysterectomy is quicker, with less febrile illness, but some women have cyclical bleeding from the cervical stump, and cervical screening must continue. Women with a history of CIN should have a total hysterectomy.", "Total hysterectomy does not cause incontinence in most women.", "No benefit for orgasm has been shown.", "The cervix remains, so screening continues."],
@@ -121,6 +133,7 @@ s: "استئصال الرحم الجزئي مقابل الكلي: لا فرق ف
 },
 {
 q: "A 34-year-old says she has 'PMS', with irritability, low mood and bloating that she feels are present most of the month. What is the most important step to confirm premenstrual syndrome before treatment?",
+qa: "امرأة عمرها 34 عاماً تقول إن لديها «متلازمة ما قبل الحيض»، مع تهيج ومزاج منخفض وانتفاخ تشعر أنها موجودة معظم الشهر. ما أهم خطوة لتأكيد متلازمة ما قبل الحيض قبل العلاج؟",
 o: ["Measure progesterone and oestradiol on day 21 of the cycle", "Prospective symptom diary over 2 cycles", "Pelvic ultrasound to look for ovarian cysts", "Trial of SSRI", "A GnRH agonist test for 3 months to confirm the diagnosis in every woman"],
 a: 1,
 r: ["Hormone levels are normal in PMS, which reflects an abnormal sensitivity to normal hormonal changes.", "Right: PMS is confirmed by prospective daily symptom charting (for example the Daily Record of Severity of Problems) over at least 2 cycles, showing luteal-phase symptoms that resolve after menstruation, with a symptom-free week. Symptoms present all month suggest an underlying mood or anxiety disorder, which needs different treatment. A GnRH analogue test may help in difficult cases but is not routine.", "Ultrasound has no role in diagnosing PMS.", "Treating before confirming the diagnosis may miss depression or anxiety.", "GnRH analogues are reserved for severe cases and are not a routine diagnostic test."],
@@ -131,6 +144,7 @@ s: "تشخيص متلازمة ما قبل الحيض: مفكرة أعراض يو
 },
 {
 q: "A 38-year-old with severe endometriosis and adenomyosis has completed her family and is having a hysterectomy with excision of all visible endometriosis. Her ovaries look normal. She asks whether to keep them. Which statement is most accurate?",
+qa: "امرأة عمرها 38 عاماً لديها انتباذ بطاني رحمي شديد وعضال غدي أكملت إنجاب أطفالها ويُجرى لها استئصال رحم مع استئصال كل الانتباذ المرئي. مبيضاها يبدوان طبيعيين. تسأل هل تُبقي عليهما. أي عبارة هي الأدق؟",
 o: ["Keeping the ovaries has the same recurrence risk as removing them", "Higher reoperation risk, but avoids early menopause", "Both ovaries must be removed because they always contain endometriosis", "Remove", "Keeping the ovaries means she will need HRT for life"],
 a: 1,
 r: ["Retrospective data suggest higher rates of recurrent pain and reoperation when the ovaries are kept.", "Right: conserving the ovaries at hysterectomy for endometriosis is associated with a higher risk of recurrent pain and reoperation than bilateral oophorectomy (about six times higher in older series), but it avoids surgical menopause and its long-term effects on bone, cardiovascular health and cognition. In women under 45, conservation is often preferred if the disease is fully excised, and the decision is shared with her.", "Normal-looking ovaries do not have to be removed.", "Removal is not mandatory and has long-term consequences.", "If the ovaries are kept, HRT is not needed."],
@@ -141,6 +155,7 @@ s: "الحفاظ على المبيضين عند استئصال الرحم للا
 },
 {
 q: "Six months after a LLETZ with a deep (20 mm) excision, a 33-year-old has had no periods but has monthly worsening pelvic pain. Her pregnancy test is negative. Ultrasound shows a distended uterine cavity containing fluid. What is the most likely diagnosis and management?",
+qa: "بعد ستة أشهر من استئصال منطقة التحول بعروة كبيرة (LLETZ) بعمق 20 مم، لم تأتِ امرأة عمرها 33 عاماً أي دورة لكنها تعاني من ألم حوضي يسوء كل شهر. اختبار الحمل سلبي. يُظهر التصوير جوف رحم متمدداً يحتوي سائلاً. ما التشخيص الأرجح والتدبير؟",
 o: ["Premature ovarian insufficiency; start HRT", "Cervical stenosis with haematometra; dilate", "Asherman syndrome needing hysteroscopic adhesiolysis", "Pregnancy", "Endometrial cancer needing hysterectomy"],
 a: 1,
 r: ["Cyclical pain and a fluid-filled cavity show that the ovaries are working; the outflow is blocked.", "Right: deep excisions can cause cervical stenosis, leading to hidden menstruation with haematometra (and sometimes endometriosis from retrograde flow). Treatment is cervical dilatation under ultrasound guidance, sometimes with a temporary stent or repeated dilatation. Stenosis also makes later colposcopy and cervical sampling unsatisfactory.", "Asherman syndrome usually follows curettage and causes amenorrhoea without a distended cavity.", "The pregnancy test is negative.", "There is no reason to suspect cancer here."],

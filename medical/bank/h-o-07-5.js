@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-07", [
 {
 q: "A woman at 34+3 weeks has confirmed PPROM. She is well, with no signs of infection, a normal CTG and a negative GBS swab from 2 weeks ago. She asks whether birth should be induced now. Which advice is best supported by the PPROMT trial and RCOG Green-top Guideline 73?",
+qa: "امرأة في الأسبوع 34+3 لديها تمزق أغشية باكر مؤكد (PPROM). هي بحالة جيدة، بلا علامات عدوى، مع CTG طبيعي ومسحة GBS سلبية قبل أسبوعين. تسأل هل يجب تحريض الولادة الآن. أي نصيحة تدعمها تجربة PPROMT وRCOG Green-top Guideline 73 أكثر؟",
 o: ["Immediate induction, as it reduces neonatal sepsis compared with waiting", "Expectant care to 37+0 weeks is reasonable, with monitoring", "Caesarean section now", "Tocolysis", "Expectant management only until 35+0 weeks, then induction"],
 a: 1,
 r: ["PPROMT found no reduction in neonatal sepsis with immediate birth.", "Right: in PPROMT (Morris, Lancet 2016), women with PPROM at 34+0 to 36+6 weeks were randomised to immediate birth or expectant management. Neonatal sepsis was similar (about 2–3%), but immediate birth led to more respiratory distress, mechanical ventilation and longer neonatal unit stays, and more caesareans. Expectant management brought slightly more antepartum haemorrhage and intrapartum fever. RCOG therefore supports expectant management to 37+0 weeks in women without contraindications such as infection or GBS colonisation.", "There is no indication for caesarean section.", "Tocolysis is not used after PPROM at this gestation.", "There is no evidence for 35 weeks as a cut-off."],
@@ -11,6 +12,7 @@ s: "PPROM بين 34+0 و36+6 دون عدوى أو GBS: التدبير الانت
 },
 {
 q: "At 33 weeks, a woman has constant abdominal pain, a small dark vaginal bleed and a tender uterus. The CTG is normal. An ultrasound shows a normal fundal placenta with no retroplacental clot. How should the ultrasound result be interpreted?",
+qa: "في الأسبوع 33، لدى امرأة ألم بطني مستمر، ونزف مهبلي داكن قليل، ورحم مؤلم بالجس. CTG طبيعي. يُظهر التصوير مشيمة قاعية طبيعية دون خثرة خلف المشيمة. كيف يجب تفسير نتيجة التصوير؟",
 o: ["It excludes abruption, so she can be discharged with analgesia", "It does not exclude abruption; manage on clinical grounds", "An MRI is needed before any decision", "It confirms labour", "It shows a concealed abruption that needs immediate caesarean section"],
 a: 1,
 r: ["Ultrasound often misses abruption.", "Right: ultrasound has low sensitivity for placental abruption (often quoted at 25–50%), because fresh clot can look like placenta and much bleeding escapes or spreads behind the membranes. RCOG notes that a normal scan does not exclude abruption, and the diagnosis is clinical. She should be admitted, with bloods (FBC, coagulation, group and save), corticosteroids, a Kleihauer test if RhD negative, and close maternal and fetal monitoring.", "MRI is not needed and would delay care.", "Ultrasound does not confirm labour.", "The scan does not show a clot; urgent birth depends on maternal or fetal compromise."],
@@ -21,6 +23,7 @@ s: "أمواج فوق صوتية طبيعية لا تنفي انفكاك الم�
 },
 {
 q: "A woman with a major placenta praevia and no features of accreta has a transvaginal cervical length of 22 mm at 30 weeks. She has had no bleeding. What does this finding indicate?",
+qa: "امرأة لديها مشيمة منزاحة كبرى بلا علامات التصاق، طول عنقها بالتصوير المهبلي 22 مم في الأسبوع 30. لم يحدث لديها نزف. ماذا يدل هذا الموجود؟",
 o: ["Nothing, as cervical length is not valid when the placenta covers the os", "Higher risk of emergency preterm CS and major bleeding", "That vaginal progesterone will prevent bleeding", "Cerclage", "That the placenta is likely to migrate away from the os"],
 a: 1,
 r: ["Transvaginal cervical length can be measured safely with a praevia.", "Right: in women with placenta praevia, a short cervix before 34 weeks is associated with a higher risk of preterm emergency caesarean section and massive haemorrhage. RCOG Green-top Guideline 27a notes that cervical length may help identify women at risk and can guide counselling, planning of admission and corticosteroids. Transvaginal scanning is safe in placenta praevia.", "Progesterone has not been shown to prevent bleeding in praevia.", "Cerclage is not recommended for placenta praevia.", "Cervical length does not predict placental migration."],
@@ -31,6 +34,7 @@ s: "مشيمة منزاحة مع عنق رحم قصير قبل 34 أسبوعاً
 },
 {
 q: "In the WHO ACTION-I trial in low- and middle-income countries, women at 26+0 to 33+6 weeks at risk of imminent preterm birth received dexamethasone or placebo. What did the trial show?",
+qa: "في تجربة WHO ACTION-I في الدول منخفضة ومتوسطة الدخل، تلقت نساء في الأسابيع 26+0 إلى 33+6 معرضات لولادة باكرة وشيكة الديكساميثازون أو دواءً وهمياً. ماذا أظهرت التجربة؟",
 o: ["Higher neonatal mortality with dexamethasone, as in the ACT trial", "Lower neonatal death, with no increase in maternal infection", "No effect on neonatal outcomes", "More maternal sepsis", "Benefit only after 32 weeks of gestation"],
 a: 1,
 r: ["ACT used community-level promotion without accurate dating or adequate care; ACTION-I had the opposite result.", "Right: ACTION-I (NEJM 2020) enrolled women in hospitals with accurate ultrasound dating and minimum neonatal care. Dexamethasone reduced neonatal death and the combined outcome of stillbirth or neonatal death, without increasing possible maternal bacterial infection. This underpins WHO's recommendation of antenatal corticosteroids at 24–34 weeks when gestational age is reliable, preterm birth is imminent and adequate care is available.", "Neonatal outcomes did improve.", "There was no increase in maternal infection.", "Benefit was shown across the gestational range studied."],
@@ -41,6 +45,7 @@ s: "ACTION-I: ديكساميثازون بين 26–34 أسبوعاً في مست
 },
 {
 q: "A woman at 29 weeks with early fetal growth restriction (normal umbilical artery Doppler) received betamethasone 36 hours ago. Today's computerised CTG shows reduced short-term variation, and she reports fewer fetal movements. Ductus venosus Doppler is normal. What is the most likely explanation and management?",
+qa: "امرأة في الأسبوع 29 مع تقييد نمو جنيني باكر (دوبلر الشريان السري طبيعي) تلقت البيتاميثازون قبل 36 ساعة. يُظهر CTG المحوسب اليوم انخفاضاً في التغيرية قصيرة الأمد، وتذكر نقص حركات الجنين. دوبلر القناة الوريدية طبيعي. ما التفسير الأرجح والتدبير؟",
 o: ["Fetal decompensation requiring immediate caesarean section", "Probably a transient steroid effect; recheck", "Fetal sleep cycle, so no further monitoring is needed", "Reversal agent", "Second course of steroids to complete fetal lung maturation"],
 a: 1,
 r: ["With normal Dopplers and a recent steroid course, immediate birth is not justified on this finding alone.", "Right: corticosteroids transiently reduce fetal heart rate variability, fetal body and breathing movements, usually on days 2–3 after the first dose, returning to normal by about day 4–7. This can mimic fetal compromise. With a normal ductus venosus and umbilical artery Doppler, close surveillance is repeated rather than delivering a 29-week fetus. Persistent abnormalities or worsening Dopplers would change management.", "Reduced variability needs repeat assessment, not dismissal.", "There is no reversal agent for steroid effects.", "A repeat course is not indicated."],
@@ -51,6 +56,7 @@ s: "نقص تغيرية القلب وحركات الجنين بعد 2–3 أيا
 },
 {
 q: "At 31 weeks, a woman has a painless vaginal bleed of about 60 mL that has now settled. She is stable, the placenta is fundal and the CTG is normal. How is this bleed classified, and what is the most appropriate management?",
+qa: "في الأسبوع 31، لدى امرأة نزف مهبلي غير مؤلم نحو 60 مل توقف الآن. هي مستقرة، والمشيمة قاعية وCTG طبيعي. كيف يُصنّف هذا النزف، وما التدبير الأنسب؟",
 o: ["Minor APH, so she can go home after a normal CTG", "Major APH: admit; bloods, CTG and corticosteroids", "Massive APH needing immediate caesarean", "Spotting", "Major APH: outpatient follow-up with a growth scan in 4 weeks"],
 a: 1,
 r: ["Minor APH is less than 50 mL.", "Right: RCOG Green-top Guideline 63 classifies APH as spotting, minor (less than 50 mL, settled), major (50–1000 mL with no signs of shock) or massive (more than 1000 mL and/or signs of shock). A major APH needs admission, IV access, FBC, coagulation and crossmatch, a Kleihauer test and anti-D if RhD negative, CTG monitoring and corticosteroids between 24+0 and 34+6 weeks. Unexplained APH is then managed as high risk, with serial growth scans.", "There is no shock and the bleed has settled, so it is not massive.", "Spotting means staining or streaking only.", "Admission is advised for major APH."],
@@ -61,6 +67,7 @@ s: "نزف 50–1000 مل دون صدمة = نزف كبير قبل الولاد�
 },
 {
 q: "A woman with a twin pregnancy at 29 weeks has threatened preterm labour. She received nifedipine, magnesium sulfate and 2.5 litres of IV fluid over 12 hours. She now has breathlessness, SpO₂ 89% on air and bilateral crackles. What is the most appropriate immediate management?",
+qa: "امرأة بحمل توأم في الأسبوع 29 لديها مخاض باكر مهدد. تلقت النيفيديبين، وسلفات المغنيزيوم و2.5 لتر من السوائل الوريدية خلال 12 ساعة. لديها الآن ضيق نفس، وSpO₂ 89% على هواء الغرفة وخراخر ثنائية الجانب. ما التدبير الفوري الأنسب؟",
 o: ["Continue nifedipine and add atosiban, then treat as pneumonia", "Stop tocolysis and fluids; oxygen, sit up, IV furosemide", "Rapid IV fluid bolus for presumed sepsis", "CT pulmonary angiogram", "Immediate caesarean section to relieve diaphragmatic splinting"],
 a: 1,
 r: ["Continuing tocolytics worsens fluid overload.", "Right: pulmonary oedema is a recognised complication of tocolysis, especially with multiple pregnancy, fluid overload, combined tocolytics with magnesium, infection and pre-eclampsia. Management is to stop the tocolytic and IV fluids, sit her up, give oxygen and IV furosemide, monitor fluid balance closely, and look for causes (chest X-ray, echocardiography, infection markers). Beta-agonists carry the highest risk and are avoided.", "Fluid will worsen pulmonary oedema.", "PE is less likely with bilateral crackles after fluid overload; imaging can follow stabilisation.", "Birth is not the first step for a treatable cause."],
@@ -71,6 +78,7 @@ s: "وذمة رئوية أثناء تثبيط المخاض في التوائم: 
 },
 {
 q: "At booking, a woman with no previous preterm birth had a LLETZ 3 years ago; histology reports an excision depth of 15 mm. According to the NHS Saving Babies' Lives care bundle (version 3), what preterm birth surveillance should she be offered?",
+qa: "عند الحجز، امرأة بلا ولادة باكرة سابقة أُجري لها LLETZ قبل 3 سنوات؛ ويذكر التشريح المرضي عمق استئصال 15 مم. حسب حزمة رعاية NHS Saving Babies' Lives (الإصدار 3)، أي مراقبة للولادة الباكرة يجب أن تُقدَّم لها؟",
 o: ["None, as LLETZ does not affect preterm birth risk", "A single transvaginal cervical length scan at 18–22 weeks", "Serial cervical length scans every 2 weeks from 16 to 24 weeks", "Cerclage", "Vaginal progesterone from 16 weeks without a scan"],
 a: 1,
 r: ["Deep or repeated excisions raise preterm birth risk.", "Right: Saving Babies' Lives v3 classes women with a significant excisional treatment (LLETZ deeper than 10 mm, more than one LLETZ, or cone biopsy) or a previous caesarean at full dilatation as intermediate risk; they are offered a single transvaginal cervical length scan at 18–22 weeks. High-risk women (previous spontaneous preterm birth or mid-trimester loss, previous PPROM, previous cerclage, uterine variants, trachelectomy) are referred to a preterm birth clinic with serial scans from 16 to 24 weeks.", "Serial scans are for high-risk women.", "Cerclage is not offered on history of LLETZ alone.", "Treatment is decided after measurement, not empirically."],
@@ -81,6 +89,7 @@ s: "LLETZ أعمق من 10 ملم = خطر متوسط (SBL v3): فحص واحد 
 },
 {
 q: "A woman at 30 weeks has confirmed PPROM. Her vaginal–rectal swab at 28 weeks grew group B streptococcus. She is well, with no signs of infection or labour, and has had corticosteroids. What is the most appropriate management?",
+qa: "امرأة في الأسبوع 30 لديها تمزق أغشية باكر مؤكد. نمت المكورات العقدية من المجموعة B في مسحتها المهبلية الشرجية في الأسبوع 28. هي بحالة جيدة، بلا علامات عدوى أو مخاض، وتلقت الكورتيكوستيرويدات. ما التدبير الأنسب؟",
 o: ["Induce labour now, because she is GBS positive", "Erythromycin, expectant; IV penicillin in labour", "IV benzylpenicillin continuously until birth", "Clindamycin", "Caesarean section at 32 weeks to avoid GBS exposure in labour"],
 a: 1,
 r: ["Before 34 weeks, the risks of prematurity outweigh any benefit of early birth for GBS alone.", "Right: before 34 weeks, women with PPROM who carry GBS are managed expectantly, as for other women with PPROM: erythromycin for 10 days, corticosteroids, and monitoring for infection. RCOG Green-top Guideline 36 advises intrapartum antibiotic prophylaxis (benzylpenicillin) once labour starts or birth is planned. From 34 weeks, induction is offered to GBS-positive women with PPROM.", "Long-term IV penicillin is not recommended.", "Clindamycin is not used; GBS resistance is common.", "Caesarean section does not remove the need for GBS prophylaxis after membrane rupture."],
@@ -91,6 +100,7 @@ s: "PPROM في الأسبوع 30 مع GBS: إريثرومايسين وانتظا
 },
 {
 q: "A woman's first baby was born at 26 weeks by caesarean section through a classical (vertical upper-segment) uterine incision because the lower segment was poorly formed. She asks about future pregnancies. What is the most appropriate advice?",
+qa: "وُلد طفل امرأة الأول في الأسبوع 26 بقيصرية عبر شق رحمي كلاسيكي (طولي في القطعة العلوية) لأن القطعة السفلية كانت ضعيفة التشكل. تسأل عن الحمول المستقبلية. ما النصيحة الأنسب؟",
 o: ["Vaginal birth is safe next time, as the scar is from a preterm birth", "Planned repeat caesarean before labour, around 36–37 weeks", "VBAC with continuous CTG", "Induce at 39", "Avoid pregnancy for 5 years, after which the scar is fully healed"],
 a: 1,
 r: ["A classical scar carries a much higher risk of rupture than a lower-segment scar.", "Right: after a classical caesarean, uterine rupture in a later pregnancy is more likely (risk estimates up to about 1 in 10 in labour), and it can occur before labour. VBAC is contraindicated; RCOG and ACOG advise a planned repeat caesarean, usually at about 36–37 weeks. She should be told to attend urgently with abdominal pain or bleeding. The risk of placenta accreta with an anterior low placenta should also be considered.", "Labour is contraindicated after a classical scar.", "Induction increases rupture risk.", "Waiting a set number of years does not make labour safe."],
@@ -101,6 +111,7 @@ s: "قيصرية كلاسيكية سابقة: لا ولادة مهبلية؛ ق�
 },
 {
 q: "A woman at 29 weeks arrives in advanced preterm labour, 8 cm dilated. Birth is expected within 1–2 hours. She has not had corticosteroids. The neonatal team is on its way. What is the most appropriate action regarding corticosteroids?",
+qa: "امرأة في الأسبوع 29 تصل في مخاض باكر متقدم، بتوسع 8 سم. يُتوقع أن تلد خلال 1–2 ساعة. لم تتلقَّ الكورتيكوستيرويدات. فريق حديثي الولادة في الطريق. ما الإجراء الأنسب بشأن الكورتيكوستيرويدات؟",
 o: ["Withhold them, because they need 24 hours to have any effect", "Give it now; it helps even if birth is soon", "Give them to the baby after birth instead", "Dexamethasone IV", "Give them only if labour can be delayed by tocolysis for 48 hours"],
 a: 1,
 r: ["Benefit is greatest after 24 hours but is seen earlier.", "Right: observational data show reduced neonatal death and severe intraventricular haemorrhage even when birth occurs within hours of the first dose, so NICE advises offering corticosteroids at 24+0 to 33+6 weeks in established preterm labour even if birth is likely soon. Magnesium sulfate for neuroprotection should also be started if birth is expected within 24 hours.", "Postnatal corticosteroids do not replace antenatal steroids.", "IV dexamethasone is not standard and has no proven faster benefit.", "Tocolysis in advanced labour is not appropriate."],
@@ -111,6 +122,7 @@ s: "مخاض مبكر متقدم في الأسبوع 29 دون ستيرويد: �
 },
 {
 q: "A woman at 34+2 weeks has regular painful contractions and a cervix that is 3 cm dilated with intact membranes. She is GBS negative and the CTG is normal. Her partner asks for medicine to stop the labour. What is the most appropriate response?",
+qa: "امرأة في الأسبوع 34+2 لديها تقلصات منتظمة مؤلمة وعنق متوسع 3 سم مع أغشية سليمة. هي سلبية GBS وCTG طبيعي. يطلب زوجها دواءً لإيقاف المخاض. ما الرد الأنسب؟",
 o: ["Nifedipine for 48 hours, as this improves outcomes at any preterm gestation", "Tocolysis is not advised after 33+6 weeks; support labour", "Atosiban, because it is safer than nifedipine", "Magnesium sulfate", "Indometacin for 48 hours while the partner decides"],
 a: 1,
 r: ["Tocolysis has no proven benefit at this gestation.", "Right: NICE recommends considering nifedipine at 24+0 to 25+6 weeks and offering it at 26+0 to 33+6 weeks, mainly to allow corticosteroids or in-utero transfer. After 34 weeks, the neonatal benefits of delaying birth are small and do not justify tocolysis. Labour is supported, with the neonatal team informed. Magnesium for neuroprotection is not indicated at this gestation.", "Atosiban is no better at this gestation.", "Magnesium neuroprotection is for births before 30–34 weeks.", "Indometacin carries fetal risks after 32 weeks."],
@@ -121,6 +133,7 @@ s: "مخاض مبكر في 34+2: لا تثبيط للمخاض بعد 33+6؛ اد
 },
 {
 q: "At 38 weeks, a woman has a small bleed with mild intermittent abdominal pain. She is stable, the placenta is fundal, the uterus is soft between contractions and the CTG is normal. A small marginal abruption is suspected. What is the most appropriate management?",
+qa: "في الأسبوع 38، لدى امرأة نزف قليل مع ألم بطني خفيف متقطع. هي مستقرة، والمشيمة قاعية، والرحم رخو بين التقلصات وCTG طبيعي. يُشتبه بانفصال حافي صغير. ما التدبير الأنسب؟",
 o: ["Expectant management until 41 weeks with twice-weekly CTGs", "Induce labour with continuous CTG", "Category 1 caesarean", "Tocolysis", "Discharge home with advice to return if bleeding recurs"],
 a: 1,
 r: ["Waiting risks a larger abruption and fetal compromise.", "Right: with a suspected abruption at term in a stable mother with a normal CTG, birth is advised. Induction of labour, often by amniotomy then oxytocin, with continuous fetal monitoring, is appropriate. Caesarean section is reserved for fetal or maternal compromise or obstetric indications. Bloods (FBC, coagulation, group and save) and a Kleihauer test if RhD negative are sent.", "Caesarean is not needed while mother and fetus are well.", "Tocolysis is contraindicated in abruption.", "Discharge is unsafe at term with suspected abruption."],
@@ -131,6 +144,7 @@ s: "انفكاك بسيط مشتبه عند التمام مع أم وجنين ب
 },
 {
 q: "At 25+2 weeks, a woman is in established preterm labour with a cephalic fetus. After counselling, the parents and the neonatal team agree on active, survival-focused care. They ask whether caesarean section would be safer for the baby. What is the most appropriate advice?",
+qa: "في الأسبوع 25+2، امرأة في مخاض باكر ثابت مع جنين بمجيء رأسي. بعد الاستشارة، يتفق الوالدان وفريق حديثي الولادة على رعاية فعالة تهدف للبقاء. يسألون هل القيصرية أكثر أماناً للطفل. ما النصيحة الأنسب؟",
 o: ["Caesarean section is advised, as it clearly improves survival below 26 weeks", "Vaginal birth is reasonable; CS has no proven benefit here", "Caesarean only if birth weight is estimated below 750 g", "Forceps", "Caesarean is contraindicated before 26 weeks"],
 a: 1,
 r: ["There is no clear evidence that caesarean improves outcomes for a cephalic fetus at this gestation.", "Right: NICE advises explaining that the benefits of caesarean section for preterm cephalic babies are uncertain, while it carries maternal risks. Below about 26 weeks a classical or vertical uterine incision is often needed, which affects all future pregnancies. Caesarean is used for the usual maternal or fetal indications, after discussion with the parents.", "Estimated weight alone does not decide the mode of birth.", "Routine forceps are not used to protect the preterm head.", "Caesarean is not contraindicated if indicated."],
@@ -141,6 +155,7 @@ s: "مخاض مبكر في 25 أسبوعاً بمجيء رأسي: الولادة
 },
 {
 q: "In the ASTEROID trial, women at risk of preterm birth before 34 weeks were randomised to antenatal dexamethasone or betamethasone. What was the main finding?",
+qa: "في تجربة ASTEROID، وُزّعت نساء معرضات للولادة الباكرة قبل الأسبوع 34 عشوائياً على الديكساميثازون أو البيتاميثازون قبل الولادة. ما النتيجة الرئيسية؟",
 o: ["Betamethasone halved neonatal death compared with dexamethasone", "No difference in death or neurosensory disability at age 2", "Dexamethasone caused more cerebral palsy", "More sepsis", "Dexamethasone was more effective but caused more hypoglycaemia"],
 a: 1,
 r: ["Neonatal death did not differ meaningfully between the two drugs.", "Right: ASTEROID (Crowther, NEJM 2019) found no difference between dexamethasone and betamethasone in the primary outcome of death or neurosensory disability at 2 years' corrected age (about 27% versus 28%). Either drug is acceptable; betamethasone 12 mg IM twice, 24 hours apart, or dexamethasone 6 mg IM four times, 12 hours apart, are standard courses.", "No increase in cerebral palsy was found with dexamethasone.", "Sepsis rates did not differ.", "Neither drug was shown to be more effective."],

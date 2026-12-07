@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-07", [
 {
 q: "A woman at 29 weeks is in threatened preterm labour with intact membranes. She is apyrexial, with normal inflammatory markers and no signs of infection. A colleague proposes a 10-day course of erythromycin and co-amoxiclav 'to prolong the pregnancy'. What does the evidence show?",
+qa: "امرأة في الأسبوع 29 في مخاض باكر مهدد مع أغشية سليمة. هي بلا حرارة، ومؤشرات الالتهاب طبيعية، ولا علامات عدوى. يقترح زميل شوطاً لمدة 10 أيام من الإريثرومايسين والكو-أموكسيكلاف \"لإطالة الحمل\". ماذا يُظهر الدليل؟",
 o: ["It prolongs pregnancy by about a week and improves neonatal survival", "No benefit, and more cerebral palsy at 7 years", "It reduces necrotising enterocolitis", "It is recommended only if fetal fibronectin is positive, which marks subclinical infection", "Benefit only if given for longer"],
 a: 1,
 r: ["ORACLE II showed no prolongation of pregnancy and no neonatal benefit.", "Right: in the ORACLE II trial, antibiotics given to women in spontaneous preterm labour with intact membranes and no evidence of infection did not improve neonatal outcomes. At 7-year follow-up, children exposed to erythromycin (with or without co-amoxiclav) had more functional impairment and cerebral palsy. NICE advises against routine antibiotics in this group, apart from intrapartum GBS prophylaxis once preterm labour is established.", "Co-amoxiclav was linked with more necrotising enterocolitis in ORACLE I (PPROM).", "A positive fetal fibronectin does not justify antibiotics.", "Longer courses add risk without benefit."],
@@ -11,6 +12,7 @@ s: "مخاض مبكر مع أغشية سليمة دون عدوى: لا مضاد�
 },
 {
 q: "A woman at 28 weeks had threatened preterm labour that settled after 48 hours of nifedipine, during which she completed a course of corticosteroids. Her cervix is 2 cm dilated and contractions have stopped. She asks to continue oral nifedipine until 34 weeks. What is the most appropriate advice?",
+qa: "امرأة في الأسبوع 28 لديها مخاض باكر مهدد هدأ بعد 48 ساعة من النيفيديبين، أكملت خلالها شوط الكورتيكوستيرويدات. عنقها متوسع 2 سم والتقلصات توقفت. تطلب متابعة النيفيديبين الفموي حتى الأسبوع 34. ما النصيحة الأنسب؟",
 o: ["Continue nifedipine until 34 weeks to reduce neonatal death", "Stop; maintenance tocolysis has no perinatal benefit", "Switch to atosiban infusion until 34 weeks", "Start indomethacin until 34 weeks", "Start vaginal progesterone, which prevents recurrent preterm labour after arrested preterm labour"],
 a: 1,
 r: ["Maintenance tocolysis has not been shown to improve perinatal outcome.", "Right: tocolysis aims only to delay birth for about 48 hours to allow corticosteroids, magnesium sulfate and in-utero transfer. Trials of maintenance nifedipine (such as APOSTEL II) and Cochrane reviews found no reduction in perinatal death or morbidity, and maternal side effects accumulate. NICE does not recommend maintenance tocolysis.", "Prolonged atosiban has not been shown to improve outcome.", "Indomethacin beyond 48 hours risks ductal constriction and oligohydramnios, especially after 30 weeks.", "Progesterone after arrested preterm labour has not been shown to improve outcomes."],
@@ -21,6 +23,7 @@ s: "بعد توقف المخاض المبكر: لا تثبيط استمراري�
 },
 {
 q: "In Amman, a woman has confirmed preterm prelabour rupture of membranes at 18+2 weeks. She is apyrexial with normal inflammatory markers, no contractions and a live fetus with a deepest pool of 1 cm. She and her husband want to continue the pregnancy. What is the most appropriate management?",
+qa: "في عمّان، لدى امرأة تمزق أغشية باكر قبل المخاض مؤكد في الأسبوع 18+2. هي بلا حرارة ومؤشرات الالتهاب طبيعية، بلا تقلصات، والجنين حي مع أعمق جيب 1 سم. هي وزوجها يريدان متابعة الحمل. ما التدبير الأنسب؟",
 o: ["Termination is required in Jordan because the fetus cannot survive", "Expectant care; erythromycin; plan steroids at viability", "Give corticosteroids and magnesium now", "Emergency cerclage to seal the cervix", "Serial transabdominal amnioinfusion, which improves survival"],
 a: 1,
 r: ["In Jordan termination is permitted only to protect the mother's life or health; she has no infection, and the parents wish to continue.", "Right: with previable PPROM and no infection, expectant management is reasonable after counselling: the risks are chorioamnionitis and maternal sepsis, miscarriage, pulmonary hypoplasia (higher with rupture before about 20–22 weeks and persistent anhydramnios), limb contractures and extreme prematurity. Give erythromycin, monitor for infection (often as an outpatient after a period of inpatient care), and plan corticosteroids, magnesium sulfate and in-utero transfer once a gestation is reached at which active neonatal care is planned (from about 22–24 weeks). If chorioamnionitis develops, delivery is indicated to protect her health.", "Steroids and magnesium are not given before viability.", "Cerclage is contraindicated after membrane rupture.", "Amnioinfusion did not improve outcomes in the PPROMT trial."],
@@ -31,6 +34,7 @@ s: "تمزق أغشية قبل القابلية دون عدوى: تدبير ان
 },
 {
 q: "A woman at 12 weeks smokes 15 cigarettes a day. Her carbon monoxide reading is 18 ppm. She wants to stop but has failed before without help. According to NICE NG209, which is correct?",
+qa: "امرأة في الأسبوع 12 تدخن 15 سيجارة يومياً. قراءة أول أكسيد الكربون لديها 18 ppm. تريد الإقلاع لكنها فشلت سابقاً دون مساعدة. حسب NICE NG209، ما الصحيح؟",
 o: ["Nicotine replacement therapy is contraindicated in pregnancy", "Offer NRT (alone or combined) and financial incentives", "Varenicline is first-line in pregnancy", "Advise cutting down to 5 a day rather than stopping", "E-cigarettes"],
 a: 1,
 r: ["NRT is much safer than smoking and is recommended in pregnancy.", "Right: NICE NG209 recommends CO testing for all pregnant women, opt-out referral to stop-smoking support, NRT (including combinations of patch and short-acting forms) in pregnancy, and financial incentives (for example vouchers, verified by CO testing) to help pregnant women stop smoking. Smoking increases the risks of preterm birth, placental abruption, FGR, stillbirth and sudden infant death.", "Varenicline and bupropion are not recommended in pregnancy.", "Cutting down is less effective than stopping and smokers tend to inhale more deeply; stopping is the goal.", "E-cigarettes are less harmful than smoking and may help some women stop, but they are not the NICE first-line answer here."],
@@ -41,6 +45,7 @@ s: "التدخين في الحمل (NICE NG209): فحص CO وإحالة ودعم
 },
 {
 q: "At 30 weeks, a woman with a major placenta praevia had a 200 mL painless bleed that has now settled. She is stable, the CTG is normal and steroids were started 4 hours ago. She now has regular painful contractions every 4 minutes, with no signs of abruption. What is the most appropriate management?",
+qa: "في الأسبوع 30، لدى امرأة مع مشيمة منزاحة كبرى نزف غير مؤلم بمقدار 200 مل توقف الآن. هي مستقرة، وCTG طبيعي، وبُدئت الستيرويدات قبل 4 ساعات. لديها الآن تقلصات منتظمة مؤلمة كل 4 دقائق، بلا علامات انفصال. ما التدبير الأنسب؟",
 o: ["Tocolysis is absolutely contraindicated in any antepartum haemorrhage", "Consider short-term tocolysis to complete steroids", "Immediate caesarean section", "Long-term oral nifedipine until 34 weeks", "Emergency cervical cerclage"],
 a: 1,
 r: ["Tocolysis is avoided when abruption is suspected, but in bleeding from praevia it may be considered.", "Right: RCOG Green-top 27a says that tocolysis for 48 hours may be considered in women with symptomatic placenta praevia to allow corticosteroids to be completed, as uterine activity may contribute to bleeding. It should be avoided if abruption is suspected or bleeding is heavy or ongoing. She also needs magnesium sulfate if birth is expected before 30–32 weeks, blood cross-matched and, if RhD-negative, anti-D.", "She is stable with a normal CTG; immediate delivery would add prematurity.", "Maintenance tocolysis has no proven benefit.", "Cerclage is not a treatment for bleeding praevia."],
@@ -51,6 +56,7 @@ s: "نزف مشيمة منزاحة توقف مع تقلصات ولا انفكا�
 },
 {
 q: "A woman with a major placenta praevia (no features of accreta on ultrasound) is booked for planned caesarean section at 36+4 weeks. Her haemoglobin is 118 g/L and platelets are normal. She asks whether she must have a general anaesthetic. What is the most appropriate advice?",
+qa: "امرأة لديها مشيمة منزاحة كبرى (بلا علامات التصاق بالتصوير) محجوزة لقيصرية مخططة في الأسبوع 36+4. خضابها 118 g/L والصفائح طبيعية. تسأل هل يجب أن تُجرى لها تخدير عام. ما النصيحة الأنسب؟",
 o: ["General anaesthesia is mandatory for placenta praevia", "Regional anaesthesia is safe and usually preferred", "Only GA, because regional causes more bleeding", "Regional anaesthesia is safe only for minor praevia", "The decision is left to the obstetrician"],
 a: 1,
 r: ["GA is not mandatory; regional techniques are safe in praevia.", "Right: RCOG Green-top 27a states that regional anaesthesia is safe for caesarean section in placenta praevia, and can also be used in placenta accreta spectrum, with conversion to GA if needed. The choice is made by the anaesthetist with the woman, taking account of the expected blood loss and duration. Experienced consultant obstetric and anaesthetic staff should be present, with blood available and cell salvage where possible.", "Regional anaesthesia does not increase blood loss compared with GA.", "Regional anaesthesia is safe for major praevia too.", "The decision rests with the consultant anaesthetist and the woman, informed by the obstetric plan."],
@@ -61,6 +67,7 @@ s: "قيصرية لمشيمة منزاحة: التخدير الناحي آمن �
 },
 {
 q: "The ASPIRIN trial randomised nulliparous women with singleton pregnancies in six low- and middle-income countries to low-dose aspirin (81 mg) or placebo from 6–13+6 weeks until 36 weeks. What did it show?",
+qa: "وزّعت تجربة ASPIRIN عشوائياً نساءً لم يلدن من قبل بحمل مفرد في ست دول منخفضة ومتوسطة الدخل على الأسبرين بجرعة منخفضة (81 mg) أو دواء وهمي من الأسبوع 6–13+6 حتى الأسبوع 36. ماذا أظهرت؟",
 o: ["No effect on any outcome", "Fewer preterm births and perinatal deaths", "More antepartum haemorrhage and placental abruption", "Benefit only in women with a short cervix", "Reduced stillbirth only in women with chronic hypertension"],
 a: 1,
 r: ["The trial showed a reduction in its primary outcome.", "Right: in the ASPIRIN trial (Lancet 2020), low-dose aspirin started in the first trimester in nulliparous women reduced preterm birth before 37 weeks (about 11.6% vs 13.1%) and perinatal mortality, without an increase in haemorrhage. The effect is thought to work partly through fewer placenta-mediated preterm births. Aspirin is not yet recommended in the UK solely to prevent spontaneous preterm birth.", "There was no significant increase in bleeding complications.", "The trial did not select women by cervical length.", "The benefit was not limited to women with hypertension."],
@@ -71,6 +78,7 @@ s: "تجربة ASPIRIN: أسبرين 81 ملغ من الثلث الأول لدى
 },
 {
 q: "A woman with PPROM at 28+2 weeks develops a temperature of 38.5 °C, maternal tachycardia of 115/min, fetal tachycardia of 175 bpm and offensive liquor. She has not yet had corticosteroids. What is the most appropriate management?",
+qa: "امرأة لديها تمزق أغشية باكر في الأسبوع 28+2 أصابتها حرارة 38.5 °C، وتسرع قلب أمومي 115/دقيقة، وتسرع قلب جنيني 175 bpm، وسائل كريه الرائحة. لم تتلقَّ الكورتيكوستيرويدات بعد. ما التدبير الأنسب؟",
 o: ["Give steroids and wait 48 hours before delivery", "IV antibiotics; expedite birth without waiting", "Oral erythromycin and continue expectant management", "Tocolysis to gain time for steroids", "Immediate caesarean under GA before antibiotics"],
 a: 1,
 r: ["Delaying delivery for 48 hours in chorioamnionitis risks maternal sepsis and fetal harm.", "Right: clinical chorioamnionitis needs IV broad-spectrum antibiotics and a decision to expedite birth (usually by induction or augmentation, as caesarean section is for obstetric indications). Corticosteroids and magnesium sulfate for neuroprotection can still be given, but delivery should not be delayed to complete them. Involve the neonatal team, and use the sepsis pathway for the mother.", "Oral erythromycin does not treat chorioamnionitis.", "Tocolysis is contraindicated in intrauterine infection.", "Antibiotics should be started at once; caesarean is not automatically needed."],
@@ -81,6 +89,7 @@ s: "التهاب المشيماء والسلى مع تمزق مبكر: مضاد�
 },
 {
 q: "A woman at 26+3 weeks in threatened preterm labour (cervix 2 cm, intact membranes, contractions every 6 minutes) presents to a hospital with a local neonatal unit (level 2) that does not provide intensive care for babies at this gestation. She is stable. According to the NHS England and BAPM framework, what is the most appropriate plan?",
+qa: "امرأة في الأسبوع 26+3 في مخاض باكر مهدد (عنق 2 سم، أغشية سليمة، تقلصات كل 6 دقائق) تراجع مستشفى فيه وحدة حديثي ولادة محلية (المستوى 2) لا تقدم عناية مركزة للأطفال بهذا العمر الحملي. هي مستقرة. حسب إطار NHS England وBAPM، ما الخطة الأنسب؟",
 o: ["Keep her: the local unit can care for babies from 24 weeks", "In-utero transfer to a unit with a NICU", "Deliver locally and transfer the baby after birth", "Transfer only if the estimated fetal weight is below 500 g", "Unsafe on tocolysis"],
 a: 1,
 r: ["Local neonatal units are not designated for babies under 27 weeks.", "Right: babies born below 27 weeks (and below 28 weeks in multiple pregnancy, or with an estimated weight below 800 g) should be born in a maternity service with an on-site neonatal intensive care unit, as outcomes are better. In-utero transfer is preferred to postnatal transfer when it is safe: the mother is stable and birth is not imminent. Give steroids, magnesium sulfate and tocolysis before transfer.", "Ex-utero transfer of an extremely preterm baby carries higher risks of intraventricular haemorrhage and death.", "The 800 g threshold is for estimated weight; she qualifies on gestation anyway.", "Tocolysis is often used to allow safe transfer."],
@@ -91,6 +100,7 @@ s: "خطر ولادة دون 27 أسبوعاً (أو دون 28 في التوائ
 },
 {
 q: "A woman has had recurrent episodes of dark vaginal bleeding since 14 weeks. At 24 weeks the deepest pool of amniotic fluid is 1.2 cm. A PAMG-1 test is negative, the fetal kidneys and bladder are normal, fetal growth is on the 30th centile and Dopplers are normal. The placenta is posterior and high. What is the most likely diagnosis?",
+qa: "لدى امرأة نوبات متكررة من نزف مهبلي داكن منذ الأسبوع 14. في الأسبوع 24 أعمق جيب للسائل الأمنيوسي 1.2 سم. اختبار PAMG-1 سلبي، وكليتا الجنين ومثانته طبيعية، ونمو الجنين على المئين 30 والدوبلر طبيعي. المشيمة خلفية وعالية. ما التشخيص الأرجح؟",
 o: ["Preterm prelabour rupture of membranes", "Chronic abruption–oligohydramnios sequence", "Bilateral renal agenesis", "Early-onset placental FGR", "Vasa praevia with recurrent fetal bleeding into the liquor"],
 a: 1,
 r: ["A negative PAMG-1 test and the history point away from ruptured membranes, although occult leakage can coexist.", "Right: chronic abruption–oligohydramnios sequence (CAOS) is recurrent bleeding from a chronic placental abruption, starting in the first half of pregnancy, followed by oligohydramnios without proven membrane rupture. It is associated with diffuse chorioamniotic haemosiderosis, preterm birth, chronic lung disease in the baby and high perinatal mortality. Care includes serial scans, steroids when birth is likely, and anti-D if RhD-negative.", "The kidneys and bladder are seen and normal.", "Fetal growth and Dopplers are normal.", "Vasa praevia bleeding is fetal blood with rapid fetal compromise and needs a fetal vessel over the os."],
@@ -101,6 +111,7 @@ s: "نزف داكن متكرر من الثلث الثاني ثم قلة سائل
 },
 {
 q: "The ACT cluster-randomised trial in six low- and middle-income countries promoted antenatal corticosteroids for all women at risk of preterm birth (identified clinically, often without accurate dating). What was the main result, and how did it shape WHO advice?",
+qa: "روّجت تجربة ACT العنقودية العشوائية في ست دول منخفضة ومتوسطة الدخل للكورتيكوستيرويدات قبل الولادة لكل النساء المعرضات لخطر الولادة الباكرة (المحددات سريرياً، غالباً دون تأريخ دقيق للحمل). ما النتيجة الرئيسية، وكيف شكّلت نصيحة WHO؟",
 o: ["Neonatal mortality fell by a third in all babies", "Neonatal deaths rose overall; WHO set safety conditions", "No effect on any outcome", "Maternal infection fell", "Steroids were so effective that WHO now advises them up to 37 weeks in every setting"],
 a: 1,
 r: ["There was no reduction overall; mortality rose in the larger babies.", "Right: in the ACT trial, steroid use rose, but neonatal mortality increased overall, mainly among babies above the 5th birthweight centile (many were term or near term), and maternal infection also increased. WHO (2022) therefore recommends corticosteroids from 24 to 34 weeks only when gestational age is accurately known, preterm birth is imminent, there is no maternal infection, and adequate childbirth and newborn care (resuscitation, thermal care, feeding support, infection treatment, safe oxygen) are available. The ACTION-I trial then showed benefit of dexamethasone when these conditions were met.", "The overall effect was harmful, not neutral.", "Maternal infection increased.", "WHO restricts use to accurately dated pregnancies below 34 weeks with adequate care."],
@@ -111,6 +122,7 @@ s: "تجربة ACT: نشر الستيرويدات دون شروط زاد وفي�
 },
 {
 q: "A woman whose last baby was born spontaneously at 31 weeks asks about vaginal progesterone. Which conclusion of the EPPPIC individual participant data meta-analysis (2021) is correct?",
+qa: "امرأة وُلد طفلها الأخير عفوياً في الأسبوع 31 تسأل عن البروجسترون المهبلي. أي استنتاج من التحليل التلوي لبيانات المشاركات الفردية EPPPIC (2021) صحيح؟",
 o: ["Progesterone reduces preterm birth in unselected twin pregnancies", "Benefit in high-risk singletons, not twins", "17-OHPC is superior", "Progesterone has no effect in any group, as OPPTIMUM proved", "Progesterone harms childhood neurodevelopment"],
 a: 1,
 r: ["EPPPIC found no benefit in multiple pregnancies.", "Right: EPPPIC pooled individual data from randomised trials. In high-risk singleton pregnancies (previous spontaneous preterm birth or a short cervix), vaginal progesterone reduced birth before 34 weeks (relative risk about 0.78), with similar but less certain effects for 17-OHPC and oral progesterone. There was no benefit in multiple pregnancies and no clear evidence of harm. This supports NICE's advice to offer progesterone (or cerclage) to women with a short cervix and relevant history.", "The effects of 17-OHPC and vaginal progesterone were similar; 17-OHPC was withdrawn in the USA after the PROLONG trial.", "OPPTIMUM alone did not show a significant effect, but EPPPIC combined all the evidence.", "No clear harm to the child was found."],
@@ -121,6 +133,7 @@ s: "EPPPIC: البروجسترون المهبلي يقلل الولادة قبل
 },
 {
 q: "A woman is booked for a history-indicated transvaginal cerclage at 13 weeks. The surgeon asks whether a monofilament or a braided suture gives the lower risk of pregnancy loss. What did the C-STICH randomised trial show?",
+qa: "امرأة محجوزة لتطويق مهبلي مستطب بالقصة في الأسبوع 13. يسأل الجراح أيهما يعطي خطراً أقل لفقدان الحمل: الخيط أحادي الشعيرة أم المجدول. ماذا أظهرت تجربة C-STICH العشوائية؟",
 o: ["Monofilament halved pregnancy loss by reducing vaginal microbiome changes", "No difference in pregnancy loss", "Braided suture reduced preterm birth but raised sepsis", "Monofilament reduced miscarriage but increased cervical laceration", "Stopped early for harm"],
 a: 1,
 r: ["Despite the microbiome hypothesis, monofilament did not reduce pregnancy loss.", "Right: the C-STICH trial (Lancet 2022), which randomised more than 2,000 women having cerclage, found no difference in pregnancy loss, preterm birth or other outcomes between monofilament and braided sutures. The choice can be left to the surgeon. The hypothesis had been that braided sutures promote a pathogenic vaginal microbiome.", "There was no difference in preterm birth or sepsis.", "There was no such trade-off.", "The trial was completed; no harm signal was found."],
@@ -131,6 +144,7 @@ s: "تجربة C-STICH: لا فرق في خسارة الحمل بين الخيط
 },
 {
 q: "At 31 weeks, a woman has threatened preterm labour with intact membranes. She has had corticosteroids and her contractions continue. A registrar suggests atosiban 'because it improves neonatal outcome at this gestation'. What did the APOSTEL 8 trial (atosiban vs placebo at 30–34 weeks) show?",
+qa: "في الأسبوع 31، لدى امرأة مخاض باكر مهدد مع أغشية سليمة. تلقت الكورتيكوستيرويدات والتقلصات مستمرة. يقترح طبيب مقيم الأتوسيبان \"لأنه يحسن نتائج المولود بهذا العمر الحملي\". ماذا أظهرت تجربة APOSTEL 8 (الأتوسيبان مقابل الدواء الوهمي في الأسابيع 30–34)؟",
 o: ["Atosiban halved adverse perinatal outcomes", "No improvement in perinatal outcome", "Atosiban increased perinatal death", "Atosiban reduced neonatal sepsis only", "It showed benefit only with nifedipine"],
 a: 1,
 r: ["There was no reduction in the composite adverse perinatal outcome.", "Right: APOSTEL 8 randomised women in threatened preterm birth at 30+0–33+6 weeks to atosiban or placebo; there was no difference in the composite adverse perinatal outcome. This supports using tocolysis only for a clear purpose (completing steroids, magnesium or in-utero transfer), especially earlier in pregnancy, rather than routinely at 30–34 weeks.", "No increase in perinatal death was shown.", "No difference in neonatal sepsis was found.", "Combinations of tocolytics were not tested and are not advised."],
@@ -141,6 +155,7 @@ s: "APOSTEL 8: الأتوسيبان بين 30 و34 أسبوعاً لم يحسن 
 },
 {
 q: "A woman's first baby was born by planned caesarean section at 30 weeks because of severe early-onset pre-eclampsia; she was never in labour. She is now 12 weeks pregnant and asks whether she needs cervical length scans and progesterone. What is the most appropriate advice?",
+qa: "وُلد طفل امرأة الأول بقيصرية مخططة في الأسبوع 30 بسبب ما قبل الإرجاج الشديد باكر البدء؛ ولم تدخل المخاض قط. هي الآن حامل في الأسبوع 12 وتسأل هل تحتاج تصويراً لطول العنق وبروجسترون. ما النصيحة الأنسب؟",
 o: ["Cervical scans from 16 weeks and vaginal progesterone", "Aspirin 75–150 mg; no routine cervical surveillance", "History-indicated cerclage at 12–14 weeks", "Progesterone from 16 to 34 weeks without scans", "Weekly fetal fibronectin from 22 weeks"],
 a: 1,
 r: ["Cervical surveillance and progesterone are for women with a previous spontaneous preterm birth or mid-trimester loss.", "Right: NICE advice on progesterone and cerclage applies to a history of spontaneous preterm birth or mid-trimester loss (or a short cervix). A medically indicated preterm birth for pre-eclampsia is not a reason for cervical surveillance. Her main risk is recurrent pre-eclampsia (up to about 1 in 3 after birth at 28–34 weeks), so aspirin 75–150 mg nightly from 12 weeks is advised, with BP monitoring and growth surveillance.", "History-indicated cerclage is for three or more previous preterm births or mid-trimester losses.", "Progesterone is not indicated without a history of spontaneous preterm birth or a short cervix.", "Fetal fibronectin is used in symptomatic women, not as routine screening."],

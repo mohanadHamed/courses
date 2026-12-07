@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-01", [
 {
 q: "A 16-year-old has primary amenorrhoea. She has normal breast development, scanty pubic and axillary hair, a blind-ending short vagina and no uterus on ultrasound. Serum testosterone is in the male range. Which statement about her management is most accurate?",
+qa: "فتاة عمرها 16 عاماً لديها انقطاع طمث أولي. نمو الثديين طبيعي، وشعر العانة والإبط قليل، والمهبل قصير مسدود النهاية، ولا يظهر رحم بالأمواج فوق الصوتية. التستوستيرون في المصل ضمن المدى الذكري. أي العبارات التالية حول تدبيرها هي الأدق؟",
 o: ["The diagnosis is MRKH syndrome; check renal tract anatomy and start dilators", "Karyotype; if 46,XY, gonadectomy can usually be deferred until after puberty", "Immediate gonadectomy is needed because of a 30% childhood malignancy risk", "Testosterone replacement is indicated to complete her development", "She should be told she is male and offered gender reassignment surgery"],
 a: 1,
 r: ["MRKH has normal female hair distribution and female-range testosterone.", "Right: complete androgen insensitivity syndrome (46,XY, testes, end-organ resistance). Germ cell tumour risk is low before puberty, so many centres defer gonadectomy to allow spontaneous puberty, then offer oestrogen replacement; some women retain gonads with surveillance. Management is by a specialist MDT with psychological support.", "Childhood malignancy risk is low; the risk rises with age in adulthood.", "She cannot respond to androgens; oestrogen is the replacement hormone after gonadectomy.", "Gender identity is female; disclosure must be sensitive and supported by the MDT."],
@@ -11,6 +12,7 @@ s: "انقطاع طمث أولي + ثدي طبيعي + شعر قليل + لا ر
 },
 {
 q: "A 17-year-old with MRKH syndrome (46,XX, absent uterus, normal ovaries) asks how her shortened vagina can be treated. What is the recommended first-line option?",
+qa: "فتاة عمرها 17 عاماً مصابة بمتلازمة MRKH (46,XX، غياب الرحم، مبيضان طبيعيان) تسأل كيف يمكن علاج مهبلها القصير. ما الخيار الموصى به كخط أول؟",
 o: ["Vecchietti procedure as primary treatment", "Supervised self-dilation with graduated vaginal dilators", "McIndoe vaginoplasty with a split-skin graft", "Bowel vaginoplasty using a sigmoid colon segment, performed in adolescence before sexual activity", "No treatment until she is married"],
 a: 1,
 r: ["Surgical options are second-line.", "Right: dilator therapy, taught and supported by a specialist nurse and psychologist, is first-line and successful in most women; surgery is reserved for failure. Renal tract imaging is needed (renal agenesis in about 30%), and skeletal anomalies are also associated.", "Second-line; risk of graft contracture.", "Reserved for selected cases.", "Treatment timing is the woman's choice when she is emotionally ready; delaying advice is not appropriate."],
@@ -21,6 +23,7 @@ s: "MRKH → الموسعات المهبلية خط أول + تصوير الكل
 },
 {
 q: "A 14-year-old, 18 months after menarche, has cycles every 40 days and mild acne. Her mother has PCOS and requests an ultrasound to diagnose it. What does the 2023 International PCOS guideline advise?",
+qa: "فتاة عمرها 14 عاماً، بعد 18 شهراً من الحيضة الأولى، دوراتها كل 40 يوماً ولديها حب شباب خفيف. والدتها مصابة بتكيس المبايض (PCOS) وتطلب تصويراً بالأمواج فوق الصوتية لتشخيصه. بماذا ينصح الدليل الدولي لتكيس المبايض لعام 2023؟",
 o: ["Ultrasound is diagnostic if there are ≥20 follicles per ovary", "Ultrasound is not used for diagnosis within 8 years of menarche", "Serum AMH is diagnostic in adolescents", "She meets Rotterdam criteria and needs metformin", "Diagnose PCOS on the family history and acne together, then start a combined pill and spironolactone"],
 a: 1,
 r: ["Multifollicular ovaries are normal in adolescence.", "Right: in adolescents, both ovulatory dysfunction and hyperandrogenism are required; ultrasound and AMH are not used within 8 years of menarche. Cycles of 21–45 days are normal 1–3 years after menarche. Girls with features can be labelled 'at increased risk' and reassessed.", "AMH is not recommended for diagnosis in adolescents.", "She does not meet adolescent criteria.", "Family history and mild acne do not establish the diagnosis."],
@@ -31,6 +34,7 @@ s: "مراهقة: لا أمواج ولا AMH لتشخيص تكيس المباي�
 },
 {
 q: "A 29-year-old with anovulatory PCOS (BMI 27 kg/m²) has been trying to conceive for 18 months. Her tubes are patent and her partner's semen analysis is normal. Which is the recommended first-line pharmacological ovulation induction according to the 2023 International PCOS guideline?",
+qa: "امرأة عمرها 29 عاماً مصابة بتكيس المبايض مع انعدام الإباضة (مؤشر كتلة الجسم 27 كغ/م²) تحاول الحمل منذ 18 شهراً. البوقان سالكان وتحليل السائل المنوي للزوج طبيعي. ما العلاج الدوائي الموصى به كخط أول لتحريض الإباضة وفق الدليل الدولي لتكيس المبايض لعام 2023؟",
 o: ["Clomifene citrate 50 mg days 2–6", "Letrozole, an aromatase inhibitor", "Metformin alone for 6 months", "Gonadotrophins with timed intercourse", "Laparoscopic ovarian drilling before any medical treatment, to restore spontaneous ovulation"],
 a: 1,
 r: ["Clomifene is an alternative but less effective for live birth than letrozole.", "Right: letrozole gives higher ovulation and live birth rates than clomifene with fewer multiple pregnancies; it is off-label in many countries, which should be discussed. NICE CG156 (2013) still lists clomifene or metformin.", "Less effective than letrozole; may be added in women with higher BMI.", "Second-line, with risk of OHSS and multiple pregnancy.", "Second-line, usually for clomifene/letrozole resistance."],
@@ -41,6 +45,7 @@ s: "تحريض الإباضة في تكيس المبايض: الليتروزول
 },
 {
 q: "A 30-year-old with regular cycles and no galactorrhoea has a prolactin of 1,100 mU/L on a test done for tiredness. Pregnancy and hypothyroidism have been excluded, and she takes no medication. What is the most appropriate next step?",
+qa: "امرأة عمرها 30 عاماً دوراتها منتظمة ولا يوجد ثر حليب، ظهر لديها برولاكتين 1,100 mU/L في تحليل أُجري بسبب التعب. استُبعد الحمل وقصور الدرق، ولا تتناول أي دواء. ما الخطوة التالية الأنسب؟",
 o: ["MRI pituitary immediately", "Measure macroprolactin", "Start cabergoline 250 µg twice weekly", "Visual field assessment", "Repeat with formal 24-hour sampling, then refer to neurosurgery if still raised above 1,000 mU/L"],
 a: 1,
 r: ["Investigation of a mildly raised prolactin in an asymptomatic woman starts with excluding macroprolactin.", "Right: macroprolactin (prolactin–IgG complexes) is biologically inactive, causes no symptoms and accounts for a large proportion of asymptomatic hyperprolactinaemia; it is detected by polyethylene glycol precipitation.", "Treatment is not indicated without confirming true hyperprolactinaemia.", "Not indicated at this level without a known macroadenoma.", "Not a recognised approach."],
@@ -51,6 +56,7 @@ s: "برولاكتين مرتفع قليلاً دون أعراض → قيسي ا
 },
 {
 q: "A 34-year-old has had amenorrhoea for 6 months. FSH is 68 IU/L and 72 IU/L, 4 weeks apart; oestradiol is low. Which investigations are recommended by ESHRE to establish the cause of her premature ovarian insufficiency?",
+qa: "امرأة عمرها 34 عاماً لديها انقطاع طمث منذ 6 أشهر. FSH بقيمة 68 IU/L ثم 72 IU/L بفاصل 4 أسابيع؛ والإستراديول منخفض. ما الاستقصاءات التي توصي بها ESHRE لمعرفة سبب قصور المبيض المبكر لديها؟",
 o: ["Ovarian biopsy and ovarian antibodies", "Karyotype, FMR1 premutation testing, and 21-hydroxylase and thyroid antibodies", "AMH alone, which is sufficient for diagnosis and cause", "Pelvic MRI and CA-125", "Pituitary MRI"],
 a: 1,
 r: ["Neither is recommended; ovarian antibodies are unreliable.", "Right: chromosomal analysis (e.g. Turner mosaicism, X deletions) and FMR1 premutation (fragile X carriers; implications for relatives) are recommended; autoimmune screening with adrenal (21-hydroxylase) and thyroid (TPO) antibodies; adrenal antibodies positive → refer to exclude Addison's disease.", "AMH is not required for diagnosis and does not determine the cause.", "Not indicated.", "Elevated FSH indicates ovarian, not pituitary, failure."],
@@ -61,6 +67,7 @@ s: "قصور المبيض المبكر → نمط نووي + طفرة FMR1 + أ�
 },
 {
 q: "A 26-year-old marathon runner with a BMI of 17.5 kg/m² has had amenorrhoea for a year. FSH, LH and oestradiol are all low, and prolactin and TSH are normal. She wants to conceive now. Which statement about ovulation induction is correct?",
+qa: "عدّاءة ماراثون عمرها 26 عاماً ومؤشر كتلة جسمها 17.5 كغ/م² لديها انقطاع طمث منذ سنة. FSH وLH والإستراديول كلها منخفضة، والبرولاكتين وTSH طبيعيان. تريد الحمل الآن. أي عبارة عن تحريض الإباضة صحيحة؟",
 o: ["Clomifene is first-line, as it acts on the hypothalamus", "Pulsatile GnRH or gonadotrophins with LH activity are effective", "Letrozole is first-line in hypogonadotrophic hypogonadism", "Metformin will restore ovulation", "Recombinant FSH alone, without any LH activity, is the preferred gonadotrophin for this group of women"],
 a: 1,
 r: ["Clomifene and letrozole need an intact hypothalamic–pituitary axis producing endogenous oestrogen; they are ineffective here.", "Right: in hypogonadotrophic hypogonadism, pulsatile GnRH (physiological, low multiple rate) or gonadotrophins containing LH (hMG) induce ovulation. Weight gain and reduced exercise should come first, because low BMI raises pregnancy risks.", "Ineffective without endogenous oestrogen.", "Not effective in hypothalamic amenorrhoea.", "LH is needed for adequate oestradiol production; FSH alone gives poor follicular development."],
@@ -71,6 +78,7 @@ s: "انقطاع طمث وطائي ونقص منشطات → GnRH نبضي أو 
 },
 {
 q: "A 23-year-old from a consanguineous family has hirsutism and irregular cycles. Early follicular 17-hydroxyprogesterone is 12 nmol/L. What is the most appropriate next step?",
+qa: "امرأة عمرها 23 عاماً من عائلة فيها زواج أقارب لديها شعرانية ودورات غير منتظمة. قيمة 17-هيدروكسي بروجسترون في بداية الطور الجريبي 12 nmol/L. ما الخطوة التالية الأنسب؟",
 o: ["Diagnose PCOS and start the combined pill", "ACTH (Synacthen) stimulation test measuring 17-OHP", "Dexamethasone suppression test", "Adrenal CT to exclude carcinoma", "Start lifelong hydrocortisone and fludrocortisone immediately, without further testing"],
 a: 1,
 r: ["A raised 17-OHP suggests non-classic CAH, which must be confirmed.", "Right: non-classic congenital adrenal hyperplasia (21-hydroxylase deficiency) is confirmed by a stimulated 17-OHP (genotyping where available). It is more common in consanguineous populations; carrier testing of the partner helps assess the risk of classic CAH in offspring.", "Used for Cushing's syndrome.", "Not indicated with this pattern.", "Non-classic CAH rarely needs mineralocorticoid; glucocorticoids are used selectively (e.g. for fertility)."],
@@ -81,6 +89,7 @@ s: "شعرانية + 17-OHP مرتفع → اختبار تحفيز ACTH لتأك
 },
 {
 q: "A 38-year-old has developed rapidly progressive hirsutism, deepening of the voice and clitoromegaly over 6 months. Serum testosterone is 7.8 nmol/L and DHEAS is normal. What is the most likely source and next investigation?",
+qa: "امرأة عمرها 38 عاماً ظهرت لديها خلال 6 أشهر شعرانية متسارعة وخشونة في الصوت وتضخم في البظر. التستوستيرون في المصل 7.8 nmol/L وDHEAS طبيعي. ما المصدر الأرجح وما الاستقصاء التالي؟",
 o: ["Adrenal carcinoma; adrenal CT", "Ovarian androgen-secreting tumour; transvaginal ultrasound or pelvic MRI", "PCOS; start a combined pill and review in 6 months", "Non-classic CAH; Synacthen test", "Idiopathic hirsutism, which is common in her ethnic group; reassure her and offer laser hair removal"],
 a: 1,
 r: ["Adrenal tumours usually raise DHEAS markedly.", "Right: virilisation with testosterone >5 nmol/L (or more than twice the upper limit) and normal DHEAS suggests an ovarian source—e.g. Sertoli–Leydig cell tumour (younger women) or hilus cell tumour or stromal hyperthecosis (postmenopausal). Image the ovaries; selective venous sampling is rarely needed.", "Virilisation and rapid onset are red flags; PCOS does not cause this.", "Would not usually cause rapid virilisation at 38.", "Virilisation is never idiopathic."],
@@ -91,6 +100,7 @@ s: "تذكير سريع + تستوستيرون >5 + DHEAS طبيعي → ورم 
 },
 {
 q: "A term newborn has atypical genitalia: a phallus of 1.8 cm, fused labioscrotal folds and no palpable gonads. What is the most urgent priority?",
+qa: "مولود في تمام الحمل لديه أعضاء تناسلية غير نمطية: قضيب/بظر بطول 1.8 سم، وطيات شفرية صفنية ملتحمة، ولا تُجس غدد تناسلية. ما الأولوية الأكثر إلحاحاً؟",
 o: ["Assign male sex because of the phallus length", "Check electrolytes and 17-OHP to exclude salt-wasting CAH", "Pelvic MRI under general anaesthesia within 24 hours", "Early genital surgery within the first week to reduce parental distress", "Register the baby's sex as female and arrange follow-up at 6 months"],
 a: 1,
 r: ["Sex should not be assigned before specialist MDT evaluation.", "Right: with impalpable gonads, the commonest cause is 46,XX CAH; salt-wasting crisis (hyponatraemia, hyperkalaemia, hypoglycaemia) typically occurs at 1–3 weeks and can be fatal. Arrange karyotype/rapid SRY testing, pelvic ultrasound and specialist DSD MDT review; defer sex assignment.", "Ultrasound is the first imaging test.", "Irreversible surgery should not be rushed.", "Premature; delays urgent evaluation."],
@@ -101,6 +111,7 @@ s: "أعضاء ملتبسة وغدد غير مجسوسة → شوارد و17-OHP
 },
 {
 q: "A 27-year-old with mosaic Turner syndrome (45,X/46,XX) has a spontaneous pregnancy at 6 weeks. Which assessment is most important for her safety?",
+qa: "امرأة عمرها 27 عاماً مصابة بمتلازمة تيرنر الفسيفسائية (45,X/46,XX) لديها حمل عفوي بعمر 6 أسابيع. أي تقييم هو الأهم لسلامتها؟",
 o: ["Early glucose tolerance test", "Cardiology review with aortic imaging and aortic size index", "Thyroid antibodies only", "Bone density scan", "Renal ultrasound only, because horseshoe kidney is the main cause of maternal death"],
 a: 1,
 r: ["GDM screening is relevant but not the main safety issue.", "Right: women with Turner syndrome have a high risk of aortic dissection in pregnancy (bicuspid valve, coarctation, aortic dilatation, hypertension). Cardiac MRI and an aortic size index (≥2.0–2.5 cm/m² is high risk) guide counselling; strict BP control and specialist care are needed.", "Hypothyroidism is common and should be checked, but it is not the main safety concern.", "Not a pregnancy priority.", "Renal anomalies occur but are not the main cause of death."],
@@ -111,6 +122,7 @@ s: "تيرنر وحامل → تقييم قلبي وتصوير الأبهر (خ�
 },
 {
 q: "A 31-year-old has had amenorrhoea since a surgical evacuation for retained products after a miscarriage 8 months ago. FSH, LH, prolactin and TSH are normal, and there is no withdrawal bleed after a combined oestrogen and progestogen challenge. What is the most appropriate investigation?",
+qa: "امرأة عمرها 31 عاماً لديها انقطاع طمث منذ تفريغ جراحي لبقايا الحمل بعد إجهاض قبل 8 أشهر. FSH وLH والبرولاكتين وTSH طبيعية، ولا يحدث نزف سحب بعد اختبار التحدي بالإستروجين والبروجستوجين معاً. ما الاستقصاء الأنسب؟",
 o: ["Pituitary MRI", "Hysteroscopy", "Repeat progestogen challenge with a higher dose", "Laparoscopy and dye test", "Serum AMH and an antral follicle count, to assess ovarian reserve before any intrauterine investigation"],
 a: 1,
 r: ["Normal hormones and no response to oestrogen–progestogen point to an outflow tract cause.", "Right: Asherman syndrome (intrauterine adhesions) after curettage, especially in the postpartum or post-miscarriage uterus. Hysteroscopy is diagnostic and therapeutic (adhesiolysis); post-procedure measures (e.g. oestrogen, intrauterine barriers) are used to reduce re-formation.", "Already failed oestrogen–progestogen challenge.", "Evaluates tubes, not the cavity.", "Ovarian function is normal here."],
@@ -121,6 +133,7 @@ s: "انقطاع طمث بعد تجريف مع هرمونات طبيعية → �
 },
 {
 q: "A 17-year-old has primary amenorrhoea and absent breast development. FSH and LH are low, and she cannot identify common smells. MRI shows hypoplastic olfactory bulbs. What is the underlying mechanism?",
+qa: "فتاة عمرها 17 عاماً لديها انقطاع طمث أولي وغياب نمو الثديين. FSH وLH منخفضان، ولا تستطيع تمييز الروائح الشائعة. يُظهر الرنين المغناطيسي نقص تنسج البصلتين الشميتين. ما الآلية المسببة؟",
 o: ["Resistance of the ovaries to gonadotrophins", "Failure of GnRH neurons to migrate from the olfactory placode", "Prolactin-secreting pituitary microadenoma", "Absence of the X chromosome in all cell lines", "Excess androgen production by the adrenal cortex causing negative feedback on the hypothalamus"],
 a: 1,
 r: ["Would cause high FSH (hypergonadotrophic).", "Right: Kallmann syndrome—GnRH neurons and olfactory neurons share an embryological origin; failure of migration causes hypogonadotrophic hypogonadism with anosmia. Puberty is induced with gradually increasing oestrogen; fertility with pulsatile GnRH or gonadotrophins.", "Would cause raised prolactin, not anosmia.", "Turner syndrome causes raised FSH.", "Not the mechanism."],
@@ -131,6 +144,7 @@ s: "انقطاع طمث أولي + فقد الشم + منشطات منخفضة �
 },
 {
 q: "A 35-year-old with PCOS has 2–3 periods a year and does not want hormonal contraception or pregnancy now. Endometrial thickness is 7 mm. According to RCOG GTG 33, how should her endometrial cancer risk be managed?",
+qa: "امرأة عمرها 35 عاماً مصابة بتكيس المبايض تأتيها الدورة 2–3 مرات في السنة ولا تريد مانع حمل هرمونياً ولا الحمل حالياً. سماكة بطانة الرحم 7 مم. وفق إرشاد RCOG GTG 33، كيف يُدار خطر سرطان بطانة الرحم لديها؟",
 o: ["No action unless she has postmenopausal bleeding", "Induce a withdrawal bleed with a progestogen at least every 3–4 months", "Annual endometrial biopsy for all women with PCOS", "Hysterectomy after completion of her family", "Metformin alone is sufficient endometrial protection, so no progestogen or ultrasound monitoring is needed"],
 a: 1,
 r: ["Chronic anovulation exposes the endometrium to unopposed oestrogen.", "Right: induce withdrawal bleeds at least every 3–4 months with cyclical progestogens; alternatives are a COC or an LNG-IUS. Assess the endometrium (ultrasound ± biopsy) if amenorrhoea is prolonged with a thickened endometrium, or with abnormal bleeding.", "Not recommended as routine.", "Excessive.", "Metformin is not a substitute for progestogen protection."],

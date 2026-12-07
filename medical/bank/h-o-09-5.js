@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-09", [
 {
 q: "Two hours after a caesarean section in which the uterine incision extended laterally on the left, a woman has a pulse of 128 bpm and BP 84/50 mmHg. Vaginal loss is minimal and the uterus is firm but pushed to the right by a tender left-sided mass. After resuscitation she stabilises. What is the most likely diagnosis and next step?",
+qa: "بعد ساعتين من قيصرية امتد فيها شق الرحم جانبياً إلى اليسار، نبض امرأة 128 bpm والضغط 84/50 mmHg. الفقدان المهبلي قليل والرحم متماسك لكنه مدفوع إلى اليمين بكتلة مؤلمة في الجهة اليسرى. بعد الإنعاش استقرت. ما التشخيص الأرجح والخطوة التالية؟",
 o: ["Uterine atony; give carboprost and start an oxytocin infusion", "Broad ligament haematoma; CT, then embolise", "Pulmonary embolism; start therapeutic LMWH", "Ovarian torsion", "Bladder injury; insert a catheter and observe"],
 a: 1,
 r: ["The uterus is firm and vaginal loss is minimal.", "Right: a lateral extension of the uterine incision (or a deep vaginal or cervical tear) can bleed into the broad ligament, forming a haematoma that may spread into the retroperitoneum. Shock is out of proportion to visible loss, and the uterus is displaced away from the mass. In a woman who stabilises with resuscitation, CT angiography identifies active bleeding, and interventional radiology embolisation is effective. Laparotomy is needed if she remains unstable or IR is unavailable.", "PE does not cause a lateral pelvic mass with haemorrhagic shock.", "Ovarian torsion does not explain postoperative haemorrhagic shock.", "Bladder injury does not cause this picture."],
@@ -11,6 +12,7 @@ s: "صدمة بعد القيصرية مع رحم متماسك مزاح وكتل�
 },
 {
 q: "A hospital introduces annual multiprofessional, in-house obstetric emergency training (PROMPT) for all maternity staff, including shoulder dystocia drills. What has been shown to follow this kind of training?",
+qa: "يُدخل مستشفى تدريباً سنوياً متعدد المهن داخل المستشفى على طوارئ التوليد (PROMPT) لكل طاقم الأمومة، يشمل تمارين عسر ولادة الكتف. ما الذي ثبت أنه يتبع هذا النوع من التدريب؟",
 o: ["No change in clinical outcomes, only staff confidence", "Fewer low Apgars, HIE and plexus injuries", "More caesarean sections for shoulder dystocia", "Higher costs only", "A fall in maternal mortality within the first year"],
 a: 1,
 r: ["Training has been linked to measurable clinical improvements.", "Right: after PROMPT training was introduced in Bristol (Draycott and colleagues), 5-minute Apgar scores below 7 and hypoxic–ischaemic encephalopathy fell, and brachial plexus injury after shoulder dystocia fell from about 7% to 2%. Similar improvements have been reported in other countries. Effective training is multiprofessional, held in the unit, and repeated regularly.", "Caesarean rates for shoulder dystocia did not rise.", "Benefits outweighed costs in later analyses.", "Maternal mortality is too rare to show such an early change."],
@@ -21,6 +23,7 @@ s: "تدريب PROMPT متعدد التخصصات في الوحدة: أبغار 
 },
 {
 q: "A woman in labour at 39 weeks needs a category 1 caesarean section under general anaesthesia for prolonged fetal bradycardia. She ate a meal 3 hours ago. Which measure best reduces the risk of aspiration pneumonitis?",
+qa: "امرأة في المخاض في الأسبوع 39 تحتاج قيصرية من الفئة 1 تحت التخدير العام بسبب بطء قلب جنيني مديد. تناولت وجبة قبل 3 ساعات. أي إجراء يُنقص خطر ذات الرئة الاستنشاقية أكثر؟",
 o: ["Insert a nasogastric tube and empty the stomach before every GA", "Antacid plus acid suppression; RSI", "IV metoclopramide alone, given after intubation", "Delay surgery", "Use a supraglottic airway instead of intubation"],
 a: 1,
 r: ["Routine gastric emptying with a tube is not standard and delays surgery.", "Right: pregnant women have delayed gastric emptying in labour (especially after opioids), reduced lower oesophageal sphincter tone and a raised intragastric pressure. Before GA, 30 mL of 0.3 M sodium citrate is given to neutralise acid, with an IV H2-receptor antagonist or proton pump inhibitor (ideally given earlier, as it takes time to act), followed by rapid sequence induction and tracheal intubation. Regional anaesthesia is preferred whenever it is possible.", "Metoclopramide given after intubation is too late and is not enough alone.", "A category 1 caesarean cannot wait for fasting.", "A supraglottic airway is a rescue device after failed intubation, not first-line."],
@@ -31,6 +34,7 @@ s: "تخدير عام لقيصرية طارئة: سترات الصوديوم و�
 },
 {
 q: "Five days after birth, a woman with endometritis is hypotensive (BP 78/40 mmHg, MAP 53 mmHg) despite 30 mL/kg of IV crystalloid. Her lactate is 5.1 mmol/L. Broad-spectrum antibiotics were given within the first hour. What is the most appropriate next step?",
+qa: "بعد خمسة أيام من الولادة، امرأة مصابة بالتهاب بطانة الرحم منخفضة الضغط (الضغط 78/40 mmHg، الضغط الشرياني الوسطي 53 mmHg) رغم 30 mL/kg من المحاليل البلورية الوريدية. اللاكتات 5.1 mmol/L. أُعطيت مضادات حيوية واسعة الطيف في الساعة الأولى. ما الخطوة التالية الأنسب؟",
 o: ["Give another 3 litres of crystalloid before any vasopressor", "Noradrenaline to MAP ≥65; source control", "IV hydrocortisone as the first vasoactive measure", "Albumin", "Repeat the lactate in 6 hours, then decide"],
 a: 1,
 r: ["Further large volumes risk pulmonary oedema, to which postpartum women are prone.", "Right: hypotension persisting after initial fluid resuscitation means septic shock. Surviving Sepsis and RCOG guidance advise starting noradrenaline (peripherally at first if needed, then via a central line) to target a MAP of at least 65 mmHg, with critical care involvement. Source control is essential: imaging and evacuation of retained products, drainage of collections or, rarely, hysterectomy.", "Hydrocortisone is added for refractory shock on vasopressors, not used first.", "Albumin is not first-line here.", "Waiting 6 hours delays treatment of shock."],
@@ -41,6 +45,7 @@ s: "صدمة إنتانية بعد الولادة رغم 30 مل/كغ سوائل
 },
 {
 q: "Shoulder dystocia has lasted 6 minutes. McRoberts' manoeuvre, suprapubic pressure, delivery of the posterior arm, internal rotational manoeuvres and the all-fours position have all failed. What is the next step according to RCOG Green-top Guideline 42?",
+qa: "استمر عسر ولادة الكتف 6 دقائق. فشلت مناورة McRoberts، والضغط فوق العانة، وإخراج الذراع الخلفية، والمناورات الدورانية الداخلية ووضعية الأطراف الأربعة كلها. ما الخطوة التالية حسب RCOG Green-top Guideline 42؟",
 o: ["Repeat strong traction on the head with fundal pressure", "Third-line: cleidotomy, symphysiotomy or Zavanelli", "Await further maternal pushing efforts", "Episiotomy", "Ventouse on the head to add traction"],
 a: 1,
 r: ["Excessive traction and fundal pressure increase brachial plexus injury and uterine rupture.", "Right: when first- and second-line manoeuvres fail, RCOG lists third-line options: cleidotomy (division of the fetal clavicle), symphysiotomy, and the Zavanelli manoeuvre (replacing the head into the vagina, followed by caesarean section). The choice depends on the operator's experience. Posterior axillary sling traction is another described technique. Neonatal outcomes worsen as the head-to-body interval lengthens.", "Waiting for pushing alone will not release an impacted shoulder.", "Episiotomy only makes room for internal manoeuvres; it does not release the shoulder.", "Ventouse traction has no role in shoulder dystocia."],
@@ -51,6 +56,7 @@ s: "عسر ولادة الكتف بعد فشل الخطين الأول والث�
 },
 {
 q: "Two hours after a caesarean section, a woman with type 1 diabetes becomes sweaty, confused and drowsy. Her capillary glucose is 1.8 mmol/L. Her variable-rate insulin infusion is still running at the antenatal rate, and she received her usual long-acting insulin last night. She has IV access. What is the most appropriate immediate treatment?",
+qa: "بعد ساعتين من قيصرية، تصبح امرأة مصابة بالسكري من النوع 1 متعرقة ومشوشة وناعسة. سكر الدم الشعري 1.8 mmol/L. ما زال تسريب الإنسولين متغير المعدل يعمل بمعدل ما قبل الولادة، وتلقت إنسولينها طويل المفعول المعتاد الليلة الماضية. لديها خط وريدي. ما العلاج الفوري الأنسب؟",
 o: ["Oral glucose gel, then recheck in an hour", "IV 10% glucose, stop insulin, recheck", "IM glucagon 1 mg as first-line, as she has IV access", "Hydrocortisone", "Continue insulin and increase the glucose infusion rate only"],
 a: 1,
 r: ["Oral treatment is unsafe in a drowsy, confused woman.", "Right: insulin requirements fall sharply as soon as the placenta is delivered, and insulin infusions must be reduced (often halved) after birth. Severe hypoglycaemia with impaired consciousness is treated with IV glucose (for example 150–200 mL of 10% glucose over about 15 minutes), stopping or reducing the insulin infusion, and rechecking glucose after 10–15 minutes. Glucagon IM is for when there is no IV access. The regimen is then revised to pre-pregnancy or lower doses.", "Glucagon is used when IV access is not available.", "Hydrocortisone does not treat insulin-induced hypoglycaemia.", "Continuing the antenatal insulin rate risks recurrence."],
@@ -61,6 +67,7 @@ s: "نقص سكر شديد بعد الولادة في سكري النوع 1: غ�
 },
 {
 q: "Three days after a difficult repeat caesarean section with extensive adhesiolysis, a woman has increasing abdominal pain and distension, a fever of 38.4 °C, a pulse of 120 bpm and a CRP that has risen to 310 mg/L. CT shows free fluid, a large volume of free gas and extravasated oral contrast. What is the most appropriate management?",
+qa: "بعد ثلاثة أيام من قيصرية متكررة صعبة مع فك التصاقات واسع، لدى امرأة ألم وانتفاخ بطني متزايدان، وحرارة 38.4 °C، ونبض 120 bpm وCRP ارتفع إلى 310 mg/L. يُظهر CT سائلاً حراً، وكمية كبيرة من الغاز الحر وتسرب مادة التباين الفموية. ما التدبير الأنسب؟",
 o: ["Conservative care: the free gas is normal 3 days after a laparotomy", "Urgent laparotomy with the general surgical team", "Nasogastric tube and wait for flatus", "Neostigmine", "Ultrasound-guided drainage of the free fluid only"],
 a: 1,
 r: ["Some free gas is normal after laparotomy, but extravasated contrast with sepsis confirms a perforation.", "Right: unrecognised bowel injury after caesarean section (especially after adhesiolysis) often presents on days 2–5 with sepsis, abdominal pain and distension, and the signs can be masked after surgery. A large or increasing volume of free gas, free fluid and contrast leak on CT, with systemic sepsis, need urgent laparotomy with general surgeons, IV antibiotics and resuscitation. Delay increases the risk of death.", "A perforation will not settle with drip and suck.", "Neostigmine is for pseudo-obstruction and is dangerous with perforation.", "Drainage alone does not repair a perforation."],
@@ -71,6 +78,7 @@ s: "إنتان وغاز حر كثير وتسرب تباين بعد قيصرية 
 },
 {
 q: "A para 5 with no previous uterine surgery is on an oxytocin infusion for slow progress at 7 cm. She suddenly has severe abdominal pain, then her contractions stop. The CTG shows a prolonged bradycardia, the presenting part is no longer felt vaginally, and there is haematuria. She is tachycardic. What is the most appropriate management?",
+qa: "امرأة ولدت خمس مرات بلا جراحة رحمية سابقة على تسريب أوكسيتوسين لبطء التقدم بتوسع 7 سم. يصيبها فجأة ألم بطني شديد، ثم تتوقف تقلصاتها. يُظهر CTG بطء قلب مديداً، ولم يعد الجزء المتقدم يُجس مهبلياً، ويوجد بيلة دموية. لديها تسرع قلب. ما التدبير الأنسب؟",
 o: ["Stop oxytocin, give terbutaline and wait 10 minutes for recovery", "Category 1 laparotomy: deliver, then repair or hysterectomy", "Ventouse at 7 cm to deliver quickly", "Ultrasound", "Increase oxytocin to restore contractions"],
 a: 1,
 r: ["The signs point to uterine rupture, which tocolysis will not correct.", "Right: sudden pain, cessation of contractions, loss of station, fetal bradycardia, haematuria and maternal shock indicate uterine rupture. Rupture of an unscarred uterus is rare but more likely with high parity, oxytocin use, obstructed labour and malpresentation. Management is immediate resuscitation and category 1 laparotomy to deliver the baby, then repair of the uterus or hysterectomy depending on the extent of the tear and her stability.", "Instrumental birth is impossible at 7 cm.", "Imaging delays life-saving surgery.", "More oxytocin worsens the rupture."],
@@ -81,6 +89,7 @@ s: "تمزق رحم غير مندب لدى متعددة الولادات على 
 },
 {
 q: "A woman on therapeutic enoxaparin (1 mg/kg twice daily) for a DVT at 36 weeks had her last dose 3 hours ago. She needs a category 1 caesarean section under general anaesthesia for placental abruption. During surgery there is diffuse oozing despite uterotonics. What specific additional measure should be considered?",
+qa: "امرأة على enoxaparin بجرعة علاجية (1 mg/kg مرتين يومياً) لخثار وريدي عميق في الأسبوع 36 أخذت جرعتها الأخيرة قبل 3 ساعات. تحتاج قيصرية من الفئة 1 تحت التخدير العام لانفصال المشيمة. أثناء الجراحة يوجد نزّ منتشر رغم المقبضات الرحمية. أي إجراء إضافي نوعي يجب النظر فيه؟",
 o: ["Vitamin K 10 mg IV, which reverses LMWH within an hour", "IV protamine, which only partly reverses LMWH", "Andexanet alfa as the standard reversal agent", "Desmopressin", "No reversal is possible, so give platelets only"],
 a: 1,
 r: ["Vitamin K reverses warfarin, not LMWH.", "Right: protamine sulfate fully reverses unfractionated heparin but only partly neutralises the anti-Xa activity of LMWH (about 60%). It can be given (about 1 mg per 1 mg of enoxaparin given in the last 8 hours, maximum 50 mg) when there is bleeding soon after a therapeutic dose. Standard major haemorrhage measures continue, including tranexamic acid, blood products guided by results, and surgical control.", "Andexanet alfa is not the standard agent for LMWH reversal.", "Desmopressin does not reverse LMWH.", "Partial reversal with protamine is possible; platelets alone do not reverse LMWH."],
@@ -91,6 +100,7 @@ s: "نزف أثناء قيصرية بعد جرعة LMWH علاجية قريبة:
 },
 {
 q: "In a rural health centre in Jordan, a woman at 36 weeks has an eclamptic seizure. No infusion pump is available, and transfer to hospital will take 90 minutes. Which magnesium sulfate regimen is most appropriate?",
+qa: "في مركز صحي ريفي في الأردن، امرأة في الأسبوع 36 أصابتها نوبة إرجاج. لا تتوفر مضخة تسريب، والنقل إلى المستشفى يستغرق 90 دقيقة. أي نظام لسلفات المغنيزيوم هو الأنسب؟",
 o: ["No magnesium until arrival at hospital; give diazepam instead", "Pritchard: 4 g IV plus 10 g IM, then 5 g IM 4-hourly", "1 g IV only, repeated if she has another seizure", "Phenytoin", "Oral magnesium oxide until transfer"],
 a: 1,
 r: ["Magnesium is better than diazepam for preventing recurrent seizures and should not be delayed.", "Right: the Pritchard regimen, recommended by WHO when an infusion is not possible, is a loading dose of 4 g IV over 5–20 minutes plus 10 g IM (5 g into each buttock, with lidocaine), then 5 g IM every 4 hours into alternate buttocks for 24 hours, provided the respiratory rate, reflexes and urine output are adequate. Calcium gluconate should travel with her, and BP should be controlled before transfer.", "1 g alone is not an effective loading dose.", "Phenytoin is less effective than magnesium (Collaborative Eclampsia Trial).", "Oral magnesium has no role in eclampsia."],
@@ -101,6 +111,7 @@ s: "ارتعاج دون مضخة تسريب: نظام Pritchard، 4 غ وريد�
 },
 {
 q: "During a major obstetric haemorrhage, a woman has received 6 units of red cells and 4 units of FFP. Her core temperature is now 34.9 °C. Why is correcting this a priority, and how?",
+qa: "أثناء نزف توليدي كبير، تلقت امرأة 6 وحدات من الكريات الحمر و4 وحدات من FFP. حرارتها المركزية الآن 34.9 °C. لماذا يُعد تصحيح ذلك أولوية، وكيف؟",
 o: ["It is not a priority; hypothermia protects the brain in shock", "Hypothermia worsens bleeding: warm her and all fluids and blood", "Hypothermia reduces oxygen demand, so cooling should continue", "Antipyretics", "It mainly matters for wound infection, so treat after the bleeding stops"],
 a: 1,
 r: ["Hypothermia worsens outcome in haemorrhage.", "Right: hypothermia, acidosis and coagulopathy form the 'lethal triad' in massive haemorrhage. Low temperature impairs clotting enzyme and platelet function and reduces citrate metabolism, worsening hypocalcaemia. RCOG advises warming all fluids and blood products through a rapid infuser or warmer and actively warming the woman (for example, with a forced-air blanket), monitoring core temperature and keeping it above 36 °C.", "Therapeutic cooling has no role in haemorrhagic shock.", "Antipyretics are irrelevant.", "Warming is part of resuscitation, not something to do afterwards."],
@@ -111,6 +122,7 @@ s: "انخفاض الحرارة في النزف الغزير جزء من الث�
 },
 {
 q: "A woman who has taken prednisolone 15 mg daily for 2 years for vasculitis stopped it 3 days ago because of vomiting. On day 2 after a caesarean section she is confused and hypotensive (BP 72/40 mmHg), with sodium 126 mmol/L and potassium 5.6 mmol/L. There are no signs of bleeding or sepsis. What is the most appropriate immediate treatment?",
+qa: "امرأة تتناول prednisolone 15 mg يومياً منذ سنتين لالتهاب الأوعية أوقفته قبل 3 أيام بسبب الإقياء. في اليوم 2 بعد القيصرية هي مشوشة ومنخفضة الضغط (الضغط 72/40 mmHg)، مع صوديوم 126 mmol/L وبوتاسيوم 5.6 mmol/L. لا علامات نزف أو إنتان. ما العلاج الفوري الأنسب؟",
 o: ["IV fluids alone, then a synacthen test before any steroid", "IV hydrocortisone 100 mg now, with IV fluids", "Restart oral prednisolone 15 mg tomorrow", "Noradrenaline", "Fludrocortisone 100 µg orally as the main treatment"],
 a: 1,
 r: ["Testing must not delay treatment of a suspected adrenal crisis.", "Right: long-term glucocorticoid treatment suppresses the hypothalamic–pituitary–adrenal axis, so stopping it suddenly, especially at times of stress such as surgery, can cause an adrenal crisis. Hydrocortisone 100 mg IV or IM is given immediately, then 200 mg over 24 hours (infusion or 50 mg 6-hourly), with IV fluid resuscitation and glucose monitoring. The UK joint guidance advises perioperative hydrocortisone cover for women on 5 mg or more of prednisolone for over 4 weeks.", "Oral steroids are not reliable in a vomiting, shocked woman.", "Vasopressors without steroid replacement will not correct an adrenal crisis.", "Fludrocortisone is not needed at high hydrocortisone doses."],
@@ -121,6 +133,7 @@ s: "نوبة كظرية بعد إيقاف بريدنيزولون طويل الأ
 },
 {
 q: "Nine days after an epidural complicated by an accidental dural puncture, a woman's postural headache has become constant and severe. She is now confused and vomiting, with a mild right-sided weakness. She did not have an epidural blood patch. What is the most appropriate next step?",
+qa: "بعد تسعة أيام من تخدير فوق الجافية اختلط بثقب جافية عرضي، أصبح صداع امرأة الوضعي مستمراً وشديداً. هي الآن مشوشة وتتقيأ، مع ضعف خفيف في الجهة اليمنى. لم تُجرَ لها رقعة دم فوق الجافية. ما الخطوة التالية الأنسب؟",
 o: ["Epidural blood patch now, as this is persistent post-dural puncture headache", "Urgent brain imaging (CT or MRI) for subdural haematoma", "Oral caffeine and fluids, then review in 48 hours", "Sumatriptan", "Lumbar puncture to measure the opening pressure"],
 a: 1,
 r: ["A change from a postural to a constant headache with focal signs is not typical PDPH and needs imaging first.", "Right: low CSF pressure after dural puncture can stretch and tear bridging veins, causing a subdural haematoma; cerebral venous sinus thrombosis is another complication. Red flags are a headache that loses its postural nature, confusion, vomiting, seizures or focal signs. Urgent CT or MRI (with venography) is needed, with neurosurgical referral if a haematoma is found.", "Conservative treatment ignores red flags.", "Triptans are not appropriate before excluding a structural cause.", "Lumbar puncture is dangerous with a possible mass lesion."],
@@ -131,6 +144,7 @@ s: "صداع بعد ثقب الجافية أصبح ثابتاً مع تشوش و
 },
 {
 q: "A woman with HIV on darunavir boosted with ritonavir has a postpartum haemorrhage from uterine atony after a vaginal birth. Oxytocin has been given. Which uterotonic should be avoided?",
+qa: "امرأة مصابة بـ HIV على darunavir المعزز بـ ritonavir لديها نزف بعد الولادة من ونى الرحم بعد ولادة مهبلية. أُعطي الأوكسيتوسين. أي مقبض رحمي يجب تجنبه؟",
 o: ["Carboprost, because protease inhibitors block its action", "Ergometrine (risk of severe vasoconstriction)", "Misoprostol, because it interacts with dolutegravir", "Oxytocin", "Tranexamic acid, because it raises the viral load"],
 a: 1,
 r: ["Carboprost can be used if there is no asthma.", "Right: ritonavir and cobicistat strongly inhibit CYP3A4, greatly increasing ergometrine levels and risking ergotism, with severe peripheral and coronary vasoconstriction, ischaemia and hypertension. BHIVA advises avoiding ergometrine in women taking these boosted regimens (and using caution with efavirenz). Oxytocin, carboprost, misoprostol and tranexamic acid can be used.", "Misoprostol has no significant interaction here.", "Oxytocin is first-line and safe.", "Tranexamic acid has no effect on viral load."],
@@ -141,6 +155,7 @@ s: "نزف بعد الولادة لدى امرأة على ريتونافير أ�
 },
 {
 q: "The WOMAN-2 trial randomised women with moderate or severe anaemia (haemoglobin below 100 g/L) giving birth vaginally to tranexamic acid 1 g IV or placebo soon after birth. What did it show?",
+qa: "وزّعت تجربة WOMAN-2 عشوائياً نساءً مصابات بفقر دم متوسط أو شديد (خضاب أقل من 100 g/L) يلدن مهبلياً على حمض الترانيكساميك 1 g وريدياً أو دواء وهمي بعد الولادة بقليل. ماذا أظهرت؟",
 o: ["Prophylactic tranexamic acid halved PPH in anaemic women", "No reduction in clinical PPH", "Tranexamic acid increased thromboembolism", "More deaths", "Benefit only when it was given more than 3 hours after birth"],
 a: 1,
 r: ["There was no meaningful reduction in PPH.", "Right: WOMAN-2 (Lancet 2024), in over 15,000 anaemic women in Pakistan, Nigeria, Tanzania and Zambia, found no reduction in clinically diagnosed postpartum haemorrhage with prophylactic tranexamic acid (about 7% in both groups). This contrasts with the WOMAN trial, in which tranexamic acid given within 3 hours to treat established PPH reduced death from bleeding. The priority for anaemic women remains treating anaemia during pregnancy.", "No increase in thromboembolism was found.", "Mortality was not increased.", "Tranexamic acid is least effective when given late."],

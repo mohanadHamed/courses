@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-04", [
 {
 q: "A 36-year-old had laparoscopic Filshie clip sterilisation 4 years ago. Her period is 2 weeks late and a pregnancy test is positive. She has mild left iliac fossa discomfort and is haemodynamically stable. What is the most appropriate next step?",
+qa: "امرأة عمرها 36 عاماً أُجري لها تعقيم بمشابك Filshie بالمنظار قبل 4 سنوات. تأخرت دورتها أسبوعين واختبار الحمل إيجابي. لديها انزعاج خفيف في الحفرة الحرقفية اليسرى وهي مستقرة الدوران. ما الخطوة التالية الأنسب؟",
 o: ["Reassure her, as pregnancies after sterilisation are almost always intrauterine", "Urgent transvaginal scan, as many such pregnancies are ectopic", "Book a routine dating scan at 12 weeks", "Give methotrexate for a presumed ectopic pregnancy", "Diagnostic laparoscopy today without imaging"],
 a: 1,
 r: ["Sterilisation failure carries a high proportion of ectopic pregnancies; reassurance without imaging is unsafe.", "Right: when sterilisation fails, the pregnancy is often in the tube. In the US CREST study about a third of post-sterilisation pregnancies were ectopic, so the risk is much higher than in other pregnancies. A woman with a positive test after sterilisation needs urgent assessment with transvaginal ultrasound and hCG, even if she is well. Women should be told this when consented for sterilisation.", "Waiting until 12 weeks could miss a tubal rupture.", "Methotrexate needs a diagnosis, or a persisting PUL; it is not given on suspicion alone.", "In a stable woman, ultrasound comes first and may avoid surgery."],
@@ -11,6 +12,7 @@ s: "اختبار حمل إيجابي بعد التعقيم → تصوير مهب
 },
 {
 q: "Four days after an early medical abortion (mifepristone, then vaginal misoprostol) for a serious maternal cardiac condition, a woman has malaise, abdominal pain, vomiting and dizziness. She is afebrile, with a pulse of 130 and BP 80/50 mmHg. Haemoglobin is 175 g/L and white cell count 65 × 10⁹/L; bleeding is minimal. What is the most likely diagnosis and action?",
+qa: "بعد أربعة أيام من إجهاض دوائي مبكر (ميفيبريستون ثم ميزوبروستول مهبلي) بسبب حالة قلبية خطيرة لدى الأم، تشكو امرأة من توعك وألم بطني وإقياء ودوار. لا حرارة لديها، ونبضها 130 وضغطها 80/50 mmHg. الخضاب 175 g/L والكريات البيض 65 × 10⁹/L؛ والنزف قليل. ما التشخيص الأرجح والإجراء؟",
 o: ["Expected after-effects of misoprostol; give analgesia, fluids and review in a week", "Clostridial toxic shock; resuscitation, clindamycin, source control", "Incomplete abortion; give misoprostol again", "Ruptured ectopic pregnancy; laparotomy", "Mifepristone-induced adrenal crisis; give hydrocortisone alone"],
 a: 1,
 r: ["Hypotension with a white cell count of 65 is never an expected after-effect.", "Right: toxic shock from Clostridium sordellii (or C. perfringens) after abortion or birth is rare but often fatal. Typically there is no fever, with tachycardia, hypotension, haemoconcentration (very high haemoglobin from capillary leak) and a marked leukaemoid reaction. She needs immediate resuscitation and critical care, broad-spectrum antibiotics including clindamycin (to reduce toxin production) and urgent source control, with uterine evacuation or hysterectomy if needed.", "Repeating misoprostol does not treat shock, and bleeding is minimal.", "A haemoglobin of 175 g/L is the opposite of haemorrhage.", "Mifepristone does block glucocorticoid receptors, but this picture of capillary leak and leukaemoid reaction is septic."],
@@ -21,6 +23,7 @@ s: "بعد إجهاض دوائي: صدمة بلا حمى + Hb مرتفع + WBC �
 },
 {
 q: "A 30-year-old who weighs 96 kg (BMI 31 kg/m²) asks to use the combined transdermal contraceptive patch because she forgets pills. She has no other risk factors. What is the most appropriate advice?",
+qa: "امرأة عمرها 30 عاماً وزنها 96 كغ (BMI 31 kg/m²) تطلب استخدام اللصاقة الجلدية المانعة للحمل المركبة لأنها تنسى الحبوب. لا عوامل خطورة أخرى لديها. ما النصيحة الأنسب؟",
 o: ["The patch is UKMEC 4 above 90 kg", "Less effective at ≥90 kg; consider another method", "Apply two patches at a time to double the hormone dose", "Weight has no effect on patch effectiveness", "Use it only with condoms throughout"],
 a: 1,
 r: ["Her weight affects effectiveness, not safety category; her BMI of 31 is UKMEC 2.", "Right: FSRH advises that the transdermal patch may be less effective in women weighing 90 kg or more, based on higher failure rates in trials. She should be told this and offered alternatives that do not depend on weight or daily pill-taking, such as an IUD, IUS or implant, or the vaginal ring if she still prefers a combined method.", "Using two patches is unlicensed and would raise oestrogen exposure and VTE risk.", "Trial data show more failures in women weighing 90 kg or more.", "Permanent condom use defeats the purpose; a more reliable method is better."],
@@ -31,6 +34,7 @@ s: "لصقة منع الحمل + وزن ≥90 كغ → فعالية أقل؛ ا�
 },
 {
 q: "A 28-year-old had intrahepatic cholestasis of pregnancy in her last pregnancy. It resolved after birth, and her liver function is now normal. She has never used hormonal contraception and asks for the combined pill. What is her UKMEC category for combined hormonal contraception?",
+qa: "امرأة عمرها 28 عاماً أصيبت بركودة صفراوية داخل الكبد في حملها السابق. زالت بعد الولادة، ووظائف الكبد طبيعية الآن. لم تستخدم مانع حمل هرمونياً قط وتطلب الحبوب المركبة. ما فئتها حسب UKMEC لموانع الحمل الهرمونية المركبة؟",
 o: ["UKMEC 4: unacceptable health risk", "UKMEC 2: advantages generally outweigh risks", "UKMEC 3, as for previous pill-related cholestasis", "UKMEC 1: no restriction at all", "It is undefined; a liver biopsy is needed first"],
 a: 1,
 r: ["Cholestasis is not a UKMEC 4 condition for combined methods.", "Right: under UKMEC, a history of pregnancy-related cholestasis is category 2 for combined hormonal contraception: it may be used, with advice to report itching or jaundice. A history of cholestasis caused by a combined pill is UKMEC 3, because a recurrence is more likely with the same exposure. Progestogen-only methods are UKMEC 1 or 2.", "The UKMEC 3 category applies only to past cholestasis caused by a combined pill, not by pregnancy.", "A history of cholestasis still carries a small risk of recurrence, so it is not category 1.", "There is no indication for liver biopsy with normal liver function."],
@@ -41,6 +45,7 @@ s: "ركود صفراوي حملي سابق → CHC فئة 2؛ ركود سببت
 },
 {
 q: "A 27-year-old with idiopathic pulmonary arterial hypertension takes bosentan and sildenafil. She wants highly effective contraception. Which option is most appropriate?",
+qa: "امرأة عمرها 27 عاماً لديها ارتفاع ضغط شرياني رئوي مجهول السبب وتتناول البوسنتان والسيلدينافيل. تريد مانع حمل عالي الفعالية. أي خيار هو الأنسب؟",
 o: ["Combined pill containing 30 µg ethinylestradiol, with daily aspirin", "An IUS or copper IUD, fitted in hospital with cardiac support", "Desogestrel progestogen-only pill alone", "Etonogestrel implant alone", "Condoms alone"],
 a: 1,
 r: ["Pulmonary arterial hypertension makes combined hormonal contraception UKMEC 4, because of thrombosis risk.", "Right: pregnancy is very dangerous in pulmonary arterial hypertension, and bosentan is teratogenic. Bosentan is also an enzyme inducer, so the pill and the implant may fail. An LNG-IUS or copper IUD is not affected by enzyme induction. Insertion can cause a vasovagal reaction, which can be fatal in pulmonary hypertension, so it should be done in hospital with cardiac and anaesthetic support.", "Bosentan's enzyme induction makes oral progestogen-only pills unreliable.", "Enzyme induction lowers etonogestrel levels, so the implant alone is not reliable enough.", "Condom failure rates are too high where pregnancy is life-threatening and the drug is teratogenic."],
@@ -51,6 +56,7 @@ s: "PAH + بوسنتان → لولب هرموني/نحاسي في المستش�
 },
 {
 q: "A 32-year-old man with a kidney transplant takes mycophenolate mofetil. He and his female partner are not planning a pregnancy yet and ask about contraception. What is the current MHRA advice?",
+qa: "رجل عمره 32 عاماً لديه زرع كلية ويتناول الميكوفينولات موفيتيل. لا يخطط هو وشريكته للحمل بعد ويسألان عن منع الحمل. ما نصيحة MHRA الحالية؟",
 o: ["No precautions; only women taking mycophenolate need contraception", "He or his partner uses contraception during and for 90 days after", "He must stop mycophenolate for 6 months before any intercourse", "His partner must have two highly effective methods at all times", "Vasectomy is advised for men taking mycophenolate"],
 a: 1,
 r: ["Mycophenolate is genotoxic, so MHRA still advises a precaution for men.", "Right: after reviewing the evidence in 2018, MHRA found no clear increase in birth defects when fathers took mycophenolate. Because it is genotoxic, it still advises that either the man or his female partner uses reliable contraception during treatment and for at least 90 days after stopping, and that he does not donate sperm. Women taking mycophenolate need highly effective contraception, ideally two methods, and pregnancy tests.", "Stopping immunosuppression risks graft rejection and is not required.", "Two methods are advised for women who take mycophenolate themselves, not for partners of men taking it.", "Permanent sterilisation is out of proportion to the risk."],
@@ -61,6 +67,7 @@ s: "رجل على ميكوفينولات → منع حمل موثوق (له أو
 },
 {
 q: "A 24-year-old transgender man has taken testosterone injections for 2 years and has had no periods for 18 months. He has penile–vaginal sex with a cisgender man and believes testosterone protects against pregnancy. What is the most appropriate advice?",
+qa: "رجل عابر جنسياً عمره 24 عاماً يتناول حقن التستوستيرون منذ سنتين ولم تأته دورة منذ 18 شهراً. يمارس جماعاً قضيبياً مهبلياً مع رجل ويعتقد أن التستوستيرون يحمي من الحمل. ما النصيحة الأنسب؟",
 o: ["Amenorrhoea on testosterone for over a year means he cannot conceive", "Testosterone is not contraceptive; offer an IUD, implant or DMPA", "The combined pill is the method of choice", "He must stop testosterone before using any contraception", "Only condoms are suitable for people on testosterone"],
 a: 1,
 r: ["Ovulation and pregnancy can occur despite amenorrhoea on testosterone.", "Right: testosterone does not reliably suppress ovulation, and it can virilise a female fetus, so it must not be relied on for contraception. FSRH advises that progestogen-only methods and intrauterine methods (copper IUD, LNG-IUS, implant, DMPA or a progestogen-only pill) are suitable and do not interfere with masculinisation. Oestrogen-containing methods are generally not recommended because they can counteract testosterone.", "Oestrogen may counteract testosterone; combined methods are not usually advised.", "Testosterone can continue with these contraceptive methods.", "Condoms are an option but have higher failure rates; more effective methods should be offered."],
@@ -71,6 +78,7 @@ s: "رجل عابر على تستوستيرون → ليس مانعاً للحم
 },
 {
 q: "A 33-year-old with chronic kidney disease (eGFR 22 mL/min/1.73 m²) takes ramipril. She wants a progestogen-only pill and asks for the drospirenone pill she has read about. What is the most appropriate advice?",
+qa: "امرأة عمرها 33 عاماً لديها مرض كلوي مزمن (eGFR 22 mL/min/1.73 m²) وتتناول الراميبريل. تريد حبوباً بالبروجستيرون فقط وتطلب حبوب الدروسبيرينون التي قرأت عنها. ما النصيحة الأنسب؟",
 o: ["Drospirenone is ideal because it lowers blood pressure", "Avoid drospirenone in severe CKD; use desogestrel", "Use drospirenone, checking potassium once a year", "Any progestogen-only pill is unsuitable in CKD", "She needs combined hormonal contraception instead"],
 a: 1,
 r: ["Its blood pressure effect is small and does not outweigh the hyperkalaemia risk.", "Right: drospirenone has anti-mineralocorticoid activity and can raise potassium. It is contraindicated in severe renal impairment, and the risk is higher with ACE inhibitors or other potassium-sparing drugs. A desogestrel progestogen-only pill (or an IUD, IUS or implant) gives the same contraceptive benefit without this risk. Where drospirenone is used with potassium-raising drugs in milder kidney disease, potassium should be checked during the first cycle.", "In severe renal impairment it is contraindicated, not merely monitored.", "Desogestrel and other progestogen-only methods are suitable in CKD.", "Combined methods are often less suitable in CKD with hypertension or proteinuria."],
@@ -81,6 +89,7 @@ s: "قصور كلوي شديد + مثبط ACE → تجنب حبوب الدروس
 },
 {
 q: "At 18 weeks, a woman with two previous lower-segment caesareans needs a termination because continuing the pregnancy threatens her life. She asks whether a medical method is safe for her. What is the most accurate advice?",
+qa: "في الأسبوع 18، تحتاج امرأة سبق لها عمليتان قيصريتان في القطعة السفلية إلى إنهاء الحمل لأن استمراره يهدد حياتها. تسأل هل الطريقة الدوائية آمنة لها. ما النصيحة الأدق؟",
 o: ["Medical methods are contraindicated; she needs a hysterotomy", "Mifepristone–misoprostol can be used; scar rupture risk is about 0.3%", "Use an oxytocin infusion alone, as prostaglandins are unsafe", "Double the misoprostol dose to shorten labour", "Medical methods are equally safe whatever the number of scars, so no counselling is needed"],
 a: 1,
 r: ["Hysterotomy carries far greater morbidity and is not needed.", "Right: RCOG and NICE support medical abortion with mifepristone and misoprostol after previous caesarean births. The risk of uterine rupture in the second trimester is low, about 0.3%, but she should be counselled about it and monitored for scar pain, bleeding or collapse. Some units use lower or less frequent misoprostol doses in women with scars. Dilatation and evacuation by an experienced surgeon is an alternative.", "Oxytocin alone is much less effective at this gestation, and misoprostol is not contraindicated.", "Higher doses raise rupture risk; if anything, doses are not increased.", "Rupture risk is low but real, so counselling is needed."],
@@ -91,6 +100,7 @@ s: "قيصريتان سابقتان + إجهاض دوائي بالثلث الث�
 },
 {
 q: "A 25-year-old with severe asthma, controlled only with long-term oral prednisolone, had unprotected sex 2 days ago on day 13 of her cycle. Which emergency contraception is most appropriate?",
+qa: "امرأة عمرها 25 عاماً لديها ربو شديد لا يُضبط إلا بالبريدنيزولون الفموي طويل الأمد، مارست جماعاً غير محمي قبل يومين في اليوم 13 من دورتها. أي مانع حمل إسعافي هو الأنسب؟",
 o: ["Ulipristal acetate 30 mg, the most effective oral option", "Copper IUD, or levonorgestrel 1.5 mg if she declines", "Ulipristal acetate 60 mg", "No emergency contraception is needed", "Two combined pills now and two in 12 hours"],
 a: 1,
 r: ["Ulipristal is not recommended in severe asthma that needs oral glucocorticoids.", "Right: ulipristal acetate is a selective progesterone receptor modulator with some anti-glucocorticoid activity. Its licence advises against use in women with severe asthma treated with oral glucocorticoids. A copper IUD is the most effective emergency contraception, especially near ovulation, and levonorgestrel is the oral alternative if she declines it.", "Doubling ulipristal increases anti-glucocorticoid exposure and is not recommended.", "Sex near ovulation carries a real pregnancy risk.", "The Yuzpe method is less effective and causes more vomiting."],
@@ -101,6 +111,7 @@ s: "ربو شديد على بريدنيزولون فموي + طوارئ → لو
 },
 {
 q: "A 29-year-old with a bioprosthetic mitral valve and a past episode of infective endocarditis requests an LNG-IUS. She has no symptoms of pelvic infection. What is the correct approach to antibiotic prophylaxis?",
+qa: "امرأة عمرها 29 عاماً لديها صمام تاجي حيوي ونوبة سابقة من التهاب الشغاف العدوائي تطلب لولباً هرمونياً LNG-IUS. لا أعراض لعدوى حوضية لديها. ما النهج الصحيح للوقاية بالمضادات الحيوية؟",
 o: ["Amoxicillin 2 g orally one hour before the insertion", "No prophylaxis; treat any genital infection first", "IV vancomycin and gentamicin at insertion", "An IUS is contraindicated after endocarditis", "Doxycycline for 7 days after insertion"],
 a: 1,
 r: ["Prophylaxis is not recommended for IUD or IUS insertion, even in high-risk cardiac patients.", "Right: NICE (CG64) and FSRH do not recommend antibiotic prophylaxis against infective endocarditis for gynaecological procedures, including IUD or IUS insertion. Current European guidance also does not recommend it routinely. Any existing genital infection should be tested for and treated before insertion. The LNG-IUS is a good choice in heart disease because it contains no oestrogen.", "Intravenous prophylaxis is not indicated.", "Endocarditis history is not a contraindication to intrauterine contraception.", "Post-insertion antibiotics are not indicated without infection."],
@@ -111,6 +122,7 @@ s: "صمام/سوابق التهاب شغاف + تركيب لولب → لا و�
 },
 {
 q: "A 22-year-old at high risk of HIV wants injectable DMPA but has read that it increases the chance of acquiring HIV. What is the most accurate advice?",
+qa: "امرأة عمرها 22 عاماً معرّضة بشدة لخطر HIV تريد حقن DMPA لكنها قرأت أنها تزيد احتمال الإصابة بـ HIV. ما النصيحة الأدق؟",
 o: ["DMPA is UKMEC 4 for women at high risk of HIV", "No clear rise in HIV risk in a large trial; she can use it", "DMPA triples HIV acquisition, so only the copper IUD is allowed for her", "Use DMPA only if she also takes the combined pill", "Any hormonal contraception doubles HIV risk"],
 a: 1,
 r: ["DMPA is not restricted in this way; it is usable for women at high risk of HIV.", "Right: earlier observational studies suggested a possible link between DMPA and HIV acquisition. The ECHO randomised trial (2019) compared DMPA, the copper IUD and the levonorgestrel implant in African women at high risk and found no substantial difference in HIV incidence. WHO (and UKMEC) therefore allow DMPA for women at high risk of HIV. They should be counselled and offered HIV prevention such as condoms and PrEP.", "ECHO showed no tripling of risk.", "Combining methods is unnecessary.", "There is no good evidence that hormonal contraception doubles HIV risk."],
@@ -121,6 +133,7 @@ s: "DMPA وخطر الإيدز → تجربة ECHO: لا فرق جوهري؛ ي�
 },
 {
 q: "A 37-year-old stopped smoking 20 cigarettes a day 6 months ago. She is otherwise healthy, with a normal BMI and blood pressure, and asks for the combined pill. What is her UKMEC category?",
+qa: "امرأة عمرها 37 عاماً توقفت قبل 6 أشهر عن تدخين 20 سيجارة يومياً. هي سليمة عدا ذلك، وBMI وضغطها طبيعيان، وتطلب الحبوب المركبة. ما فئتها حسب UKMEC؟",
 o: ["UKMEC 4, the same category as for current heavy smokers", "UKMEC 3, as she stopped less than a year ago", "UKMEC 2, as she has stopped smoking", "UKMEC 1", "UKMEC 4 until 5 years after stopping"],
 a: 1,
 r: ["UKMEC 4 applies to women aged 35 or over who currently smoke 15 or more a day.", "Right: for women aged 35 or over, UKMEC grades combined hormonal contraception by smoking status. Current smoking of fewer than 15 a day is UKMEC 3, and 15 or more a day is UKMEC 4. Stopping less than 1 year ago is UKMEC 3, and stopping 1 year or more ago is UKMEC 2. She should be offered a progestogen-only or intrauterine method for now.", "UKMEC 2 applies once she has stopped for at least 1 year.", "Age 35 or over with recent smoking is not unrestricted.", "The cut-off is 1 year, not 5."],
@@ -131,6 +144,7 @@ s: "≥35 سنة وأقلعت عن التدخين منذ <سنة → CHC فئة 
 },
 {
 q: "A 26-year-old with spina bifida uses a wheelchair full-time. She has no history of thrombosis and wants the combined pill for cycle control and contraception. What is the UKMEC category for combined hormonal contraception?",
+qa: "امرأة عمرها 26 عاماً لديها سنسنة مشقوقة وتستخدم كرسياً متحركاً طوال الوقت. لا سوابق خثار لديها وتريد الحبوب المركبة لضبط الدورة ولمنع الحمل. ما فئة UKMEC لموانع الحمل الهرمونية المركبة؟",
 o: ["UKMEC 1, as immobility is irrelevant", "UKMEC 3; prefer progestogen-only methods", "UKMEC 4, as wheelchair use is an absolute contraindication", "UKMEC 2, the same as for a raised BMI", "No category applies until she has thrombophilia testing"],
 a: 1,
 r: ["Immobility raises baseline VTE risk and matters.", "Right: UKMEC classes immobility not related to surgery, such as full-time wheelchair use or debilitating illness, as category 3 for combined hormonal contraception, because oestrogen adds to an already raised VTE risk. Progestogen-only methods (such as the LNG-IUS, implant or desogestrel pill) are preferred and can also help with cycle control.", "It is UKMEC 3, not an absolute contraindication.", "A BMI of 30–34 is UKMEC 2, but immobility is graded higher.", "Thrombophilia screening is not routinely needed before contraception."],
@@ -141,6 +155,7 @@ s: "مستخدمة كرسي متحرك دائماً → CHC فئة 3؛ فضّل 
 },
 {
 q: "A 34-year-old has used the combined pill for 8 years and asks to switch to a desogestrel progestogen-only pill, believing that this will remove any extra breast cancer risk. What is the most accurate advice?",
+qa: "امرأة عمرها 34 عاماً تستخدم الحبوب المركبة منذ 8 سنوات وتطلب التحول إلى حبوب الديسوجيستريل بالبروجستيرون فقط، معتقدة أن ذلك يزيل أي خطر إضافي لسرطان الثدي. ما النصيحة الأدق؟",
 o: ["Correct: progestogen-only pills carry no breast cancer risk", "A similar small rise in risk, which fades after stopping", "Progestogen-only pills carry twice the risk of the combined pill", "All hormonal contraception causes a large, lifelong rise in risk", "Only the LNG-IUS increases breast cancer risk"],
 a: 1,
 r: ["Recent data show a small increase with progestogen-only methods too.", "Right: a 2023 UK study (Fitzpatrick) and meta-analysis found that current or recent use of progestogen-only contraception carries a small relative rise in breast cancer risk (about 20–30%), similar to combined methods. Because baseline risk at this age is low, the absolute excess is small (for 5 years of use from age 35–39, about 265 extra cases per 100,000 users), and the risk falls back within about 10 years of stopping. Switching is not needed for this reason.", "The relative risk is similar, not double.", "The rise is small and not lifelong.", "The small increase is seen across progestogen-only types, not only the LNG-IUS."],

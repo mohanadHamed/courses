@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-09", [
 {
 q: "A 66-year-old has had hysterectomy and BSO for endometrioid endometrial cancer, grade 3, with 30% myometrial invasion, no LVSI and negative sentinel nodes. Molecular testing shows p53-abnormal immunohistochemistry, with no POLE mutation and MMR proficient. What adjuvant treatment do ESGO/ESTRO/ESP guidelines recommend?",
+qa: "امرأة عمرها 66 عاماً أُجري لها استئصال الرحم والملحقات في الجانبين لسرطان بطانة رحم شبيه بالبطانة من الدرجة 3، مع غزو 30% لعضلة الرحم، دون غزو لمفاوي وعائي، والعقد الحارسة سلبية. يُظهر الفحص الجزيئي نمطاً غير طبيعي لـ p53 بالتلوين المناعي، دون طفرة POLE، مع كفاءة إصلاح عدم التطابق (MMR). أي علاج مساعد توصي به إرشادات ESGO/ESTRO/ESP؟",
 o: ["No adjuvant treatment, as the disease is stage IA", "Adjuvant chemotherapy with pelvic radiotherapy", "Vaginal brachytherapy alone", "Maintenance progestogen therapy", "Observation with CA-125 every 3 months"],
 a: 1,
 r: ["Under FIGO 2023, p53-abnormal tumours with any myometrial invasion are upstaged and are high risk.", "Right: p53-abnormal endometrial cancer has the worst prognosis of the molecular groups. When there is myometrial invasion, ESGO/ESTRO/ESP recommend adjuvant chemotherapy with (or without) pelvic radiotherapy, supported by the PORTEC-3 molecular analysis, which showed a large survival benefit of chemoradiation over radiotherapy in p53-abnormal tumours. FIGO 2023 stages this as IICm p53abn.", "Brachytherapy alone undertreats p53-abnormal disease.", "Progestogens have no role in high-grade p53-abnormal tumours.", "Observation is not appropriate for high-risk disease."],
@@ -11,6 +12,7 @@ s: "سرطان بطانة p53 شاذ مع غزو عضلي → كيميائي م�
 },
 {
 q: "A 61-year-old has newly diagnosed stage IIIC2 endometrial cancer that is mismatch repair-deficient (MLH1 promoter hypermethylation). What first-line systemic treatment has shown the greatest survival benefit?",
+qa: "امرأة عمرها 61 عاماً شُخّص لديها حديثاً سرطان بطانة رحم من المرحلة IIIC2 ناقص إصلاح عدم التطابق (فرط مثيلة محفز MLH1). أي علاج جهازي في الخط الأول أظهر أكبر فائدة في البقاء؟",
 o: ["Carboplatin–paclitaxel alone", "Carboplatin–paclitaxel plus a PD-1 inhibitor (e.g. dostarlimab), then maintenance", "Letrozole with abemaciclib", "Medroxyprogesterone acetate alternating with tamoxifen", "Lenvatinib alone"],
 a: 1,
 r: ["Chemotherapy alone is inferior in dMMR disease.", "Right: in primary advanced or recurrent endometrial cancer, RUBY (dostarlimab) and NRG-GY018 (pembrolizumab) showed that adding a PD-1 inhibitor to carboplatin–paclitaxel, followed by maintenance, markedly improved progression-free survival, with the greatest benefit, including overall survival, in MMR-deficient tumours. MLH1 promoter hypermethylation is sporadic, not Lynch syndrome.", "Hormonal combinations are used mainly in low-grade, hormone receptor-positive disease.", "Hormonal therapy is not first line for advanced dMMR disease.", "Lenvatinib is given with pembrolizumab after prior platinum."],
@@ -21,6 +23,7 @@ s: "سرطان بطانة متقدم dMMR → كاربوبلاتين-باكلي�
 },
 {
 q: "A 64-year-old has recurrent MMR-proficient endometrial cancer progressing 8 months after carboplatin–paclitaxel. She is fit. Which treatment improved overall survival compared with physician's choice chemotherapy?",
+qa: "امرأة عمرها 64 عاماً لديها نكس سرطان بطانة رحم كفء لإصلاح عدم التطابق يتقدم بعد 8 أشهر من الكاربوبلاتين والباكليتاكسيل. هي لائقة. أي علاج حسّن البقاء الإجمالي مقارنة بالعلاج الكيميائي الذي يختاره الطبيب؟",
 o: ["Single-agent doxorubicin", "Lenvatinib plus pembrolizumab", "Re-challenge with tamoxifen alone", "Pembrolizumab alone", "Trastuzumab alone"],
 a: 1,
 r: ["Doxorubicin was a comparator and was inferior.", "Right: KEYNOTE-775 showed that lenvatinib plus pembrolizumab improved progression-free and overall survival compared with doxorubicin or weekly paclitaxel in advanced endometrial cancer after prior platinum, including in MMR-proficient tumours. Toxicities such as hypertension, hypothyroidism and fatigue are common.", "Hormonal therapy suits low-grade, receptor-positive disease and was not the tested intervention.", "Single-agent PD-1 inhibitors work mainly in MMR-deficient tumours.", "Trastuzumab is used with chemotherapy in HER2-positive serous carcinoma."],
@@ -31,6 +34,7 @@ s: "سرطان بطانة ناكس pMMR بعد البلاتين → لينفات
 },
 {
 q: "Hysterectomy for a 68-year-old shows serous carcinoma of the endometrium invading 30% of the myometrium, with no LVSI, negative washings, and no cervical, adnexal or nodal involvement. What is the FIGO 2023 stage?",
+qa: "يُظهر استئصال الرحم لامرأة عمرها 68 عاماً سرطانة مصلية في بطانة الرحم تغزو 30% من عضلة الرحم، دون غزو لمفاوي وعائي، وغسالة سلبية، ودون إصابة العنق أو الملحقات أو العقد. ما المرحلة حسب FIGO 2023؟",
 o: ["IA", "IIC", "IB", "IIIA", "IC"],
 a: 1,
 r: ["Under FIGO 2009 this would have been IA, but FIGO 2023 incorporates histological type.", "Right: FIGO 2023 introduced stage IIC for aggressive histological types (serous, clear cell, high-grade endometrioid, carcinosarcoma, undifferentiated, mixed and others) with any myometrial invasion. Stage IC is aggressive histology confined to a polyp or the endometrium. This reflects the poor prognosis of these tumours even when apparently confined to the uterus.", "IB requires 50% or more invasion and non-aggressive histology.", "IIIA requires serosal or adnexal involvement.", "IC is aggressive histology without myometrial invasion."],
@@ -41,6 +45,7 @@ s: "FIGO 2023: نمط عدواني (مصلي، رائق خلايا...) مع أي
 },
 {
 q: "During primary cytoreduction for stage IIIC high-grade serous ovarian cancer, all macroscopic disease is resected. Pelvic and para-aortic nodes are normal on pre-operative CT and at palpation. What did the LION trial show about systematic lymphadenectomy in this situation?",
+qa: "أثناء جراحة إنقاص الحجم الأولية لسرطان مبيض مصلي عالي الدرجة من المرحلة IIIC، استُئصل كل المرض العياني. العقد الحوضية وجانب الأبهر طبيعية في التصوير المقطعي قبل الجراحة وبالجس. ماذا أظهرت تجربة LION بشأن الاستئصال المنهجي للعقد في هذه الحالة؟",
 o: ["It improved overall survival by about 12 months", "No survival benefit, with more complications and higher early mortality", "It improved progression-free but not overall survival", "It was beneficial only in BRCA carriers", "It reduced the need for chemotherapy"],
 a: 1,
 r: ["No survival benefit was found.", "Right: LION randomised women with advanced ovarian cancer, complete macroscopic resection and clinically negative nodes to systematic pelvic and para-aortic lymphadenectomy or none. There was no difference in progression-free or overall survival, while lymphadenectomy increased complications, repeat laparotomy and 60-day mortality. Bulky or suspicious nodes should still be removed as part of cytoreduction.", "Neither outcome improved.", "There was no benefit in any subgroup.", "Chemotherapy is still required."],
@@ -51,6 +56,7 @@ s: "LION: لا فائدة من استئصال العقد المنهجي في س�
 },
 {
 q: "A 59-year-old has a first recurrence of high-grade serous ovarian cancer 20 months after completing platinum chemotherapy. At primary surgery she had complete resection. She is ECOG 0 and has less than 500 mL of ascites. Imaging suggests the disease could be completely resected. What did the DESKTOP III trial show?",
+qa: "امرأة عمرها 59 عاماً لديها أول نكس لسرطان مبيض مصلي عالي الدرجة بعد 20 شهراً من إتمام العلاج الكيميائي بالبلاتين. كان الاستئصال كاملاً في جراحتها الأولى. حالتها ECOG 0 ولديها حبن أقل من 500 مل. يشير التصوير إلى إمكانية استئصال المرض بالكامل. ماذا أظهرت تجربة DESKTOP III؟",
 o: ["Secondary surgery offers no benefit and delays chemotherapy", "Secondary cytoreduction then chemotherapy improved overall survival", "Surgery improved survival only when followed by no chemotherapy", "Surgery improved quality of life but not survival", "Secondary surgery is beneficial only in platinum-resistant recurrence"],
 a: 1,
 r: ["DESKTOP III showed a survival benefit in selected women.", "Right: in women with platinum-sensitive first recurrence and a positive AGO score (ECOG 0, complete resection at primary surgery, ascites under 500 mL), secondary cytoreduction followed by platinum-based chemotherapy improved overall survival compared with chemotherapy alone, especially when complete resection was achieved. Careful selection is essential.", "Chemotherapy was given after surgery in the trial.", "Survival improved, not just quality of life.", "Platinum-resistant disease does not benefit from secondary surgery."],
@@ -61,6 +67,7 @@ s: "نكس مبيضي أول حساس للبلاتين مع AGO إيجابي →
 },
 {
 q: "A 63-year-old with high-grade serous ovarian cancer has progression 3 months after completing six cycles of carboplatin–paclitaxel. She is fit and has no bowel obstruction. Tumour folate receptor-alpha expression is not yet known. What is the most appropriate next systemic treatment?",
+qa: "امرأة عمرها 63 عاماً لديها سرطان مبيض مصلي عالي الدرجة تقدم بعد 3 أشهر من إتمام ست دورات من الكاربوبلاتين والباكليتاكسيل. هي لائقة ولا يوجد انسداد معوي. تعبير مستقبل الفولات ألفا في الورم غير معروف بعد. ما العلاج الجهازي التالي الأنسب؟",
 o: ["Re-treatment with carboplatin–paclitaxel", "Single-agent non-platinum chemotherapy, with bevacizumab if suitable", "Niraparib maintenance alone", "Secondary cytoreductive surgery", "Tamoxifen as first choice"],
 a: 1,
 r: ["Platinum is unlikely to work in platinum-resistant disease.", "Right: recurrence within 6 months of platinum indicates platinum-resistant disease. Standard treatment is a single non-platinum agent (weekly paclitaxel, pegylated liposomal doxorubicin or topotecan), with bevacizumab added if there are no contraindications, as in AURELIA. Mirvetuximab soravtansine improves survival in folate receptor-alpha-high tumours (MIRASOL), so testing is advised. Palliative care input is important.", "PARP inhibitor maintenance follows a response to platinum.", "Surgery does not benefit platinum-resistant recurrence.", "Hormonal therapy has limited activity in high-grade serous cancer."],
@@ -71,6 +78,7 @@ s: "نكس مقاوم للبلاتين (<6 أشهر) → دواء مفرد غي�
 },
 {
 q: "A 52-year-old has bilateral 7-cm mucinous ovarian tumours with surface involvement. Immunohistochemistry shows CK20 positive, CK7 negative and SATB2 positive. Which conclusion is most likely?",
+qa: "امرأة عمرها 52 عاماً لديها ورمان مبيضيان مخاطيان بقطر 7 سم في الجانبين مع إصابة السطح. يُظهر التلوين المناعي CK20 إيجابياً وCK7 سلبياً وSATB2 إيجابياً. ما الاستنتاج الأرجح؟",
 o: ["Primary ovarian mucinous carcinoma, stage IB", "Metastatic mucinous carcinoma from the lower GI tract", "Mucinous borderline tumour with microinvasion", "Ovarian teratoma with mucinous transformation", "Primary endometrioid carcinoma of the ovary"],
 a: 1,
 r: ["Primary ovarian mucinous carcinomas are usually unilateral, large (often over 13 cm) and CK7 positive.", "Right: bilateral, smaller (under 10–13 cm) mucinous tumours with surface involvement, CK20 positive/CK7 negative staining and SATB2 positivity suggest metastasis from the colorectum or appendix. Assessment includes CEA and CA19-9, CT, endoscopy, and examination or removal of the appendix. Primary ovarian mucinous carcinoma is uncommon.", "The immunoprofile and bilaterality point to metastasis.", "Teratoma-associated mucinous tumours are usually unilateral.", "Endometrioid carcinoma is CK7 positive and not mucinous."],
@@ -81,6 +89,7 @@ s: "أورام مخاطية مبيضية ثنائية صغيرة CK20+/CK7−/SA
 },
 {
 q: "A 64-year-old has had hysterectomy and BSO for endometrioid endometrial cancer, grade 2, with 60% myometrial invasion, no LVSI, negative nodes, and no specific molecular profile. She is at high-intermediate risk. Which adjuvant treatment gives equivalent vaginal control to external-beam radiotherapy with less bowel toxicity?",
+qa: "امرأة عمرها 64 عاماً أُجري لها استئصال الرحم والملحقات في الجانبين لسرطان بطانة رحم شبيه بالبطانة من الدرجة 2، مع غزو 60% لعضلة الرحم، دون غزو لمفاوي وعائي، والعقد سلبية، دون نمط جزيئي محدد. هي في فئة الخطر المتوسط المرتفع. أي علاج مساعد يعطي ضبطاً مهبلياً مكافئاً للعلاج الشعاعي الخارجي مع سمية معوية أقل؟",
 o: ["Pelvic external-beam radiotherapy", "Vaginal brachytherapy", "Six cycles of carboplatin–paclitaxel", "Whole-abdominal radiotherapy", "Medroxyprogesterone acetate for 2 years"],
 a: 1,
 r: ["External-beam radiotherapy causes more gastrointestinal toxicity.", "Right: PORTEC-2 showed that vaginal brachytherapy gives vaginal control equivalent to pelvic external-beam radiotherapy for high-intermediate risk endometrial cancer, with less bowel toxicity and better quality of life. It is the preferred adjuvant treatment for this group, although observation may be considered in selected women.", "Chemotherapy alone is not standard for this risk group.", "Whole-abdominal radiotherapy is not used.", "Progestogens are not adjuvant treatment."],
@@ -91,6 +100,7 @@ s: "سرطان بطانة عالي-متوسط الخطورة → معالجة ك
 },
 {
 q: "A 44-year-old at population risk of ovarian cancer is having a total laparoscopic hysterectomy for heavy menstrual bleeding and wants to keep her ovaries. What should she be offered to reduce her ovarian cancer risk?",
+qa: "امرأة عمرها 44 عاماً بخطر عادي (خطر السكان العام) لسرطان المبيض يُجرى لها استئصال رحم كامل بالمنظار لنزف حيضي غزير وتريد الإبقاء على مبيضيها. ماذا يجب أن يُعرض عليها لتقليل خطر سرطان المبيض؟",
 o: ["Bilateral salpingo-oophorectomy, as the ovaries have no function after 40", "Bilateral salpingectomy, keeping the ovaries", "No additional procedure, as the tubes have no role in ovarian cancer", "Annual CA-125 and ultrasound screening", "Unilateral oophorectomy"],
 a: 1,
 r: ["Removing ovaries in premenopausal women increases cardiovascular disease, osteoporosis and all-cause mortality.", "Right: many high-grade serous 'ovarian' cancers begin in the fallopian tube fimbriae. Opportunistic bilateral salpingectomy at hysterectomy for benign disease reduces this risk, adds little operative time, and does not appear to impair ovarian function. RCOG and BGCS support offering it.", "Evidence shows the tubes are a key site of origin.", "Population screening is not recommended.", "Unilateral oophorectomy provides little benefit."],
@@ -101,6 +111,7 @@ s: "استئصال رحم لمرض حميد → اعرضي استئصال الب
 },
 {
 q: "A 60-year-old has high-grade serous ovarian cancer with peritoneal disease above the pelvis, a right pleural effusion containing malignant cells, and no liver parenchymal or extra-abdominal nodal disease. What is the FIGO stage?",
+qa: "امرأة عمرها 60 عاماً لديها سرطان مبيض مصلي عالي الدرجة مع مرض صفاقي فوق الحوض، وانصباب جنبي أيمن يحتوي خلايا خبيثة، دون إصابة متن الكبد أو عقد خارج البطن. ما المرحلة حسب FIGO؟",
 o: ["IIIC", "IVA", "IVB", "IIIB", "IIB"],
 a: 1,
 r: ["A malignant pleural effusion makes this stage IV.", "Right: FIGO ovarian cancer stage IVA is a pleural effusion with positive cytology. Stage IVB includes parenchymal metastases (liver or spleen) and metastases to extra-abdominal organs, including inguinal nodes and nodes outside the abdominal cavity. Stage IIIC is peritoneal metastasis beyond the pelvis larger than 2 cm.", "IVB requires parenchymal or extra-abdominal metastases.", "IIIB is peritoneal disease up to 2 cm, without pleural involvement.", "IIB is pelvic extension only."],
@@ -111,6 +122,7 @@ s: "سرطان مبيض مع انصباب جنبي خبيث → IVA؛ نقائل
 },
 {
 q: "A 67-year-old has postmenopausal bleeding. Hysterectomy shows a biphasic tumour with high-grade carcinoma and heterologous sarcomatous elements (rhabdomyoblasts), confined to the uterus with deep myometrial invasion. Which statement is correct?",
+qa: "امرأة عمرها 67 عاماً لديها نزف بعد سن اليأس. يُظهر استئصال الرحم ورماً ثنائي الطور فيه سرطانة عالية الدرجة وعناصر ساركومية متغايرة (أرومات عضلية مخططة)، محصوراً في الرحم مع غزو عميق لعضلة الرحم. أي عبارة صحيحة؟",
 o: ["It is a true sarcoma and should be treated like leiomyosarcoma with doxorubicin", "It is a metaplastic carcinoma, treated with carboplatin–paclitaxel", "Heterologous elements mean a good prognosis", "No adjuvant treatment is needed if confined to the uterus", "Radiotherapy alone is the standard adjuvant treatment"],
 a: 1,
 r: ["Carcinosarcoma behaves like a high-grade carcinoma, not like leiomyosarcoma.", "Right: uterine carcinosarcoma (malignant mixed Müllerian tumour) is a metaplastic carcinoma in which the sarcomatous component derives from the carcinoma. It is staged like endometrial carcinoma (FIGO 2023 aggressive histology) and treated with surgery and adjuvant carboplatin–paclitaxel, which GOG 261 showed is at least as effective as ifosfamide–paclitaxel. Prognosis is poor.", "Heterologous elements may indicate a worse, not better, prognosis.", "Adjuvant treatment is recommended even in uterus-confined disease.", "Radiotherapy alone is not standard; it may be added to chemotherapy."],
@@ -121,6 +133,7 @@ s: "ساركومة سرطانية رحمية → سرطانة حؤولية؛ ج�
 },
 {
 q: "A 41-year-old has grade 1 endometrioid endometrial cancer. MRI shows less than 50% myometrial invasion and normal ovaries. She does not want further pregnancies but wishes to avoid surgical menopause. She has no family history and MMR testing is normal. What do ESGO guidelines allow?",
+qa: "امرأة عمرها 41 عاماً لديها سرطان بطانة رحم شبيه بالبطانة من الدرجة 1. يُظهر الرنين غزواً أقل من 50% لعضلة الرحم ومبيضين طبيعيين. لا تريد مزيداً من الحمل لكنها ترغب في تجنب سن اليأس الجراحي. لا قصة عائلية لديها وفحص MMR طبيعي. ماذا تسمح إرشادات ESGO؟",
 o: ["BSO is mandatory in all endometrial cancers", "Hysterectomy with bilateral salpingectomy, keeping the ovaries", "Fertility-sparing progestogen therapy as standard", "Keep the uterus and remove the ovaries", "Radical hysterectomy with ovarian transposition"],
 a: 1,
 r: ["Ovarian preservation can be considered in selected young women.", "Right: in premenopausal women under about 45 with low-grade endometrioid cancer, less than 50% myometrial invasion and no evident ovarian or extrauterine disease, ovarian preservation can be considered, with salpingectomy recommended. It is not advised in women with Lynch syndrome, BRCA variants or other high-risk features.", "Fertility-sparing treatment is for women wishing to conceive.", "The uterus contains the cancer and must be removed.", "Radical hysterectomy is not needed for endometrial cancer confined to the corpus."],
@@ -131,6 +144,7 @@ s: "سرطان بطانة منخفض الدرجة لدى <45 → يمكن حفظ
 },
 {
 q: "A 63-year-old has stage III uterine serous carcinoma after surgery. Tumour testing shows HER2 overexpression (IHC 3+). Which addition to carboplatin–paclitaxel has been shown to improve survival?",
+qa: "امرأة عمرها 63 عاماً لديها سرطانة رحمية مصلية من المرحلة III بعد الجراحة. يُظهر فحص الورم فرط تعبير HER2 (IHC 3+). أي إضافة إلى الكاربوبلاتين والباكليتاكسيل ثبت أنها تحسّن البقاء؟",
 o: ["Bevacizumab", "Trastuzumab", "Olaparib", "Letrozole", "Cetuximab"],
 a: 1,
 r: ["Bevacizumab has not been shown to improve survival in this setting.", "Right: about 25–30% of uterine serous carcinomas overexpress HER2. In a randomised phase II trial, adding trastuzumab to carboplatin–paclitaxel improved progression-free and overall survival in advanced or recurrent HER2-positive uterine serous carcinoma, particularly in stage III–IV primary disease. HER2 testing is recommended for serous carcinomas.", "PARP inhibitors are not standard in this setting.", "Serous carcinomas are usually not hormone-responsive.", "EGFR inhibitors have no proven role."],
@@ -141,6 +155,7 @@ s: "سرطانة رحمية مصلية HER2 إيجابية متقدمة → كا
 },
 {
 q: "A 61-year-old is in complete remission after treatment for stage IIIC ovarian cancer. On routine follow-up, her CA-125 has risen to twice the upper limit of normal, but she has no symptoms and examination is normal. What did the MRC OV05/EORTC 55955 trial show?",
+qa: "امرأة عمرها 61 عاماً في هجوع كامل بعد علاج سرطان مبيض من المرحلة IIIC. في متابعة روتينية ارتفع CA-125 إلى ضعف الحد الأعلى الطبيعي، لكن لا أعراض لديها والفحص طبيعي. ماذا أظهرت تجربة MRC OV05/EORTC 55955؟",
 o: ["Starting chemotherapy on CA-125 rise alone improved survival by 1 year", "Early treatment on CA-125 alone did not improve survival and worsened quality of life", "CA-125 monitoring should be replaced by CT every 3 months", "CA-125 rises are usually false positives and should be ignored", "Tamoxifen on CA-125 rise doubled survival"],
 a: 1,
 r: ["No survival benefit was found.", "Right: OV05 randomised women with a rising CA-125 alone to immediate chemotherapy or treatment at clinical or symptomatic relapse. Early treatment did not improve overall survival and led to an earlier decline in quality of life. Today, imaging is often arranged after a CA-125 rise to assess suitability for secondary surgery or other targeted options, and the decision is shared with the woman.", "Routine CT surveillance has no proven survival benefit.", "A rising CA-125 usually predicts relapse within months.", "Tamoxifen was not shown to double survival."],

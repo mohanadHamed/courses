@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-10", [
 {
 q: "A baby born at 31 weeks spent 9 days on the neonatal unit, including 3 days of ventilation and gentamicin. He is now ready for discharge. Which newborn hearing screen does the NHS programme use for him?",
+qa: "طفل وُلد في الأسبوع 31 قضى 9 أيام في وحدة حديثي الولادة، منها 3 أيام على التنفس الاصطناعي والجنتاميسين. هو الآن جاهز للخروج. أي مسح سمع لحديثي الولادة يستخدمه برنامج NHS له؟",
 o: ["Automated otoacoustic emissions (AOAE) alone, repeated once if there is no clear response, as for well babies", "Both AOAE and automated ABR (AABR) in both ears", "No screening until 6 months of corrected age, because preterm babies often fail early tests", "A formal audiology assessment only if his parents report concerns about his hearing at the 6–8-week check", "AABR at 1 year"],
 a: 1,
 r: ["The well-baby pathway (AOAE first) misses auditory neuropathy, which is more common after neonatal intensive care.", "Right: babies on the neonatal unit for more than 48 hours have higher rates of permanent hearing loss, including auditory neuropathy (where the outer hair cells, and so AOAE, can be normal). The NHS programme therefore screens them with both AOAE and AABR, ideally before discharge, and refers directly to audiology if either does not give a clear response.", "Screening should be done before discharge or soon after; delay misses the window for early language support.", "Relying on parental concern misses many babies with hearing loss.", "Waiting a year is far too late."],
@@ -11,6 +12,7 @@ s: "طفل في وحدة حديثي الولادة أكثر من 48 ساعة →
 },
 {
 q: "A term baby who fed well on day 1 starts vomiting dark green fluid on day 2. He is alert, his abdomen is soft and not distended, and he passed meconium on day 1. What is the most appropriate next step?",
+qa: "طفل في تمام الحمل رضع جيداً في اليوم 1 يبدأ بإقياء سائل أخضر داكن في اليوم 2. هو يقظ، وبطنه رخو وغير منتفخ، وأخرج العقي في اليوم 1. ما الخطوة التالية الأنسب؟",
 o: ["Change to a thickened formula and review in 24 hours, because a soft abdomen makes obstruction unlikely", "Urgent upper GI contrast study for malrotation", "An abdominal ultrasound for pyloric stenosis in the next routine list", "Reassure the parents, as green vomit is common when babies swallow liquor during birth", "Erythromycin"],
 a: 1,
 r: ["A soft abdomen does not exclude malrotation; distension is often absent early, when the obstruction is high.", "Right: bilious vomiting in a newborn is malrotation with midgut volvulus until proven otherwise. The bowel can become ischaemic within hours, so the baby needs an NG tube, IV fluids, surgical referral and an urgent upper GI contrast study to show the position of the duodenojejunal flexure. A well appearance and passage of meconium do not exclude it.", "Pyloric stenosis causes non-bilious vomiting, usually from 2–8 weeks of age.", "Swallowed liquor causes mucousy, not bile-stained, vomiting.", "A prokinetic would delay diagnosis of a surgical emergency."],
@@ -21,6 +23,7 @@ s: "قيء صفراوي عند حديث الولادة → تباين علوي �
 },
 {
 q: "A term baby has not passed meconium by 48 hours. His abdomen is distended, he has started to vomit bile, and a rectal examination is followed by an explosive passage of stool and gas. What is the investigation that confirms the most likely diagnosis?",
+qa: "طفل في تمام الحمل لم يُخرج العقي حتى عمر 48 ساعة. بطنه منتفخ، وبدأ يتقيأ صفراء، ويتبع الفحص الشرجي خروج انفجاري للبراز والغازات. ما الفحص الذي يؤكد التشخيص الأرجح؟",
 o: ["Sweat test at 2 weeks, because cystic fibrosis with meconium ileus is the most likely cause", "Rectal suction biopsy", "Thyroid function tests, because hypothyroidism is the commonest cause of delayed meconium", "An abdominal X-ray alone, which is diagnostic if it shows dilated loops", "Stool culture"],
 a: 1,
 r: ["Meconium ileus is a cause of delayed meconium, but an explosive stool after rectal examination is classic for Hirschsprung disease.", "Right: delayed meconium beyond 48 hours in a term baby, distension, bilious vomiting and an explosive stool after rectal examination suggest Hirschsprung disease. A rectal suction biopsy showing absent ganglion cells (with acetylcholinesterase or calretinin staining) confirms it. A contrast enema may show the transition zone. Watch for enterocolitis, which can be fatal.", "Hypothyroidism can cause constipation but is not the commonest cause and does not cause this picture.", "An X-ray supports obstruction but cannot confirm the diagnosis.", "Infection does not explain failure to pass meconium."],
@@ -31,6 +34,7 @@ s: "تأخر العقي + براز انفجاري بعد الفحص الشرجي
 },
 {
 q: "A term baby, the first child of healthy parents, has widespread petechiae at 2 hours of age. He is otherwise well. His platelet count is 14 × 10⁹/L. The mother's platelet count is normal and she has no autoimmune disease. What is the most appropriate immediate management?",
+qa: "طفل في تمام الحمل، الطفل الأول لوالدين سليمين، لديه نمشات منتشرة بعمر ساعتين. هو بحالة جيدة عدا ذلك. تعداد الصفائح لديه 14 × 10⁹/L. تعداد صفائح الأم طبيعي وليس لديها مرض مناعي ذاتي. ما التدبير الفوري الأنسب؟",
 o: ["Observe without treatment, because neonatal thrombocytopenia from maternal antibodies always resolves within a few days", "Platelet transfusion and a cranial ultrasound", "IV immunoglobulin alone, because transfused platelets will be destroyed immediately", "Give the mother prednisolone, since her antibodies are still passing into the baby through breast milk", "Vitamin K"],
 a: 1,
 r: ["The count is low enough to risk intracranial haemorrhage, so waiting is unsafe.", "Right: severe thrombocytopenia in a well term baby with a healthy mother suggests fetal and neonatal alloimmune thrombocytopenia (FNAIT), most often from maternal anti-HPA-1a. Give platelets now: HPA-1a/5b-negative units if immediately available, but random-donor platelets should not be delayed. IVIG can be added. Cranial ultrasound looks for haemorrhage. Test both parents for HPA antibodies and types, because the next pregnancy needs specialist care.", "Random-donor platelets usually give a useful rise, and IVIG acts more slowly; it is an addition, not a replacement.", "Breastfeeding does not cause FNAIT and treating the mother does not help the baby now.", "Vitamin K deficiency causes bleeding with a normal platelet count."],
@@ -41,6 +45,7 @@ s: "حبرات وصفيحات 14 عند وليد وأم سليمة → نقل ص
 },
 {
 q: "A baby is born at 33 weeks weighing 1,650 g in a hospital in Jordan. She is breathing spontaneously and is stable on room air. Which practice does the 2022 WHO recommendation on care of preterm and low-birth-weight infants support?",
+qa: "تولد طفلة في الأسبوع 33 بوزن 1,650 g في مستشفى في الأردن. تتنفس عفوياً وهي مستقرة على هواء الغرفة. أي ممارسة تدعمها توصية WHO لعام 2022 لرعاية الخدج وناقصي وزن الولادة؟",
 o: ["Kangaroo mother care only after the baby has been stable in an incubator for at least 72 hours", "Immediate kangaroo mother care from birth", "Routine admission to an incubator for the first week, with the mother visiting to feed", "Starting kangaroo care only once the baby reaches 2,000 g, to reduce the risk of hypothermia", "Formula feeding"],
 a: 1,
 r: ["This was the older approach; waiting for stability in an incubator delays care that reduces mortality.", "Right: the WHO immediate kangaroo mother care trial (iKMC, 2021) found that starting continuous skin-to-skin contact straight after birth in babies of 1.0–1.8 kg reduced neonatal mortality by about a quarter compared with starting after stabilisation. WHO now recommends kangaroo care for low-birth-weight babies as soon as possible after birth, including in hospitals with good facilities, with the mother admitted alongside her baby.", "Separating mother and baby removes the benefits on temperature, breastfeeding and survival.", "Kangaroo care reduces hypothermia; it is not a reason to wait.", "WHO recommends the mother's own milk, or donor milk, before formula."],
@@ -51,6 +56,7 @@ s: "خديج 1650 غ مستقر → رعاية الكنغر الفورية من 
 },
 {
 q: "At the newborn examination, a baby has a right foot that is fixed in equinus and inversion with a deep medial crease. It cannot be brought to the neutral position by gentle manipulation. The hips are normal. What is the most appropriate management?",
+qa: "في فحص المولود، لدى طفل قدم يمنى ثابتة في وضع الفحج والقلب للداخل مع طية أنسية عميقة. لا يمكن إعادتها إلى الوضع المحايد بالتحريك اللطيف. الوركان طبيعيان. ما التدبير الأنسب؟",
 o: ["Reassure the parents that this is positional and will correct with physiotherapy stretches at home", "Ponseti serial casting, starting in the first weeks", "Early surgical posteromedial release at 3 months, before the baby starts to stand", "Observation until walking age, because many fixed deformities correct spontaneously", "Night splint"],
 a: 1,
 r: ["A positional foot corrects easily to neutral; this one is fixed, so it is structural talipes.", "Right: a fixed, structural talipes equinovarus is treated with the Ponseti method: weekly manipulation and long-leg casts, usually an Achilles tenotomy, then a foot abduction brace worn for several years. Started in the first weeks of life, it corrects most feet without major surgery. Refer early to a specialist service.", "Extensive soft-tissue release has largely been replaced by Ponseti, which gives better long-term function.", "Structural talipes does not correct by itself.", "Splints alone do not correct a fixed deformity; the brace follows correction by casting."],
@@ -61,6 +67,7 @@ s: "حنف قدم ثابت عند الوليد → جبائر بونسيتي م�
 },
 {
 q: "A woman who is formula feeding comes in 5 weeks after a vaginal birth. She had unprotected sex 3 days ago, for the first time since the birth, and has used no contraception. Her pregnancy test is negative. She would like a long-acting method. According to FSRH guidance, what is the most appropriate option?",
+qa: "امرأة ترضع رضاعة صناعية تراجع بعد 5 أسابيع من ولادة مهبلية. حدث جماع غير محمي قبل 3 أيام، لأول مرة منذ الولادة، ولم تستخدم أي مانع حمل. اختبار الحمل سلبي. تريد طريقة طويلة المفعول. حسب إرشادات FSRH، ما الخيار الأنسب؟",
 o: ["No emergency contraception is needed, because ovulation does not return until at least 6 weeks after birth", "A copper IUD now, as emergency contraception", "Levonorgestrel is contraindicated within 6 weeks of birth, so offer ulipristal acetate only", "Ulipristal acetate, then start the combined pill the same day as ongoing contraception", "Pregnancy test in 3 weeks"],
 a: 1,
 r: ["In women who are not breastfeeding, ovulation can return from about day 25–28, so contraception is needed from day 21.", "Right: FSRH advises that emergency contraception is needed for unprotected sex from day 21 after birth. A copper IUD is the most effective option and can be inserted from 4 weeks after birth (or within 48 hours of birth). It then provides ongoing long-acting contraception.", "Levonorgestrel is not contraindicated after birth; both oral methods can be used from day 21.", "After ulipristal, hormonal contraception should be delayed for 5 days, because it can reduce ulipristal's effect.", "Waiting for a later test misses the chance to prevent pregnancy."],
@@ -71,6 +78,7 @@ s: "جماع غير محمي بعد 5 أسابيع من الولادة دون ر
 },
 {
 q: "On the day after a vaginal birth, a woman who is exclusively breastfeeding asks for an etonogestrel implant before she goes home. She has no medical problems. What does FSRH guidance advise?",
+qa: "في اليوم التالي لولادة مهبلية، تطلب امرأة ترضع رضاعة حصرية غرسة etonogestrel قبل ذهابها إلى البيت. ليس لديها مشكلات طبية. بماذا تنصح إرشادات FSRH؟",
 o: ["Wait until 6 weeks after birth, because the progestogen will reduce her milk supply before then", "Insert the implant now; UKMEC 1 at any time", "Insert only after 21 days, because before then there is a high risk of venous thrombosis", "Use the lactational amenorrhoea method instead, since hormonal methods are contraindicated while breastfeeding", "Combined pill"],
 a: 1,
 r: ["Progestogen-only methods do not reduce milk supply or harm the baby.", "Right: the implant is UKMEC 1 after birth whether or not the woman is breastfeeding, and can be inserted immediately. Inserting it before discharge prevents rapid repeat pregnancy in women who may not return. It is effective at once if inserted before day 21.", "The 21-day rule concerns combined methods and VTE; progestogen-only methods do not carry this risk.", "Progestogen-only methods are safe in breastfeeding; LAM is an option but is less reliable and short-lived.", "Combined methods are UKMEC 4 in the first 3 weeks and not advised while she is breastfeeding before 6 weeks."],
@@ -81,6 +89,7 @@ s: "غرسة إيتونوجيستريل في اليوم التالي للولا�
 },
 {
 q: "A mother with chronic hepatitis C (HCV RNA positive, untreated) has a healthy term baby. She is breastfeeding and her nipples are intact. She asks how and when her baby will be tested. What is the correct answer?",
+qa: "أم مصابة بالتهاب الكبد C المزمن (HCV RNA إيجابي، غير معالج) لديها طفل سليم في تمام الحمل. هي ترضع وحلمتاها سليمتان. تسأل كيف ومتى سيُفحص طفلها. ما الإجابة الصحيحة؟",
 o: ["An HCV antibody test at birth, which will show whether the baby is infected", "HCV RNA PCR from about 2–3 months of age", "No testing is needed while the baby is breastfed, because infection cannot occur until weaning", "HCV antibody at 6 weeks, repeated at 3 months if positive", "Liver biopsy"],
 a: 1,
 r: ["Maternal IgG antibody crosses the placenta, so a positive antibody test at birth means nothing.", "Right: about 5% of babies of HCV RNA-positive mothers are infected. Maternal antibodies persist for up to 18 months, so infection is diagnosed by HCV RNA PCR from about 2–3 months of age (or by antibody testing at 18 months). Breastfeeding is allowed unless the nipples are cracked or bleeding. Infected children are referred to a paediatric hepatology service, and the mother should be offered treatment after she stops breastfeeding.", "Breastfeeding does not change the testing plan; transmission is mostly around birth.", "Antibody at 6 weeks or 3 months still reflects maternal antibody.", "Biopsy has no role in diagnosis."],
@@ -91,6 +100,7 @@ s: "وليد أم مصابة بالتهاب الكبد C → HCV RNA PCR من 2�
 },
 {
 q: "At a 6-week postnatal visit, a mother is well, but she says her husband has been withdrawn, irritable and sleeping badly since the birth, and has stopped seeing friends. Which statement about paternal perinatal depression is most accurate?",
+qa: "في زيارة ما بعد الولادة في الأسبوع 6، الأم بحالة جيدة، لكنها تقول إن زوجها منعزل، وعصبي، ونومه سيئ منذ الولادة، وتوقف عن رؤية أصدقائه. أي عبارة عن اكتئاب الأب حول الولادة هي الأدق؟",
 o: ["It is rare, under 1% of fathers, and is almost always caused by an underlying bipolar disorder", "About 1 in 10 fathers are affected; it links with maternal depression", "It only begins after the first year, so symptoms at 6 weeks are normal adjustment and need no action", "It has no effect on the child, so services should focus only on the mother", "Testosterone"],
 a: 1,
 r: ["It is common, not rare, and usually unipolar.", "Right: meta-analyses estimate that about 10% of fathers have depression between the first trimester and a year after birth, with a peak at 3–6 months. It is more likely when the mother is depressed and is linked to poorer emotional and behavioural outcomes in children. Fathers should be encouraged to see their GP, and maternity and health visiting teams should ask about partners' mental health.", "Symptoms often start in the first months after birth.", "Paternal depression affects parenting and child development.", "Hormone treatment is not a treatment for paternal depression."],
@@ -101,6 +111,7 @@ s: "اكتئاب الأب بعد الولادة → نحو 10% ويرتبط با
 },
 {
 q: "A 4-day-old Jordanian boy has jaundice, with a bilirubin above the phototherapy threshold. His direct antiglobulin test is negative and he is found to have G6PD deficiency. Phototherapy is started. Before discharge, the parents ask what he should avoid. What is the most appropriate advice?",
+qa: "صبي أردني عمره 4 أيام لديه يرقان، مع بيليروبين فوق حد العلاج الضوئي. اختبار مضاد الغلوبولين المباشر سلبي ووُجد لديه عوز G6PD. بُدئ العلاج الضوئي. قبل الخروج، يسأل الوالدان عما يجب أن يتجنبه. ما النصيحة الأنسب؟",
 o: ["Stop breastfeeding permanently, because breast milk triggers haemolysis in G6PD deficiency", "Avoid fava beans, mothballs, henna and oxidant drugs", "Avoid all routine vaccines in the first year, as they are a common trigger of haemolysis", "Nothing needs to be avoided, because G6PD deficiency causes problems only in adult life", "Paracetamol"],
 a: 1,
 r: ["Breastfeeding should continue; it does not cause haemolysis by itself.", "Right: G6PD deficiency is common in Jordan and the region and is a major cause of severe neonatal jaundice. Haemolysis can follow exposure to fava beans (including, rarely, through breast milk when the mother eats them), naphthalene mothballs, henna applied to the skin and oxidant drugs such as primaquine, dapsone, nitrofurantoin and high-dose aspirin. Parents should have a written list and seek help for new jaundice, dark urine or pallor.", "Routine vaccines are safe and should be given on schedule.", "Babies are at the highest risk, from neonatal jaundice and from triggers in early life.", "Paracetamol in normal doses is safe in G6PD deficiency."],
@@ -111,6 +122,7 @@ s: "وليد مصاب بعوز G6PD → تجنب الفول والنفثالين
 },
 {
 q: "A Jordanian hospital, where almost all births happen in the facility and neonatal mortality is low, is updating its umbilical cord care policy. According to WHO recommendations, what is the most appropriate routine cord care for healthy newborns?",
+qa: "مستشفى أردني، تحدث فيه كل الولادات تقريباً داخل المنشأة ووفيات حديثي الولادة منخفضة، يحدّث سياسته لرعاية الحبل السري. حسب توصيات WHO، ما الرعاية الروتينية الأنسب للحبل لحديثي الولادة الأصحاء؟",
 o: ["Daily application of 7.1% chlorhexidine digluconate to the cord stump for the first week, for all babies", "Dry cord care: keep the stump clean and dry", "Daily alcohol swabs to the cord stump until it separates, to speed up separation", "Covering the cord with a tight dressing and an antibiotic ointment until it falls off", "Topical olive oil"],
 a: 1,
 r: ["WHO recommends chlorhexidine for home births in settings with high neonatal mortality, not for facility births where mortality is low.", "Right: WHO advises clean, dry cord care for babies born in health facilities and for home births where neonatal mortality is low. Daily 7.1% chlorhexidine digluconate is advised only for home births where neonatal mortality is high (30 or more per 1,000 live births). Parents should seek help if there is redness spreading around the cord, pus or a fever.", "Alcohol delays separation and has no benefit over dry care.", "Tight dressings and antibiotic ointments keep the stump moist and are not recommended.", "Traditional applications can introduce infection, including neonatal tetanus."],
@@ -121,6 +133,7 @@ s: "ولادات المستشفى مع وفيات منخفضة → عناية ج
 },
 {
 q: "At a health visitor check, a 7-week-old baby who cannot yet roll over has two small bruises on the cheek and one on the upper arm. The parents say his older sister may have grabbed him. He is otherwise well. What is the most appropriate action?",
+qa: "في فحص الزائرة الصحية، لدى طفل عمره 7 أسابيع لا يستطيع التقلب بعد كدمتان صغيرتان على الخد وواحدة على أعلى الذراع. يقول الوالدان إن أخته الأكبر ربما أمسكته. هو بحالة جيدة عدا ذلك. ما الإجراء الأنسب؟",
 o: ["Accept the explanation and record it, as bruises from siblings are common in babies of this age", "Same-day paediatric assessment and a safeguarding referral", "Review in 2 weeks to see whether new bruises have appeared before doing anything", "Check a full blood count and clotting at the GP surgery and act only if they are abnormal", "Arnica cream"],
 a: 1,
 r: ["Bruising in a baby who is not yet mobile is rarely accidental, even with a plausible story.", "Right: 'those who don't cruise rarely bruise'. Any bruise in a non-mobile baby needs urgent paediatric assessment and a referral to children's social care under local safeguarding procedures, whatever the explanation. Assessment includes a full examination, a bleeding screen and, when indicated, a skeletal survey and brain imaging. The parents should be told what is happening and why.", "Delay can leave the baby at risk of further, more serious injury.", "A bleeding disorder is part of the assessment, but normal blood tests do not end the safeguarding process.", "Treating the bruise ignores the concern about the cause."],
@@ -131,6 +144,7 @@ s: "كدمات عند رضيع 7 أسابيع غير متحرك → تقييم �
 },
 {
 q: "Five weeks after birth, a woman has low mood and poor sleep. Her EPDS score is 12, she has no thoughts of self-harm and she is coping with the baby. She has no history of severe mental illness. According to NICE (CG192), what is the most appropriate first intervention?",
+qa: "بعد خمسة أسابيع من الولادة، لدى امرأة مزاج منخفض ونوم سيئ. مجموع EPDS لديها 12، وليس لديها أفكار لإيذاء النفس وهي تتدبر أمر الطفل. ليس لديها سوابق مرض نفسي شديد. حسب NICE (CG192)، ما التدخل الأول الأنسب؟",
 o: ["Start an SSRI at once and refer urgently to the perinatal mental health team", "Facilitated self-help based on CBT principles", "Admission to a mother and baby unit for assessment", "No intervention, as this is postnatal blues that will resolve without treatment", "Lithium"],
 a: 1,
 r: ["An antidepressant is considered for mild depression only if she declines psychological help, has a past history of severe depression, or symptoms persist.", "Right: for persistent subthreshold or mild depression in the postnatal period, NICE recommends facilitated self-help (CBT-based materials with support from a trained practitioner), started within 2 weeks of referral. Stepping up to high-intensity therapy or an antidepressant follows if symptoms are moderate, severe or do not improve.", "Admission is for severe illness, such as psychosis or high risk; she is coping.", "Blues settle within 2 weeks of birth; symptoms at 5 weeks are not blues.", "Lithium has no role in mild unipolar depression."],
@@ -141,6 +155,7 @@ s: "اكتئاب خفيف بعد الولادة (EPDS 12) → مساعدة ذا�
 },
 {
 q: "A breastfeeding mother of a 3-week-old baby smokes 15 cigarettes a day and wants to stop. She asks whether nicotine replacement therapy (NRT) is safe. What is the most appropriate advice?",
+qa: "أم مرضع لطفل عمره 3 أسابيع تدخن 15 سيجارة يومياً وتريد الإقلاع. تسأل هل العلاج ببدائل النيكوتين (NRT) آمن. ما النصيحة الأنسب؟",
 o: ["NRT is contraindicated while breastfeeding; she should stop breastfeeding before using it", "NRT is safer than smoking; take short-acting forms just after feeds", "Use varenicline instead, because it does not pass into breast milk", "Cut down to five cigarettes a day, which is safe for a breastfed baby, rather than using NRT", "E-cigarettes only"],
 a: 1,
 r: ["Stopping breastfeeding would remove its benefits; NRT is compatible with breastfeeding.", "Right: NICE advises that NRT can be used while breastfeeding. It gives the baby much less exposure than smoking, with no carbon monoxide or other toxins. Short-acting products (gum, lozenges, spray) taken just after a feed reduce the nicotine in milk at the next feed. Patches may be used, ideally removed at night. Smoking outside does not remove the risk of sudden infant death linked to parental smoking.", "Varenicline is not recommended while breastfeeding because of limited safety data.", "There is no safe level of smoking for the baby, and cutting down is less effective than stopping with support.", "E-cigarettes may help some women, but NRT is the licensed first-line option here."],

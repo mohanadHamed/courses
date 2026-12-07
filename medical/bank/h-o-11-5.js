@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-11", [
 {
 q: "A healthy woman at 34 weeks has an arterial blood gas taken during an unrelated procedure: pH 7.44, PaCO2 4.0 kPa, PaO2 13.5 kPa, bicarbonate 20 mmol/L. She is well and not breathless. What does this show?",
+qa: "امرأة سليمة في الأسبوع 34 أُخذت لها غازات دم شرياني أثناء إجراء غير متعلق: pH 7.44، PaCO2 4.0 kPa، PaO2 13.5 kPa، البيكربونات 20 mmol/L. هي بحالة جيدة ولا تشكو ضيق نفس. ماذا يُظهر ذلك؟",
 o: ["Metabolic acidosis needing investigation", "Normal pregnancy: compensated respiratory alkalosis", "Acute respiratory alkalosis from a pulmonary embolism", "Mixed acidosis", "Chronic respiratory acidosis"],
 a: 1,
 r: ["The pH is not acidotic; the low bicarbonate is renal compensation.", "Right: progesterone stimulates the respiratory centre and lowers its CO2 threshold, so minute ventilation rises by about 40–50%, mainly through a larger tidal volume, with little change in respiratory rate. PaCO2 falls to about 4.0 kPa (30 mmHg), the kidneys excrete bicarbonate (to about 18–22 mmol/L), and pH stays slightly alkaline. The low maternal PaCO2 helps CO2 move from fetus to mother. Functional residual capacity falls by about 20% as the diaphragm rises, so pregnant women desaturate faster when apnoeic.", "She is well and the bicarbonate shows chronic compensation, which does not fit an acute process.", "There is no acidosis.", "The PaCO2 is low, not high."],
@@ -11,6 +12,7 @@ s: "غازات الدم في الحمل الطبيعي: قلاء تنفسي مع
 },
 {
 q: "A woman at 20 weeks has thyroid tests sent to a laboratory that measures total thyroxine. Her total T4 is above the non-pregnant reference range, TSH is 1.6 mU/L and she is clinically well. What explains the result?",
+qa: "امرأة في الأسبوع 20 أُرسلت تحاليل الدرق لها إلى مختبر يقيس الثيروكسين الكلي. T4 الكلي لديها أعلى من المدى المرجعي لغير الحوامل، وTSH 1.6 mU/L وهي سليمة سريرياً. ما الذي يفسر النتيجة؟",
 o: ["Gestational thyrotoxicosis needing treatment", "Oestrogen-driven rise in thyroxine-binding globulin", "Laboratory error, as total T4 does not change in pregnancy", "Iodine deficiency", "Subclinical hyperthyroidism from TSH receptor antibodies"],
 a: 1,
 r: ["Gestational thyrotoxicosis is a first-trimester condition with a suppressed TSH; her TSH is normal.", "Right: oestrogen increases liver production of thyroxine-binding globulin (TBG) and slows its clearance, so TBG roughly doubles by about 16–20 weeks. Total T4 and T3 rise to about 1.5 times non-pregnant levels, while free hormone levels change little (immunoassays may read low in the third trimester). This is why trimester-specific ranges are needed; with a normal TSH and no symptoms she is euthyroid.", "Total T4 does rise in pregnancy.", "Iodine deficiency would tend to lower T4 and raise TSH.", "The TSH is normal, so this is not subclinical hyperthyroidism."],
@@ -21,6 +23,7 @@ s: "ارتفاع T4 الكلي مع TSH طبيعي في الحمل: زيادة T
 },
 {
 q: "At 30 weeks, a woman has mild right loin discomfort. Ultrasound shows moderate right hydronephrosis with the ureter dilated down to the pelvic brim, and a mildly dilated left system. She is afebrile, urine dipstick and culture are negative, and creatinine is 52 µmol/L. What is the most likely explanation?",
+qa: "في الأسبوع 30، لدى امرأة انزعاج خفيف في الخاصرة اليمنى. يُظهر التصوير استسقاء كلية أيمن متوسطاً مع توسع الحالب حتى حافة الحوض، وتوسعاً خفيفاً في الجهاز الأيسر. هي بلا حرارة، وتحليل البول بالشريط والزرع سلبيان، والكرياتينين 52 µmol/L. ما التفسير الأرجح؟",
 o: ["Obstructing stone at the vesicoureteric junction", "Physiological: progesterone and compression", "Pyelonephritis with a perinephric abscess", "Congenital pelviureteric junction obstruction", "Ureteric injury from a previous caesarean"],
 a: 1,
 r: ["A stone usually causes dilatation below the pelvic brim, with more pain and often haematuria.", "Right: physiological hydronephrosis affects up to about 80–90% of pregnant women by the third trimester. Progesterone relaxes ureteric smooth muscle, and the enlarging uterus compresses the ureters where they cross the iliac vessels at the pelvic brim. It is more marked on the right, because the uterus usually rotates to the right and the right ureter crosses the iliac artery at a sharper angle (and is crossed by the right ovarian vein), while the sigmoid colon cushions the left. Dilatation that stops at the pelvic brim supports a physiological cause. Urinary stasis also explains the higher risk of pyelonephritis in pregnancy.", "There is no fever or infection, so an abscess is very unlikely.", "Congenital PUJ obstruction would not cause a dilated ureter down to the brim.", "Nothing suggests ureteric injury, and both sides are dilated."],
@@ -31,6 +34,7 @@ s: "موه كلية أيمن أكثر من الأيسر مع حالب متوسع
 },
 {
 q: "Which mechanism best explains how magnesium sulfate prevents eclamptic seizures and protects the brain of the preterm fetus?",
+qa: "أي آلية تفسر أكثر كيف تمنع سلفات المغنيزيوم نوبات الإرجاج وتحمي دماغ الجنين الخديج؟",
 o: ["Sodium channel blockade in neurons, in the same way as phenytoin", "NMDA antagonism and calcium entry blockade in neurons", "GABA-A receptor potentiation, like benzodiazepines", "It lowers blood pressure", "It increases cerebral vasoconstriction"],
 a: 1,
 r: ["Magnesium does not act mainly on sodium channels; phenytoin is less effective than magnesium in eclampsia.", "Right: magnesium blocks the NMDA receptor channel in a voltage-dependent way, reducing glutamate-driven excitotoxicity and calcium influx into neurons. It is also a physiological calcium antagonist at voltage-gated calcium channels, causing cerebral vasodilation and reducing vasospasm and ischaemia. In the preterm fetus, these actions reduce excitotoxic brain injury, lowering the risk of cerebral palsy. It is not an effective antihypertensive.", "Benzodiazepines act on GABA-A receptors; this is not magnesium's main action.", "Magnesium is not used as an antihypertensive and has little effect on BP.", "It causes cerebral vasodilation, not vasoconstriction."],
@@ -41,6 +45,7 @@ s: "آلية سلفات المغنيزيوم: حصر مستقبل NMDA ودخو�
 },
 {
 q: "A woman with bipolar disorder took lithium 1,000 mg daily throughout the first trimester. Based on large recent cohort studies, what is the best estimate of the risk to the baby?",
+qa: "امرأة مصابة باضطراب ثنائي القطب تناولت lithium 1,000 mg يومياً طوال الثلث الأول. بناءً على دراسات أترابية حديثة كبيرة، ما أفضل تقدير للخطر على الطفل؟",
 o: ["About a 1 in 10 risk of Ebstein anomaly", "Small, dose-related rise in cardiac defects", "No increase in any congenital malformation at all", "Lithium mainly causes neural tube defects", "A 400-fold increase in Ebstein anomaly"],
 a: 1,
 r: ["Ebstein anomaly remains rare even with lithium exposure.", "Right: a large US cohort of over a million pregnancies (Patorno and colleagues, 2017) found cardiac malformations in about 2.4% of lithium-exposed babies compared with about 1.2% of unexposed babies, an adjusted risk ratio of about 1.65. The risk was dose-related, higher above 900 mg/day. Ebstein anomaly was rare. Women who continue lithium should be offered a detailed fetal cardiac scan, and the decision should weigh the high risk of relapse if lithium is stopped.", "The data show a modest increase in cardiac defects.", "Neural tube defects are linked to valproate and carbamazepine, not lithium.", "The old Lithium Baby Register estimate of a very large increase in Ebstein anomaly was an overestimate from reporting bias."],
@@ -51,6 +56,7 @@ s: "الليثيوم في الثلث الأول: زيادة صغيرة مرتب�
 },
 {
 q: "Why does low molecular weight heparin not cross the placenta in clinically important amounts, while warfarin does?",
+qa: "لماذا لا يعبر الهيبارين منخفض الوزن الجزيئي المشيمة بكميات مهمة سريرياً، بينما يعبرها الوارفارين؟",
 o: ["Heparins are highly lipid-soluble", "Heparins are large, highly charged molecules", "Warfarin is actively pumped into the fetus by P-glycoprotein", "Heparins are destroyed by placental enzymes", "Warfarin binds the neonatal Fc receptor"],
 a: 1,
 r: ["Lipid-soluble drugs cross more easily; heparins are water-soluble.", "Right: most drugs cross the placenta by passive diffusion, which is favoured by low molecular weight (under about 500–600 Da), lipid solubility, low ionisation and low protein binding. Heparins are large (LMWH about 4,000–6,000 Da, unfractionated heparin about 15,000 Da) and strongly negatively charged, so they do not cross. Warfarin (about 308 Da) is small and lipid-soluble, so it crosses, causing embryopathy and fetal bleeding.", "P-glycoprotein is an efflux pump that moves drugs out of the fetal side, protecting the fetus.", "Heparins are not significantly broken down by the placenta.", "The neonatal Fc receptor carries IgG antibodies, not warfarin."],
@@ -61,6 +67,7 @@ s: "الهيبارين لا يعبر المشيمة لأنه كبير ومشحو
 },
 {
 q: "Which liver blood test change is normal in the third trimester of an uncomplicated pregnancy?",
+qa: "أي تغير في تحاليل الكبد طبيعي في الثلث الثالث من حمل غير مختلط؟",
 o: ["ALT doubles", "ALP up to 2–4 times the non-pregnant range", "Bilirubin rises above the non-pregnant range", "GGT rises in proportion to ALP", "Bile acids up to 20 µmol/L"],
 a: 1,
 r: ["Transaminases stay normal or fall slightly; a rise is abnormal.", "Right: alkaline phosphatase rises in pregnancy, mainly from the heat-stable placental isoenzyme, with some from bone, and can reach 2–4 times the non-pregnant range. Albumin falls through haemodilution. ALT, AST, GGT and bilirubin stay normal or fall slightly, so any rise in these is abnormal and needs investigation. Bile acids normally stay low.", "Bilirubin stays normal or falls slightly in pregnancy.", "GGT does not rise in normal pregnancy, as the ALP rise is placental, not hepatic.", "Bile acids of 19 µmol/L or more suggest intrahepatic cholestasis of pregnancy."],
@@ -71,6 +78,7 @@ s: "اختبارات الكبد في الحمل: ALP يرتفع 2–4 أضعاف
 },
 {
 q: "A cohort study finds that obesity doubles the risk of stillbirth in women under 35 (relative risk 2.0) but quadruples it in women aged 35 or over (relative risk 4.0), after adjustment for other factors. Which term best describes this finding?",
+qa: "تجد دراسة أترابية أن السمنة تضاعف خطر ولادة جنين ميت لدى النساء دون 35 عاماً (خطر نسبي 2.0) لكنها تضاعفه أربع مرات لدى النساء بعمر 35 أو أكثر (خطر نسبي 4.0)، بعد التعديل لعوامل أخرى. أي مصطلح يصف هذه النتيجة أفضل وصف؟",
 o: ["Confounding by maternal age", "Effect modification (interaction) by age", "Selection bias in recruiting older women", "Reverse causation between obesity and stillbirth", "Regression dilution"],
 a: 1,
 r: ["Confounding distorts the overall estimate; here the effect itself differs between age groups.", "Right: effect modification (interaction) is present when the size of an association differs across levels of a third variable. It is a real finding that should be reported as stratified results, not a bias to be adjusted away. Confounding is different: a third variable linked to both exposure and outcome distorts the crude estimate, and the stratum-specific estimates are similar to each other but differ from the crude estimate.", "Nothing suggests older women were recruited in a biased way.", "Stillbirth cannot cause pre-existing obesity.", "Regression dilution weakens associations through measurement error; it does not create different effects by age."],
@@ -81,6 +89,7 @@ s: "اختلاف حجم الخطر النسبي بين فئات متغير ثا�
 },
 {
 q: "A risk model for adverse outcomes in pre-eclampsia, developed in another country, is tested in 3,000 Jordanian women. Its area under the ROC curve is 0.86, but in every risk group the predicted risks are about twice the observed rates. What best describes this?",
+qa: "نموذج خطر للنتائج السيئة في ما قبل الإرجاج، طُوّر في بلد آخر، يُختبر على 3,000 امرأة أردنية. مساحته تحت منحنى ROC تبلغ 0.86، لكن في كل مجموعة خطر تكون الأخطار المتوقعة نحو ضعف المعدلات الملاحظة. ما الذي يصف ذلك أفضل وصف؟",
 o: ["Poor discrimination and poor calibration", "Good discrimination but poor calibration", "Good calibration but poor discrimination", "Good discrimination and good calibration", "Spectrum bias only, so the model is valid"],
 a: 1,
 r: ["An AUC of 0.86 shows good discrimination.", "Right: discrimination is the model's ability to rank women correctly, separating those who will and will not have the outcome; it is measured by the AUC (c-statistic), and 0.86 is good. Calibration is the agreement between predicted and observed risks, shown on a calibration plot. Here the model ranks well but overestimates risk, which often happens when a model is applied in a population with a different baseline risk. It should be recalibrated (for example, by updating the intercept) before use, or women would be overtreated.", "The ranking is good, but predicted and observed risks disagree.", "The predicted risks do not match the observed rates, so calibration is poor.", "Systematic overestimation is a calibration problem that limits use, whatever its cause."],
@@ -91,6 +100,7 @@ s: "نموذج تنبؤ بـAUC 0.86 لكنه يضاعف الخطر المتوق
 },
 {
 q: "Two methods of measuring blood loss at birth (visual estimation and weighing) are compared in 200 women. The investigators report a correlation coefficient of 0.92 and conclude that the methods agree. What is the main flaw?",
+qa: "قُورنت طريقتان لقياس فقدان الدم عند الولادة (التقدير بالنظر والوزن) لدى 200 امرأة. يذكر الباحثون معامل ارتباط 0.92 ويستنتجون أن الطريقتين متفقتان. ما الخلل الرئيسي؟",
 o: ["The sample is too small", "Correlation is not agreement; use Bland–Altman", "A paired t-test alone would show agreement", "A kappa statistic is needed for continuous data", "The correlation is too low to be useful"],
 a: 1,
 r: ["200 paired measurements is a reasonable sample for this question.", "Right: correlation measures how closely two variables are related, not whether they agree. Two methods can be highly correlated yet differ systematically (for example, if visual estimation always underestimates by 30%). A Bland–Altman analysis plots the difference between methods against their mean, giving the mean bias and the 95% limits of agreement (mean difference ± 1.96 SD), which show whether the methods can be used interchangeably.", "A paired t-test detects an average difference only, not how far individual measurements disagree.", "Kappa is for categorical data, not continuous measurements.", "A correlation of 0.92 is high, but high correlation still does not show agreement."],
@@ -101,6 +111,7 @@ s: "مقارنة طريقتي قياس: الارتباط لا يعني التو�
 },
 {
 q: "A health ministry plans to introduce a new postpartum haemorrhage care bundle in 12 hospitals over 18 months and to evaluate it. Every hospital starts in the control phase and switches to the bundle at a randomly chosen time, until all are using it. What is this design?",
+qa: "تخطط وزارة صحة لإدخال حزمة رعاية جديدة لنزف ما بعد الولادة في 12 مستشفى على مدى 18 شهراً وتقييمها. يبدأ كل مستشفى في مرحلة الضبط وينتقل إلى الحزمة في وقت يُختار عشوائياً، حتى تستخدمها كلها. ما هذا التصميم؟",
 o: ["Crossover trial", "Stepped-wedge cluster randomised trial", "Factorial trial", "Uncontrolled before-and-after study", "Parallel trial randomising individual women"],
 a: 1,
 r: ["In a crossover trial, participants receive both treatments in turn and return to control; here the switch is one-way.", "Right: in a stepped-wedge design, clusters (here hospitals) cross from control to intervention in a random order at set steps, until all receive it. It suits interventions that cannot be rolled out everywhere at once or that are expected to help, so withholding them permanently would be unacceptable. Because more clusters have the intervention later in the study, the analysis must adjust for time trends.", "A factorial trial tests two or more interventions in combination.", "The random timing of the switch and the concurrent control periods make this more than a before-and-after study.", "Hospitals, not individual women, are randomised."],
@@ -111,6 +122,7 @@ s: "مستشفيات تنتقل من الشاهد إلى التدخل بترتي
 },
 {
 q: "Researchers use genetic variants that are known to raise BMI as a proxy for obesity, to test whether obesity causes gestational diabetes. What is the main advantage of this approach?",
+qa: "يستخدم باحثون متغيرات جينية معروف أنها ترفع مؤشر كتلة الجسم بديلاً عن السمنة، لاختبار هل تسبب السمنة سكري الحمل. ما الميزة الرئيسية لهذا النهج؟",
 o: ["It removes the need for a large sample", "Genes are randomly allocated, reducing confounding", "It proves that weight loss will prevent the condition", "It measures the effect of diet directly", "It eliminates measurement error in glucose"],
 a: 1,
 r: ["Mendelian randomisation usually needs very large samples, as each variant has a small effect.", "Right: in Mendelian randomisation, alleles are allocated randomly at conception, independently of lifestyle and social confounders, and they cannot be changed by the disease, so reverse causation is avoided. This mimics a randomised trial of lifelong exposure. The key assumptions are that the variants are linked to the exposure, are not linked to confounders, and affect the outcome only through the exposure (no horizontal pleiotropy).", "It estimates the effect of lifelong exposure; it does not prove that an intervention such as weight loss in adulthood would work.", "It studies a genetically predicted exposure (BMI), not diet.", "It does not remove measurement error in the outcome."],
@@ -121,6 +133,7 @@ s: "العشوائية المندلية: متغيرات وراثية كبديل 
 },
 {
 q: "A trial reports that a new uterotonic reduced postpartum haemorrhage compared with oxytocin, with p = 0.04. Which statement is correct?",
+qa: "تذكر تجربة أن مقبضاً رحمياً جديداً خفّض نزف ما بعد الولادة مقارنة بالأوكسيتوسين، مع p = 0.04. أي عبارة صحيحة؟",
 o: ["There is a 4% probability that the new drug is not better than oxytocin", "With no real difference, results this extreme occur about 4% of the time", "The effect is clinically important", "There is a 96% chance that the result will be reproduced in another trial", "The null hypothesis is proved false"],
 a: 1,
 r: ["A P value is not the probability that the null hypothesis is true.", "Right: a P value is the probability of getting a result at least as extreme as the one observed if the null hypothesis (no true difference) were true. It does not give the probability that the hypothesis is true, the size of the effect, or its clinical importance. A P value of 0.04 is weak evidence against the null hypothesis, and the effect size with its confidence interval is more informative.", "Statistical significance says nothing about clinical importance; the effect size is needed.", "A P value does not give the probability of replication.", "A P value cannot prove a hypothesis true or false."],
@@ -131,6 +144,7 @@ s: "p = 0.04: احتمال نتيجة بهذا التطرف إن لم يوجد �
 },
 {
 q: "In a population, 20% of pregnant women smoke, and smoking doubles the risk of a particular adverse outcome (relative risk 2.0; assume the link is causal). What proportion of all cases of the outcome in the population is attributable to smoking?",
+qa: "في مجتمع، 20% من الحوامل يدخنّ، والتدخين يضاعف خطر نتيجة سيئة معينة (خطر نسبي 2.0؛ افترض أن العلاقة سببية). ما نسبة كل حالات هذه النتيجة في المجتمع التي تُعزى إلى التدخين؟",
 o: ["50% (from the relative risk)", "About 17%", "20% (the smoking prevalence)", "About 10%", "40%"],
 a: 1,
 r: ["50% is the attributable fraction among smokers, (RR − 1)/RR, not in the whole population.", "Right: the population attributable fraction is p(RR − 1) / [1 + p(RR − 1)], where p is the prevalence of exposure. Here it is 0.2 × 1 / (1 + 0.2 × 1) = 0.2/1.2, about 17%. This is the proportion of cases in the whole population that would be prevented if smoking were removed, assuming the link is causal. It depends on both the strength of the association and how common the exposure is.", "Prevalence alone does not give the attributable fraction.", "This underestimates the fraction.", "This overestimates the fraction."],
@@ -141,6 +155,7 @@ s: "النسبة المنسوبة السكانية = p(RR−1)/[1+p(RR−1)]؛ �
 },
 {
 q: "A guideline panel using GRADE assesses a body of evidence from well-conducted observational studies with no serious limitations. They show a large effect (relative risk 0.3) and a clear dose–response gradient. How should the certainty of evidence be rated?",
+qa: "تقيّم لجنة إرشادات تستخدم GRADE مجموعة أدلة من دراسات رصدية جيدة الإجراء دون قيود جدية. تُظهر أثراً كبيراً (خطر نسبي 0.3) وتدرجاً واضحاً بين الجرعة والاستجابة. كيف يجب تقدير يقين الدليل؟",
 o: ["Very low, because observational evidence is always very low", "Starts low; may be upgraded for a large effect", "High, because the effect is large", "Moderate, as observational studies always start moderate", "Cannot be rated without randomised trials"],
 a: 1,
 r: ["Observational evidence starts as low, not very low, and can be upgraded.", "Right: in GRADE, randomised trials start as high certainty and observational studies as low. Evidence is downgraded for risk of bias, inconsistency, indirectness, imprecision and publication bias. Observational evidence can be upgraded for a large effect (for example, relative risk below 0.5 or above 2), a dose–response gradient, or when plausible confounding would have reduced the observed effect. Upgrading is done only when there is no serious reason to downgrade.", "A large effect alone does not make observational evidence high certainty automatically.", "Observational studies start as low certainty in GRADE.", "GRADE can rate observational evidence."],

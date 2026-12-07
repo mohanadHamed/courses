@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-07", [
 {
 q: "A 26-year-old has had pain at the vulval vestibule on attempted penetration and tampon insertion for 2 years. Swabs are negative, the skin looks normal, and cotton-swab touch at the vestibule reproduces her pain. What is the most appropriate management?",
+qa: "امرأة عمرها 26 عاماً تعاني منذ سنتين من ألم في دهليز الفرج عند محاولة الإيلاج وإدخال السدادة القطنية. المسحات سلبية، والجلد طبيعي المظهر، ولمس الدهليز بعود قطني يعيد إنتاج ألمها. ما التدبير الأنسب؟",
 o: ["Clobetasol propionate 0.05% ointment for 3 months", "Topical lidocaine, pelvic floor physio and psychosexual therapy", "Vestibulectomy as first-line treatment", "Long-term weekly fluconazole", "Oestrogen-containing combined pill to thicken the vestibular mucosa"],
 a: 1,
 r: ["The skin is normal; steroids are not effective for vestibulodynia.", "Right: this is provoked vestibulodynia. UK vulval guidance recommends a multidisciplinary approach: topical lidocaine 5% before intercourse, pelvic floor physiotherapy (often with dilators), and psychosexual therapy or CBT. Neuromodulators such as amitriptyline are used mainly for unprovoked vulvodynia. Vestibulectomy is reserved for refractory provoked vestibulodynia.", "Surgery is considered only after conservative measures fail.", "Negative swabs do not support recurrent candidiasis.", "Combined pills may worsen vestibular pain in some women."],
@@ -11,6 +12,7 @@ s: "ألم الدهليز المحرض → ليدوكائين موضعي، عل�
 },
 {
 q: "A 30-year-old HIV-negative woman whose partner is HIV-positive with an unknown viral load asks about HIV pre-exposure prophylaxis (PrEP) with tenofovir disoproxil/emtricitabine. Which advice follows BHIVA/BASHH guidance?",
+qa: "امرأة عمرها 30 عاماً سلبية لـ HIV وشريكها إيجابي لـ HIV وحمله الفيروسي غير معروف، تسأل عن الوقاية قبل التعرض (PrEP) بالتينوفوفير ديسوبروكسيل/إمتريسيتابين. أي نصيحة تتبع إرشادات BHIVA/BASHH؟",
 o: ["Event-based dosing (2 tablets before sex, then 1 daily for 2 days) is suitable", "Daily dosing; protection for vaginal sex after about 7 days", "Protection is reached 2 hours after the first tablet", "PrEP must be stopped if she becomes pregnant", "PrEP is not recommended for women"],
 a: 1,
 r: ["Event-based dosing is studied in men who have sex with men and is not recommended for vaginal sex.", "Right: for women, daily dosing is recommended. Drug levels in vaginal tissue take longer to reach protective levels, so protection for vaginal sex is thought to require about 7 days of daily dosing. Renal function and hepatitis B status are checked. PrEP can be continued in pregnancy and breastfeeding.", "Rapid protection applies to rectal tissue with a double loading dose.", "PrEP is considered safe in pregnancy when HIV risk persists.", "PrEP is recommended for women at risk."],
@@ -21,6 +23,7 @@ s: "PrEP للنساء → يومياً، والحماية للجماع المه�
 },
 {
 q: "A 28-year-old has had recurrent painful oral ulcers at least five times a year and now has deep, painful labial ulcers that heal with scarring. HSV PCR and syphilis serology are negative. She had an episode of red eye with blurred vision last year. What is the most likely diagnosis?",
+qa: "امرأة عمرها 28 عاماً لديها قرحات فموية مؤلمة متكررة خمس مرات على الأقل في السنة، ولديها الآن قرحات شفرية عميقة مؤلمة تلتئم بندبات. اختبار PCR لـ HSV ومصليات الزهري سلبية. أُصيبت بنوبة احمرار عين مع تشوش رؤية السنة الماضية. ما التشخيص الأرجح؟",
 o: ["Recurrent genital herpes", "Behçet's disease", "Erosive lichen planus", "Fixed drug eruption", "Lipschütz ulcer"],
 a: 1,
 r: ["Negative HSV PCR on a fresh ulcer and scarring make herpes unlikely.", "Right: recurrent oral aphthae with recurrent genital ulcers that scar, plus uveitis, suggest Behçet's disease. A positive pathergy test and HLA-B51 support the diagnosis. Management is with a rheumatologist: topical steroids for ulcers and colchicine as first-line systemic treatment for mucocutaneous disease, with eye review.", "Lichen planus causes erosions and white striae, not deep scarring ulcers with uveitis.", "A fixed drug eruption recurs at the same site with a drug trigger.", "Lipschütz ulcer is a single acute episode, often after a viral illness, without oral recurrence or uveitis."],
@@ -31,6 +34,7 @@ s: "قلاعات فموية ناكسة + قرحات تناسلية متندبة 
 },
 {
 q: "A 14-year-old who has never been sexually active develops sudden, very painful, deep ulcers on both labia minora in a 'kissing' pattern, a week after a sore throat and fever. HSV PCR is negative and EBV serology shows acute infection. What is the most appropriate management?",
+qa: "فتاة عمرها 14 عاماً لم تمارس الجنس قط تظهر لديها فجأة قرحات عميقة مؤلمة جداً على الشفرين الصغيرين بنمط «متقابل» (kissing)، بعد أسبوع من التهاب حلق وحمى. اختبار PCR لـ HSV سلبي وتُظهر مصليات EBV عدوى حادة. ما التدبير الأنسب؟",
 o: ["Aciclovir for 10 days", "Analgesia, topical anaesthetic and reassurance; no STI implications", "Safeguarding referral for presumed sexual abuse", "Benzathine penicillin", "Excision biopsy under general anaesthesia"],
 a: 1,
 r: ["HSV is excluded, and antivirals do not change the course.", "Right: this is an acute genital ulcer (Lipschütz ulcer), a non-sexually acquired ulcer in young girls, often after EBV, CMV or influenza. Management is supportive: analgesia, topical lidocaine, barrier ointments, voiding in a warm bath or catheterisation if retention occurs, and reassurance that it is not sexually transmitted. It usually heals within 2–3 weeks.", "Safeguarding is always considered, but the clinical picture and serology explain the ulcers.", "There is no evidence of syphilis.", "Biopsy is not needed for a typical presentation."],
@@ -41,6 +45,7 @@ s: "قرحات شفرين صغيرين حادة متقابلة لدى فتاة �
 },
 {
 q: "A 55-year-old has vulval soreness, dyspareunia and bleeding gums. Examination shows glazed red erosions at the vestibule with a white lacy border, and the vagina has erosions with early adhesions. Which feature best distinguishes this condition from lichen sclerosus?",
+qa: "امرأة عمرها 55 عاماً لديها ألم فرجي وعسر جماع ونزف لثوي. يُظهر الفحص تآكلات حمراء لامعة في الدهليز بحافة بيضاء شبكية، وفي المهبل تآكلات مع التصاقات مبكرة. أي ميزة تميز هذه الحالة عن الحزاز المتصلب على أفضل وجه؟",
 o: ["Involvement of the perianal skin", "Involvement of the vaginal mucosa", "Loss of the labia minora", "Response to clobetasol ointment", "An increased risk of squamous cell carcinoma"],
 a: 1,
 r: ["Lichen sclerosus commonly involves perianal skin in a figure-of-eight pattern.", "Right: this is erosive lichen planus (vulvovaginal-gingival syndrome). Unlike lichen sclerosus, which spares the vagina, erosive lichen planus often involves the vaginal mucosa and can cause vaginal adhesions and stenosis. Treatment is with ultrapotent topical steroids, intravaginal steroids and dilators, under a vulval clinic, with long-term follow-up.", "Architectural change, including labial loss, occurs in both.", "Both respond to potent topical steroids.", "Both carry an increased risk of squamous cell carcinoma."],
@@ -51,6 +56,7 @@ s: "إصابة المهبل والتصاقاته تميز الحزاز المس�
 },
 {
 q: "A 31-year-old smoker with a BMI of 34 has recurrent painful nodules, abscesses and sinus tracts in both groins and the vulva, with scarring (Hurley stage II). She has had 12 weeks of oral doxycycline, then 10 weeks of clindamycin with rifampicin, without adequate response. What is the most appropriate next step?",
+qa: "امرأة عمرها 31 عاماً مدخنة ومؤشر كتلة جسمها 34 لديها عقيدات وخراجات وأقنية ناسورية مؤلمة متكررة في المغبنين والفرج مع ندبات (مرحلة Hurley II). تلقت الدوكسيسيكلين الفموي 12 أسبوعاً، ثم الكليندامايسين مع الريفامبيسين 10 أسابيع، دون استجابة كافية. ما الخطوة التالية الأنسب؟",
 o: ["Repeat incision and drainage of each abscess as needed", "Adalimumab, with smoking and weight support", "Long-term fluconazole", "Combined pill containing ethinylestradiol and levonorgestrel", "Wide excision of the whole vulva"],
 a: 1,
 r: ["Incision and drainage gives short-term relief and does not control the disease.", "Right: this is hidradenitis suppurativa. After failure of conventional systemic antibiotics in moderate to severe disease, NICE recommends a biologic such as adalimumab, with secukinumab or bimekizumab as further options. Smoking cessation, weight loss and pain management are important. Local surgery such as deroofing or excision of sinus tracts is used for persistent lesions.", "It is not a fungal infection.", "Androgenic progestogens may worsen hidradenitis; anti-androgen therapy can help some women.", "Radical vulval excision is not first line."],
@@ -61,6 +67,7 @@ s: "التهاب الغدد العرقية القيحي المعند على ال
 },
 {
 q: "A 52-year-old has a painless 2.5-cm firm swelling in the right posterolateral introitus, first noticed 3 months ago. She has never had a Bartholin's cyst before. What is the most appropriate management?",
+qa: "امرأة عمرها 52 عاماً لديها تورم قاسٍ غير مؤلم بقطر 2.5 سم في الجزء الخلفي الجانبي الأيمن من المدخل المهبلي، لاحظته أول مرة قبل 3 أشهر. لم يكن لديها كيس بارثولين من قبل. ما التدبير الأنسب؟",
 o: ["Word catheter insertion", "Excision or biopsy to exclude carcinoma", "Marsupialisation", "Observation with review in 6 months", "Oral antibiotics for 2 weeks"],
 a: 1,
 r: ["Drainage alone would miss a carcinoma.", "Right: a new Bartholin gland swelling in a woman over about 40, particularly if solid, firm or recurrent, should be biopsied or excised to exclude Bartholin gland carcinoma (adenocarcinoma, squamous cell or adenoid cystic carcinoma), which is rare but presents late.", "Marsupialisation is for benign cysts or abscesses in younger women.", "Observation risks delaying the diagnosis of cancer.", "There are no features of infection."],
@@ -71,6 +78,7 @@ s: "تورم بارثولين جديد بعد 40 → خزعة أو استئصا�
 },
 {
 q: "A 19-year-old on day 3 of her period presents with fever of 39.5 °C, vomiting, diarrhoea, a diffuse sunburn-like rash and BP 80/45. A tampon is found in the vagina. After removing it and starting fluid resuscitation, which antibiotic regimen is most appropriate?",
+qa: "فتاة عمرها 19 عاماً في اليوم 3 من دورتها تراجع بحرارة 39.5 °م وإقياء وإسهال وطفح منتشر يشبه حروق الشمس وضغط 80/45. وُجدت سدادة قطنية في المهبل. بعد نزعها والبدء بالإنعاش بالسوائل، أي نظام مضادات حيوية هو الأنسب؟",
 o: ["Oral co-amoxiclav", "IV flucloxacillin (or vancomycin) plus IV clindamycin", "IV metronidazole alone", "IV ceftriaxone plus oral doxycycline", "IV gentamicin alone"],
 a: 1,
 r: ["Oral therapy is inappropriate in septic shock.", "Right: this is menstrual toxic shock syndrome caused by Staphylococcus aureus toxin (TSST-1). Management is source removal, resuscitation in a critical care setting, an anti-staphylococcal agent (vancomycin if MRSA is possible) plus clindamycin, which suppresses toxin production. IV immunoglobulin may be considered in severe cases. Desquamation of the palms and soles follows 1–2 weeks later.", "Metronidazole does not cover Staphylococcus aureus.", "This regimen is for PID, not toxic shock.", "Gentamicin alone is inadequate."],
@@ -81,6 +89,7 @@ s: "صدمة سمية طمثية → إزالة السدادة، إنعاش، م
 },
 {
 q: "A woman at 22 weeks of pregnancy has multiple soft, non-keratinised genital warts that bother her. Which treatment is most appropriate?",
+qa: "امرأة في الأسبوع 22 من الحمل لديها ثآليل تناسلية متعددة لينة غير متقرنة تزعجها. أي علاج هو الأنسب؟",
 o: ["Podophyllotoxin cream", "Cryotherapy", "Imiquimod cream", "Sinecatechins ointment", "Caesarean birth planned to prevent neonatal transmission"],
 a: 1,
 r: ["Podophyllotoxin is contraindicated in pregnancy.", "Right: in pregnancy, physical treatments such as cryotherapy, excision or electrocautery are used. Podophyllotoxin is contraindicated, and imiquimod and sinecatechins are not recommended because of limited safety data. Warts may grow in pregnancy and often regress after birth. Caesarean birth is not recommended to prevent laryngeal papillomatosis unless warts obstruct the birth canal.", "Imiquimod is not recommended in pregnancy.", "Sinecatechins are not recommended in pregnancy.", "Caesarean birth does not reliably prevent transmission and is not indicated."],
@@ -91,6 +100,7 @@ s: "ثآليل تناسلية في الحمل → تبريد أو استئصال
 },
 {
 q: "A 64-year-old with type 2 diabetes has persistent vulvovaginal itching despite three courses of oral fluconazole. Culture grows Candida glabrata. What does BASHH recommend?",
+qa: "امرأة عمرها 64 عاماً مصابة بالسكري من النمط الثاني لديها حكة فرجية مهبلية مستمرة رغم ثلاث جرعات من الفلوكونازول الفموي. ينمو في الزرع Candida glabrata. بماذا توصي BASHH؟",
 o: ["Fluconazole 150 mg weekly for 6 months", "Boric acid 600 mg vaginal capsules daily for 14 days", "Oral itraconazole for 7 days", "Clotrimazole 500 mg pessary as a single dose", "No treatment, as non-albicans species are colonisers in all cases"],
 a: 1,
 r: ["Candida glabrata is often resistant to fluconazole.", "Right: for symptomatic non-albicans candidiasis such as C. glabrata, which responds poorly to azoles, BASHH recommends boric acid 600 mg vaginal capsules daily for 14 days, or nystatin pessaries for 14 nights. Boric acid is toxic if swallowed and avoided in pregnancy. Glycaemic control should be optimised.", "Azole resistance is common in C. glabrata.", "A single dose of an azole is unlikely to be effective.", "Treatment is needed when there are symptoms and no other cause."],
@@ -101,6 +111,7 @@ s: "مبيضات غلابراتا → حمض البوريك المهبلي 600 �
 },
 {
 q: "A 45-year-old has a profuse yellow discharge and dyspareunia for 6 months. Vaginal pH is 6.0, whiff test is negative, and wet-mount microscopy shows many polymorphs and parabasal cells, with no clue cells or trichomonads. STI tests are negative. What is the most appropriate treatment?",
+qa: "امرأة عمرها 45 عاماً لديها منذ 6 أشهر إفرازات صفراء غزيرة وعسر جماع. درجة حموضة المهبل 6.0، واختبار الرائحة سلبي، ويُظهر الفحص المجهري الرطب كثيراً من متعددات النوى والخلايا قاعدية الجوار، دون خلايا دليلية أو مشعرات. فحوص الأمراض المنقولة جنسياً سلبية. ما العلاج الأنسب؟",
 o: ["Oral metronidazole 400 mg twice daily for 7 days", "Intravaginal clindamycin 2% cream for 4–6 weeks", "Oral fluconazole 150 mg", "Vaginal oestrogen alone for 2 weeks", "Oral doxycycline for 7 days"],
 a: 1,
 r: ["This is not bacterial vaginosis; there are no clue cells and the whiff test is negative.", "Right: purulent discharge, raised pH, many polymorphs and parabasal cells without infection suggest desquamative inflammatory vaginitis. Treatment is intravaginal clindamycin 2% cream or intravaginal hydrocortisone for 4–6 weeks, often followed by maintenance. Relapse is common. Vaginal oestrogen may be added if there is oestrogen deficiency.", "There is no evidence of candidiasis.", "Oestrogen alone does not treat the inflammation.", "Doxycycline is not used for this condition."],
@@ -111,6 +122,7 @@ s: "إفراز قيحي + pH مرتفع + عدلات وخلايا جانب قا�
 },
 {
 q: "An asymptomatic woman has a positive chlamydia NAAT on a routine screen. According to BASHH, how far back should partner notification extend?",
+qa: "امرأة بلا أعراض لديها اختبار NAAT إيجابي للكلاميديا في فحص روتيني. وفق BASHH، إلى أي مدى زمني للخلف يجب أن يمتد إبلاغ الشركاء؟",
 o: ["4 weeks before the test", "6 months before the test (or the last partner if longer ago)", "2 weeks before the test", "12 months before the test", "Only her current partner"],
 a: 1,
 r: ["A 4-week look-back applies to men with urethral symptoms, counted from symptom onset.", "Right: for asymptomatic index patients and all women, BASHH recommends notifying all sexual partners in the 6 months before the positive test, or the most recent partner if the last contact was earlier. For men with symptomatic urethral infection, the look-back period is 4 weeks before symptom onset.", "Two weeks is too short.", "Twelve months is not the recommended period.", "Notifying only the current partner would miss earlier contacts."],
@@ -121,6 +133,7 @@ s: "كلاميديا لدى امرأة أو حامل دون أعراض → إب�
 },
 {
 q: "A 38-year-old with a copper IUD fitted 6 years ago has actinomyces-like organisms reported on cervical cytology. She has no pelvic pain, discharge or fever, and examination is normal. What does FSRH advise?",
+qa: "امرأة عمرها 38 عاماً لديها لولب نحاسي أُدخل قبل 6 سنوات، ذُكرت في لطاخة عنق الرحم متعضيات شبيهة بالشعيات. لا ألم حوضي ولا إفرازات ولا حمى لديها، والفحص طبيعي. بماذا تنصح FSRH؟",
 o: ["Remove the IUD and give 2 weeks of penicillin", "Leave the IUD in place; no antibiotics; report symptoms", "Remove the IUD and insert a new one immediately", "Arrange pelvic ultrasound and CT to exclude an abscess", "Give 6 months of oral amoxicillin and keep the IUD"],
 a: 1,
 r: ["Asymptomatic women do not need removal or antibiotics.", "Right: actinomyces-like organisms on cytology are found in a proportion of IUD users and do not mean infection. In asymptomatic women the IUD can stay in place without antibiotics, and they are advised to seek care if pelvic pain or other symptoms develop. If symptoms occur, removal of the device and investigation for pelvic actinomycosis are considered.", "Changing the device is unnecessary.", "Imaging is not indicated without symptoms or signs.", "Prolonged antibiotics are for confirmed pelvic actinomycosis."],
@@ -131,6 +144,7 @@ s: "كائنات شبيهة بالشعيات مع لولب دون أعراض →
 },
 {
 q: "A 24-year-old has painful, linear 'knife-cut' ulcers in the skin folds of the vulva and inguinal creases, with marked labial swelling. STI tests are negative. She has occasional loose stools. Biopsy shows non-caseating granulomas. What is the most likely diagnosis?",
+qa: "امرأة عمرها 24 عاماً لديها قرحات خطية مؤلمة «كجرح السكين» في طيات جلد الفرج والثنيات الإربية، مع تورم واضح في الشفرين. فحوص الأمراض المنقولة جنسياً سلبية. لديها براز رخو أحياناً. تُظهر الخزعة أوراماً حبيبية غير متجبنة. ما التشخيص الأرجح؟",
 o: ["Granuloma inguinale (donovanosis)", "Vulval Crohn's disease", "Tuberculosis of the vulva", "Hidradenitis suppurativa", "Lymphogranuloma venereum"],
 a: 1,
 r: ["Donovanosis shows Donovan bodies, not non-caseating granulomas, and is very rare outside endemic areas.", "Right: linear knife-cut ulcers in skin folds, vulval oedema or lymphoedema, and non-caseating granulomas on biopsy are typical of vulval (metastatic) Crohn's disease, which can occur before bowel disease is diagnosed. Gastroenterology referral is needed. Treatment includes metronidazole, topical or systemic steroids, immunomodulators or biologics.", "Tuberculosis causes caseating granulomas.", "Hidradenitis causes nodules, abscesses and sinus tracts, not knife-cut ulcers with granulomas.", "LGV causes inguinal lymphadenopathy and proctitis, with positive chlamydia LGV testing."],
@@ -141,6 +155,7 @@ s: "قرحات خطية في الثنايا + وذمة فرجية + أورام �
 },
 {
 q: "Six hours after a dose of benzathine penicillin for secondary syphilis, a 27-year-old develops fever, rigors, headache, myalgia and a brighter rash. She has no wheeze, angioedema or urticaria. What is the most appropriate management?",
+qa: "بعد ست ساعات من جرعة بنزاثين البنسلين لزهري ثانوي، تظهر لدى امرأة عمرها 27 عاماً حمى ونوافض وصداع وآلام عضلية وطفح أكثر وضوحاً. لا أزيز ولا وذمة وعائية ولا شرى لديها. ما التدبير الأنسب؟",
 o: ["Label her as penicillin-allergic and switch to doxycycline", "Reassure, give antipyretics and complete the course", "Give IM adrenaline and admit for observation", "Start IV ceftriaxone for presumed neurosyphilis", "Give prednisolone and stop treatment"],
 a: 1,
 r: ["This is not an allergic reaction; mislabelling her would deny her first-line treatment.", "Right: this is the Jarisch–Herxheimer reaction, an acute febrile reaction within 24 hours of treatment, caused by release of treponemal antigens. It is common in early syphilis, self-limiting, and managed with rest and antipyretics. Treatment should continue. In pregnancy it can cause uterine contractions and fetal distress, so women should be warned.", "There are no features of anaphylaxis.", "Fever after treatment does not indicate neurosyphilis.", "Steroids are not routinely needed and treatment should not stop."],

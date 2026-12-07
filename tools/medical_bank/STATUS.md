@@ -1,6 +1,6 @@
 # Medical exam question bank: status and hand-over
 
-Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `claude/cool-mendel-3ck7pm`).
+Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/epic-feynman-u1w4ek`, `claude/cool-mendel-3ck7pm`).
 
 ## What this is
 
@@ -14,9 +14,11 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Current state
 
-- **Hard bank: 1234 questions.** Validator: right answer longest in 12%, shortest in 8% (chance is about 20%).
+- **Hard bank: 1324 questions.** Validator: right answer longest in 11%, shortest in 8% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`). The 11 obstetric round-4 files were published with cache key `?v=hard7`.
-- **Round 4 so far.** All 11 obstetric files and gynaecology files h-g-01-4 to h-g-07-4 are done and **published to main with cache key `?v=hard8`** (2026-12-05). Bump the key to `?v=hard9` at the next publish.
+- **Round 4 is complete for all 22 chapters.** h-g-08-4 to h-g-11-4 were added on 2026-12-07.
+- **Round 5 so far.** `h-o-01-5` and `h-o-02-5` are done.
+- **Cache key is now `?v=hard9`** (PR of 2026-12-07). Bump it to `?v=hard10` at the next publish.
 
 | File | State |
 |---|---|
@@ -38,9 +40,16 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 | `h-g-05-4.js` (menstrual disorders, fibroids, endometriosis) | Done, 15 questions |
 | `h-g-06-4.js` (urogynaecology, prolapse, fistula) | Done, 15 questions |
 | `h-g-07-4.js` (genital infections, sexual health, vulval disease) | Done, 15 questions |
-| `h-g-08-4` to `h-g-11-4` | Not started |
+| `h-g-08-4.js` (cervical, vulval and vaginal cancer) | Done, 15 questions |
+| `h-g-09-4.js` (endometrial and ovarian cancer) | Done, 15 questions |
+| `h-g-10-4.js` (menopause, HRT, osteoporosis) | Done, 15 questions |
+| `h-g-11-4.js` (surgery, consent, paediatric gynaecology) | Done, 15 questions |
+| `h-o-01-5.js` (screening, genetics, fetal anomalies) | Done, 15 questions (round 5) |
+| `h-o-02-5.js` (growth, Doppler, alloimmunisation, twins) | Done, 15 questions (round 5) |
+| `h-o-03-5` to `h-o-11-5`, `h-g-01-5` to `h-g-11-5` | Not started |
 
-- **Next file: `h-g-08-4.js`** (cervical, vulval and vaginal cancer). Check existing stems first (workflow step 1).
+- **Next file: `h-o-03-5.js`** (hypertension, HELLP and liver disease). Check existing stems first (workflow step 1); register it with `python3 tools/medical_bank/part.py h-o-03 5`.
+- Tip: dump all stems once per session to a scratch file (`grep -oh 'q: "[^"]*' medical/bank/h-o-*.js > stems.txt`) and grep it per topic; keywords found only in reasons or `x` fields are not duplicates.
 
 ## Daily sessions
 
@@ -51,7 +60,9 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
   3. Commit and push after every file.
   4. Report the running count ("N new this session; bank total M") after each file.
   5. **At the end of the session**, update this file, bump the cache key and **open a PR to main** (workflow step 7). The user merges it. Do not push to main directly.
-- **Earlier session totals.** Session of 2026-12-05: 225 questions added, from h-o-10-4 to h-g-07-4, taking the bank from 1009 to 1234.
+- **Earlier session totals.**
+  - Session of 2026-12-05: 225 questions added, from h-o-10-4 to h-g-07-4, taking the bank from 1009 to 1234.
+  - Session of 2026-12-06/07: 90 questions added, from h-g-08-4 to h-o-02-5, taking the bank from 1234 to 1324.
 
 ## Files
 
@@ -159,6 +170,7 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Plan to reach about 2000
 
-- Finish round 4: 4 gynaecology files remain (h-g-08-4 to h-g-11-4, 60 questions), bringing the bank to about 1294.
-- Rounds 5–7 add about 330 questions each, bringing it to about 2000.
+- Round 4 is finished (1294 after round 4).
+- Round 5: 20 files remain (h-o-03-5 to h-o-11-5, then h-g-01-5 to h-g-11-5), about 300 questions, bringing the bank to about 1624.
+- Rounds 6–7 add about 330 questions together with round 5 remainder to reach about 2000.
 - Open a PR to main at the end of each session, with a short progress note to the user in Arabic.

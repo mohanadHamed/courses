@@ -14,7 +14,7 @@ Last updated: 2026-12-07. Work branch: `ccr-cfd68d20-drv5hr` (earlier: `ccr-6215
 
 ## Current state
 
-- **Hard bank: 2014 questions.** The home page shows this live (`B.questions.length` for the hard chapters). Validator: right answer longest in about 7%, shortest in about 5% (chance is about 20%).
+- **Hard bank: 2014 questions.** The home page shows rounded-down counts, not exact ones (`approx()` in `exam.js`: tens below 100, fifties below 1000, then five hundreds), so it reads "2000+". Validator: right answer longest in about 7%, shortest in about 5% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`). The 11 obstetric round-4 files were published with cache key `?v=hard7`.
 - **Round 4 is complete for all 22 chapters.** h-g-08-4 to h-g-11-4 were added on 2026-12-07.
 - **Round 5 is complete for all 22 chapters** (h-g-07-5 to h-g-11-5 added on 2026-12-07). Goal set by the user: about 2000 questions.

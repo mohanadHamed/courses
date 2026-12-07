@@ -14,10 +14,10 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
 
 ## Current state
 
-- **Hard bank: 1549 questions.** Validator: right answer longest in about 10%, shortest in about 7% (chance is about 20%).
+- **Hard bank: 1624 questions.** Validator: right answer longest in about 9%, shortest in about 6% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`). The 11 obstetric round-4 files were published with cache key `?v=hard7`.
 - **Round 4 is complete for all 22 chapters.** h-g-08-4 to h-g-11-4 were added on 2026-12-07.
-- **Round 5 so far.** `h-o-01-5` to `h-o-11-5` and `h-g-01-5` to `h-g-06-5` are done. Goal set by the user: about 2000 questions.
+- **Round 5 is complete for all 22 chapters** (h-g-07-5 to h-g-11-5 added on 2026-12-07). Goal set by the user: about 2000 questions.
 - **Cache key is now `?v=hard9`** (PR of 2026-12-07). Bump it to `?v=hard10` at the next publish.
 
 | File | State |
@@ -61,9 +61,14 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
 | `h-g-04-5.js` (contraception, abortion care) | Done, 15 questions (round 5) |
 | `h-g-05-5.js` (menstrual disorders, fibroids, endometriosis) | Done, 15 questions (round 5) |
 | `h-g-06-5.js` (urogynaecology) | Done, 15 questions (round 5) |
-| `h-g-07-5` to `h-g-11-5` | Not started |
+| `h-g-07-5.js` (infections, vulval disease, sexual health) | Done, 15 questions (round 5) |
+| `h-g-08-5.js` (cervical, vulval and vaginal cancer) | Done, 15 questions (round 5) |
+| `h-g-09-5.js` (endometrial and ovarian cancer) | Done, 15 questions (round 5) |
+| `h-g-10-5.js` (menopause, HRT, osteoporosis) | Done, 15 questions (round 5) |
+| `h-g-11-5.js` (surgery, consent, paediatric gynaecology) | Done, 15 questions (round 5) |
+| `h-o-01-6` to `h-g-11-6` (round 6) | Not started |
 
-- **Next file: `h-g-07-5.js`** (infections, vulval disease and sexual health). Register with `python3 tools/medical_bank/part.py h-g-07 5`.
+- **Next file: `h-o-01-6.js`** (screening, genetics and fetal anomalies; round 6). Register with `python3 tools/medical_bank/part.py h-o-01 6`. Each chapter now has 5 parts, so duplicate screening must cover all five files of the chapter (and related chapters).
 - **Duplicate check (lesson from round 5, 14 repeats caught).** Grepping stems for a diagnosis name is not enough: older stems often describe the picture without naming it (for example 'rapidly increasing abdominal distension' for Budd–Chiari). Before writing, score each candidate topic (symptoms + answer words) against every stem and correct option in `h-*.js`, and grep whole files (reasons too) for key drugs and terms. After writing, run a stem-similarity check of the new file against all `h-*.js` stems and read every pair above about 0.2.
 - **Exam settings (2026-12-07):** the start button now opens a settings screen: number of questions by slider (20–150, any number, default 50) and pass mark by dropdown (40/50/60/70/80%, default 60%). Time is 1.5 minutes a question. Settings are remembered; each exam stores its own pass mark (history shows it). `tools/medical_bank/test_exam.js` drives the settings screen (env `N`, `PASSMARK`).
 - Tip: dump all stems once per session to a scratch file (`grep -oh 'q: "[^"]*' medical/bank/h-o-*.js > stems.txt`) and grep it per topic; keywords found only in reasons or `x` fields are not duplicates.
@@ -83,6 +88,7 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
   - Session of 2026-12-07 (continued): h-o-03-5 to h-o-09-5 added, taking the bank from 1324 to 1429 (195 questions added since the start of the 2026-12-06/07 session).
 - Session of 2026-12-07 (later): 14 round-5 repeats replaced; h-o-10-5, h-o-11-5 and h-g-01-5 added (bank 1474).
 - Session of 2026-12-07 (continued): h-g-02-5 to h-g-06-5 added (bank 1549).
+- Session of 2026-12-07 (continued): h-g-07-5 to h-g-11-5 added; round 5 complete (bank 1624).
 
 ## Files
 
@@ -191,6 +197,6 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
 ## Plan to reach about 2000
 
 - Round 4 is finished (1294 after round 4).
-- Round 5: 5 files remain (h-g-07-5 to h-g-11-5), about 75 questions, bringing the bank to about 1624. Rounds 6–7 (about 25 files) are then needed to reach about 2000.
-- Rounds 6 and 7 then add the remaining ~380 questions to reach about 2000.
+- Round 5 is finished (1624 after round 5).
+- Round 6 (22 files, 330 questions) takes the bank to about 1954; a few round-7 files then reach about 2000.
 - Open a PR to main at the end of each session, with a short progress note to the user in Arabic.

@@ -89,7 +89,7 @@ window.MEDBANK = {
     { id: "h-o-10", parts: 6, src: "HARD", book: "O", n: 10, w: 0.9, en: "Puerperium, perinatal mental health and the newborn", ar: "النفاس والصحة النفسية حول الولادة والمولود" },
     { id: "h-o-11", parts: 6, src: "HARD", book: "O", n: 11, w: 0.8, en: "Physiology, anatomy, pharmacology and statistics", ar: "الفيزيولوجيا والتشريح والأدوية والإحصاء" },
     { id: "h-g-01", parts: 6, src: "HARD", book: "G", n: 1, w: 1.1, en: "Reproductive endocrinology, amenorrhoea, PCOS and DSD", ar: "الغدد الصم التناسلية وانقطاع الطمث وتكيس المبايض واضطرابات التمايز الجنسي" },
-    { id: "h-g-02", parts: 5, src: "HARD", book: "G", n: 2, w: 1.0, en: "Subfertility and assisted reproduction", ar: "العقم والمساعدة على الإنجاب" },
+    { id: "h-g-02", parts: 6, src: "HARD", book: "G", n: 2, w: 1.0, en: "Subfertility and assisted reproduction", ar: "العقم والمساعدة على الإنجاب" },
     { id: "h-g-03", parts: 5, src: "HARD", book: "G", n: 3, w: 1.1, en: "Early pregnancy, ectopic pregnancy and gestational trophoblastic disease", ar: "الحمل المبكر والحمل خارج الرحم ومرض الأرومة الغاذية" },
     { id: "h-g-04", parts: 5, src: "HARD", book: "G", n: 4, w: 1.0, en: "Contraception, UKMEC and termination of pregnancy", ar: "منع الحمل ومعايير UKMEC وإنهاء الحمل" },
     { id: "h-g-05", parts: 5, src: "HARD", book: "G", n: 5, w: 1.1, en: "Menstrual disorders, fibroids, adenomyosis and endometriosis", ar: "اضطرابات الحيض والأورام الليفية والعضال الغدي والبطانة المهاجرة" },

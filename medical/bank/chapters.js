@@ -96,7 +96,7 @@ window.MEDBANK = {
     { id: "h-g-06", parts: 5, src: "HARD", book: "G", n: 6, w: 0.9, en: "Urogynaecology, prolapse and fistula", ar: "طب المسالك النسائية والهبوط والناسور" },
     { id: "h-g-07", parts: 5, src: "HARD", book: "G", n: 7, w: 0.9, en: "Genital infections, sexual health and vulval disease", ar: "العدوى التناسلية والصحة الجنسية وأمراض الفرج" },
     { id: "h-g-08", parts: 5, src: "HARD", book: "G", n: 8, w: 1.0, en: "Oncology: cervix, vulva and vagina", ar: "الأورام: عنق الرحم والفرج والمهبل" },
-    { id: "h-g-09", parts: 4, src: "HARD", book: "G", n: 9, w: 1.1, en: "Oncology: endometrium and ovary", ar: "الأورام: بطانة الرحم والمبيض" },
+    { id: "h-g-09", parts: 5, src: "HARD", book: "G", n: 9, w: 1.1, en: "Oncology: endometrium and ovary", ar: "الأورام: بطانة الرحم والمبيض" },
     { id: "h-g-10", parts: 4, src: "HARD", book: "G", n: 10, w: 0.9, en: "Menopause, HRT and osteoporosis", ar: "سن اليأس والعلاج الهرموني البديل وهشاشة العظام" },
     { id: "h-g-11", parts: 4, src: "HARD", book: "G", n: 11, w: 0.9, en: "Gynaecological surgery, complications, consent and paediatric gynaecology", ar: "الجراحة النسائية والمضاعفات والموافقة وأمراض النساء لدى الأطفال والمراهقات" },
   ],

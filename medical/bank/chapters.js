@@ -86,7 +86,7 @@ window.MEDBANK = {
     { id: "h-o-07", parts: 6, src: "HARD", book: "O", n: 7, w: 1.0, en: "Preterm labour, PPROM and antepartum haemorrhage", ar: "الولادة المبكرة وتمزق الأغشية المبكر والنزف قبل الولادة" },
     { id: "h-o-08", parts: 6, src: "HARD", book: "O", n: 8, w: 1.3, en: "Labour, fetal monitoring and operative birth", ar: "المخاض ومراقبة الجنين والولادة الجراحية" },
     { id: "h-o-09", parts: 6, src: "HARD", book: "O", n: 9, w: 1.2, en: "Obstetric emergencies and maternal collapse", ar: "طوارئ التوليد وانهيار الأم" },
-    { id: "h-o-10", parts: 5, src: "HARD", book: "O", n: 10, w: 0.9, en: "Puerperium, perinatal mental health and the newborn", ar: "النفاس والصحة النفسية حول الولادة والمولود" },
+    { id: "h-o-10", parts: 6, src: "HARD", book: "O", n: 10, w: 0.9, en: "Puerperium, perinatal mental health and the newborn", ar: "النفاس والصحة النفسية حول الولادة والمولود" },
     { id: "h-o-11", parts: 5, src: "HARD", book: "O", n: 11, w: 0.8, en: "Physiology, anatomy, pharmacology and statistics", ar: "الفيزيولوجيا والتشريح والأدوية والإحصاء" },
     { id: "h-g-01", parts: 5, src: "HARD", book: "G", n: 1, w: 1.1, en: "Reproductive endocrinology, amenorrhoea, PCOS and DSD", ar: "الغدد الصم التناسلية وانقطاع الطمث وتكيس المبايض واضطرابات التمايز الجنسي" },
     { id: "h-g-02", parts: 5, src: "HARD", book: "G", n: 2, w: 1.0, en: "Subfertility and assisted reproduction", ar: "العقم والمساعدة على الإنجاب" },

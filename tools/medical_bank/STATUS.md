@@ -14,7 +14,7 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
 
 ## Current state
 
-- **Hard bank: 1624 questions.** Validator: right answer longest in about 9%, shortest in about 6% (chance is about 20%).
+- **Hard bank: 1639 questions.** Validator: right answer longest in about 9%, shortest in about 6% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`). The 11 obstetric round-4 files were published with cache key `?v=hard7`.
 - **Round 4 is complete for all 22 chapters.** h-g-08-4 to h-g-11-4 were added on 2026-12-07.
 - **Round 5 is complete for all 22 chapters** (h-g-07-5 to h-g-11-5 added on 2026-12-07). Goal set by the user: about 2000 questions.
@@ -66,9 +66,10 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
 | `h-g-09-5.js` (endometrial and ovarian cancer) | Done, 15 questions (round 5) |
 | `h-g-10-5.js` (menopause, HRT, osteoporosis) | Done, 15 questions (round 5) |
 | `h-g-11-5.js` (surgery, consent, paediatric gynaecology) | Done, 15 questions (round 5) |
-| `h-o-01-6` to `h-g-11-6` (round 6) | Not started |
+| `h-o-01-6.js` (screening, genetics, fetal anomalies) | Done, 15 questions (round 6) |
+| `h-o-02-6` to `h-g-11-6` (round 6) | Not started |
 
-- **Next file: `h-o-01-6.js`** (screening, genetics and fetal anomalies; round 6). Register with `python3 tools/medical_bank/part.py h-o-01 6`. Each chapter now has 5 parts, so duplicate screening must cover all five files of the chapter (and related chapters).
+- **Next file: `h-o-02-6.js`** (growth, Doppler, alloimmunisation and twins; round 6). Register with `python3 tools/medical_bank/part.py h-o-02 6`. Each chapter now has 5 parts, so duplicate screening must cover all five files of the chapter (and related chapters).
 - **Duplicate check (lesson from round 5, 14 repeats caught).** Grepping stems for a diagnosis name is not enough: older stems often describe the picture without naming it (for example 'rapidly increasing abdominal distension' for Budd–Chiari). Before writing, score each candidate topic (symptoms + answer words) against every stem and correct option in `h-*.js`, and grep whole files (reasons too) for key drugs and terms. After writing, run a stem-similarity check of the new file against all `h-*.js` stems and read every pair above about 0.2.
 - **Exam settings (2026-12-07):** the start button now opens a settings screen: number of questions by slider (20–150, any number, default 50) and pass mark by dropdown (40/50/60/70/80%, default 60%). Time is 1.5 minutes a question. Settings are remembered; each exam stores its own pass mark (history shows it). `tools/medical_bank/test_exam.js` drives the settings screen (env `N`, `PASSMARK`).
 - Tip: dump all stems once per session to a scratch file (`grep -oh 'q: "[^"]*' medical/bank/h-o-*.js > stems.txt`) and grep it per topic; keywords found only in reasons or `x` fields are not duplicates.

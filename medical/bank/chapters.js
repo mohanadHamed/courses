@@ -80,7 +80,7 @@ window.MEDBANK = {
     { id: "h-o-01", parts: 6, src: "HARD", book: "O", n: 1, w: 1.1, en: "Screening, genetics and fetal anomalies", ar: "المسح والوراثة والتشوهات الجنينية" },
     { id: "h-o-02", parts: 6, src: "HARD", book: "O", n: 2, w: 1.0, en: "Fetal growth, Doppler, alloimmunisation and twins", ar: "نمو الجنين والدوبلر والتمنيع الخيفي والتوائم" },
     { id: "h-o-03", parts: 6, src: "HARD", book: "O", n: 3, w: 1.1, en: "Hypertension, HELLP and liver disease", ar: "ارتفاع الضغط وHELLP وأمراض الكبد" },
-    { id: "h-o-04", parts: 5, src: "HARD", book: "O", n: 4, w: 1.0, en: "Diabetes, thyroid and endocrine disease", ar: "السكري والدرق والأمراض الغدية" },
+    { id: "h-o-04", parts: 6, src: "HARD", book: "O", n: 4, w: 1.0, en: "Diabetes, thyroid and endocrine disease", ar: "السكري والدرق والأمراض الغدية" },
     { id: "h-o-05", parts: 5, src: "HARD", book: "O", n: 5, w: 1.2, en: "Cardiac, thromboembolic, renal, neurological and autoimmune disease", ar: "أمراض القلب والخثار والكلى والأعصاب والمناعة الذاتية" },
     { id: "h-o-06", parts: 5, src: "HARD", book: "O", n: 6, w: 1.0, en: "Infections in pregnancy and the newborn", ar: "العدوى في الحمل وحديثي الولادة" },
     { id: "h-o-07", parts: 5, src: "HARD", book: "O", n: 7, w: 1.0, en: "Preterm labour, PPROM and antepartum haemorrhage", ar: "الولادة المبكرة وتمزق الأغشية المبكر والنزف قبل الولادة" },

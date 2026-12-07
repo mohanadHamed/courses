@@ -109,6 +109,14 @@
     return shuffle(picked).map((q) => ({ id: q.id, order: shuffle([0, 1, 2, 3, 4]), chosen: null }));
   };
 
+  // Rounded-down counts for the home page ("2000+", "100+", "20+"), so exact
+  // totals are not shown: tens below 100, fifties below 1000, then five hundreds.
+  const approx = (n) => {
+    if (n < 10) return String(n);
+    const step = n < 100 ? 10 : n < 1000 ? 50 : 500;
+    return `${Math.floor(n / step) * step}+`;
+  };
+
   // ---- Screens ----
   const header = (inner) => `<div class="mx-top">${inner}</div>`;
 
@@ -124,10 +132,10 @@
     const resume = cur && !cur.done && Date.now() < cur.endAt;
     app.innerHTML = `
       <section class="mx-card mx-stats">
-        <div><b>${count}</b><span>questions in the bank<br><span dir="rtl" lang="ar">سؤالاً في البنك</span></span></div>
-        <div><b>${nO}</b><span>Obstetrics<br><span dir="rtl" lang="ar">التوليد</span></span></div>
-        <div><b>${nG}</b><span>Gynaecology<br><span dir="rtl" lang="ar">أمراض النساء</span></span></div>
-        <div><b>${B.chapters.length}</b><span>chapters<br><span dir="rtl" lang="ar">فصلاً</span></span></div>
+        <div><b>${approx(count)}</b><span>questions in the bank<br><span dir="rtl" lang="ar">سؤالاً في البنك</span></span></div>
+        <div><b>${approx(nO)}</b><span>Obstetrics<br><span dir="rtl" lang="ar">التوليد</span></span></div>
+        <div><b>${approx(nG)}</b><span>Gynaecology<br><span dir="rtl" lang="ar">أمراض النساء</span></span></div>
+        <div><b>${approx(B.chapters.length)}</b><span>chapters<br><span dir="rtl" lang="ar">فصلاً</span></span></div>
       </section>
       <section class="mx-card mx-intro">
         <h2>Practice exam</h2>
@@ -158,10 +166,10 @@
         </table></section>` : ""}
       <section class="mx-card">
         <details>
-          <summary>The question bank: <b>${count}</b> questions (Obstetrics ${nO}, Gynaecology ${nG}) · بنك الأسئلة</summary>
+          <summary>The question bank: <b>${approx(count)}</b> questions (Obstetrics ${approx(nO)}, Gynaecology ${approx(nG)}) · بنك الأسئلة</summary>
           <table class="mx-table">
             <tr><th>Part</th><th>Topic</th><th>Questions</th></tr>
-            ${per.map((x) => `<tr><td>${BOOK[x.c.book].en}</td><td>${esc(x.c.en)}<div class="mx-ar-small" dir="rtl" lang="ar">${esc(x.c.ar)}</div></td><td>${x.n}</td></tr>`).join("")}
+            ${per.map((x) => `<tr><td>${BOOK[x.c.book].en}</td><td>${esc(x.c.en)}<div class="mx-ar-small" dir="rtl" lang="ar">${esc(x.c.ar)}</div></td><td>${approx(x.n)}</td></tr>`).join("")}
           </table>
           <p class="mx-note">Level: MRCOG Part 2 or above. Sources: RCOG Green-top guidelines, NICE guidance and <i>Ten Teachers</i> (20th editions), the references of the Jordan Medical Council; where US (ACOG) practice differs, the explanation says so. The questions are new, written for practice; they are not the council's or the RCOG's questions.</p>
         </details>

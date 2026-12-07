@@ -1,6 +1,6 @@
 # Medical exam question bank: status and hand-over
 
-Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/epic-feynman-u1w4ek`, `claude/cool-mendel-3ck7pm`).
+Last updated: 2026-12-07. Work branch: `ccr-cfd68d20-drv5hr` (earlier: `ccr-6215346b-w2ta9z`, `claude/epic-feynman-u1w4ek`, `claude/cool-mendel-3ck7pm`).
 
 ## What this is
 
@@ -10,15 +10,17 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
   - This folder (`tools/`) is not rendered by Quarto (only `*.qmd` are rendered), so this file is not published.
 - **Exam format.** 50 questions (30 obstetrics, 20 gynaecology), 75 minutes, pass mark 60%. Only the **hard** bank (`src: "HARD"`) is used.
 - **Level.** The user wants the **hardest level possible** (MRCOG Part 2 or above) at all times.
-- **Target.** About **2000** hard questions.
+- **Target.** About **2000** hard questions. **Reached on 2026-12-07 (2014).** Any further rounds are optional and up to the user.
 
 ## Current state
 
-- **Hard bank: 1669 questions.** Validator: right answer longest in about 9%, shortest in about 6% (chance is about 20%).
+- **Hard bank: 2014 questions.** The home page shows rounded-down counts, not exact ones (`approx()` in `exam.js`: tens below 100, fifties below 1000, then five hundreds), so it reads "2000+". Validator: right answer longest in about 7%, shortest in about 5% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`). The 11 obstetric round-4 files were published with cache key `?v=hard7`.
 - **Round 4 is complete for all 22 chapters.** h-g-08-4 to h-g-11-4 were added on 2026-12-07.
 - **Round 5 is complete for all 22 chapters** (h-g-07-5 to h-g-11-5 added on 2026-12-07). Goal set by the user: about 2000 questions.
-- **Cache key is now `?v=hard9`** (PR of 2026-12-07). Bump it to `?v=hard10` at the next publish.
+- **Round 6 is complete for all 22 chapters** (h-o-04-6 to h-g-11-6 added on 2026-12-07).
+- **Round 7 started:** h-o-01-7 to h-o-04-7 done (15 questions each).
+- **Cache key is now `?v=hard10`** (PR of 2026-12-07, bank 2014). Bump it to `?v=hard11` at the next publish.
 
 | File | State |
 |---|---|
@@ -69,9 +71,11 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
 | `h-o-01-6.js` (screening, genetics, fetal anomalies) | Done, 15 questions (round 6) |
 | `h-o-02-6.js` (growth, Doppler, alloimmunisation, twins) | Done, 15 questions (round 6) |
 | `h-o-03-6.js` (hypertension, HELLP, liver disease) | Done, 15 questions (round 6) |
-| `h-o-04-6` to `h-g-11-6` (round 6) | Not started |
+| `h-o-04-6` to `h-g-11-6` (round 6) | Done, 15 questions each (round 6 complete) |
+| `h-o-01-7` to `h-o-04-7` (round 7) | Done, 15 questions each |
+| `h-o-05-7` to `h-g-11-7` (round 7) | Not started |
 
-- **Next file: `h-o-04-6.js`** (diabetes, thyroid and endocrine disease; round 6). Register with `python3 tools/medical_bank/part.py h-o-04 6`. Each chapter now has 5 parts, so duplicate screening must cover all five files of the chapter (and related chapters).
+- **Next file (only if the user wants more): `h-o-05-7.js`** (cardiac, VTE, renal, neurological and autoimmune disease; round 7). Register with `python3 tools/medical_bank/part.py h-o-05 7`. Chapters now have 6–7 parts and are heavily saturated, so screen against every file of the chapter and of related chapters (gynaecology and obstetrics overlap: for example contraception in diabetes and metformin in PCOS were already in h-g files).
 - **Duplicate check (lesson from round 5, 14 repeats caught).** Grepping stems for a diagnosis name is not enough: older stems often describe the picture without naming it (for example 'rapidly increasing abdominal distension' for Budd–Chiari). Before writing, score each candidate topic (symptoms + answer words) against every stem and correct option in `h-*.js`, and grep whole files (reasons too) for key drugs and terms. After writing, run a stem-similarity check of the new file against all `h-*.js` stems and read every pair above about 0.2.
 - **Exam settings (2026-12-07):** the start button now opens a settings screen: number of questions by slider (20–150, any number, default 50) and pass mark by dropdown (40/50/60/70/80%, default 60%). Time is 1.5 minutes a question. Settings are remembered; each exam stores its own pass mark (history shows it). `tools/medical_bank/test_exam.js` drives the settings screen (env `N`, `PASSMARK`).
 - Tip: dump all stems once per session to a scratch file (`grep -oh 'q: "[^"]*' medical/bank/h-o-*.js > stems.txt`) and grep it per topic; keywords found only in reasons or `x` fields are not duplicates.
@@ -93,6 +97,7 @@ Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/e
 - Session of 2026-12-07 (later): 14 round-5 repeats replaced; h-o-10-5, h-o-11-5 and h-g-01-5 added (bank 1474).
 - Session of 2026-12-07 (continued): h-g-02-5 to h-g-06-5 added (bank 1549).
 - Session of 2026-12-07 (continued): h-g-07-5 to h-g-11-5 added; round 5 complete (bank 1624).
+- Session of 2026-12-07 (goal session): h-o-04-6 to h-g-11-6 (round 6 complete) and h-o-01-7 to h-o-04-7 added, taking the bank from 1669 to **2014** (345 questions). Repeats found by the similarity check were replaced before each commit. Cache key `?v=hard10`; browser test `errors []`; PR opened to main.
 
 ## Files
 

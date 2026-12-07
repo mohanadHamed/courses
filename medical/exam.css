@@ -100,3 +100,9 @@ details > summary { cursor: pointer; }
   .mx-stats { grid-template-columns: repeat(2, 1fr); }
   .mx-why { margin-left: 8px; }
 }
+.mx-setup .mx-field { display: flex; flex-direction: column; gap: 6px; margin: 14px 0; font-weight: 600; }
+.mx-setup input[type="range"] { width: 100%; accent-color: var(--mx-acc); height: 28px; }
+.mx-setup select { font: inherit; padding: 8px 10px; border: 1px solid var(--mx-line); border-radius: 8px; max-width: 200px; background: #fff; }
+.mx-range-ends { display: flex; justify-content: space-between; font-size: .85rem; color: var(--mx-muted); font-weight: 400; }
+.mx-setup-sum { background: var(--mx-soft); border-radius: 10px; padding: 8px 12px; margin: 8px 0 0; }
+.mx-ar-line { display: block; margin-top: 4px; }

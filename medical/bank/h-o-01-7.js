@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-01", [
 {
 q: "A couple's first child had intellectual disability, cleft palate, a heart defect and preauricular tags, with a karyotype of 47,XX,+der(22)t(11;22)(q23;q11). The father is phenotypically normal and carries the balanced translocation t(11;22)(q23;q11). How did the child's karyotype arise?",
+qa: "كان لدى الطفل الأول لزوجين إعاقة ذهنية وشق حنك وعيب قلبي وزوائد أمام الأذن، بنمط نووي 47,XX,+der(22)t(11;22)(q23;q11). الأب طبيعي الشكل ويحمل الانتقال المتوازن t(11;22)(q23;q11). كيف نشأ النمط النووي للطفل؟",
 o: ["A new (de novo) translocation in the child, unrelated to the father's carrier state", "3:1 malsegregation at meiosis in the father, giving an extra derivative 22", "Adjacent-1 segregation, giving a partial monosomy 11q in the child", "Non-disjunction of chromosome 22 in the mother, with the translocation as a chance finding", "Uniparental disomy"],
 a: 1,
 r: ["The child's der(22) is derived from the father's translocation, so it is inherited, not de novo.", "Right: t(11;22)(q23;q11) is the most common recurrent constitutional reciprocal translocation. Balanced carriers are healthy but have recurrent miscarriage and a risk of a live-born child with Emanuel syndrome (supernumerary der(22)). This arises from 3:1 meiotic malsegregation, in which the gamete receives the der(22) in addition to the normal 11 and 22. In this family the recurrence risk is a few percent, and prenatal diagnosis or PGT-SR (available in Jordan) can be offered.", "Adjacent segregation gives partial trisomy and monosomy with 46 chromosomes, not 47 with an extra der(22).", "The extra chromosome is the der(22), which carries part of 11q, not a normal chromosome 22.", "Uniparental disomy does not add an extra chromosome."],
@@ -11,6 +12,7 @@ s: "أب يحمل t(11;22) متوازناً + طفل 47,+der(22) → سوء فص
 },
 {
 q: "A fetus has early-onset growth restriction, ventriculomegaly and syndactyly, with a thin placenta. Amniotic fluid is sent for a standard oligonucleotide array CGH, which is reported as normal. Which abnormality could this test have missed that a SNP-based array would detect?",
+qa: "لدى جنين تحدد نمو مبكر البدء وتوسع بطيني والتصاق أصابع، مع مشيمة رقيقة. أُرسل السائل الأمنيوسي لمصفوفة CGH قياسية بالنوكليوتيدات القليلة، وجاءت طبيعية. أي شذوذ قد يفوت هذا الفحص بينما تكشفه مصفوفة معتمدة على SNP؟",
 o: ["A 2-Mb deletion of 22q11.2", "Triploidy (69,XXX)", "Trisomy 21 caused by a Robertsonian translocation", "A 5-Mb duplication of 15q11–q13", "Monosomy X"],
 a: 1,
 r: ["A 2-Mb deletion is well within the resolution of standard array CGH.", "Right: array CGH compares the relative dosage of fetal DNA against a reference. In triploidy every chromosome is increased equally, so the ratios stay balanced and the result looks normal. SNP arrays measure allele ratios as well, so they detect triploidy, uniparental isodisomy and regions of homozygosity (as in consanguinity). Neither type detects balanced rearrangements. The features here (early asymmetric FGR, syndactyly, a small placenta) suggest digynic triploidy.", "Any trisomy 21, including translocation forms, gives extra dosage of chromosome 21 and is detected.", "Duplications of this size are detected.", "Loss of an X is a dosage change and is detected."],
@@ -21,6 +23,7 @@ s: "مصفوفة CGH طبيعية مع ملامح ثلاثية الصيغة → 
 },
 {
 q: "Amniocentesis, performed after a cell-free DNA result suggesting a sex chromosome aneuploidy, confirms a 47,XYY karyotype in a male fetus. The anomaly scan is normal. How should the parents be counselled?",
+qa: "يؤكد بزل السلى، المُجرى بعد نتيجة DNA جنيني حر تشير إلى اختلال في الصبغيات الجنسية، نمطاً نووياً 47,XYY لدى جنين ذكر. تصوير التشوهات طبيعي. كيف تكون مشورة الوالدين؟",
 o: ["Most affected males are infertile and need testosterone from puberty", "Usually normal appearance and fertility; taller, with more learning needs", "It is associated with serious heart and kidney anomalies, so a fetal echo is mandatory", "Severe intellectual disability is expected in most cases", "Early death"],
 a: 1,
 r: ["Infertility and the need for testosterone describe Klinefelter syndrome (47,XXY), not XYY.", "Right: 47,XYY occurs in about 1 in 1,000 males, and most are never diagnosed. Appearance and fertility are usually normal, and stature is often taller. There is a higher rate of speech and language delay, learning difficulties, ADHD and autism traits, but intelligence is usually within the normal range. Old claims of criminality are not supported. Balanced information and early developmental support are key.", "XYY is not linked to major structural anomalies.", "Severe intellectual disability is not typical.", "Life expectancy is normal."],
@@ -31,6 +34,7 @@ s: "47,XYY → خصوبة طبيعية وطول زائد واحتياج تعلي
 },
 {
 q: "At a 7-week dating scan, a trainee wants to show the parents the embryonic heartbeat and record the heart rate. Which method is most appropriate under ultrasound safety guidance?",
+qa: "في تصوير تحديد العمر في الأسبوع 7، يريد متدرب أن يُري الوالدين نبض قلب المضغة ويسجل معدله. أي طريقة هي الأنسب وفق إرشادات سلامة الأمواج فوق الصوتية؟",
 o: ["Pulsed-wave spectral Doppler over the embryonic heart, which is most accurate", "M-mode, keeping exposure short and the thermal index low", "Colour Doppler over the whole embryo for at least 2 minutes", "Raise the output power to improve the image, as diagnostic ultrasound has no effects", "Power Doppler"],
 a: 1,
 r: ["Pulsed Doppler delivers the highest energy to a small area and should not be used on the embryo in early pregnancy unless clinically needed.", "Right: in the first trimester the embryo is especially sensitive to heating. Professional guidance (BMUS, ISUOG) advises against routine pulsed or colour Doppler on the embryo in early pregnancy. The heart rate should be recorded with M-mode, which has a low energy output. Exposure should follow ALARA ('as low as reasonably achievable'), keeping the thermal index (TIs before 10 weeks, TIb afterwards) at or below 0.7 and the scan time short.", "Prolonged colour Doppler increases heating and is not justified.", "Diagnostic ultrasound can cause heating; output should be as low as reasonably achievable.", "Power Doppler also has a higher energy output and is not routine on the embryo."],
@@ -41,6 +45,7 @@ s: "نبض الجنين بعمر 7 أسابيع → نمط M لا الدوبلر
 },
 {
 q: "A woman who is 5 weeks pregnant has influenza with a temperature of 39.5 °C for 2 days. She asks whether the fever itself could harm the baby and what she should do. What is the most accurate advice?",
+qa: "امرأة حامل في الأسبوع 5 مصابة بالإنفلونزا مع حرارة 39.5 °م منذ يومين. تسأل هل يمكن أن تؤذي الحرارة نفسها الجنين وماذا يجب أن تفعل. ما النصيحة الأدق؟",
 o: ["Fever does not affect the embryo; only the virus matters, so no treatment is needed", "Early high fever is linked to neural tube defects; take paracetamol", "Avoid paracetamol in the first trimester because it causes neural tube defects", "Fever is harmful only in the third trimester, through preterm labour", "Termination is advised"],
 a: 1,
 r: ["Maternal hyperthermia itself is a recognised teratogen, independent of the infection.", "Right: a raised core temperature in early pregnancy, during neural tube closure (days 21–28 after conception), is associated with a modest increase in neural tube defects and possibly heart defects and orofacial clefts. This applies to fever and to hot tubs and saunas. Fever should be treated promptly with paracetamol. Folic acid may reduce the risk, and the influenza should be treated (oseltamivir), with vaccination advised.", "Paracetamol is the antipyretic of choice in pregnancy.", "Hyperthermia matters most in the first trimester, although fever in labour also has risks.", "The absolute risk is small and does not justify termination."],
@@ -51,6 +56,7 @@ s: "حمى 39.5 في الأسبوع الخامس → خطر عيوب أنبوب 
 },
 {
 q: "A man's father has Huntington disease, so he has a 50% risk himself. He does not want to know his own status, but the couple want IVF so that their children will not inherit the condition. Which approach meets their wishes?",
+qa: "والد رجل مصاب بداء هنتنغتون، فخطره هو نفسه 50%. لا يريد معرفة حالته، لكن الزوجين يريدان أطفال الأنابيب حتى لا يرث أطفالهما المرض. أي نهج يحقق رغبتهما؟",
 o: ["PGT-M for the HTT repeat, reporting his genotype to them at the end of the cycle", "Exclusion PGT-M: transfer only embryos with his mother's chromosome 4", "This is impossible; he must be tested first, as no method can avoid revealing his status", "Use donor sperm, which is the only option that avoids testing him", "Natural conception"],
 a: 1,
 r: ["Direct testing would reveal his status if an affected embryo were found.", "Right: exclusion testing uses linked markers to see which grandparental chromosome 4 each embryo inherited from the at-risk father. Embryos with the chromosome from his unaffected mother are transferred. Those with the chromosome from his affected father, which carry a 50% risk, are not transferred. This avoids revealing his own status. PGT-M is available in Jordan. The ethical compromise is that some unaffected embryos are discarded.", "Exclusion testing avoids disclosure.", "Donor gametes are not permitted in Jordan, and they are not needed here.", "Natural conception gives a 25% risk per pregnancy and does not meet their aim."],
@@ -61,6 +67,7 @@ s: "خطر هنتنغتون 50% ولا يريد المعرفة → فحص است
 },
 {
 q: "A 29-year-old with neurofibromatosis type 1 (café-au-lait macules and a few cutaneous neurofibromas) is pregnant. Her NF1 variant is known. She asks whether prenatal testing could tell her how severely her child would be affected. What is the most accurate answer?",
+qa: "امرأة عمرها 29 عاماً لديها ورام ليفي عصبي نمط 1 (بقع القهوة بالحليب وبضعة أورام ليفية عصبية جلدية) حامل. متغير NF1 لديها معروف. تسأل هل يمكن أن يخبرها الفحص قبل الولادة بشدة إصابة طفلها. ما الإجابة الأدق؟",
 o: ["Yes: the same variant will cause the same mild features as in her", "No: the risk is 50%, but severity varies even within families", "Testing is unnecessary because NF1 is X-linked and only sons are affected", "The risk is 25%, as with all neurocutaneous disorders", "Penetrance is low"],
 a: 1,
 r: ["A shared variant does not predict severity; relatives with the same variant can be affected very differently.", "Right: NF1 is autosomal dominant with almost complete penetrance by adulthood, so each child has a 50% chance of inheriting it. Expressivity is highly variable, even within a family. A child may have only café-au-lait spots or may develop plexiform neurofibromas, optic glioma, learning difficulties or malignancy. Prenatal testing or PGT-M can show whether the variant is inherited, but not its severity. About half of cases are de novo.", "NF1 is autosomal dominant, not X-linked.", "The risk is 50% (autosomal dominant).", "Penetrance is almost complete."],
@@ -71,6 +78,7 @@ s: "أم بورم ليفي عصبي 1 → خطر 50%، والشدة لا يمك�
 },
 {
 q: "A 27-year-old has mild hearing loss and diabetes caused by the mitochondrial variant m.3243A>G, at 30% heteroplasmy in blood. She is 8 weeks pregnant and asks about the risk to her baby. Which statement is most accurate?",
+qa: "امرأة عمرها 27 عاماً لديها نقص سمع خفيف وسكري سببه المتغير الميتوكوندري m.3243A>G، بنسبة تغاير متقدري 30% في الدم. هي حامل في الأسبوع 8 وتسأل عن الخطر على طفلها. أي عبارة هي الأدق؟",
 o: ["The baby cannot be affected if the father does not carry the variant", "Maternal transmission; the child's load and severity are unpredictable", "Each child has exactly a 50% chance, as in autosomal dominant inheritance", "Only daughters can inherit mitochondrial disease from her", "CVS gives a precise prognosis"],
 a: 1,
 r: ["Mitochondrial DNA is inherited from the mother, so the father's status is irrelevant.", "Right: mtDNA is inherited maternally. Because of the mitochondrial bottleneck in oogenesis, the proportion of mutant mtDNA (heteroplasmy) in each child can differ widely from the mother's. The m.3243A>G variant can cause MELAS, diabetes, deafness and cardiomyopathy. Prenatal testing gives a heteroplasmy level, but this predicts severity only roughly. Mitochondrial donation involves donor material and is not permitted in Jordan.", "The risk is not a fixed Mendelian 50%.", "Both sons and daughters inherit mtDNA, but only daughters pass it on.", "The heteroplasmy level in villi may not reflect other tissues or predict severity."],
@@ -81,6 +89,7 @@ s: "m.3243A>G عند الأم → انتقال أمومي وشدة غير متو
 },
 {
 q: "A fetus has microcephaly on a 21-week scan. Fetal MRI the next day reports a 'smooth brain surface with few sulci'. The radiologist says lissencephaly cannot be confirmed yet. What is the reason, and what is the most appropriate next step?",
+qa: "لدى جنين صغر رأس في تصوير الأسبوع 21. يذكر رنين الجنين في اليوم التالي «سطح دماغ أملس بقليل من الأتلام». يقول أخصائي الأشعة إنه لا يمكن تأكيد انعدام التلافيف بعد. ما السبب، وما الخطوة التالية الأنسب؟",
 o: ["MRI cannot show the cortex before birth; wait for postnatal imaging", "The brain is normally smooth now; repeat MRI at about 28–32 weeks", "The smooth surface confirms lissencephaly; no further imaging is needed", "Ultrasound is better than MRI for the cortex, so stop using MRI", "CT scan"],
 a: 1,
 r: ["Fetal MRI can assess cortical development once the expected sulci have formed.", "Right: the fetal cortex is normally smooth until mid-gestation. The major sulci (parieto-occipital, calcarine, cingulate and central) appear between about 18 and 26 weeks, and most secondary sulci appear later. A delay in sulcation can be judged only against expected milestones, so lissencephaly and other cortical malformations are usually confirmed on MRI at around 28–32 weeks. Meanwhile, infection screening (CMV, Zika), microarray and genetic testing can proceed.", "At 21 weeks a smooth surface can be normal, so it cannot confirm lissencephaly.", "MRI is better than ultrasound for cortical detail, but timing is the limitation here.", "Fetal CT is not used for this."],
@@ -91,6 +100,7 @@ s: "دماغ أملس بعمر 21 أسبوعاً → قد يكون طبيعيا�
 },
 {
 q: "A 24-week scan shows a head filled almost entirely with fluid. The falx is present, the thalami and brainstem are intact, and there is no rim of cerebral cortex. Head size is normal. What is the most likely diagnosis?",
+qa: "يُظهر تصوير الأسبوع 24 رأساً مملوءاً كله تقريباً بالسائل. المنجل موجود، والمهادان وجذع الدماغ سليمة، ولا حافة من القشرة المخية. حجم الرأس طبيعي. ما التشخيص الأرجح؟",
 o: ["Severe obstructive hydrocephalus from aqueductal stenosis", "Hydranencephaly after bilateral carotid artery occlusion", "Alobar holoprosencephaly with a single fused ventricle", "Large arachnoid cyst compressing a normal brain", "Porencephaly"],
 a: 1,
 r: ["In severe hydrocephalus a thin rim of cortex is still seen around the dilated ventricles, and the head is usually enlarged.", "Right: in hydranencephaly the cerebral hemispheres are destroyed and replaced by fluid, usually after bilateral internal carotid artery occlusion in mid-gestation. Infection (CMV, toxoplasma), twin demise and vascular disruption are also causes. Structures supplied by the vertebrobasilar circulation (thalami, brainstem, cerebellum) are preserved, and the falx is present. The prognosis is extremely poor.", "Alobar holoprosencephaly has fused thalami and no falx.", "An arachnoid cyst displaces a normal brain, which can still be seen.", "Porencephaly is a focal cavity, not complete loss of the cortex."],
@@ -101,6 +111,7 @@ s: "رأس مملوء بسائل بلا قشرة مع منجل ومهادين س
 },
 {
 q: "A 30-week scan of a female fetus shows a midline cystic pelvic mass with low-level echoes, lying behind the bladder and in front of the rectum, with bilateral hydronephrosis. The kidneys, spine and anus otherwise appear normal. What is the most likely diagnosis?",
+qa: "يُظهر تصوير الأسبوع 30 لجنين أنثى كتلة حوضية كيسية في الخط الناصف بأصداء منخفضة، تقع خلف المثانة وأمام المستقيم، مع استسقاء كلية ثنائي الجانب. تبدو الكليتان والعمود الفقري والشرج طبيعية عدا ذلك. ما التشخيص الأرجح؟",
 o: ["A fetal ovarian cyst arising from the left ovary", "Hydrometrocolpos from vaginal outflow obstruction", "A urachal cyst connected to the dome of the bladder", "An anterior sacrococcygeal teratoma", "Megacystis"],
 a: 1,
 r: ["Ovarian cysts are usually lateral, are seen in the abdomen and are anechoic; they do not lie behind the bladder.", "Right: hydrometrocolpos is distension of the vagina and uterus with secretions produced in response to maternal oestrogen. It is caused by an imperforate hymen, a vaginal septum or atresia. It appears as a retrovesical midline cystic mass, often with echogenic debris, and may compress the ureters. A cloacal or urogenital sinus anomaly and syndromes (for example McKusick–Kaufman, with postaxial polydactyly) should be considered. Postnatal drainage is needed.", "A urachal cyst lies above the bladder, along the anterior abdominal wall.", "A sacrococcygeal teratoma is usually solid and cystic and arises from the coccyx.", "The bladder is seen separately in front of the mass."],
@@ -111,6 +122,7 @@ s: "كتلة كيسية خلف المثانة عند جنين أنثى → تج�
 },
 {
 q: "A consanguineous couple's fetus has an enlarged fourth ventricle with hypoplasia of the cerebellar vermis. Fetal MRI shows thickened, elongated superior cerebellar peduncles and a deep interpeduncular fossa, giving a 'molar tooth' appearance on axial images. What is the most likely diagnosis and recurrence risk?",
+qa: "لدى جنين زوجين قريبين بطين رابع متضخم مع نقص تنسج دودة المخيخ. يُظهر رنين الجنين سويقات مخيخية علوية ثخينة متطاولة وحفرة بين السويقتين عميقة، مما يعطي مظهر «الضرس» في المقاطع المحورية. ما التشخيص الأرجح وخطر النكس؟",
 o: ["Dandy–Walker malformation; sporadic with a negligible recurrence risk", "Joubert syndrome, an autosomal recessive ciliopathy; 25% recurrence", "Blake's pouch cyst; a normal variant with no recurrence risk", "Chiari II malformation, which is linked to open spina bifida", "Mega cisterna magna"],
 a: 1,
 r: ["Dandy–Walker has cystic dilatation of the fourth ventricle with vermian hypoplasia, but not the molar tooth sign.", "Right: the 'molar tooth sign' (elongated superior cerebellar peduncles, a deep interpeduncular fossa and vermian hypoplasia) is the hallmark of Joubert syndrome. It is a mainly autosomal recessive ciliopathy and may involve the kidneys (nephronophthisis), retina, liver and polydactyly. In a consanguineous couple the recurrence risk is 25%. Identifying the gene allows prenatal diagnosis or PGT-M in future.", "Blake's pouch has a normal vermis.", "Chiari II has a small posterior fossa with hindbrain herniation.", "Mega cisterna magna has a normal vermis and fourth ventricle."],
@@ -121,6 +133,7 @@ s: "علامة الضرس بالرنين → متلازمة جوبير، تكر�
 },
 {
 q: "A 22-week scan shows bilateral absence of the radius, with both thumbs present and normally formed. The heart and other anatomy appear normal. Which diagnosis is most likely?",
+qa: "يُظهر تصوير الأسبوع 22 غياب الكعبرة في الجانبين، مع وجود الإبهامين وتشكلهما الطبيعي. القلب وبقية التشريح طبيعية. أي تشخيص هو الأرجح؟",
 o: ["Fanconi anaemia, confirmed by chromosome breakage testing", "Thrombocytopenia–absent radius (TAR) syndrome", "Holt–Oram syndrome, an autosomal dominant TBX5 disorder", "Trisomy 18, given the radial ray defect", "Thalidomide exposure"],
 a: 1,
 r: ["In Fanconi anaemia, radial ray defects usually involve the thumb (absent or hypoplastic).", "Right: in TAR syndrome the radii are absent but the thumbs are present, which distinguishes it from most other radial ray disorders. It is caused by a 1q21.1 microdeletion together with a hypomorphic RBM8A variant on the other allele. Thrombocytopenia is most severe in infancy, so delivery should be planned with neonatal platelet assessment. Fetal blood sampling carries a bleeding risk.", "Holt–Oram causes thumb anomalies (triphalangeal or absent) and heart defects (ASD).", "In trisomy 18 the thumbs are usually also abnormal, with other anomalies.", "Thalidomide is historical and usually causes broader limb reduction."],
@@ -131,6 +144,7 @@ s: "غياب الكعبرة مع إبهام سليم → متلازمة TAR."
 },
 {
 q: "Both partners have achondroplasia (each heterozygous for the common FGFR3 variant). They are planning a pregnancy and ask about the possible outcomes for each pregnancy. What is the correct counselling?",
+qa: "الزوجان كلاهما مصاب بالودانة (achondroplasia) (كل منهما متغاير الزيجوت للمتغير الشائع في FGFR3). يخططان للحمل ويسألان عن النتائج المحتملة لكل حمل. ما المشورة الصحيحة؟",
 o: ["100% achondroplasia, as both parents are affected", "25% average stature, 50% achondroplasia, 25% lethal homozygous", "50% achondroplasia, 50% average stature, as in any dominant condition", "All children will have average stature because the variants cancel out", "25% achondroplasia"],
 a: 1,
 r: ["Each parent can pass on either the variant or the normal allele.", "Right: achondroplasia is autosomal dominant. When both parents are heterozygous, each pregnancy has a 25% chance of average stature, a 50% chance of heterozygous achondroplasia and a 25% chance of homozygous achondroplasia. Homozygous achondroplasia is a severe skeletal dysplasia that is usually lethal in the neonatal period from a small thorax and foramen magnum compression. Prenatal molecular testing (including cell-free DNA methods) or PGT-M can identify the genotype.", "This applies when one parent is affected, not two.", "Inheriting two variants does not cancel them out.", "The risk of achondroplasia (heterozygous) is 50%."],
@@ -141,6 +155,7 @@ s: "والدان بالودانة → 25% طبيعي، 50% ودانة، 25% مت
 },
 {
 q: "At the 20-week anomaly scan, the femur length is just below the 5th centile. The other long bones are around the 10th centile, and the head, abdomen and amniotic fluid are normal. Combined screening was low-chance. Both parents are short. What is the most appropriate management?",
+qa: "في تصوير التشوهات في الأسبوع 20، طول الفخذ تحت المئين الخامس بقليل. العظام الطويلة الأخرى حول المئين العاشر، والرأس والبطن والسائل الأمنيوسي طبيعية. كان المسح المركب منخفض الاحتمال. الوالدان قصيرا القامة. ما التدبير الأنسب؟",
 o: ["Offer amniocentesis, because a short femur is a strong marker for trisomy 21", "Check uterine artery Doppler and rescan growth; it may be constitutional", "Diagnose a lethal skeletal dysplasia and refer for palliative care", "No follow-up is needed, because the head is normal", "Fetal MRI"],
 a: 1,
 r: ["In a low-chance pregnancy with no other markers, an isolated short femur adds little to the risk of trisomy 21.", "Right: an isolated, mildly short femur is often constitutional (short parents, ethnicity) but can be an early sign of placental fetal growth restriction. It is linked to small-for-gestational-age babies and pre-eclampsia. Management is to measure all long bones, check uterine artery Doppler and arrange serial growth scans. Lethal skeletal dysplasias show severe shortening (below the 1st centile or more than 4 SD), bowing, fractures or a small thorax.", "The findings are not those of a lethal dysplasia.", "It is linked to FGR, so follow-up is appropriate.", "MRI is not needed for this."],

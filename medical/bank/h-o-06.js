@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-06", [
 {
 q: "A woman at 36 weeks had a vaginal swab positive for group B streptococcus (GBS) in her previous pregnancy; that baby was well. She has had no GBS testing in this pregnancy. According to RCOG Green-top Guideline 36, what should she be offered?",
+qa: "امرأة في الأسبوع 36 كانت مسحتها المهبلية إيجابية للمكورات العقدية من المجموعة B (GBS) في حملها السابق؛ وكان ذلك الطفل بحالة جيدة. لم تُفحص لـ GBS في هذا الحمل. حسب RCOG Green-top Guideline 36، ماذا يجب أن يُعرض عليها؟",
 o: ["No action is needed", "Oral penicillin now until delivery to clear the colonisation", "Either intrapartum prophylaxis or GBS testing at 35–37 weeks", "Intrapartum prophylaxis only if she develops a fever in labour", "Elective caesarean section at 39 weeks to avoid any neonatal exposure"],
 a: 2,
 r: ["Colonisation in a previous pregnancy gives about a 50% chance of colonisation now.", "Antenatal treatment of carriage does not prevent recolonisation and is not recommended.", "Right: RCOG: offer IAP, or offer enriched culture testing late in pregnancy (35–37 weeks, or 3–5 weeks before planned birth) and IAP only if positive.", "Waiting for intrapartum fever misses most early-onset disease.", "Caesarean section is not indicated for GBS."],
@@ -11,6 +12,7 @@ s: "GBS في حمل سابق وطفل سليم → إما وقاية أثناء 
 },
 {
 q: "A GBS-positive woman (vaginal swab at 35 weeks) has pre-labour rupture of membranes at 39 weeks with clear liquor and no contractions. She is apyrexial. What is recommended?",
+qa: "امرأة إيجابية لـ GBS (مسحة مهبلية في الأسبوع 35) لديها تمزق أغشية قبل المخاض في الأسبوع 39 مع سائل صافٍ ودون تقلصات. لا حرارة لديها. بماذا يوصى؟",
 o: ["Expectant management for up to 24 hours, then induction of labour", "Immediate induction with intrapartum antibiotic prophylaxis", "Oral amoxicillin and expectant management", "Caesarean section within 12 hours", "IV antibiotics only if labour has not started within 18 hours"],
 a: 1,
 r: ["Expectant management is reasonable for term PROM in GBS-negative women, not GBS-positive ones.", "Right: RCOG: in GBS-colonised women with term PROM, offer immediate IAP and induction as soon as reasonably possible.", "Oral antibiotics do not provide adequate intrapartum prophylaxis.", "Not indicated.", "Delay increases the risk of neonatal sepsis."],
@@ -21,6 +23,7 @@ s: "تمزق أغشية بتمام الحمل مع GBS إيجابي → تحري
 },
 {
 q: "A non-immune woman (VZV IgG negative) at 16 weeks had face-to-face contact with a child with chickenpox 4 days ago. She is well. According to current UK guidance (UKHSA), what is recommended?",
+qa: "امرأة غير منيعة (VZV IgG سلبي) في الأسبوع 16 كان لها تماس وجهاً لوجه مع طفل مصاب بجدري الماء قبل 4 أيام. هي بحالة جيدة. حسب الإرشادات البريطانية الحالية (UKHSA)، بماذا يوصى؟",
 o: ["VZIG immediately", "Live attenuated varicella vaccine within 5 days of the contact", "Oral aciclovir or valaciclovir from day 7 to day 14", "No action until a rash appears, then oral aciclovir for 7 days", "Counselling about termination because of fetal varicella syndrome"],
 a: 2,
 r: ["VZIG was the old standard; since 2019 UKHSA recommends antivirals as post-exposure prophylaxis for most pregnant women.", "Live vaccines are contraindicated in pregnancy.", "Right: a 7-day course of oral aciclovir (800 mg four times daily) or valaciclovir from day 7 to 14 after significant exposure is now recommended; VZIG is reserved for those who cannot take oral antivirals.", "Prophylaxis aims to prevent or attenuate infection; waiting loses that chance.", "Fetal varicella syndrome risk is about 2% even with infection at 13–20 weeks."],
@@ -31,6 +34,7 @@ s: "تعرض لجدري الماء لحامل غير منيعة → أسيكلو
 },
 {
 q: "A woman at 34 weeks presents with her first-ever episode of genital herpes, confirmed by PCR as HSV-2, with negative type-specific antibodies. What is the recommended plan for birth?",
+qa: "تراجع امرأة في الأسبوع 34 بأول نوبة هربس تناسلي في حياتها، مؤكدة بـ PCR أنها HSV-2، مع أضداد نوعية سلبية. ما الخطة الموصى بها للولادة؟",
 o: ["Vaginal birth with aciclovir from 36 weeks", "Caesarean section, with aciclovir until birth", "Vaginal birth if no lesions are visible at the onset of labour", "Caesarean only if membranes have been ruptured for under 4 hours", "Induction of labour at 37 weeks under aciclovir cover"],
 a: 1,
 r: ["This is the plan for recurrent herpes.", "Right: RCOG/BASHH: a primary episode in the third trimester, especially within 6 weeks of birth, carries a neonatal herpes risk of about 40% with vaginal birth; caesarean is recommended, with aciclovir 400 mg three times daily.", "Viral shedding persists after lesions heal in a primary episode.", "Caesarean is still recommended even if membranes have been ruptured for longer.", "Induction does not avoid exposure."],
@@ -41,6 +45,7 @@ s: "هربس تناسلي أولي في الثلث الثالث → قيصرية
 },
 {
 q: "A woman with HIV on combination ART has a plasma viral load of 1,250 copies/mL at 36 weeks despite good reported adherence. What is the recommended mode of birth and intrapartum treatment (BHIVA)?",
+qa: "امرأة لديها HIV على العلاج المضاد للفيروسات المركب الحمل الفيروسي في البلازما لديها 1,250 نسخة/مل في الأسبوع 36 رغم التزام جيد. ما طريقة الولادة والعلاج خلال الولادة الموصى بهما (BHIVA)؟",
 o: ["Vaginal birth; no additional treatment", "Pre-labour caesarean at 38–39 weeks with IV zidovudine", "Vaginal birth with IV zidovudine during labour", "Caesarean section only if membranes rupture before labour", "Induction of labour at 37 weeks with nevirapine"],
 a: 1,
 r: ["Vaginal birth is recommended only when the viral load is <50 copies/mL at 36 weeks.", "Right: BHIVA: viral load ≥400 copies/mL → pre-labour caesarean; IV zidovudine is recommended when the viral load is >1,000 copies/mL or unknown. Resistance testing and adherence review are urgent.", "Not with this viral load.", "Caesarean is recommended before labour at this viral load.", "Not the recommendation."],
@@ -51,6 +56,7 @@ s: "HIV مع حمل فيروسي ≥400 عند 36 أسبوعاً → قيصري�
 },
 {
 q: "A woman with chronic hepatitis B is HBeAg-negative but has an HBV DNA level of 3 × 10⁷ IU/mL at 24 weeks. Liver enzymes are normal. What is recommended to reduce mother-to-child transmission?",
+qa: "امرأة لديها التهاب كبد B مزمن سلبية HBeAg لكن مستوى HBV DNA لديها 3 × 10⁷ IU/mL في الأسبوع 24. إنزيمات الكبد طبيعية. بماذا يوصى لتقليل الانتقال من الأم إلى الطفل؟",
 o: ["Neonatal vaccination only, because she is HBeAg-negative", "Tenofovir from about 28 weeks; neonatal vaccine and HBIG", "Elective caesarean section at 39 weeks to prevent transmission", "Avoid breastfeeding for 6 months after birth to prevent transmission", "Pegylated interferon-α from 24 weeks until delivery"],
 a: 1,
 r: ["A high viral load predicts vaccine failure regardless of e-antigen status.", "Right: with HBV DNA >200,000 IU/mL (≥10⁷ in some guidance), tenofovir disoproxil from 28–32 weeks lowers transmission; the baby receives HBV vaccine within 24 hours plus hepatitis B immunoglobulin, completing the vaccine course and testing at 12 months.", "Caesarean section is not recommended to reduce HBV transmission.", "Breastfeeding is allowed after neonatal immunoprophylaxis.", "Interferon is contraindicated in pregnancy."],
@@ -61,6 +67,7 @@ s: "التهاب كبد B بحمل فيروسي عالٍ → تينوفوفير 
 },
 {
 q: "A woman with hepatitis C (HCV RNA positive) asks how to reduce the risk to her baby. Which statement is correct?",
+qa: "امرأة لديها التهاب كبد C (HCV RNA إيجابي) تسأل كيف تقلل الخطر على طفلها. أي عبارة صحيحة؟",
 o: ["Elective caesarean section halves the risk", "Breastfeeding is allowed; avoid fetal scalp electrodes", "Direct-acting antivirals should be started routinely at 28 weeks", "The baby should receive hepatitis C immunoglobulin within 12 hours", "The transmission risk is about 40% when the viral load is detectable"],
 a: 1,
 r: ["Mode of birth does not affect HCV transmission.", "Right: vertical transmission is about 5% (higher with HIV co-infection). Breastfeeding is allowed (avoid if nipples are cracked and bleeding). Invasive monitoring should be avoided where possible; the baby is tested (HCV RNA from 2–3 months or antibody at 18 months).", "DAAs are not yet recommended routinely in pregnancy; treatment is given after birth.", "No immunoglobulin or vaccine exists for HCV.", "The risk is about 5%."],
@@ -71,6 +78,7 @@ s: "التهاب كبد C: القيصرية لا تقي؛ الإرضاع مسم�
 },
 {
 q: "A woman at 28 weeks is treated with a single dose of benzathine penicillin G for secondary syphilis. Four hours later she develops fever, myalgia and regular uterine contractions, and the CTG shows a fetal tachycardia. What is the most likely explanation?",
+qa: "امرأة في الأسبوع 28 عولجت بجرعة واحدة من البنزاثين بنسلين G لزهري ثانوي. بعد أربع ساعات أصيبت بحرارة وألم عضلي وتقلصات رحمية منتظمة، ويُظهر CTG تسرع قلب جنيني. ما التفسير الأرجح؟",
 o: ["Penicillin anaphylaxis", "Jarisch–Herxheimer reaction", "Ascending chorioamnionitis from syphilis", "Placental abruption", "Serum sickness"],
 a: 1,
 r: ["Anaphylaxis presents within minutes with urticaria, bronchospasm and hypotension.", "Right: release of treponemal lipoproteins causes fever, myalgia and, in pregnancy, contractions, preterm labour and fetal distress, typically within 2–24 hours of treatment. It is managed with antipyretics and fetal monitoring; treatment should not be withheld for fear of it.", "Syphilis causes placentitis, not acute chorioamnionitis within hours.", "No pain or bleeding is described.", "Serum sickness develops days to weeks later."],
@@ -81,6 +89,7 @@ s: "حمى وانقباضات خلال ساعات من بنسلين الزهري
 },
 {
 q: "A woman has a confirmed primary CMV infection (IgG seroconversion, low avidity) at about 10 weeks. Which statement about further management is best supported by current evidence?",
+qa: "لدى امرأة عدوى CMV أولية مؤكدة (انقلاب مصلي IgG، شراهة منخفضة) نحو الأسبوع 10. أي عبارة عن التدبير اللاحق تدعمها الأدلة الحالية أكثر؟",
 o: ["Amniocentesis should be done now to diagnose fetal infection early", "Valaciclovir may reduce transmission; amniocentesis after 20 weeks", "Ganciclovir throughout pregnancy is the standard treatment", "Fetal infection is certain, so termination is the only option to offer", "CMV hyperimmune globulin has been shown to prevent congenital CMV"],
 a: 1,
 r: ["Amniocentesis before 20 weeks, or less than 6–8 weeks after maternal infection, gives false negatives (the fetus must excrete virus into the urine).", "Right: a randomised trial showed valaciclovir 8 g/day started early in first-trimester primary infection reduced vertical transmission; amniotic fluid CMV PCR is done after 20–21 weeks and at least 6–8 weeks after infection.", "Ganciclovir is used in symptomatic neonates, not in pregnancy.", "Transmission after first-trimester infection is about 30–40%.", "Randomised trials of hyperimmune globulin did not show benefit."],
@@ -91,6 +100,7 @@ s: "CMV أولي في الثلث الأول → فالاسيكلوفير عال�
 },
 {
 q: "A woman with acute toxoplasmosis at 14 weeks was started on spiramycin. Amniocentesis at 19 weeks shows a positive Toxoplasma gondii PCR. What is the most appropriate change in treatment?",
+qa: "امرأة لديها داء المقوسات الحاد في الأسبوع 14 بدأت السبيرامايسين. يُظهر بزل السلى في الأسبوع 19 PCR إيجابياً لـ Toxoplasma gondii. ما التغيير الأنسب في العلاج؟",
 o: ["Continue spiramycin alone until delivery", "Pyrimethamine and sulfadiazine with folinic acid", "Stop treatment, because the fetus is already infected", "Co-trimoxazole for the rest of pregnancy", "Azithromycin alone for 6 weeks"],
 a: 1,
 r: ["Spiramycin concentrates in the placenta and aims to prevent transmission; it does not treat an infected fetus.", "Right: once fetal infection is confirmed, pyrimethamine–sulfadiazine (with folinic acid to prevent marrow suppression) crosses the placenta and treats the fetus; pyrimethamine is avoided in the first trimester.", "Treatment reduces the severity of fetal disease.", "Not the standard regimen.", "Not standard."],
@@ -101,6 +111,7 @@ s: "توكسوبلازما مع إصابة جنينية مؤكدة → بيري�
 },
 {
 q: "A woman at 15 weeks has serologically confirmed acute parvovirus B19 infection (IgM positive, IgG seroconversion). What surveillance is recommended?",
+qa: "امرأة في الأسبوع 15 لديها عدوى حادة بالفيروس الصغير B19 مؤكدة مصلياً (IgM إيجابي، انقلاب مصلي IgG). أي مراقبة يوصى بها؟",
 o: ["No surveillance, because parvovirus does not affect the fetus", "Serial MCA Doppler every 1–2 weeks for about 12 weeks", "Amniocentesis for parvovirus PCR at once", "Maternal IgM every two weeks until delivery", "Detailed scan at 20 weeks only, as for any pregnancy"],
 a: 1,
 r: ["Parvovirus infects red-cell precursors and causes fetal anaemia, hydrops and death.", "Right: the risk of fetal loss is highest with infection before 20 weeks (about 10%); hydrops usually develops 2–6 weeks after maternal infection. MCA PSV >1.5 MoM or hydrops → fetal blood sampling and intrauterine transfusion (often with platelets, as thrombocytopenia is common).", "Amniocentesis is not needed to plan care; Doppler surveillance is the key.", "Maternal serology does not predict fetal anaemia.", "Insufficient."],
@@ -111,6 +122,7 @@ s: "فيروس صغير B19 قبل 20 أسبوعاً → MCA Doppler كل 1–2 
 },
 {
 q: "A woman at 30 weeks has fever, myalgia and diarrhoea after eating unpasteurised soft cheese. Blood cultures grow Gram-positive rods. Shortly after, she goes into preterm labour with brown-stained liquor. Which antibiotic regimen is most appropriate?",
+qa: "امرأة في الأسبوع 30 لديها حرارة وألم عضلي وإسهال بعد تناول جبن طري غير مبستر. تنمو في مزارع الدم عصيات إيجابية الغرام. بعد قليل تدخل في مخاض باكر مع سائل ملون بالبني. أي نظام مضادات حيوية هو الأنسب؟",
 o: ["Ceftriaxone 2 g IV daily", "High-dose IV amoxicillin (± gentamicin)", "Oral clarithromycin 500 mg twice daily", "IV metronidazole and cefuroxime", "Oral co-amoxiclav 625 mg three times daily"],
 a: 1,
 r: ["Listeria is intrinsically resistant to cephalosporins.", "Right: Listeria monocytogenes causes maternal flu-like illness, chorioamnionitis, preterm labour (with meconium-stained liquor even preterm), stillbirth and neonatal sepsis/meningitis. High-dose amoxicillin/ampicillin, often with gentamicin, is the treatment.", "Inadequate for invasive listeriosis.", "Cephalosporins are inactive against Listeria.", "Oral treatment is inadequate for bacteraemia."],
@@ -121,6 +133,7 @@ s: "ليستيريا (عصيات موجبة غرام، جبن غير مبستر�
 },
 {
 q: "On day 2 after a vaginal birth, a woman develops severe abdominal pain out of proportion to signs, fever of 39.4 °C, diarrhoea, hypotension and a generalised erythematous rash. A throat swab from her child last week grew group A streptococcus. Besides resuscitation and urgent senior review, what antibiotic regimen is recommended?",
+qa: "في اليوم الثاني بعد ولادة مهبلية، تصاب امرأة بألم بطني شديد لا يتناسب مع العلامات، وحرارة 39.4 °م، وإسهال، وهبوط ضغط، وطفح حمامي معمم. نمت في مسحة حلق طفلها الأسبوع الماضي مكورات عقدية من المجموعة A. إلى جانب الإنعاش والمراجعة العاجلة من طبيب أقدم، أي نظام مضادات حيوية يوصى به؟",
 o: ["IV co-amoxiclav alone, reviewed with cultures", "Broad-spectrum IV antibiotics plus clindamycin", "Oral flucloxacillin and metronidazole with fluids", "IV gentamicin alone as single-agent therapy", "Await blood culture results before giving any antibiotic"],
 a: 1,
 r: ["Insufficient against toxin production in invasive GAS.", "Right: RCOG GTG 64b: invasive group A streptococcal infection with toxic shock should be treated with IV antibiotics (e.g. piperacillin–tazobactam or a carbapenem) plus clindamycin, which inhibits exotoxin synthesis; IV immunoglobulin can be considered. Antibiotics should be given within one hour.", "Oral therapy is inappropriate in septic shock.", "Inadequate cover.", "Antibiotics should be given within the first hour after blood cultures, without waiting for results."],
@@ -131,6 +144,7 @@ s: "صدمة سمية بالعقديات A بعد الولادة → مضادا�
 },
 {
 q: "A woman at 32 weeks develops an itchy rash and is found to be rubella non-immune; she had a rash illness at 10 weeks that was not investigated. Her baby is born with cataracts, a patent ductus arteriosus and sensorineural deafness. Which statement about rubella is correct?",
+qa: "امرأة في الأسبوع 32 أصيبت بطفح حاك ووُجد أنها غير منيعة للحصبة الألمانية؛ أصيبت بمرض طفحي في الأسبوع 10 لم يُستقصَ. وُلد طفلها بساد وقناة شريانية سالكة وصمم حسي عصبي. أي عبارة عن الحصبة الألمانية صحيحة؟",
 o: ["Most defects follow third-trimester infection", "Defects are most likely with infection before 12 weeks", "MMR vaccine is recommended during pregnancy for non-immune women", "Rubella immunoglobulin given after exposure reliably prevents fetal infection", "Congenital rubella does not cause sensorineural hearing loss"],
 a: 1,
 r: ["Defects are rare after 16–20 weeks.", "Right: maternal infection before 12 weeks carries a fetal infection rate of about 80–90% and a high rate of defects (cataract, deafness, PDA/pulmonary stenosis, microcephaly). Between 13 and 16 weeks the main risk is deafness.", "MMR is a live vaccine and is contraindicated in pregnancy; it is given postpartum.", "Immunoglobulin does not reliably prevent fetal infection.", "Sensorineural deafness is the commonest defect."],

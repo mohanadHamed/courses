@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-03", [
 {
 q: "A 34-year-old with four unexplained first-trimester miscarriages has read about 'immune causes' and asks for uterine natural killer (NK) cell testing and treatment with prednisolone or intravenous immunoglobulin in her next pregnancy. According to ESHRE (2022), what is the correct advice?",
+qa: "امرأة عمرها 34 عاماً لديها أربعة إجهاضات غير مفسرة في الثلث الأول قرأت عن «أسباب مناعية» وتطلب فحص الخلايا القاتلة الطبيعية (NK) في الرحم والعلاج بالبريدنيزولون أو الغلوبولين المناعي الوريدي في حملها القادم. وفق ESHRE (2022)، ما النصيحة الصحيحة؟",
 o: ["NK cell testing is recommended, and prednisolone should be given if counts are high", "Neither NK testing nor immunotherapy is recommended", "Intravenous immunoglobulin is recommended for all women with four or more losses", "Intralipid", "Lymphocyte immunisation with her husband's cells is the first-line treatment"],
 a: 1,
 r: ["There is no reliable link between peripheral or uterine NK cell counts and miscarriage, and prednisolone has not been shown to improve live birth; it may increase risks such as gestational diabetes and preterm birth.", "Right: ESHRE (2022) recommends against NK cell testing and against immunomodulatory treatments (glucocorticoids, IVIG, intralipid, G-CSF, lymphocyte immunisation) for unexplained recurrent pregnancy loss outside research. Couples should be told that the chance of a live birth in the next pregnancy is still good, and supportive care in a dedicated clinic is recommended.", "IVIG has not been shown to improve live birth and is costly, with risks.", "Intralipid has no proven benefit.", "Lymphocyte immunisation is ineffective and carries risks of infection and transfusion-type reactions."],
@@ -11,6 +12,7 @@ s: "الإسقاط المتكرر غير المفسر: لا يُوصى بفحص 
 },
 {
 q: "A couple with three unexplained first-trimester miscarriages and normal parental karyotypes ask about IVF with preimplantation genetic testing for aneuploidy (PGT-A) to 'select normal embryos'. The woman is 32 and conceives easily. What does ESHRE (2022) advise?",
+qa: "زوجان لديهما ثلاثة إجهاضات غير مفسرة في الثلث الأول ونمط نووي طبيعي لكليهما يسألان عن أطفال الأنابيب مع الفحص الجيني قبل الانغراس لاختلال الصيغة الصبغية (PGT-A) «لانتقاء أجنة طبيعية». المرأة بعمر 32 عاماً وتحمل بسهولة. بماذا تنصح ESHRE (2022)؟",
 o: ["PGT-A is recommended for all couples with three or more losses", "PGT-A is not recommended for unexplained loss", "PGT-A should be used only if the couple can afford it", "Mandatory", "PGT-A doubles the live birth rate and halves the time to pregnancy in this group"],
 a: 1,
 r: ["Routine PGT-A has not been shown to improve live birth in unexplained recurrent pregnancy loss.", "Right: ESHRE (2022) recommends against PGT-A for couples with unexplained recurrent pregnancy loss. Studies have not shown a higher cumulative live birth rate or a shorter time to live birth, and IVF adds cost, risk and the loss of the natural conception chance. For a fertile 32-year-old, the chance of a live birth in a natural pregnancy is about 70%. PGT for structural rearrangements (PGT-SR) is different and can be offered to carriers of balanced translocations.", "Cost is not the reason; the lack of benefit is.", "No guideline mandates it.", "There is no evidence for this."],
@@ -21,6 +23,7 @@ s: "لا يُوصى بـPGT-A للإسقاط المتكرر غير المفسر�
 },
 {
 q: "A woman attends a follow-up visit 4 weeks after an ectopic pregnancy treated by salpingectomy. She has intrusive memories of the event, nightmares, avoids the hospital and feels on edge. What does research on early pregnancy loss show, and what should be done?",
+qa: "تحضر امرأة زيارة متابعة بعد 4 أسابيع من حمل خارج الرحم عولج باستئصال البوق. لديها ذكريات اقتحامية للحدث وكوابيس، وتتجنب المستشفى وتشعر بالتوتر الدائم. ماذا تُظهر الأبحاث عن فقدان الحمل المبكر، وماذا يجب أن يُفعل؟",
 o: ["These symptoms are normal grief and always settle within 2 weeks", "Post-traumatic stress is common; assess and refer", "Psychological symptoms after early loss are rare and need no screening", "Benzodiazepines", "She should be advised to conceive again quickly to resolve her distress"],
 a: 1,
 r: ["Symptoms lasting a month with intrusion, avoidance and arousal suggest post-traumatic stress, not uncomplicated grief.", "Right: a large UK cohort (2020) found that 1 month after early pregnancy loss, about 29% of women met criteria for post-traumatic stress, 24% for anxiety and 11% for depression, falling but persisting at 9 months (about 18% with post-traumatic stress), and higher after ectopic pregnancy. Women should be asked about symptoms, and those affected referred for trauma-focused psychological therapy. Partners can be affected too.", "Psychological morbidity is common and often missed.", "Benzodiazepines are not recommended for post-traumatic stress.", "Pregnancy is not a treatment and may increase anxiety; timing is her choice once she is ready."],
@@ -31,6 +34,7 @@ s: "بعد خسارة الحمل المبكر يشيع اضطراب ما بعد 
 },
 {
 q: "A woman with a copper IUD inserted 2 years ago has a positive pregnancy test. Transvaginal ultrasound shows a live intrauterine pregnancy of 7 weeks, with the IUD in the lower uterus and its threads visible at the cervix. She wishes to continue the pregnancy. What is the most appropriate management?",
+qa: "امرأة لديها لولب نحاسي أُدخل قبل سنتين واختبار حملها إيجابي. يُظهر التصوير المهبلي حملاً حياً داخل الرحم بعمر 7 أسابيع، واللولب في الجزء السفلي من الرحم وخيوطه مرئية عند العنق. ترغب في الاستمرار بالحمل. ما التدبير الأنسب؟",
 o: ["Leave the IUD in place, as removal always causes miscarriage", "Remove the IUD gently by its threads now", "Remove it at 20 weeks, once the pregnancy is established", "Terminate", "Leave it in place and give prophylactic antibiotics until birth"],
 a: 1,
 r: ["Leaving the device increases the risks of miscarriage, septic miscarriage and preterm birth.", "Right: when an intrauterine pregnancy is confirmed with an IUD in place and the threads are visible in the first trimester, FSRH advises gentle removal. This lowers the risk of miscarriage, septic miscarriage and preterm birth compared with leaving it, although removal carries a small risk of miscarriage itself. If threads are not visible, the device is left and the pregnancy monitored. An ectopic pregnancy must always be excluded first, because a higher proportion of pregnancies with an IUD are ectopic.", "Removal later in pregnancy is more difficult and risky.", "In Jordan, termination is permitted only to protect the mother's life or health, and the pregnancy can usually continue safely.", "Antibiotics do not remove the risks of a retained device."],
@@ -41,6 +45,7 @@ s: "حمل داخل الرحم مع لولب نحاسي وخيوط ظاهرة ف
 },
 {
 q: "At 6 weeks and 4 days by a certain LMP, a transvaginal scan shows an intrauterine gestational sac with a yolk sac and an embryo with a crown–rump length of 5 mm and a heart rate of 82 beats per minute. The woman has no bleeding. What is the most appropriate management?",
+qa: "في الأسبوع 6 واليوم 4 حسب تاريخ آخر دورة مؤكد، يُظهر التصوير المهبلي كيساً حملياً داخل الرحم فيه كيس محي ومضغة طولها من التاج إلى العجز 5 مم ونبض قلبها 82 نبضة في الدقيقة. لا نزف لدى المرأة. ما التدبير الأنسب؟",
 o: ["Diagnose a miscarriage and offer surgical evacuation today", "Explain the higher risk of loss; rescan in 1 week", "Start vaginal progesterone, which corrects embryonic bradycardia", "Reassure", "Measure the yolk sac every day until the heart rate improves"],
 a: 1,
 r: ["The embryo is alive; a miscarriage cannot be diagnosed while there is cardiac activity.", "Right: embryonic bradycardia (under about 100 bpm before 6.3 weeks, or under about 120 bpm at 6.3–7 weeks) is associated with a much higher risk of miscarriage, but some pregnancies continue normally. She should be told honestly and offered a repeat scan in about 1 week. No treatment improves the outcome.", "Progesterone does not correct embryonic bradycardia.", "Simple reassurance ignores the increased risk; she should be counselled.", "Daily scanning has no value."],
@@ -51,6 +56,7 @@ s: "بطء قلب الجنين في الأسابيع 6–7 يرفع خطر ال�
 },
 {
 q: "After evacuation, histology confirms a partial hydatidiform mole. Her hCG becomes normal 5 weeks later. According to RCOG Green-top Guideline 38 (2020), how long should hCG follow-up continue?",
+qa: "بعد التفريغ، أكد التشريح المرضي حملاً عنقودياً جزئياً. عاد hCG إلى الطبيعي بعد 5 أسابيع. وفق دليل RCOG Green-top 38 (2020)، كم يجب أن تستمر متابعة hCG؟",
 o: ["Monthly hCG for 6 months from evacuation, as for every molar pregnancy", "One confirmatory sample 4 weeks after normalisation", "Weekly hCG for 2 years", "None", "Six months from normalisation, then annually for life"],
 a: 1,
 r: ["The 6-month schedule applies to complete moles whose hCG does not normalise within 56 days.", "Right: for a partial mole, once hCG has normalised, a single confirmatory urine hCG 4 weeks later is enough, and follow-up then ends. Partial moles carry a low risk of later GTN (about 0.5–1%) compared with complete moles (about 15%). For complete moles, follow-up lasts 6 months from evacuation if hCG normalises within 56 days, otherwise 6 months from normalisation.", "This is far longer than needed.", "A confirmatory sample is still needed.", "Lifelong annual testing is not required, although hCG is checked 6–8 weeks after any future pregnancy."],
@@ -61,6 +67,7 @@ s: "الرحى الجزئية: بعد عودة hCG طبيعياً تكفي عي�
 },
 {
 q: "A 26-year-old with a known unicornuate uterus presents at 14 weeks with abdominal pain. Ultrasound shows a live fetus in a gestational sac surrounded by myometrium that is separate from the uterine body and not continuous with the cervical canal. What is the most appropriate management?",
+qa: "امرأة عمرها 26 عاماً معروف لديها رحم وحيد القرن تراجع في الأسبوع 14 بألم بطني. يُظهر التصوير جنيناً حياً في كيس حملي محاط بعضلة رحمية منفصلة عن جسم الرحم وغير متصلة بقناة العنق. ما التدبير الأنسب؟",
 o: ["Continue the pregnancy with scans every 2 weeks, as rupture is rare", "Surgical excision of the rudimentary horn", "Misoprostol to expel the pregnancy vaginally", "Cerclage", "Intra-sac potassium chloride alone, then expectant management for the rest of the pregnancy"],
 a: 1,
 r: ["Rupture is common, usually in the second trimester, and causes life-threatening haemorrhage.", "Right: this is a pregnancy in a non-communicating rudimentary horn, which arises from transperitoneal sperm migration. Most rupture between 10 and 20 weeks, with high maternal mortality, and fetal survival to viability is rare. Diagnosis is confirmed with MRI where time allows, and the horn with the pregnancy is excised (laparoscopically or by laparotomy). Termination to protect her life is permitted in Jordan.", "The horn does not communicate with the cervix, so the pregnancy cannot be expelled vaginally.", "Cerclage has no role; the problem is the horn, not the cervix.", "Feticide alone leaves the horn and trophoblast, with a continuing risk of rupture and haemorrhage."],
@@ -71,6 +78,7 @@ s: "حمل في قرن أثري غير متصل: خطر تمزق كبير في �
 },
 {
 q: "A woman has had one miscarriage at 8 weeks seen on ultrasound and one 'biochemical' pregnancy loss (a positive hCG test that fell without a pregnancy ever being seen on scan). The losses were not consecutive, with a live birth in between. According to ESHRE (2022), does she have recurrent pregnancy loss?",
+qa: "لدى امرأة إجهاض واحد في الأسبوع 8 شوهد بالتصوير، وفقدان حمل «كيميائي حيوي» واحد (اختبار hCG إيجابي انخفض دون أن يُرى حمل في التصوير أبداً). لم يكن الفقدان متتالياً، فبينهما ولادة حية. وفق ESHRE (2022)، هل لديها فقدان حمل متكرر؟",
 o: ["No, because three consecutive losses confirmed on ultrasound are needed", "Yes: two losses, including non-visualised ones", "No, because a live birth between losses resets the count", "Unclear", "Yes, but only if both losses were confirmed by histology"],
 a: 1,
 r: ["Three consecutive losses was an older definition, still used by some, but not ESHRE's current one.", "Right: ESHRE (2022) defines recurrent pregnancy loss as the loss of two or more pregnancies. Losses need not be consecutive, and non-visualised pregnancy losses (biochemical losses) count, while ectopic and molar pregnancies do not. Investigation can therefore start after two losses. Some guidance, including NICE, still uses three consecutive losses.", "A live birth between losses does not exclude the diagnosis.", "The definition is explicit.", "Histological confirmation is not required."],
@@ -81,6 +89,7 @@ s: "تعريف ESHRE 2022 لخسارة الحمل المتكررة: خسارتا
 },
 {
 q: "At 7 weeks of pregnancy, a woman has laparoscopy for a suspected adnexal torsion. The twisted, haemorrhagic cyst is found to be the corpus luteum, and it is removed. The intrauterine pregnancy is viable. What should be done?",
+qa: "في الأسبوع 7 من الحمل، أُجري لامرأة تنظير بطن لالتواء ملحقات مشتبه. وُجد أن الكيس الملتوي النزفي هو الجسم الأصفر، فاستُئصل. الحمل داخل الرحم حي. ماذا يجب أن يُفعل؟",
 o: ["Nothing, as the placenta has produced all the progesterone since 4 weeks", "Progesterone support until about 10 weeks", "Give hCG injections to stimulate the other ovary", "Oestrogen", "Advise termination, as miscarriage is inevitable after removal of the corpus luteum"],
 a: 1,
 r: ["The placenta does not take over progesterone production until about 7–9 weeks (the luteo-placental shift).", "Right: the corpus luteum, maintained by hCG, is the main source of progesterone until the luteo-placental shift at about 7–9 weeks. Removal before about 10 weeks (classically shown by Csapo) causes progesterone to fall and the pregnancy to miscarry unless progesterone is replaced. Progesterone supplementation (vaginal or IM) is given until about 10–12 weeks.", "The other ovary has no corpus luteum, and hCG would not create one.", "Oestrogen does not maintain the pregnancy.", "Miscarriage is not inevitable when progesterone is replaced."],
@@ -91,6 +100,7 @@ s: "استئصال الجسم الأصفر قبل 10 أسابيع يوجب تع�
 },
 {
 q: "A woman at 11 weeks has heavy vaginal bleeding and severe vomiting. Her uterus is the size of 16 weeks. A home urine pregnancy test was negative, and the emergency department's urine test shows only a faint line. Ultrasound shows a 'snowstorm' appearance. What explains the urine test results?",
+qa: "امرأة في الأسبوع 11 لديها نزف مهبلي غزير وإقياء شديد. رحمها بحجم 16 أسبوعاً. كان اختبار الحمل البولي المنزلي سلبياً، واختبار البول في الطوارئ يُظهر خطاً باهتاً فقط. يُظهر التصوير مظهر «العاصفة الثلجية». ما الذي يفسر نتائج اختبار البول؟",
 o: ["The pregnancy has already failed, so hCG has fallen to near zero", "High-dose hook effect from very high hCG", "Molar tissue produces no hCG", "Dilute urine", "Vomiting has caused renal failure, so hCG is not excreted in urine"],
 a: 1,
 r: ["Complete moles usually have very high, not falling, hCG.", "Right: in a complete mole, hCG can exceed 500,000 IU/L. Very high concentrations saturate both antibodies in the sandwich assay of a urine test, giving a falsely negative or weak result (the high-dose hook effect). Excess β-core fragment can cause the same problem. Diluting the sample, or measuring quantitative serum hCG, gives the true value.", "Molar trophoblast produces large amounts of hCG.", "Dilute urine can lower the signal, but not explain a negative test with hCG this high.", "Renal failure would raise, not lower, hCG concentration."],
@@ -101,6 +111,7 @@ s: "اختبار حمل بولي سلبي أو ضعيف مع رحى كاملة: 
 },
 {
 q: "A 46-year-old with four children is diagnosed with a complete hydatidiform mole at 12 weeks. She requests hysterectomy instead of suction evacuation. Which statement about this option is correct?",
+qa: "امرأة عمرها 46 عاماً ولديها أربعة أطفال شُخّص لديها حمل عنقودي كامل في الأسبوع 12. تطلب استئصال الرحم بدلاً من التفريغ بالشفط. أي عبارة عن هذا الخيار صحيحة؟",
 o: ["Hysterectomy removes all risk of GTN, so hCG follow-up is not needed", "Acceptable; risk falls but hCG follow-up continues", "Hysterectomy is contraindicated in molar pregnancy", "Remove ovaries", "Suction evacuation must be done first, followed by hysterectomy a week later in all cases"],
 a: 1,
 r: ["Hysterectomy prevents local invasion but not metastatic disease, which can still develop.", "Right: for women who have completed their families, hysterectomy (with ovaries conserved) is an alternative to suction evacuation. It reduces the risk of post-molar GTN, which is higher in older women, but does not remove it, because trophoblast may already have spread. hCG follow-up is therefore still required.", "It is a recognised option for women who do not want further pregnancies.", "The ovaries should be conserved, even if there are large theca lutein cysts, which regress as hCG falls.", "Hysterectomy can be the primary treatment; prior evacuation is not required."],
@@ -111,6 +122,7 @@ s: "استئصال الرحم للرحى الكاملة خيار لمن أكمل
 },
 {
 q: "A stable woman with a pregnancy of unknown location has serum hCG of 980, 1,010 and 990 IU/L over 7 days. Repeated transvaginal scans show no intrauterine or adnexal pregnancy. Methotrexate is being considered for this persisting PUL. What must be established before it is given?",
+qa: "امرأة مستقرة لديها حمل مجهول الموقع، وhCG في المصل 980 و1,010 و990 IU/L خلال 7 أيام. لا تُظهر التصويرات المهبلية المتكررة حملاً داخل الرحم ولا في الملحقات. يُنظر في الميثوتريكسات لهذا الحمل مجهول الموقع المستمر. ما الذي يجب التأكد منه قبل إعطائه؟",
 o: ["That her hCG is above 5,000 IU/L, as methotrexate works only at high levels", "A viable intrauterine pregnancy is excluded", "That she has had a laparoscopy showing a tubal ectopic", "Nothing", "That the endometrial thickness is under 5 mm on a single scan"],
 a: 1,
 r: ["Methotrexate is most effective at lower hCG levels; high levels predict failure.", "Right: methotrexate is teratogenic and lethal to a viable pregnancy. Before treating a persisting PUL, a viable intrauterine pregnancy must be excluded beyond reasonable doubt, usually by an hCG plateau on serial measurements with repeated scans showing no intrauterine pregnancy. Options are discussed with the woman: expectant management, methotrexate, or uterine aspiration to look for chorionic villi.", "Laparoscopy is not required; most persisting PULs are managed without surgery.", "Treating without excluding a viable pregnancy risks harming a wanted pregnancy.", "Endometrial thickness on one scan cannot exclude an intrauterine pregnancy."],
@@ -121,6 +133,7 @@ s: "قبل الميثوتريكسات لحمل مجهول الموقع مستم�
 },
 {
 q: "A woman conceives 6 weeks after a single dose of methotrexate for a tubal ectopic pregnancy, although she was advised to wait 3 months. An early scan shows a live intrauterine pregnancy. She is anxious about the methotrexate. What is the most appropriate advice?",
+qa: "امرأة حملت بعد 6 أسابيع من جرعة واحدة من الميثوتريكسات لحمل بوقي، مع أنها نُصحت بالانتظار 3 أشهر. يُظهر تصوير مبكر حملاً حياً داخل الرحم. هي قلقة بسبب الميثوتريكسات. ما النصيحة الأنسب؟",
 o: ["Termination is recommended because of a high risk of methotrexate embryopathy", "Reassure; take folic acid; routine anomaly scan", "Start high-dose folinic acid daily until 20 weeks to reverse the effect", "Amniocentesis", "Repeat methotrexate is needed, as the ectopic may persist"],
 a: 1,
 r: ["Available studies have not shown an increase in congenital anomalies after a single dose given before conception, and termination for this reason is not permitted in Jordan.", "Right: a single 50 mg/m² dose is cleared from the plasma within days, although it persists longer in some tissues. Studies of women who conceived soon after methotrexate for ectopic pregnancy have not shown increased anomaly rates. Advice is to reassure, continue folic acid, and have routine screening including a detailed anomaly scan. The 3-month wait remains standard advice for future treatment.", "Folinic acid is used to counter methotrexate toxicity during treatment, not for this purpose.", "Invasive testing is not indicated; methotrexate does not cause chromosomal abnormalities.", "A live intrauterine pregnancy is present; repeat methotrexate would be harmful."],
@@ -131,6 +144,7 @@ s: "حمل بعد 6 أسابيع من جرعة ميثوتريكسات واحدة
 },
 {
 q: "A woman at 10 weeks is brought in with heavy bleeding and cramping. She is pale and clammy, with a pulse of 46 per minute and BP 80/45 mmHg. Estimated blood loss is about 300 mL. What is the most appropriate immediate step after starting resuscitation?",
+qa: "أُحضرت امرأة في الأسبوع 10 بنزف غزير ومغص. هي شاحبة ومتعرقة باردة، ونبضها 46 في الدقيقة، وضغطها 80/45 mmHg. فقدان الدم المقدر نحو 300 مل. ما الخطوة الفورية الأنسب بعد البدء بالإنعاش؟",
 o: ["Immediate transfusion of O-negative blood before any examination", "Speculum: remove products from the cervix", "Transfer to theatre for laparotomy", "Atropine only", "Oxytocin infusion and wait for the products to pass"],
 a: 1,
 r: ["Blood loss alone does not explain the bradycardia; transfusion may be needed but should not delay examination.", "Right: bradycardia and hypotension out of proportion to blood loss suggest cervical shock, a vasovagal response to products of conception distending the cervical canal. A speculum examination and removal of the products with sponge forceps usually restores the pulse and blood pressure quickly and reduces bleeding. IV fluids continue, and the products are sent for histology.", "There is no sign of intra-abdominal bleeding needing laparotomy.", "Atropine may help briefly, but the cause must be removed.", "Waiting prolongs the shock and the bleeding."],
@@ -141,6 +155,7 @@ s: "صدمة عنق الرحم: بطء قلب وانخفاض ضغط لا يتن�
 },
 {
 q: "After two miscarriages, a 29-year-old woman is found to carry a Robertsonian translocation between both chromosomes 21, 45,XX,der(21;21)(q10;q10). Her husband's karyotype is normal. What is the correct counselling?",
+qa: "بعد إجهاضين، وُجد أن امرأة عمرها 29 عاماً تحمل انتقالاً روبرتسونياً بين صبغيي 21 كليهما، 45,XX,der(21;21)(q10;q10). النمط النووي لزوجها طبيعي. ما الإرشاد الصحيح؟",
 o: ["Each pregnancy has a 25% chance of being normal, so she should keep trying", "No normal pregnancy is possible with her eggs", "PGT-M will identify a normal embryo in most IVF cycles", "Low risk", "The risk of Down syndrome is about 10–15%, as for other Robertsonian translocations"],
 a: 1,
 r: ["This applies to other situations; with a 21;21 translocation, no egg carries a normal single chromosome 21.", "Right: every egg from a der(21;21) carrier contains either the translocated chromosome (two copies of 21) or no chromosome 21, so every conception is either trisomy 21 or monosomy 21, which miscarries. She cannot have a chromosomally normal pregnancy with her own eggs, and PGT cannot help because there are no normal embryos to select. Donor eggs are not permitted in Jordan, so counselling covers this and options such as kafala.", "PGT cannot find a normal embryo when none can be formed.", "The risk of an abnormal pregnancy is 100%.", "The 10–15% figure applies to female carriers of 14;21 translocations, not 21;21."],

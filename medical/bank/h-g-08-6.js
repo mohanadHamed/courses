@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-08", [
 {
 q: "A 45-year-old has intermenstrual and postcoital spotting. Her cervical screening was HPV-negative 2 years ago. Speculum examination shows a 1-cm smooth, red, pedunculated polyp arising from the endocervical canal. The rest of the cervix looks normal. What is the most appropriate management?",
+qa: "امرأة عمرها 45 عاماً لديها تبقيع بين الدورات وبعد الجماع. كان مسح عنق الرحم سلبياً لـ HPV قبل سنتين. يُظهر الفحص بالمنظار سليلة حمراء ملساء معنّقة بقطر 1 سم تنشأ من القناة داخل العنقية. بقية العنق تبدو طبيعية. ما التدبير الأنسب؟",
 o: ["Reassure her and leave the polyp, because cervical polyps never contain malignancy", "Remove the polyp and send it for histology", "Arrange immediate radical hysterectomy, because bleeding polyps are usually cancerous", "Repeat cervical screening now and remove the polyp only if HPV is positive", "Antibiotics"],
 a: 1,
 r: ["Malignancy in cervical polyps is rare but does occur, and the polyp may explain her bleeding.", "Right: symptomatic endocervical polyps can usually be removed in clinic by twisting (avulsion), and the tissue is sent for histology. Most are benign, but a small proportion contain dysplasia or cancer, and endometrial polyps can prolapse through the cervix. If bleeding continues after removal, or she has risk factors, further assessment (such as pelvic ultrasound or hysteroscopy) is needed.", "Most polyps are benign; radical surgery is never the first step.", "Her screening is up to date; a symptomatic lesion needs removal regardless of HPV result.", "Antibiotics do not treat a polyp."],
@@ -11,6 +12,7 @@ s: "سليلة عنقية مع نزف بعد الجماع → إزالتها و�
 },
 {
 q: "At routine cervical screening, a 35-year-old is found to have three smooth, yellowish, dome-shaped cysts, each 3–5 mm, on the ectocervix. She has no symptoms, and her screening result is HPV-negative. What are they, and what should be done?",
+qa: "في مسح عنق الرحم الروتيني، وُجد لدى امرأة عمرها 35 عاماً ثلاثة أكياس ملساء مصفرة قببية الشكل، كل منها 3–5 مم، على العنق الخارجي. لا أعراض لديها، ونتيجة المسح سلبية لـ HPV. ما هي، وماذا يجب فعله؟",
 o: ["Cervical carcinoma in situ, requiring LLETZ at the next visit", "Nabothian cysts; benign, no treatment needed", "Herpes vesicles, requiring 5 days of oral aciclovir", "Gartner duct cysts arising from the mesonephric duct, requiring excision", "Biopsy all"],
 a: 1,
 r: ["Carcinoma in situ does not form smooth cysts and her HPV test is negative.", "Right: Nabothian cysts form when squamous metaplasia covers the openings of endocervical glands, trapping mucus. They are common, benign and found in the transformation zone. No treatment is needed. Very deep or numerous cysts on MRI can occasionally mimic the rare gastric-type adenocarcinoma, but this is not a concern with typical superficial cysts.", "Herpes vesicles are painful, grouped and short-lived.", "Gartner duct cysts lie in the lateral vaginal wall, not the ectocervix.", "Biopsy of typical Nabothian cysts is unnecessary."],
@@ -21,6 +23,7 @@ s: "أكياس صفراء ملساء صغيرة على العنق → أكياس
 },
 {
 q: "In high-risk HPV-driven cervical neoplasia, strong, diffuse ('block') p16 staining on immunohistochemistry is used to support a diagnosis of high-grade disease. What explains this staining pattern?",
+qa: "في الأورام العنقية الناجمة عن HPV عالي الخطورة، يُستخدم التلوين القوي المنتشر («الكتلي») لـ p16 في الكيمياء النسيجية المناعية لدعم تشخيص المرض عالي الدرجة. ما الذي يفسر نمط التلوين هذا؟",
 o: ["HPV E2 protein directly switches on the p16 gene to kill infected cells", "E7 inactivates Rb, so p16 is overexpressed", "E6 activates p53, which in turn produces large amounts of p16", "p16 is produced by inflammatory cells responding to the virus", "Oestrogen"],
 a: 1,
 r: ["E2 normally controls E6/E7 expression; its loss on viral integration increases E6/E7, but it does not switch on p16.", "Right: high-risk HPV E7 binds and inactivates the retinoblastoma protein (Rb), releasing E2F and driving the cell cycle. Without functional Rb, negative feedback causes p16INK4a to accumulate, giving strong block staining. E6, meanwhile, promotes degradation of p53 via E6AP. Block p16 staining marks transforming HPV infection and helps distinguish HSIL from mimics.", "E6 causes p53 degradation, not activation.", "p16 is overexpressed in the neoplastic epithelial cells themselves.", "Oestrogen does not explain block p16 staining."],
@@ -31,6 +34,7 @@ s: "تلوين p16 الكتلي → E7 يعطل Rb فيتراكم p16."
 },
 {
 q: "A parent asks which HPV types the 9-valent vaccine used in the UK programme protects against. Which answer is correct?",
+qa: "يسأل أحد الوالدين عن أنماط HPV التي يحمي منها اللقاح التساعي المستخدم في البرنامج البريطاني. أي إجابة صحيحة؟",
 o: ["Only types 16 and 18, which cause all cervical cancers", "Types 6, 11, 16, 18, 31, 33, 45, 52 and 58", "All 200 known HPV types, so screening is no longer needed after vaccination", "Types 6 and 11 only, as the vaccine is mainly for genital warts", "Hepatitis B"],
 a: 1,
 r: ["Types 16 and 18 cause about 70% of cervical cancers, not all; the 9-valent vaccine covers more types.", "Right: the 9-valent vaccine covers HPV 6 and 11 (about 90% of genital warts) and the high-risk types 16, 18, 31, 33, 45, 52 and 58, which together cause about 90% of cervical cancers. Because it does not cover every oncogenic type, vaccinated women still need cervical screening.", "It does not cover every type, and screening is still needed.", "It covers wart types and seven high-risk types.", "Hepatitis B is a different virus with a separate vaccine."],
@@ -41,6 +45,7 @@ s: "اللقاح التساعي → 6 و11 و16 و18 و31 و33 و45 و52 و58."
 },
 {
 q: "A 22-year-old taking the combined pill has occasional postcoital bleeding. She is not yet eligible for cervical screening. Chlamydia and gonorrhoea tests are negative. Speculum examination shows a symmetrical red area around the os, with a clear edge, that does not bleed easily. What is the most appropriate management?",
+qa: "امرأة عمرها 22 عاماً تتناول الحبوب المركبة لديها نزف أحياناً بعد الجماع. لم تبلغ بعد سن مسح عنق الرحم. فحوص المتدثرة والسيلان سلبية. يُظهر الفحص بالمنظار منطقة حمراء متناظرة حول الفوهة بحافة واضحة لا تنزف بسهولة. ما التدبير الأنسب؟",
 o: ["Take a cervical screening sample now, because PCB means she should be screened early", "Likely ectropion: reassure; refer if bleeding persists", "Cryotherapy to the ectropion at once to prevent it becoming malignant", "Stop the combined pill and arrange LLETZ", "CT pelvis"],
 a: 1,
 r: ["Screening tests are not diagnostic for symptoms; a symptomatic woman needs examination and clinical assessment.", "Right: a cervical ectropion (columnar epithelium on the ectocervix) is common in young women, in pregnancy and with the combined pill, and can cause postcoital bleeding. With negative STI tests and a normal-looking cervix, reassurance is appropriate. She should be referred to gynaecology (or colposcopy) if the cervix looks abnormal or bleeding persists. Treatment such as cautery is only for troublesome symptoms.", "Ectropion is not premalignant; treatment is only for troublesome symptoms.", "LLETZ is for CIN, not ectropion.", "Imaging is not needed for a normal-looking ectropion."],
@@ -51,6 +56,7 @@ s: "نزف بعد الجماع مع انقلاب عنقي وحبوب مركبة 
 },
 {
 q: "A 64-year-old has a 3-cm squamous cell carcinoma on the upper posterior vaginal wall that extends to involve the posterior lip of the cervix. She has never had a hysterectomy. According to FIGO rules, how should this tumour be classified?",
+qa: "امرأة عمرها 64 عاماً لديها سرطانة خلايا حرشفية بقطر 3 سم على الجدار المهبلي الخلفي العلوي تمتد لتشمل الشفة الخلفية لعنق الرحم. لم يُجرَ لها استئصال رحم قط. حسب قواعد FIGO، كيف يُصنّف هذا الورم؟",
 o: ["Primary vaginal carcinoma, because most of the tumour lies in the vagina", "Cervical carcinoma, because it involves the cervix", "Vulval carcinoma, because squamous tumours of the lower genital tract are grouped together", "Unclassifiable, so it should be treated as a cancer of unknown primary", "Vaginal metastasis"],
 a: 1,
 r: ["A tumour that involves the cervix is classified as cervical, wherever most of it lies.", "Right: FIGO rules state that a vaginal tumour that involves the cervix (external os) is classified as cervical cancer, and one that involves the vulva is classified as vulval cancer. Primary vaginal cancer is diagnosed only when the cervix and vulva are not involved. Most malignant tumours in the vagina are secondary, from the cervix, endometrium, vulva or elsewhere.", "Only tumours involving the vulva are classed as vulval.", "The classification rules give a clear answer.", "This is classified as primary cervical cancer extending to the vagina, not a metastasis."],
@@ -61,6 +67,7 @@ s: "ورم مهبلي يشمل العنق → يُصنف سرطان عنق (FIGO
 },
 {
 q: "A 36-year-old is to have a radical hysterectomy for stage IB1 cervical cancer. She asks why some women have long-term bladder problems after this operation and whether this can be reduced. What is the most accurate answer?",
+qa: "امرأة عمرها 36 عاماً سيُجرى لها استئصال رحم جذري لسرطان عنق رحم من المرحلة IB1. تسأل لماذا تعاني بعض النساء من مشكلات مثانية طويلة الأمد بعد هذه العملية وهل يمكن تقليلها. ما الإجابة الأدق؟",
 o: ["Bladder problems come from ureteric stents left in place for 6 months, and can be avoided by not using stents", "Injury to autonomic nerves; nerve-sparing surgery reduces this", "Bladder problems are caused only by the urinary catheter and always resolve within 48 hours", "The bladder is removed in part during every radical hysterectomy", "Psychological"],
 a: 1,
 r: ["Routine ureteric stents are not the reason for long-term bladder problems.", "Right: radical hysterectomy removes the parametria and part of the uterosacral ligaments and vagina, where the hypogastric nerves and pelvic splanchnic nerves (inferior hypogastric plexus) run. Damage causes poor bladder sensation, voiding difficulty and sometimes bowel and sexual dysfunction. Nerve-sparing techniques (for example Querleu–Morrow type C1) reduce these effects without compromising cancer control in suitable women.", "Voiding problems after radical hysterectomy can last for weeks or longer.", "The bladder is not removed.", "The cause is nerve injury, not psychological."],
@@ -71,6 +78,7 @@ s: "خلل المثانة بعد استئصال الرحم الجذري → إص
 },
 {
 q: "Cytology-based screening programmes reduced the incidence of cervical squamous cell carcinoma far more than that of cervical adenocarcinoma. Which explanation is best supported?",
+qa: "قلّلت برامج المسح المعتمدة على الخلايا حدوث سرطانة الخلايا الحرشفية العنقية أكثر بكثير من السرطانة الغدية العنقية. أي تفسير تدعمه الأدلة أكثر؟",
 o: ["Adenocarcinoma is not caused by HPV, so screening cannot detect it", "Glandular lesions lie high in the canal and cytology misses them", "Adenocarcinoma occurs only in women over 70, who are no longer screened", "Adenocarcinoma grows so fast that no screening interval can detect it", "Chance"],
 a: 1,
 r: ["Most cervical adenocarcinomas are HPV-related (especially HPV 18 and 16), although a minority, such as gastric type, are not.", "Right: adenocarcinoma in situ and early adenocarcinoma often lie high in the endocervical canal, are sampled less reliably, and are harder to recognise on cytology than squamous lesions. HPV 18 is relatively more common in adenocarcinoma. HPV-based primary screening is more sensitive for glandular disease than cytology alone, which is one reason it has replaced cytology-first screening.", "Adenocarcinoma also affects women of screening age.", "Its growth is not too fast for screening; the problem is detection.", "The difference is consistent across countries and is not due to chance."],
@@ -81,6 +89,7 @@ s: "تراجع السرطانة الغدية أقل بالمسح الخلوي �
 },
 {
 q: "A 30-year-old smoker (20 cigarettes a day) has CIN2 on biopsy and chooses conservative management with colposcopic surveillance. Which advice is best supported by evidence?",
+qa: "امرأة عمرها 30 عاماً مدخنة (20 سيجارة يومياً) لديها CIN2 في الخزعة واختارت التدبير المحافظ مع المراقبة بالتنظير المهبلي. أي نصيحة تدعمها الأدلة أكثر؟",
 o: ["Smoking has no effect on HPV or CIN, so she need not change anything", "Stopping smoking helps HPV clearance and CIN regression", "She should start the combined pill, which speeds regression of CIN", "She should take high-dose vitamin C, which cures HPV infection", "Vaccinate only"],
 a: 1,
 r: ["Smoking is an established cofactor for persistent HPV and CIN progression.", "Right: smoking roughly doubles the risk of high-grade CIN and squamous cervical cancer in HPV-positive women. Nicotine and carcinogens such as benzopyrene concentrate in cervical mucus, and smoking reduces local immunity (fewer Langerhans cells). Stopping smoking is linked to faster HPV clearance and better regression, so she should be offered support to stop.", "Long-term combined pill use is associated with a small increase in cervical cancer risk, not regression.", "Vitamin supplements do not cure HPV.", "HPV vaccination may have a small benefit after treatment, but does not replace smoking cessation."],
@@ -91,6 +100,7 @@ s: "مدخنة مع CIN2 تحت المراقبة → الإقلاع عن الت�
 },
 {
 q: "During colposcopy, after acetic acid, the cervix is painted with Lugol's iodine (Schiller's test). An area that was acetowhite remains pale yellow instead of staining dark brown. What explains this?",
+qa: "خلال التنظير المهبلي، بعد حمض الخل، يُدهن العنق بيود لوغول (اختبار شيلر). تبقى منطقة كانت بيضاء بالخل صفراء باهتة بدلاً من أن تتلون بالبني الداكن. ما الذي يفسر ذلك؟",
 o: ["Abnormal epithelium has more glycogen, which repels iodine", "Abnormal epithelium has little glycogen, so it stays pale", "Iodine is absorbed by blood vessels in CIN, removing it from the surface", "Pale staining shows normal columnar epithelium, which is the expected finding", "Mucus"],
 a: 1,
 r: ["The opposite is true: abnormal epithelium is glycogen-poor.", "Right: mature squamous epithelium is rich in glycogen, which takes up iodine and stains mahogany brown. CIN, immature metaplasia, columnar epithelium and atrophic epithelium contain little glycogen and stay pale yellow (iodine-negative). Lugol's iodine therefore helps outline abnormal areas and the margins of excision, but it is not specific for CIN.", "Iodine staining is a surface reaction with glycogen, not uptake by vessels.", "Columnar epithelium is also iodine-negative, but this area was acetowhite, suggesting CIN.", "Mucus is cleared before staining and does not explain the pattern."],
@@ -101,6 +111,7 @@ s: "منطقة لا تتلون بيود لوغول → ظهارة فقيرة ب�
 },
 {
 q: "At colposcopy, an acetowhite area in the transformation zone shows a pattern of red dots (punctation) and a tile-like network of red lines (mosaicism). The vessels are coarse and widely spaced. What do these features represent?",
+qa: "في التنظير المهبلي، تُظهر منطقة بيضاء بالخل في منطقة التحول نمطاً من النقاط الحمراء (التنقيط) وشبكة من الخطوط الحمراء تشبه البلاط (الفسيفساء). الأوعية خشنة ومتباعدة. ماذا تمثل هذه الصفات؟",
 o: ["Normal blood vessels of the columnar epithelium, of no significance", "Abnormal vessels in CIN; coarse patterns suggest high grade", "Inflammation from candida, which should be treated before colposcopy is repeated", "Invasive cancer in every case, requiring radical hysterectomy", "Ectropion"],
 a: 1,
 r: ["These are not normal vascular patterns.", "Right: punctation (vessels seen end-on as dots) and mosaicism (vessels forming a tile pattern) arise from capillaries in the stromal papillae between proliferating abnormal epithelium. Fine, regular patterns suggest low-grade change; coarse, irregular, widely spaced patterns suggest high-grade CIN. Atypical vessels (bizarre, branching or corkscrew) raise concern for invasion.", "Candida does not produce punctation and mosaicism.", "Coarse punctation and mosaicism suggest high-grade CIN; invasion is suggested by atypical vessels and needs biopsy confirmation.", "An ectropion shows grape-like columnar villi, not these patterns."],
@@ -111,6 +122,7 @@ s: "تنقيط وفسيفساء خشنان → تنسج عالي الدرجة."
 },
 {
 q: "A cervical cytology report describes 'koilocytes': squamous cells with an enlarged, wrinkled, dark nucleus surrounded by a clear perinuclear halo. What do these cells indicate?",
+qa: "يصف تقرير خلايا عنق الرحم «خلايا جوفاء» (koilocytes): خلايا حرشفية بنواة كبيرة متجعدة داكنة تحيط بها هالة صافية حول النواة. على ماذا تدل هذه الخلايا؟",
 o: ["Invasive squamous cell carcinoma", "HPV cytopathic effect, usually low-grade", "Candida infection, as the halo is caused by fungal hyphae", "Trichomonas infection, which always produces a perinuclear halo", "Atrophy"],
 a: 1,
 r: ["Koilocytes alone do not indicate invasion.", "Right: koilocytes are the cytopathic effect of productive HPV infection. The virus replicates in mature squamous cells, causing nuclear enlargement and irregularity and a perinuclear cavity. They are typical of low-grade lesions (LSIL/CIN1) and genital warts, which often regress.", "Candida shows hyphae and spores, not koilocytes.", "Trichomonas can cause small perinuclear halos, but not the enlarged, wrinkled nuclei of koilocytes.", "Atrophic smears show parabasal cells, not koilocytes."],
@@ -121,6 +133,7 @@ s: "خلايا جوفاء في المسحة → أثر HPV، عادة منخفض
 },
 {
 q: "Why does cervical intraepithelial neoplasia almost always arise in the transformation zone?",
+qa: "لماذا ينشأ الورم داخل الظهارة العنقية دائماً تقريباً في منطقة التحول؟",
 o: ["Because the transformation zone contains the most mature, stable squamous epithelium", "Because metaplastic cells there are most vulnerable to HPV", "Because columnar cells of the endocervical canal are the only cells HPV can infect", "Because the transformation zone has no blood supply and so has weak immunity", "Trauma"],
 a: 1,
 r: ["Mature squamous epithelium is relatively resistant; the vulnerable cells are immature metaplastic cells.", "Right: the transformation zone lies between the original and the current squamocolumnar junction. Under the influence of low vaginal pH, columnar epithelium undergoes squamous metaplasia. Dividing basal and reserve cells there are readily infected by HPV through microabrasions, and most CIN and squamous cancers start here. Metaplasia is especially active in adolescence, in first pregnancy and with combined pill use.", "HPV infects basal cells of squamous and metaplastic epithelium, not only columnar cells.", "The transformation zone has a normal blood supply.", "Trauma alone does not explain the location."],
@@ -131,6 +144,7 @@ s: "نشوء التنسج في منطقة التحول → الخلايا الح
 },
 {
 q: "A 70-year-old has a 3-cm squamous cell carcinoma of the right labium majus, 2 cm from the midline. A surgeon reviews the lymphatic drainage before planning sentinel node biopsy. Which pathway best describes the usual drainage of the vulva?",
+qa: "امرأة عمرها 70 عاماً لديها سرطانة خلايا حرشفية بقطر 3 سم في الشفر الكبير الأيمن، على بعد 2 سم من الخط الناصف. يراجع الجراح النزح اللمفي قبل التخطيط لخزعة العقدة الحارسة. أي مسار يصف أفضل وصف النزح المعتاد للفرج؟",
 o: ["Directly to the para-aortic nodes, bypassing the groin nodes completely", "Superficial inguinal, deep femoral (Cloquet's), external iliac", "To the internal iliac nodes only, exactly as for the cervix", "To the axillary nodes via the superficial epigastric lymphatics", "Mesenteric"],
 a: 1,
 r: ["Vulval lymph does not normally bypass the groin to reach the para-aortic nodes.", "Right: the vulva drains first to the superficial inguinal nodes, then to the deep femoral nodes (the highest is Cloquet's node in the femoral canal), and on to the external iliac nodes. Lateral lesions drain mainly to the same side; midline structures (clitoris, perineum) can drain to both groins. Direct drainage from the clitoris to pelvic nodes is rare.", "Internal iliac drainage is typical of the cervix, not the vulva.", "The vulva does not drain to the axilla.", "Mesenteric nodes drain the bowel."],
@@ -141,6 +155,7 @@ s: "تصريف لمف الفرج → الأربية السطحية ثم الفخ
 },
 {
 q: "In early cervical cancer, sentinel lymph node mapping is done by injecting tracer into the cervix. In which region are sentinel nodes most often found?",
+qa: "في سرطان عنق الرحم المبكر، يُجرى تحديد العقدة اللمفية الحارسة بحقن المادة الواسمة في العنق. في أي منطقة توجد العقد الحارسة غالباً؟",
 o: ["The para-aortic nodes, lying above the inferior mesenteric artery", "The interiliac and obturator region", "The superficial inguinal nodes in the groin", "The presacral nodes only, behind the rectum", "Mediastinal"],
 a: 1,
 r: ["Isolated para-aortic sentinel nodes are uncommon in early disease.", "Right: the cervix drains through the parametria to the pelvic nodes. Sentinel nodes are most often found in the interiliac and obturator region (between the external iliac vessels and the obturator fossa), followed by the external and common iliac nodes. Less often, drainage is to presacral or para-aortic nodes. The groins are rarely involved unless the lower vagina is affected.", "The superficial inguinal nodes drain the vulva and lower vagina.", "Presacral drainage occurs but is not the commonest site.", "Mediastinal nodes are a site of distant spread, not sentinel drainage."],

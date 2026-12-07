@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-10", [
 {
 q: "A 68-year-old has taken alendronic acid for 7 years. For 6 weeks she has had a dull ache in her right thigh, worse on walking, with no injury. Examination is normal. What is the most appropriate next step?",
+qa: "امرأة عمرها 68 عاماً تتناول حمض الألندرونيك منذ 7 سنوات. لديها منذ 6 أسابيع ألم كليل في فخذها الأيمن يسوء بالمشي، دون إصابة. الفحص طبيعي. ما الخطوة التالية الأنسب؟",
 o: ["Reassure; thigh pain is common in osteoarthritis of the hip and needs no imaging", "X-rays of both whole femurs", "Switch to denosumab and review in 6 months", "Physiotherapy", "Increase calcium and vitamin D and continue alendronic acid for another 3 years"],
 a: 1,
 r: ["Prodromal thigh or groin pain on long-term bisphosphonates must be investigated.", "Right: prodromal thigh or groin pain in a woman on long-term bisphosphonates suggests an incomplete atypical femoral fracture. Imaging of both full femurs is needed (X-ray, then MRI or isotope scan if X-ray is normal), because about a third are bilateral. If confirmed, the bisphosphonate is stopped, weight-bearing is limited, and prophylactic intramedullary nailing is considered; teriparatide may help healing. Risk rises with duration, which is one reason for drug holidays.", "Denosumab also causes atypical femoral fractures and does not answer the question.", "Physiotherapy without imaging risks a complete fracture.", "Continuing the bisphosphonate may let an incomplete fracture become complete."],
@@ -11,6 +12,7 @@ s: "ألم فخذ على البيسفوسفونات طويلة الأمد: صو�
 },
 {
 q: "A 70-year-old has taken alendronic acid correctly for 3 years. She now has two new vertebral fractures. Her lumbar spine BMD has fallen by 6%. Calcium, vitamin D, renal function and myeloma screen are normal. What is the most appropriate next step?",
+qa: "امرأة عمرها 70 عاماً تتناول حمض الألندرونيك بشكل صحيح منذ 3 سنوات. لديها الآن كسران فقريان جديدان. انخفضت كثافة العظم في العمود القطني بنسبة 6%. الكالسيوم وفيتامين D ووظائف الكلى وفحص الورم النقوي طبيعية. ما الخطوة التالية الأنسب؟",
 o: ["Continue alendronic acid, because fractures on treatment are expected", "Treat as treatment failure; switch to an anabolic agent", "Add raloxifene to alendronic acid", "Stop all treatment", "Change to risedronate, since all oral bisphosphonates work differently in each woman"],
 a: 1,
 r: ["Two new fractures with falling BMD despite good adherence is treatment failure, not expected.", "Right: IOF and NOGG describe treatment failure as two or more incident fractures on treatment, or one fracture with a significant BMD fall or poorly suppressed bone turnover markers. After checking adherence, absorption and secondary causes, treatment should be switched to a more potent agent. With recent vertebral fractures she is at very high risk, so an anabolic agent (teriparatide, or romosozumab if there is no MI or stroke) followed by an antiresorptive is preferred.", "Combining raloxifene with a bisphosphonate has not reduced fractures.", "Stopping treatment leaves a very high fracture risk untreated.", "Switching between oral bisphosphonates is unlikely to help."],
@@ -21,6 +23,7 @@ s: "فشل علاج هشاشة العظام (كسران جديدان أو كسر
 },
 {
 q: "A 67-year-old at very high fracture risk will have both teriparatide (for 2 years) and denosumab. In which order should they be given, and why?",
+qa: "امرأة عمرها 67 عاماً معرضة جداً لخطر الكسور ستتلقى التيريباراتيد (لمدة سنتين) والدينوسوماب كليهما. بأي ترتيب يجب إعطاؤهما، ولماذا؟",
 o: ["Denosumab first, then teriparatide, to protect the hip during anabolic treatment", "Teriparatide first, then denosumab", "Both together for 4 years", "Either order", "Teriparatide alone, with no antiresorptive afterwards, because its effect is permanent"],
 a: 1,
 r: ["Switching from denosumab to teriparatide causes transient loss of hip BMD.", "Right: anabolic treatment first, followed by an antiresorptive, gives the largest BMD gains. In the DATA-Switch study, moving from teriparatide to denosumab kept increasing BMD, whereas moving from denosumab to teriparatide caused transient loss at the hip and progressive loss at the radius. Gains from teriparatide are lost unless an antiresorptive follows.", "Combined treatment is not standard and is limited by teriparatide's 24-month maximum.", "The order matters.", "BMD gained on teriparatide falls rapidly without an antiresorptive."],
@@ -31,6 +34,7 @@ s: "تسلسل علاج الهشاشة: الدواء البانِي (تيريب�
 },
 {
 q: "A 49-year-old perimenopausal woman with heavy bleeding and hot flushes wants a 'one device' approach: an LNG-IUS for contraception, bleeding and endometrial protection, with transdermal estradiol. Which device and replacement interval are correct when it is used as the progestogen part of HRT?",
+qa: "امرأة عمرها 49 عاماً في حول سن اليأس لديها نزف غزير وهبات حرارة تريد نهج «جهاز واحد»: لولب هرموني LNG-IUS لمنع الحمل والنزف وحماية بطانة الرحم، مع الإستراديول الجلدي. أي جهاز وأي فترة استبدال صحيحان عند استخدامه جزءاً بروجستوجينياً من العلاج الهرموني البديل؟",
 o: ["The 13.5-mg LNG-IUS, changed every 3 years, because it has fewer hormonal side effects", "The 52-mg LNG-IUS, changed every 5 years", "Any LNG-IUS, changed every 8 years", "The copper IUD", "The 19.5-mg LNG-IUS, changed every 5 years, which is licensed for endometrial protection"],
 a: 1,
 r: ["The lower-dose devices are not licensed or proven for endometrial protection.", "Right: only the 52-mg LNG-IUS (such as Mirena or Levosert) is used for endometrial protection with oestrogen. FSRH and BMS advise replacing it every 5 years when it serves as the progestogen part of HRT, even though it is licensed for longer for contraception. If it was inserted at 45 or over for contraception alone, it can stay until 55. The smaller 13.5-mg and 19.5-mg devices do not give enough endometrial protection.", "Eight years applies to contraception only, not endometrial protection.", "A copper IUD gives no progestogen.", "The 19.5-mg device is not licensed for endometrial protection."],
@@ -41,6 +45,7 @@ s: "اللولب الهرموني كجزء من HRT: جهاز 52 ملغ فقط،
 },
 {
 q: "A 53-year-old has episodic facial flushing that has not improved on adequate HRT. She also has watery diarrhoea and episodes of wheeze. Her liver shows several lesions on ultrasound. Which investigation is most appropriate next?",
+qa: "امرأة عمرها 53 عاماً لديها نوبات توهج في الوجه لم تتحسن بعلاج هرموني بديل كافٍ. لديها أيضاً إسهال مائي ونوبات أزيز. يُظهر تصوير الكبد عدة آفات. أي استقصاء هو الأنسب تالياً؟",
 o: ["Serum FSH and oestradiol to check HRT absorption", "24-hour urinary 5-HIAA", "Plasma metanephrines first, as for every flushing patient", "TSH", "Serum tryptase during an episode, because mast cell disease is the commonest cause"],
 a: 1,
 r: ["Measuring hormones does not explain diarrhoea, wheeze and liver lesions.", "Right: flushing with diarrhoea, bronchospasm and liver lesions suggests carcinoid syndrome from a neuroendocrine tumour with liver metastases. Urinary 5-HIAA (or plasma 5-HIAA) is the first test, with chromogranin A, then cross-sectional and somatostatin receptor imaging (Ga-68 DOTATATE PET). Flushing that does not respond to adequate HRT should prompt a search for other causes.", "Phaeochromocytoma causes sweating, palpitations and hypertension rather than diarrhoea and wheeze.", "Thyroid disease does not explain this picture.", "Mast cell disease is much rarer and does not explain the liver lesions."],
@@ -51,6 +56,7 @@ s: "تبيغ لا يستجيب لـ HRT مع إسهال وأزيز وآفات ك
 },
 {
 q: "A 54-year-old had oestrogen receptor-positive breast cancer 3 years ago and has finished tamoxifen. She has severe hot flushes and asks for tibolone, as she has read that it 'is not oestrogen'. What does the evidence show?",
+qa: "امرأة عمرها 54 عاماً أصيبت بسرطان ثدي إيجابي لمستقبلات الإستروجين قبل 3 سنوات وأنهت التاموكسيفين. لديها هبات حرارة شديدة وتطلب التيبولون لأنها قرأت أنه «ليس إستروجيناً». ماذا تُظهر الأدلة؟",
 o: ["Tibolone is safe after breast cancer because it is a synthetic steroid", "Tibolone increased breast cancer recurrence", "Tibolone is preferred, as it protects the breast", "No data", "Tibolone is safe if combined with an aromatase inhibitor, which blocks its effect on the breast"],
 a: 1,
 r: ["Tibolone has oestrogenic metabolites and is not safe after breast cancer.", "Right: tibolone is a synthetic steroid whose metabolites have oestrogenic, progestogenic and androgenic effects. In the LIBERATE trial, tibolone in women treated for breast cancer increased recurrence (about 15% vs 11% at 3 years), and the trial was stopped early. It is contraindicated after breast cancer. Non-hormonal options (such as fezolinetant, SNRIs or gabapentin) and CBT are preferred.", "It does not protect the breast.", "Randomised evidence exists (LIBERATE).", "The trial included women on aromatase inhibitors, and recurrence still rose."],
@@ -61,6 +67,7 @@ s: "التيبولون بعد سرطان الثدي ممنوع: زاد النك�
 },
 {
 q: "A 66-year-old has taken oral alendronic acid for 4 years for osteoporosis. She needs a molar tooth extraction and is worried about osteonecrosis of the jaw. What is the most appropriate advice?",
+qa: "امرأة عمرها 66 عاماً تتناول حمض الألندرونيك الفموي منذ 4 سنوات لهشاشة العظام. تحتاج إلى قلع ضرس وهي قلقة من نخر عظم الفك. ما النصيحة الأنسب؟",
 o: ["Stop alendronic acid for 3 months before and after the extraction", "Proceed; no need to stop alendronic acid", "Avoid extraction; root canal treatment only", "Antibiotics for 6 weeks", "Switch to denosumab, which carries no risk of osteonecrosis of the jaw"],
 a: 1,
 r: ["A drug holiday around dental work has no proven benefit for oral bisphosphonates; the effect persists in bone for years.", "Right: in osteoporosis doses, the risk of osteonecrosis of the jaw is very low (about 1 in 10,000 to 1 in 100,000 patient-years for oral bisphosphonates). Dental guidance (such as SDCEP) advises proceeding with needed extractions without stopping the drug, with good oral hygiene, minimal trauma and review of healing. Risk is higher with high-dose IV antiresorptives in cancer, steroids and smoking.", "Needed extractions should not be avoided.", "Long antibiotic courses are not routine.", "Denosumab also causes osteonecrosis of the jaw."],
@@ -71,6 +78,7 @@ s: "قلع سن أثناء الأليندرونات: أجرِه دون إيقا�
 },
 {
 q: "Ten weeks after her first birth, a 31-year-old who is breastfeeding has severe back pain. MRI shows three new vertebral compression fractures, and DXA shows a lumbar spine Z-score of −3.1. What is the most appropriate initial management?",
+qa: "بعد عشرة أسابيع من ولادتها الأولى، لدى امرأة مرضعة عمرها 31 عاماً ألم شديد في الظهر. يُظهر الرنين ثلاثة كسور انضغاطية فقرية جديدة، ويُظهر DXA قيمة Z في العمود القطني −3.1. ما التدبير الأولي الأنسب؟",
 o: ["Start oral alendronic acid and continue breastfeeding", "Stop breastfeeding; calcium, vitamin D; seek causes", "Reassure; postpartum bone loss always recovers fully", "Oestrogen HRT", "Start denosumab every 6 months and plan another pregnancy soon to rebuild bone"],
 a: 1,
 r: ["Bisphosphonates are avoided in breastfeeding and persist in bone for years, which matters for future pregnancies.", "Right: pregnancy- and lactation-associated osteoporosis presents with vertebral fractures in late pregnancy or early lactation. Secondary causes (coeliac disease, hyperparathyroidism, vitamin D deficiency, steroids, heparin, anorexia) are excluded. Stopping breastfeeding is usually advised, to end lactational bone loss, with calcium, vitamin D and analgesia. Most women recover BMD; teriparatide is used for severe cases, and bisphosphonates are used cautiously in women planning pregnancy.", "With multiple fractures she needs active management, though bone often improves.", "Oestrogen is not first-line here and may suppress lactation without addressing the cause.", "Denosumab needs a planned exit and is not first-line; pregnancy soon would worsen bone loss."],
@@ -81,6 +89,7 @@ s: "كسور فقرية بعد الولادة أثناء الرضاعة: است�
 },
 {
 q: "A 66-year-old has used combined transdermal HRT since age 51. She is well, has normal BP and BMI, and her vasomotor symptoms return whenever she tries to stop. Her GP says HRT must stop at 65. What do NICE and BMS advise?",
+qa: "امرأة عمرها 66 عاماً تستخدم العلاج الهرموني البديل المركب الجلدي منذ سن 51. هي بحالة جيدة، وضغطها وBMI طبيعيان، وتعود أعراضها الوعائية الحركية كلما حاولت التوقف. يقول طبيبها العام إن العلاج يجب أن يتوقف عند 65. بماذا تنصح NICE وBMS؟",
 o: ["Stop at 65, as the licence ends at that age", "No fixed age limit; review risks and benefits yearly", "Continue only if she also has osteoporosis", "Switch to vaginal oestrogen alone", "Stop for 6 months to see whether symptoms have resolved before any restart"],
 a: 1,
 r: ["There is no age at which HRT must stop.", "Right: NICE and the BMS advise against arbitrary limits on the duration of HRT or the age at which it is stopped. Continuing is an individual decision, reviewed at least yearly, weighing symptom benefit against risks such as breast cancer (with combined HRT) and VTE and stroke (lower with transdermal oestrogen and lower doses). Her low-risk profile and transdermal route make continuation reasonable, using the lowest effective dose.", "Bone protection is one benefit, but symptom control alone justifies continuing.", "Vaginal oestrogen does not treat vasomotor symptoms.", "Repeated trials of stopping are not required."],
@@ -91,6 +100,7 @@ s: "لا حد عمرياً ثابتاً لإيقاف HRT (NICE/BMS)؛ قرار �
 },
 {
 q: "A 58-year-old had a Roux-en-Y gastric bypass 6 years ago. DXA shows a hip T-score of −2.9, and her 25-hydroxyvitamin D is 22 nmol/L with a raised PTH. Which treatment plan is most appropriate?",
+qa: "امرأة عمرها 58 عاماً أُجريت لها مجازة معدية Roux-en-Y قبل 6 سنوات. يُظهر DXA قيمة T في الورك −2.9، و25-هيدروكسي فيتامين D لديها 22 nmol/L مع PTH مرتفع. أي خطة علاجية هي الأنسب؟",
 o: ["Oral alendronic acid weekly, taken with plenty of water", "Replace vitamin D, then IV zoledronic acid", "IV zoledronic acid at once, before vitamin D replacement", "Calcium only", "Oral risedronate daily, as it is absorbed normally after any bariatric surgery"],
 a: 1,
 r: ["Oral bisphosphonates are poorly absorbed after gastric bypass and can cause anastomotic ulcers.", "Right: after Roux-en-Y gastric bypass, oral bisphosphonates are avoided because absorption is unreliable and they may cause marginal (anastomotic) ulceration. Secondary hyperparathyroidism from vitamin D and calcium malabsorption is common and must be corrected first, with high-dose vitamin D and calcium citrate. Then IV zoledronic acid (or denosumab) can be given. Giving IV bisphosphonate while vitamin D deficient risks severe hypocalcaemia.", "Giving zoledronic acid before vitamin D replacement risks hypocalcaemia.", "Calcium alone does not treat osteoporosis.", "Oral absorption is unreliable after bypass."],
@@ -101,6 +111,7 @@ s: "هشاشة بعد تحويل المعدة: صحح فيتامين D وفرط 
 },
 {
 q: "A 61-year-old has a lumbar spine T-score of −2.8. Bloods show corrected calcium 2.78 mmol/L, PTH 9.8 pmol/L (raised), normal renal function and normal vitamin D. She has no symptoms. What is the most appropriate management?",
+qa: "امرأة عمرها 61 عاماً قيمة T في عمودها القطني −2.8. تُظهر فحوص الدم كالسيوماً مصححاً 2.78 mmol/L، وPTH بقيمة 9.8 pmol/L (مرتفع)، ووظائف كلى طبيعية وفيتامين D طبيعياً. لا أعراض لديها. ما التدبير الأنسب؟",
 o: ["Start alendronic acid and recheck calcium in a year", "Refer for parathyroidectomy", "Cinacalcet as first-line treatment", "Observe", "Start thiazide diuretic to lower urinary calcium and protect bone"],
 a: 1,
 r: ["A bisphosphonate does not treat the cause.", "Right: primary hyperparathyroidism is a treatable cause of osteoporosis. In asymptomatic disease, guidelines (NICE NG132 and international workshops) advise parathyroidectomy when there is osteoporosis (T-score −2.5 or lower) or fragility fracture, as well as for other criteria such as raised calcium, renal stones or reduced eGFR. Surgery improves BMD and lowers fracture risk. Localisation imaging (ultrasound, sestamibi or 4D-CT) precedes surgery.", "Cinacalcet lowers calcium but does not improve BMD.", "Observation misses an indication for surgery.", "Thiazides raise serum calcium and are avoided."],
@@ -111,6 +122,7 @@ s: "هشاشة مع فرط دريقات أولي: الإحالة لاستئصا�
 },
 {
 q: "A 50-year-old asks about 'bioidentical' compounded hormones from a private clinic, which plans doses using saliva hormone tests and includes a progesterone cream. What advice is correct?",
+qa: "امرأة عمرها 50 عاماً تسأل عن هرمونات «مطابقة حيوياً» مركبة من عيادة خاصة، تحدد الجرعات بفحوص هرمونات اللعاب وتتضمن كريم بروجستيرون. أي نصيحة صحيحة؟",
 o: ["They are safer than licensed HRT because they are natural and individually dosed", "Not recommended; licensed body-identical HRT is available", "Saliva testing is the best way to set doses", "Equivalent", "Progesterone cream gives full endometrial protection and avoids bleeding"],
 a: 1,
 r: ["Compounded hormones are unregulated, and 'natural' does not mean safer.", "Right: the BMS, NICE and the MHRA do not recommend compounded 'bioidentical' hormones: they are unregulated, their doses vary between batches, and their safety and efficacy are untested. Saliva and blood hormone levels do not guide HRT dosing, which is adjusted by symptoms. Regulated body-identical HRT (transdermal estradiol with micronised progesterone) is available on prescription. Progesterone creams are poorly absorbed and do not protect the endometrium.", "Saliva levels fluctuate and do not relate to symptoms or safety.", "They are not equivalent; there is no quality control.", "Creams do not reliably protect the endometrium, so unopposed oestrogen risks hyperplasia and cancer."],
@@ -121,6 +133,7 @@ s: "الهرمونات المركبة 'المتطابقة حيوياً' غير �
 },
 {
 q: "A 52-year-old had endometrial ablation for heavy bleeding 3 years ago and has had no bleeding since. She now needs HRT for vasomotor symptoms. Which regimen is most appropriate?",
+qa: "امرأة عمرها 52 عاماً أُجري لها استئصال بطانة الرحم لنزف غزير قبل 3 سنوات ولم يحدث لديها نزف منذ ذلك. تحتاج الآن إلى العلاج الهرموني البديل لأعراض وعائية حركية. أي نظام هو الأنسب؟",
 o: ["Oestrogen alone, because the endometrium has been destroyed", "Combined HRT with a progestogen", "Oestrogen alone with yearly ultrasound of the endometrium", "Tibolone only", "Oestrogen alone, adding a progestogen only if bleeding returns"],
 a: 1,
 r: ["Ablation rarely destroys all the endometrium, and islands of tissue remain.", "Right: after endometrial ablation, residual endometrium persists in many women, often hidden behind intrauterine scarring. Unopposed oestrogen could cause hyperplasia or cancer that might not bleed, or whose bleeding is trapped, delaying diagnosis. A progestogen is therefore needed, usually as continuous combined HRT (or the 52-mg LNG-IUS where it can be placed).", "Ultrasound cannot reliably assess a scarred cavity.", "Tibolone is an option but not the only one, and it is not needed because the ablation is not complete.", "Waiting for bleeding is unsafe, as scarring may hide it."],
@@ -131,6 +144,7 @@ s: "بعد كي بطانة الرحم: HRT مركب مع بروجستيرون، 
 },
 {
 q: "A 51-year-old using the desogestrel progestogen-only pill has had no periods for a year and asks when she can stop contraception. What does FSRH guidance advise?",
+qa: "امرأة عمرها 51 عاماً تستخدم حبوب الديسوجيستريل بالبروجستيرون فقط لم تأتها دورة منذ سنة وتسأل متى يمكنها إيقاف منع الحمل. بماذا تنصح إرشادات FSRH؟",
 o: ["Stop now, as one year without periods confirms menopause at any age", "Check FSH; if 30 IU/L or more, stop after 1 more year", "Check FSH; stop immediately if over 10 IU/L", "Continue until 60", "Stop at 52, because desogestrel prevents accurate FSH measurement"],
 a: 1,
 r: ["Amenorrhoea on a progestogen-only method does not show menopause, as the method can cause it.", "Right: progestogen-only methods may cause amenorrhoea themselves. From age 50, FSH can be measured on the progestogen-only pill, implant, injection or LNG-IUS. If FSH is 30 IU/L or more, contraception can stop after one more year; if below 30, continue and repeat the test a year later. All women can stop contraception at 55, when natural fertility is negligible.", "A threshold of 10 IU/L is too low.", "Contraception is not needed until 60; 55 is the upper limit.", "FSH can be measured on progestogen-only methods."],
@@ -141,6 +155,7 @@ s: "منع الحمل البروجستيروني بعد 50: قِس FSH؛ إذا 
 },
 {
 q: "A 57-year-old on oral combined HRT is listed for an elective total knee replacement in 6 weeks. The orthopaedic team asks whether she must stop HRT 4 weeks before surgery. What is the most appropriate advice?",
+qa: "امرأة عمرها 57 عاماً تتناول العلاج الهرموني البديل المركب الفموي مدرجة لاستبدال ركبة كامل اختياري بعد 6 أسابيع. يسأل فريق العظام هل يجب أن توقف العلاج قبل الجراحة بـ 4 أسابيع. ما النصيحة الأنسب؟",
 o: ["Stop HRT 4–6 weeks before surgery in every case", "Continue HRT, with VTE risk assessment and prophylaxis", "Stop HRT permanently, as surgery makes it unsafe", "Halve the dose", "Switch to tibolone for the perioperative period, as it carries no VTE risk"],
 a: 1,
 r: ["Routine stopping is not required and brings back symptoms.", "Right: RCOG and BMS advise that HRT need not be stopped routinely before elective surgery. Instead, VTE risk is assessed, with HRT counted as a risk factor, and appropriate thromboprophylaxis (LMWH and mechanical methods) is given; stopping can be considered for very high-risk surgery. Switching to transdermal oestrogen in the longer term lowers VTE risk further.", "Surgery is not a reason to stop HRT permanently.", "Dose halving is not an evidence-based way to reduce surgical VTE risk.", "Tibolone is not free of VTE risk and is not used this way."],

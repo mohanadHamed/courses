@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-05", [
 {
 q: "A 33-year-old nulliparous woman with a BMI of 41 has atypical endometrial hyperplasia on pipelle biopsy. MRI shows no myometrial invasion and normal ovaries. She strongly wishes to conceive. What does RCOG GTG 67 recommend?",
+qa: "امرأة عمرها 33 عاماً لم تلد من قبل ومؤشر كتلة جسمها 41 لديها فرط تنسج بطانة رحم لا نمطي في خزعة بايبل. لا يُظهر الرنين غزواً لعضلة الرحم والمبيضان طبيعيان. ترغب بشدة في الحمل. بماذا يوصي RCOG GTG 67؟",
 o: ["Total hysterectomy now; fertility-sparing treatment is unsafe with atypia", "LNG-IUS, biopsy every 3 months; hysterectomy after childbearing", "Oral norethisterone for 3 months, then discharge if a single biopsy is normal", "Immediate IVF with a freeze-all cycle, treating the hyperplasia after pregnancy", "Hysteroscopic resection of the endometrium followed by expectant management"],
 a: 1,
 r: ["Fertility-sparing management is acceptable after counselling and exclusion of invasive or ovarian cancer.", "Right: women wishing to preserve fertility should be counselled about the risk of coexisting cancer and progression, then treated with LNG-IUS as first line (oral progestogens second). Surveillance biopsies should be every 3 months until two consecutive negative biopsies, then every 6–12 months. Conception should be attempted once regression is confirmed, often with assisted reproduction, and hysterectomy offered after childbearing. Weight loss should also be advised.", "A single negative biopsy is not sufficient, and surveillance must continue until hysterectomy.", "Pregnancy should not be attempted before regression is shown on biopsy.", "Resection alone is not standard treatment and would damage the endometrium needed for pregnancy."],
@@ -11,6 +12,7 @@ s: "فرط تنسج لانمطي مع رغبة بالحمل → لولب هرم�
 },
 {
 q: "A 46-year-old with endometrial hyperplasia without atypia was treated with an LNG-IUS. Biopsies at 6 and 12 months show regression. Her BMI is 37. What follow-up does RCOG GTG 67 advise?",
+qa: "امرأة عمرها 46 عاماً لديها فرط تنسج بطانة رحم دون لا نمطية عولجت باللولب الهرموني LNG-IUS. تُظهر الخزعات بعد 6 و12 شهراً تراجعاً. مؤشر كتلة جسمها 37. ما المتابعة التي ينصح بها RCOG GTG 67؟",
 o: ["Discharge now with no further surveillance", "Annual biopsies, because she is at higher risk of relapse", "Biopsy every 3 months for 2 years", "Hysterectomy, because her BMI makes relapse inevitable", "Remove the LNG-IUS now that regression is confirmed"],
 a: 1,
 r: ["Women at higher risk of relapse need longer-term surveillance.", "Right: after at least two consecutive 6-monthly negative biopsies, low-risk women can be discharged with advice to report further bleeding. Women at higher risk of relapse, such as those with a BMI of 35 or more or those treated with oral progestogens, should have annual endometrial biopsies. The LNG-IUS should ideally be kept for 5 years.", "Three-monthly biopsies are for atypical hyperplasia treated conservatively.", "Hysterectomy is not first line for hyperplasia without atypia after regression.", "The LNG-IUS should be kept in place, ideally for 5 years, to reduce relapse."],
@@ -21,6 +23,7 @@ s: "فرط تنسج دون لانمطية بعد التراجع: تخريج بع
 },
 {
 q: "A 41-year-old with heavy bleeding from multiple fibroids wants long-term medical treatment and to avoid surgery. NICE has recommended relugolix combination therapy. Which feature distinguishes it from a depot GnRH agonist?",
+qa: "امرأة عمرها 41 عاماً لديها نزف غزير من أورام ليفية متعددة تريد علاجاً دوائياً طويل الأمد وتجنب الجراحة. أوصت NICE بالعلاج المركب بالريلوغوليكس. أي ميزة تميزه عن ناهض GnRH المديد؟",
 o: ["It is a selective progesterone receptor modulator with no effect on oestrogen", "Oral antagonist, no initial flare; built-in add-back allows longer use", "It shrinks fibroids more than GnRH agonists and is used only before surgery", "It is an aromatase inhibitor that avoids hypo-oestrogenic effects entirely", "It is safe to use indefinitely without any bone monitoring"],
 a: 1,
 r: ["Ulipristal is the selective progesterone receptor modulator.", "Right: relugolix is an oral GnRH antagonist that suppresses gonadotrophins immediately, without the initial flare of agonists. It is combined with oestradiol 1 mg and norethisterone acetate 0.5 mg as add-back to limit bone loss and vasomotor symptoms, which allows longer-term use. NICE TA832 recommends it for moderate to severe symptoms of uterine fibroids. DXA monitoring is advised.", "Its add-back reduces the fibroid shrinkage seen with GnRH agonists alone, and it is not limited to pre-operative use.", "It is not an aromatase inhibitor.", "Bone density should be assessed during treatment."],
@@ -31,6 +34,7 @@ s: "الريلوغوليكس المركب: مضاد GnRH فموي دون هبة 
 },
 {
 q: "A 38-year-old taking rivaroxaban for a pulmonary embolism develops heavy menstrual bleeding. Under the 2018 FIGO PALM-COEIN classification, how is her bleeding categorised?",
+qa: "امرأة عمرها 38 عاماً تتناول الريفاروكسابان لانصمام رئوي ظهر لديها نزف حيضي غزير. وفق تصنيف FIGO PALM-COEIN لعام 2018، كيف يُصنّف نزفها؟",
 o: ["AUB-C (coagulopathy)", "AUB-I (iatrogenic)", "AUB-O (ovulatory dysfunction)", "AUB-E (endometrial)", "AUB-N (not otherwise classified)"],
 a: 1,
 r: ["In the original 2011 system anticoagulant-related bleeding was AUB-C, but the 2018 revision moved it.", "Right: the 2018 FIGO revision reclassified bleeding caused by anticoagulants (and other drugs that affect haemostasis) as AUB-I (iatrogenic). AUB-C is now reserved for inherited or acquired systemic disorders of haemostasis, such as von Willebrand disease. Drugs that cause anovulation, such as antipsychotics raising prolactin, are now AUB-O.", "Ovulatory dysfunction is not the cause here.", "AUB-E refers to primary endometrial disorders of local haemostasis.", "AUB-N includes AVMs and myometrial hypertrophy."],
@@ -41,6 +45,7 @@ s: "FIGO 2018: نزف بسبب مضادات التخثر → AUB-I لا AUB-C."
 },
 {
 q: "In the same woman on rivaroxaban for a pulmonary embolism with heavy menstrual bleeding, which statement is supported by evidence and ISTH guidance?",
+qa: "لدى المرأة نفسها التي تتناول الريفاروكسابان لانصمام رئوي ولديها نزف حيضي غزير، أي عبارة يدعمها الدليل وإرشادات ISTH؟",
 o: ["Warfarin causes more abnormal uterine bleeding than rivaroxaban", "Rivaroxaban causes more AUB than apixaban; consider switching", "Tranexamic acid is first-line because anticoagulation removes its thrombotic risk", "Heavy bleeding is an indication to stop anticoagulation at 6 weeks", "The combined pill is the treatment of choice once she is anticoagulated"],
 a: 1,
 r: ["Rivaroxaban is associated with more abnormal uterine bleeding than vitamin K antagonists.", "Right: abnormal uterine bleeding is more frequent with rivaroxaban than with apixaban, dabigatran or warfarin. Switching to apixaban or dabigatran may help. Progestogen-only options, especially the LNG-IUS, are suitable. Anticoagulation should not be stopped early because of bleeding.", "Tranexamic acid with anticoagulants is used cautiously, with haematology advice, not as routine first line.", "The duration of anticoagulation is set by the thrombotic indication, usually at least 3 months.", "Oestrogen-containing methods are generally avoided after VTE."],
@@ -51,6 +56,7 @@ s: "نزف رحمي على الريفاروكسابان → فكري بالتح�
 },
 {
 q: "Six weeks after surgical management of miscarriage, a 30-year-old has intermittent, sudden, very heavy vaginal bleeding. Her hCG is negative. Transvaginal colour Doppler shows a tangle of vessels in the myometrium with turbulent flow and a peak systolic velocity of 80 cm/s. She is now stable. What is the most appropriate management?",
+qa: "بعد ستة أسابيع من التدبير الجراحي لإجهاض، تعاني امرأة عمرها 30 عاماً من نزف مهبلي متقطع مفاجئ غزير جداً. hCG سلبي. يُظهر الدوبلر الملون المهبلي تشابكاً وعائياً في عضلة الرحم مع جريان مضطرب وسرعة انقباضية قصوى 80 سم/ث. هي الآن مستقرة. ما التدبير الأنسب؟",
 o: ["Repeat surgical evacuation for retained products", "Avoid curettage; uterine artery embolisation if bleeding continues", "Methotrexate for presumed gestational trophoblastic neoplasia", "Hysteroscopic resection of the lesion", "Immediate hysterectomy, as recurrence is inevitable"],
 a: 1,
 r: ["Curettage of an arteriovenous malformation can cause catastrophic haemorrhage.", "Right: this is an acquired uterine arteriovenous malformation (or enhanced myometrial vascularity) after uterine instrumentation. hCG is negative, excluding trophoblastic disease. Curettage is avoided. Many small lesions resolve, so stable women can be observed, sometimes with progestogens. Uterine artery embolisation is used for significant or recurrent bleeding and preserves fertility.", "A negative hCG excludes GTN.", "Hysteroscopic resection risks severe bleeding and is not first line.", "Hysterectomy is a last resort; embolisation preserves fertility."],
@@ -61,6 +67,7 @@ s: "تشوه شرياني وريدي رحمي بعد الكشط → لا كشط�
 },
 {
 q: "A 13-year-old who started her periods 8 months ago has regular cycles but worsening dysmenorrhoea, now constant. Examination and ultrasound show a cystic mass beside the vagina, two uterine horns with two cervices, and an absent right kidney. What is the definitive treatment?",
+qa: "فتاة عمرها 13 عاماً بدأت دوراتها قبل 8 أشهر، دوراتها منتظمة لكن عسر الطمث يسوء وأصبح مستمراً. يُظهر الفحص والتصوير كتلة كيسية بجانب المهبل، وقرنين رحميين مع عنقين، وغياب الكلية اليمنى. ما العلاج النهائي؟",
 o: ["Right hemihysterectomy", "Vaginal resection of the obstructing septum", "Combined pill to suppress menstruation until adulthood", "Ultrasound-guided needle drainage of the collection", "Laparoscopic right salpingectomy"],
 a: 1,
 r: ["The obstructed hemi-uterus is functional, and removing it is unnecessary.", "Right: this is obstructed hemivagina with ipsilateral renal anomaly (OHVIRA, Herlyn–Werner–Wunderlich syndrome). Menstruation is regular because the other side drains, but the obstructed side forms a haematocolpos. Definitive treatment is resection of the vaginal septum, ideally in a specialist centre, which relieves the obstruction and preserves fertility. Delay risks endometriosis and adhesions.", "Suppression does not correct the obstruction.", "Drainage alone leads to recurrence and infection.", "The obstruction is vaginal, not tubal."],
@@ -71,6 +78,7 @@ s: "طمث منتظم + عسر طمث متزايد + كتلة جانب المه�
 },
 {
 q: "A 34-year-old with known pelvic endometriosis has her third right-sided pneumothorax, each starting within 48 hours of her period. What is the most appropriate management?",
+qa: "امرأة عمرها 34 عاماً معروف لديها انتباذ بطاني رحمي حوضي أُصيبت بثالث استرواح صدر أيمن، وكل نوبة تبدأ خلال 48 ساعة من دورتها. ما التدبير الأنسب؟",
 o: ["Chest drain only, with no further treatment", "Video-assisted thoracoscopic surgery with pleurodesis, then hormonal suppression", "Laparoscopic excision of pelvic endometriosis alone", "Continue her current treatment, as recurrence is rare after the third episode", "Total abdominal hysterectomy with bilateral salpingo-oophorectomy as first line"],
 a: 1,
 r: ["Recurrence is very common without definitive treatment.", "Right: this is catamenial pneumothorax due to thoracic endometriosis, which is usually right-sided and recurrent. Management is VATS to inspect and treat diaphragmatic and pleural lesions (excision, repair of diaphragmatic defects, and pleurodesis), followed by hormonal suppression (e.g. a GnRH agonist) to reduce recurrence, with joint thoracic and gynaecological care.", "Pelvic surgery does not treat thoracic disease.", "Recurrence is common and continues.", "Hysterectomy and BSO are not first-line treatment."],
@@ -81,6 +89,7 @@ s: "استرواح صدري أيمن متكرر مع الطمث → بطان ر�
 },
 {
 q: "A 28-year-old has chronic pelvic pain. Diagnostic laparoscopy showed no visible pathology. She asks about gabapentin, which she has read can help. What did the GaPP2 randomised trial show?",
+qa: "امرأة عمرها 28 عاماً لديها ألم حوضي مزمن. لم يُظهر تنظير البطن التشخيصي أي آفة مرئية. تسأل عن الغابابنتين الذي قرأت أنه قد يساعد. ماذا أظهرت التجربة العشوائية GaPP2؟",
 o: ["Gabapentin halved pain scores compared with placebo", "No pain benefit over placebo at 16 weeks, with more side effects", "Gabapentin was effective only for women with endometriosis", "Gabapentin was as effective as a GnRH agonist", "Gabapentin was effective, but only at doses above 3,600 mg daily"],
 a: 1,
 r: ["No significant difference in pain was found.", "Right: GaPP2 (Lancet 2020) randomised 306 women with chronic pelvic pain and no obvious pelvic pathology to gabapentin (up to 2,700 mg daily) or placebo. There was no significant difference in worst or average pain at 16 weeks, and side effects such as dizziness, drowsiness and visual disturbance were more common with gabapentin. It should not be routinely offered for this indication.", "Women with endometriosis were excluded.", "No comparison with GnRH agonists was made.", "Doses above 2,700 mg were not used and would increase side effects."],
@@ -91,6 +100,7 @@ s: "GaPP2: الغابابنتين لا يفيد الألم الحوضي المز
 },
 {
 q: "A 36-year-old multiparous woman has a dull pelvic ache that worsens on prolonged standing and after intercourse, with tender ovarian points. Transvaginal Doppler shows dilated, tortuous pelvic veins with reversed flow. She wants medical treatment first. Which option has randomised evidence of symptom relief?",
+qa: "امرأة عمرها 36 عاماً متعددة الولادات لديها ألم حوضي كليل يسوء بالوقوف الطويل وبعد الجماع، مع إيلام عند نقطتي المبيضين. يُظهر الدوبلر المهبلي أوردة حوضية متوسعة ملتوية مع جريان معكوس. تريد العلاج الدوائي أولاً. أي خيار لديه دليل عشوائي على تخفيف الأعراض؟",
 o: ["Amitriptyline 75 mg at night", "Medroxyprogesterone acetate 30 mg daily", "Low-dose aspirin", "Combined pill taken cyclically", "Tranexamic acid during the luteal phase"],
 a: 1,
 r: ["Amitriptyline has no specific trial evidence for pelvic venous congestion.", "Right: this suggests pelvic congestion syndrome (pelvic venous disorder). RCOG GTG 41 notes that ovarian suppression with medroxyprogesterone acetate 30 mg daily (or a GnRH agonist) has trial evidence of symptom relief. Ovarian vein embolisation is an option, supported mainly by observational data.", "Aspirin has no role.", "There is no trial evidence for the cyclical combined pill in this condition.", "Tranexamic acid treats heavy bleeding, not venous congestion."],
@@ -101,6 +111,7 @@ s: "متلازمة الاحتقان الحوضي → MPA 30 ملغ يومياً 
 },
 {
 q: "A 32-year-old with endometriosis asks whether endometriosis causes cancer and whether she needs screening. Which counselling reflects ESHRE guidance?",
+qa: "امرأة عمرها 32 عاماً مصابة بالانتباذ البطاني الرحمي تسأل هل يسبب الانتباذ السرطان وهل تحتاج إلى مسح. أي إرشاد يعكس توجيهات ESHRE؟",
 o: ["Endometriosis does not change the risk of any cancer", "Small rise in ovarian cancer risk; low absolute risk; no screening", "She should have annual CA-125 and ultrasound for ovarian cancer screening", "Prophylactic bilateral oophorectomy is advised after childbearing", "Endometriosis greatly increases the risk of high-grade serous ovarian cancer"],
 a: 1,
 r: ["There is a modest association with ovarian cancer.", "Right: endometriosis is associated with a modest increase in ovarian cancer risk, mainly of the clear cell and endometrioid types (and low-grade serous), but the absolute risk remains low. ESHRE advises reassurance, no routine cancer screening and no prophylactic surgery to reduce cancer risk. Complete excision of endometriomas may be considered, as it may reduce the small risk.", "Screening with CA-125 and ultrasound is not recommended.", "Prophylactic oophorectomy is not recommended for this reason.", "The association is mainly with clear cell and endometrioid types, not high-grade serous."],
@@ -111,6 +122,7 @@ s: "البطان الرحمي → زيادة صغيرة في سرطان المب
 },
 {
 q: "During hysteroscopic resection of a submucous fibroid with monopolar diathermy and 1.5% glycine, the measured fluid deficit reaches 1,050 mL in a healthy 40-year-old. What is the most appropriate action?",
+qa: "أثناء استئصال ورم ليفي تحت المخاطية بالتنظير الرحمي باستخدام الإنفاذ الحراري أحادي القطب وغليسين 1.5%، بلغ عجز السوائل المقاس 1,050 مل لدى امرأة سليمة عمرها 40 عاماً. ما الإجراء الأنسب؟",
 o: ["Continue, as the limit for glycine is 2,500 mL", "Stop the procedure and check serum sodium", "Give furosemide and continue to complete the resection", "Change to normal saline and continue with the same monopolar loop", "Slow the inflow rate and continue until 1,500 mL"],
 a: 1,
 r: ["2,500 mL is the deficit limit for isotonic fluids such as saline.", "Right: for hypotonic media such as glycine, the procedure should stop when the deficit reaches about 1,000 mL in healthy women (750 mL in older women or those with comorbidity), because of the risk of hyponatraemia, fluid overload and cerebral oedema. Serum sodium is checked and managed. With isotonic saline (bipolar), the limit is about 2,500 mL.", "Diuretics do not make it safe to continue beyond the limit.", "Monopolar diathermy cannot be used in saline, which conducts electricity.", "The limit has already been exceeded."],
@@ -121,6 +133,7 @@ s: "تنظير رحم بالغليسين: أوقفي عند عجز ~1,000 مل (
 },
 {
 q: "A 27-year-old has a 5-cm left endometrioma and severe dysmenorrhoea and dyspareunia despite medical treatment. She has no current wish to conceive, and her AMH is normal. Surgery is planned. Which approach does ESHRE favour?",
+qa: "امرأة عمرها 27 عاماً لديها كيس بطاني مبيضي أيسر بقطر 5 سم وعسر طمث وعسر جماع شديدان رغم العلاج الدوائي. لا ترغب في الحمل حالياً، وAMH لديها طبيعي. الجراحة مخطط لها. أي مقاربة تفضلها ESHRE؟",
 o: ["Transvaginal aspiration of the cyst under ultrasound guidance", "Laparoscopic cystectomy (excision of the cyst wall)", "Laparoscopic drainage and coagulation of the cyst wall", "Left oophorectomy", "Laparoscopic drainage followed by alcohol sclerotherapy as standard"],
 a: 1,
 r: ["Aspiration alone has a high recurrence rate.", "Right: for endometrioma surgery, ESHRE recommends cystectomy over drainage and coagulation, because it reduces recurrence of the cyst, dysmenorrhoea and dyspareunia, and improves spontaneous pregnancy rates. CO2 laser vaporisation is an alternative. Careful technique limits harm to ovarian reserve.", "Drainage and coagulation has higher recurrence of pain and cysts.", "Oophorectomy is unnecessary in a young woman.", "Sclerotherapy is mainly considered before ART and is not standard for pain."],
@@ -131,6 +144,7 @@ s: "كيس بطاني مع ألم → استئصال الكيس بالمنظار
 },
 {
 q: "Which preoperative factor is most strongly associated with failure of second-generation endometrial ablation, leading to later hysterectomy?",
+qa: "أي عامل قبل الجراحة يرتبط بقوة أكبر بفشل استئصال بطانة الرحم من الجيل الثاني والحاجة اللاحقة لاستئصال الرحم؟",
 o: ["Age over 45 at the time of ablation", "Severe dysmenorrhoea with MRI features of adenomyosis", "A previous uncomplicated vaginal birth", "A uterine cavity length of 8 cm", "Using a bipolar radiofrequency device rather than a thermal balloon"],
 a: 1,
 r: ["Older age is associated with a lower failure rate, because menopause is closer.", "Right: risk factors for ablation failure include age under 45, preoperative dysmenorrhoea, adenomyosis, previous tubal sterilisation, previous caesarean section and high parity. Adenomyosis lies beyond the depth of ablation, so pain and bleeding often persist. Women with significant dysmenorrhoea or adenomyosis may do better with an LNG-IUS or hysterectomy.", "A single vaginal birth is not a risk factor.", "A cavity of 8 cm is within device limits.", "Bipolar radiofrequency devices have similar or lower failure rates."],
@@ -141,6 +155,7 @@ s: "فشل استئصال البطانة → عسر طمث شديد/عضال غ�
 },
 {
 q: "A 44-year-old with fibroids causing heavy bleeding cannot have surgery or uterine artery embolisation because of severe cardiac disease. Her haematologist asks about ulipristal acetate 5 mg. What do current EMA/MHRA restrictions require?",
+qa: "امرأة عمرها 44 عاماً لديها أورام ليفية تسبب نزفاً غزيراً لا يمكن إجراء جراحة أو إصمام شريان رحمي لها بسبب مرض قلبي شديد. يسأل طبيب أمراض الدم عن يوليبريستال أسيتات 5 ملغ. ماذا تتطلب قيود EMA/MHRA الحالية؟",
 o: ["It can be given continuously without monitoring", "Intermittent use only when surgery/UAE are unsuitable, with LFT monitoring", "Pre-operative use only, for a single 3-month course", "It is withdrawn for all gynaecological indications", "It can be used only in postmenopausal women"],
 a: 1,
 r: ["Continuous unmonitored use is not permitted because of the risk of serious liver injury.", "Right: after cases of serious liver injury, some needing transplantation, ulipristal 5 mg was restricted to intermittent treatment of moderate to severe fibroid symptoms in premenopausal women when embolisation or surgery is unsuitable or has failed. Liver function tests are needed before starting, monthly during treatment, and 2–4 weeks after stopping. Ulipristal 30 mg for emergency contraception is not affected.", "It is no longer used pre-operatively before surgery.", "It remains available under these restrictions.", "Postmenopausal women are not candidates."],

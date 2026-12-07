@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-05", [
 {
 q: "A 27-year-old with vascular Ehlers–Danlos syndrome (a pathogenic COL3A1 variant) plans a pregnancy. Her aorta is of normal size. Which counselling is most accurate?",
+qa: "امرأة عمرها 27 عاماً لديها متلازمة إهلرز-دانلوس الوعائية (متغير ممرض في COL3A1) تخطط للحمل. أبهرها طبيعي الحجم. أي مشورة هي الأدق؟",
 o: ["Risks are mainly joint laxity and pelvic girdle pain, as in hypermobile EDS", "Real risk of arterial, uterine or bowel rupture and death; tertiary care", "Pregnancy is safe because her aortic root is not dilated", "Only the fetus", "Each child has a 25% chance of inheriting the condition"],
 a: 1,
 r: ["This describes hypermobile EDS, not the vascular type.", "Right: vascular EDS causes fragile arteries, bowel and uterus. Pregnancy carries a risk of arterial dissection or rupture, uterine rupture and severe perineal or vaginal tears, with maternal mortality reported at about 5% in recent series. Rupture can occur in arteries of normal size, so a normal aorta does not reassure. Care is in a tertiary centre with a multidisciplinary team, celiprolol is often continued, and a planned birth is discussed early.", "Arteries of normal calibre can still rupture.", "The mother faces the main risks.", "Inheritance is autosomal dominant: a 50% risk for each child."],
@@ -11,6 +12,7 @@ s: "إهلرز-دانلوس الوعائي (COL3A1): خطر تمزق الشرا�
 },
 {
 q: "A woman with myotonic dystrophy type 1 is admitted in early labour at 39 weeks. She has mild respiratory muscle weakness and a first-degree heart block on her ECG. Which plan is most appropriate?",
+qa: "امرأة لديها حثل عضلي توتري نمط 1 قُبلت في مخاض مبكر في الأسبوع 39. لديها ضعف خفيف في عضلات التنفس وإحصار قلبي من الدرجة الأولى في تخطيط القلب. أي خطة هي الأنسب؟",
 o: ["Avoid regional anaesthesia, as it worsens myotonia; plan general anaesthesia if needed", "Early epidural, no suxamethonium, caution with opioids; expect PPH", "Routine care; DM1 does not affect labour", "Elective forceps", "Give neostigmine prophylactically to improve uterine contractions"],
 a: 1,
 r: ["Regional anaesthesia is preferred; general anaesthesia carries the greater risk.", "Right: women with myotonic dystrophy may have prolonged labour and uterine atony with postpartum haemorrhage. They are very sensitive to opioids, sedatives and general anaesthetic agents, with a risk of respiratory failure, and suxamethonium can cause generalised myotonic contracture and difficult intubation. Early epidural is advised to avoid general anaesthesia. Cardiac conduction defects need ECG monitoring, and the baby may have congenital myotonic dystrophy.", "Myotonic dystrophy does affect labour and anaesthesia.", "Instrumental birth is used only for obstetric indications.", "Neostigmine can worsen myotonia and has no role here."],
@@ -21,6 +23,7 @@ s: "الحثل التأتري في المخاض: فوق الجافية مبكر�
 },
 {
 q: "A woman with paroxysmal nocturnal haemoglobinuria (PNH) treated with eculizumab is 7 weeks pregnant. She has never had a thrombosis. What is the most appropriate management?",
+qa: "امرأة لديها بيلة هيموغلوبينية ليلية انتيابية (PNH) معالجة بالإيكوليزوماب حامل في الأسبوع 7. لم تُصب بخثار قط. ما التدبير الأنسب؟",
 o: ["Stop eculizumab, as complement inhibitors are teratogenic", "Continue eculizumab; add prophylactic LMWH", "Aspirin only", "Transfusion", "Advise termination, as pregnancy is contraindicated in PNH"],
 a: 1,
 r: ["Eculizumab is not known to be teratogenic, and stopping it risks haemolysis and thrombosis.", "Right: thrombosis is the main cause of maternal death in PNH, and pregnancy increases both haemolysis and clotting. Eculizumab is continued (its dose or frequency often needs increasing in the third trimester), and prophylactic LMWH is given through pregnancy and for 6 weeks after birth. Since eculizumab came into use, maternal mortality has fallen markedly. Care is shared with a haematologist.", "Aspirin alone is not enough.", "Transfusion may be needed, but it is not the main strategy.", "With modern treatment, most pregnancies are successful."],
@@ -31,6 +34,7 @@ s: "PNH والحمل: تابع الإكيوليزوماب مع LMWH وقائي �
 },
 {
 q: "A woman with hereditary haemorrhagic telangiectasia (HHT) is 16 weeks pregnant. She has never been screened for arteriovenous malformations (AVMs). According to the International HHT Guidelines, what is most appropriate?",
+qa: "امرأة لديها توسع الشعيرات النزفي الوراثي (HHT) حامل في الأسبوع 16. لم تُفحص قط للتشوهات الشريانية الوريدية (AVMs). حسب الإرشادات الدولية لـ HHT، ما الأنسب؟",
 o: ["MRI of the brain and whole spine before any epidural", "Screen for lung AVMs; do not withhold epidural", "Nothing needed", "Planned caesarean section at 37 weeks", "Avoid all imaging until after the birth"],
 a: 1,
 r: ["Brain and spinal MRI screening is not recommended in pregnancy.", "Right: pulmonary AVMs can enlarge and bleed in pregnancy, causing haemothorax or haemoptysis, and can cause paradoxical stroke. Women with HHT who have not been screened should have a transthoracic contrast (bubble) echocardiogram or low-dose non-contrast chest CT, and significant AVMs can be embolised in the second trimester. The guidelines advise that epidural analgesia should not be withheld, and that spinal AVM screening is not needed before it.", "Unscreened pulmonary AVMs pose a real risk.", "HHT is not an indication for caesarean section.", "Low-dose chest imaging is safe and justified."],
@@ -41,6 +45,7 @@ s: "HHT في الحمل: افحص التشوهات الرئوية (صدى بال
 },
 {
 q: "At 34 weeks, a woman has a haemoglobin of 84 g/L and a ferritin of 6 µg/L. She could not tolerate two different oral iron preparations. She is well, with no bleeding. What is the most appropriate treatment?",
+qa: "في الأسبوع 34، خضاب امرأة 84 g/L والفيريتين 6 µg/L. لم تتحمل مستحضرين مختلفين من الحديد الفموي. هي بحالة جيدة دون نزف. ما العلاج الأنسب؟",
 o: ["Red cell transfusion of 2 units now", "Intravenous iron (e.g. ferric carboxymaltose)", "Try a third oral iron preparation and recheck in 8 weeks", "Iron injections", "No treatment until after birth, when iron needs fall"],
 a: 1,
 r: ["Transfusion is for active bleeding or severe symptomatic anaemia, not stable iron deficiency.", "Right: British Society for Haematology guidance advises intravenous iron from the second trimester for women with confirmed iron-deficiency anaemia who cannot tolerate or do not respond to oral iron, or who need rapid correction because birth is near. IV iron raises haemoglobin faster than oral iron and reduces the need for transfusion around birth. Ferric carboxymaltose can cause low phosphate.", "There is not enough time before birth for another trial of oral iron.", "Intramuscular iron is painful, stains the skin and is no longer recommended.", "Anaemia at birth raises the risk and impact of postpartum haemorrhage."],
@@ -51,6 +56,7 @@ s: "فقر دم بعوز الحديد في الأسبوع 34 مع عدم تحم�
 },
 {
 q: "At 28 weeks, a woman has a haemoglobin of 107 g/L and a ferritin of 22 µg/L. She has no symptoms. According to British Society for Haematology guidance, how should she be managed?",
+qa: "في الأسبوع 28، خضاب امرأة 107 g/L والفيريتين 22 µg/L. لا أعراض لديها. حسب إرشادات British Society for Haematology، كيف يجب تدبيرها؟",
 o: ["She is anaemic and needs intravenous iron", "Iron deficient, not anaemic: oral iron", "No action, as her haemoglobin is normal", "Haemoglobin electrophoresis first", "Ferrous sulfate 200 mg three times daily until birth"],
 a: 1,
 r: ["She is not anaemic, and IV iron is not first-line.", "Right: anaemia in pregnancy is defined as a haemoglobin below 110 g/L in the first trimester, below 105 g/L in the second and third trimesters, and below 100 g/L after birth. A ferritin below 30 µg/L shows iron deficiency even without anaemia, and BSH advises offering about 65 mg of elemental iron daily (alternate-day dosing may be better absorbed and tolerated), then rechecking haemoglobin and ferritin after about 8 weeks.", "Iron deficiency without anaemia should still be treated.", "Electrophoresis is for suspected haemoglobinopathy, not first here.", "Three times daily dosing increases side effects without better absorption."],
@@ -61,6 +67,7 @@ s: "عتبات فقر الدم: أقل من 110 (الثلث الأول)، 105 (�
 },
 {
 q: "A woman has a 5 mm unruptured, untreated intracranial aneurysm found incidentally 2 years ago. The neurosurgeons have advised observation. She is 34 weeks pregnant and asks about birth. What is the most appropriate advice?",
+qa: "امرأة لديها أم دم داخل القحف غير متمزقة غير معالجة بقطر 5 مم وُجدت مصادفة قبل سنتين. نصح جراحو الأعصاب بالمراقبة. هي في الأسبوع 34 وتسأل عن الولادة. ما النصيحة الأنسب؟",
 o: ["Elective caesarean at 37 weeks, as labour greatly raises the risk of rupture", "Vaginal birth is reasonable; caesarean only for obstetric reasons", "Coil the aneurysm before birth", "General anaesthesia only", "Induce labour now to avoid the haemodynamic changes of term"],
 a: 1,
 r: ["There is no good evidence that caesarean section reduces the risk of aneurysm rupture.", "Right: the risk of rupture of a small unruptured aneurysm does not seem to be increased by labour, and caesarean section has not been shown to protect against it. Mode of birth is decided on obstetric grounds after discussion with neurosurgeons; many units advise early epidural analgesia to limit pain-related BP surges, with a low threshold for assisted birth if pushing is prolonged.", "Treatment in pregnancy is reserved for high-risk or symptomatic aneurysms.", "General anaesthesia brings its own pressor responses and is not required.", "Preterm induction has no benefit."],
@@ -71,6 +78,7 @@ s: "أم دم دماغية صغيرة غير ممزقة: الولادة المه
 },
 {
 q: "At 26 weeks, a woman has rapidly ascending leg weakness and areflexia over 4 days, after a diarrhoeal illness. Nerve conduction studies support Guillain–Barré syndrome. She is admitted for IV immunoglobulin. Which monitoring is most important?",
+qa: "في الأسبوع 26، لدى امرأة ضعف ساقين صاعد بسرعة وغياب المنعكسات خلال 4 أيام، بعد مرض إسهالي. تدعم دراسات التوصيل العصبي متلازمة غيلان-باريه. قُبلت لتلقي الغلوبولين المناعي الوريدي. أي مراقبة هي الأهم؟",
 o: ["Oxygen saturation hourly, as it falls early in respiratory weakness", "Serial FVC, with ICU review below 20 mL/kg", "Peak expiratory flow", "Daily CTG", "Weekly nerve conduction studies to track progression"],
 a: 1,
 r: ["Oxygen saturation falls late, often only just before respiratory arrest.", "Right: respiratory muscle weakness can progress quickly in Guillain–Barré syndrome, and pregnancy reduces respiratory reserve further. Forced vital capacity is measured regularly (with bulbar function and autonomic instability), and an FVC below about 20 mL/kg, or a rapid fall, needs urgent ICU review for possible ventilation. Treatment is IV immunoglobulin or plasma exchange; steroids do not help. Thromboprophylaxis is important.", "Peak flow measures airway calibre, not respiratory muscle strength.", "Fetal monitoring is appropriate, but the maternal airway is the priority.", "Nerve conduction studies do not guide day-to-day safety."],
@@ -81,6 +89,7 @@ s: "غيلان-باريه في الحمل: راقب FVC؛ أقل من 20 مل/ك
 },
 {
 q: "A 25-year-old with cystic fibrosis takes elexacaftor–tezacaftor–ivacaftor. Her FEV1 has risen from 45% to 78% predicted. She has an unplanned pregnancy at 6 weeks and wants to continue it. What is the most appropriate advice?",
+qa: "امرأة عمرها 25 عاماً لديها تليف كيسي تتناول elexacaftor–tezacaftor–ivacaftor. ارتفع FEV1 لديها من 45% إلى 78% من المتوقع. لديها حمل غير مخطط في الأسبوع 6 وتريد استمراره. ما النصيحة الأنسب؟",
 o: ["Stop the modulator at once, as it is a known teratogen", "Discuss continuing it; stopping risks decline", "Termination is advised because of her lung disease", "Halve the dose", "Switch to ivacaftor alone, which is licensed in pregnancy"],
 a: 1,
 r: ["No teratogenic signal has been seen in human pregnancies so far.", "Right: CFTR modulators improve fertility, so unplanned pregnancies are common. Data in human pregnancy are limited but reassuring, and stopping treatment has been followed by rapid clinical decline. Most CF centres therefore support continuing after shared decision-making. Babies exposed in utero should have an eye check, because of cataracts seen in juvenile animal studies, and liver tests may be checked. A pre-pregnancy FEV1 below about 50–60% predicts a worse outcome.", "Her lung function is now good; termination is not indicated.", "Dose reduction is not evidence-based.", "Ivacaftor alone is not effective for most genotypes and is not licensed for pregnancy."],
@@ -91,6 +100,7 @@ s: "تليف كيسي على elexacaftor-tezacaftor-ivacaftor: ناقش المت
 },
 {
 q: "A woman with frequent migraine without aura (eight attacks a month) is 16 weeks pregnant. Paracetamol has not helped enough, and she wants prophylaxis. Which is most appropriate?",
+qa: "امرأة لديها شقيقة متكررة دون نسمة (ثماني نوبات شهرياً) حامل في الأسبوع 16. لم يفدها الباراسيتامول بما يكفي، وتريد علاجاً وقائياً. أي خيار هو الأنسب؟",
 o: ["Topiramate, as it is the most effective preventive for migraine", "Low-dose propranolol (or amitriptyline)", "Sodium valproate", "Candesartan", "Daily ibuprofen until 30 weeks, then stop"],
 a: 1,
 r: ["Topiramate is contraindicated in pregnancy for migraine (MHRA 2024).", "Right: if prophylaxis is needed in pregnancy, low-dose propranolol is first-line, with low-dose amitriptyline as an alternative. Topiramate and valproate are contraindicated because of malformation and neurodevelopmental risks, and candesartan, like other renin–angiotensin blockers, is fetotoxic. If propranolol is used late in pregnancy, the baby is monitored for bradycardia and hypoglycaemia. Sumatriptan may be used for acute attacks.", "Valproate is contraindicated for migraine in pregnancy.", "Angiotensin receptor blockers are fetotoxic.", "Regular NSAIDs after 20 weeks can cause oligohydramnios and constriction of the ductus arteriosus."],
@@ -101,6 +111,7 @@ s: "وقاية الشقيقة في الحمل: بروبرانولول منخفض
 },
 {
 q: "A woman is on therapeutic LMWH for a pulmonary embolism diagnosed at 34 weeks. She is now 1 week postpartum and breastfeeding, and asks to switch to apixaban for convenience. What is the correct advice?",
+qa: "امرأة على الهيبارين منخفض الوزن الجزيئي العلاجي لانصمام رئوي شُخّص في الأسبوع 34. هي الآن بعد أسبوع من الولادة وترضع، وتطلب التحول إلى الأبيكسابان للسهولة. ما النصيحة الصحيحة؟",
 o: ["Switch to apixaban now; it is preferred to LMWH while breastfeeding", "Continue LMWH or use warfarin; avoid DOACs", "Stop anticoagulation, as the risk ends at birth", "Aspirin", "Switch to rivaroxaban, which does not enter breast milk"],
 a: 1,
 r: ["Data on DOACs in breastfeeding are limited, and they pass into breast milk.", "Right: RCOG Green-top Guideline 37b advises that LMWH and warfarin are both safe in breastfeeding, while DOACs are not recommended because they enter breast milk and safety data are lacking. Anticoagulation continues for at least 6 weeks after birth and for at least 3 months in total. If warfarin is chosen, it is started no earlier than day 5 after birth (later if bleeding risk is high), with LMWH continued until the INR is above 2 on two consecutive days.", "The thrombotic risk persists for weeks after birth.", "Aspirin does not treat PE.", "Rivaroxaban also passes into breast milk."],
@@ -111,6 +122,7 @@ s: "منع التخثر أثناء الرضاعة: LMWH أو وارفارين آ
 },
 {
 q: "At 32 weeks, a woman with Marfan syndrome has a type A aortic dissection confirmed on CT. She is stable after BP and heart rate control. The fetus is alive with a normal CTG. What is the most appropriate management?",
+qa: "في الأسبوع 32، لدى امرأة لديها متلازمة مارفان تسلخ أبهري من النمط A مؤكد بالتصوير المقطعي. هي مستقرة بعد ضبط الضغط والنبض. الجنين حي مع CTG طبيعي. ما التدبير الأنسب؟",
 o: ["Medical treatment and continue the pregnancy to 37 weeks", "Caesarean in a cardiac theatre, then immediate aortic repair", "Aortic repair on bypass with the fetus in utero", "Endovascular stent", "Induce labour with epidural, then repair the aorta 6 weeks later"],
 a: 1,
 r: ["Type A dissection is a surgical emergency, with high mortality on medical treatment alone.", "Right: according to ESC guidance, type A dissection needs urgent surgery. When the fetus is viable (beyond about 28 weeks), caesarean section is performed in a cardiac theatre, followed immediately by aortic repair under cardiopulmonary bypass. Before 28 weeks, repair is done with the fetus in utero, accepting a high fetal loss rate from bypass. Type B dissection is usually managed medically.", "Bypass carries a high fetal mortality, so at 32 weeks birth comes first.", "Stenting is used for type B, not type A dissection of the ascending aorta.", "Delaying repair of a type A dissection is often fatal."],
@@ -121,6 +133,7 @@ s: "تسلخ أبهري A في الأسبوع 32: قيصرية في غرفة ع�
 },
 {
 q: "At 22 weeks, a woman is diagnosed with stage IIA classical Hodgkin lymphoma. She has no B symptoms or bulky disease. She wants the best treatment while protecting the baby. What is the most appropriate plan?",
+qa: "في الأسبوع 22، شُخّص لدى امرأة لمفوما هودجكن تقليدية من المرحلة IIA. لا أعراض B ولا مرض ضخم لديها. تريد أفضل علاج مع حماية الطفل. ما الخطة الأنسب؟",
 o: ["Termination is needed before chemotherapy can start", "ABVD now; birth near term, ≥3 weeks after last cycle", "Delay all treatment until after a planned birth at 32 weeks", "Radiotherapy only", "Start chemotherapy and plan birth by caesarean at 34 weeks"],
 a: 1,
 r: ["Chemotherapy is possible in the second and third trimesters.", "Right: after the first trimester, most chemotherapy regimens, including ABVD, can be given without a clear rise in malformations, though growth restriction and preterm birth are more common. Chemotherapy is timed so that birth is at least 2–3 weeks after the last cycle (usually no chemotherapy after about 35 weeks), avoiding maternal and neonatal neutropenia and thrombocytopenia. Iatrogenic preterm birth should be avoided, because prematurity harms the child more than chemotherapy exposure.", "Delaying treatment or causing a preterm birth worsens outcomes.", "Radiotherapy alone is not standard for this stage.", "Planned preterm birth adds harm without benefit."],
@@ -131,6 +144,7 @@ s: "لمفوما هودجكن في الأسبوع 22: ABVD الآن؛ ولادة
 },
 {
 q: "At 38 weeks, a woman in labour has a platelet count of 88 × 10⁹/L; it was 130 × 10⁹/L at 28 weeks. BP, liver tests and clotting are normal, and she has no bleeding history. She requests an epidural. What is the most appropriate advice?",
+qa: "في الأسبوع 38، تعداد صفائح امرأة في المخاض 88 × 10⁹/L؛ وكان 130 × 10⁹/L في الأسبوع 28. الضغط وفحوص الكبد والتخثر طبيعية، ولا سوابق نزف لديها. تطلب تخديراً فوق الجافية. ما النصيحة الأنسب؟",
 o: ["Epidural is contraindicated below 100 × 10⁹/L", "Epidural is reasonable if ≥75 and stable", "Give a platelet transfusion first, then site the epidural", "Prednisolone", "Plan caesarean section to reduce neonatal intracranial bleeding"],
 a: 1,
 r: ["Current guidance does not use 100 × 10⁹/L as a cut-off.", "Right: gestational thrombocytopenia is the most common cause of a low platelet count in late pregnancy; it is usually mild (above 70–80 × 10⁹/L), with no effect on the baby. The 2020 UK guideline (OAA/ABA/BSH) advises that neuraxial anaesthesia is usually reasonable with platelets of 75 × 10⁹/L or more, provided the count is stable, there is no other coagulopathy and no antiplatelet or anticoagulant drugs. Pre-eclampsia and HELLP must be excluded.", "Platelet transfusion is not needed at this count.", "Steroids are for ITP needing treatment, not for this.", "The baby's platelets are not affected in gestational thrombocytopenia."],
@@ -141,6 +155,7 @@ s: "نقص صفيحات حملي (88) مع ضغط ووظائف كبد وتخثر
 },
 {
 q: "At 30 weeks, a woman with a structurally normal heart has new atrial fibrillation with a ventricular rate of 170 bpm. She is dizzy, with BP 80/50 mmHg and cool peripheries. What is the most appropriate immediate treatment?",
+qa: "في الأسبوع 30، لدى امرأة قلبها سليم البنية رجفان أذيني جديد بمعدل بطيني 170 نبضة/دقيقة. هي مصابة بالدوار، مع ضغط 80/50 mmHg وأطراف باردة. ما العلاج الفوري الأنسب؟",
 o: ["IV amiodarone loading, as it is the safest drug in pregnancy", "Synchronised DC cardioversion, with fetal monitoring after", "IV adenosine", "Oral digoxin", "Emergency caesarean section, after which the AF will resolve"],
 a: 1,
 r: ["Amiodarone can cause fetal thyroid problems and is a last resort.", "Right: haemodynamically unstable AF needs synchronised electrical cardioversion, which is safe in all trimesters; the energy reaching the fetus is minimal. ESC guidance advises left lateral tilt, pads placed away from the uterus, and fetal heart rate monitoring afterwards. For stable AF, rate control with a beta-blocker is first-line, and anticoagulation with LMWH is considered according to stroke risk.", "Adenosine treats re-entrant SVT, not AF.", "Oral digoxin is too slow for an unstable patient.", "Birth does not treat the arrhythmia and puts an unstable mother at risk."],

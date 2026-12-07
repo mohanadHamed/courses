@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-09", [
 {
 q: "A 61-year-old not on HRT has had three episodes of postmenopausal bleeding over 4 months. Transvaginal ultrasound shows a uniform endometrium of 3 mm. What is the most appropriate next step?",
+qa: "امرأة عمرها 61 عاماً لا تتناول علاجاً هرمونياً بديلاً حدثت لديها ثلاث نوبات نزف بعد سن اليأس خلال 4 أشهر. يُظهر التصوير المهبلي بطانة رحم متجانسة بسماكة 3 مم. ما الخطوة التالية الأنسب؟",
 o: ["Reassure and discharge, as an endometrium under 4 mm has a negative predictive value above 99%", "Repeat transvaginal ultrasound in 6 months and biopsy if over 4 mm", "Outpatient hysteroscopy with endometrial biopsy", "Pipelle biopsy only, and discharge if benign", "Saline infusion sonography, then discharge if the cavity is normal"],
 a: 2,
 r: ["The 4-mm threshold applies to a first episode; recurrent bleeding needs further assessment whatever the thickness.", "Delays diagnosis in a woman with recurrent symptoms.", "Right: persistent or recurrent postmenopausal bleeding warrants hysteroscopy and biopsy even with a thin endometrium, because focal lesions (polyps, focal carcinoma, serous carcinoma with an atrophic background) can be missed by ultrasound and blind sampling.", "Blind sampling misses focal lesions; hysteroscopy is preferred with recurrent bleeding.", "SIS can define the cavity but does not provide histology."],
@@ -11,6 +12,7 @@ s: "نزف متكرر بعد سن اليأس → تنظير رحم وخزعة ح
 },
 {
 q: "A 55-year-old taking tamoxifen for breast cancer has postmenopausal bleeding. Ultrasound shows a 14-mm endometrium with multiple small cystic spaces. What is the most appropriate investigation?",
+qa: "امرأة عمرها 55 عاماً تتناول التاموكسيفين لسرطان الثدي لديها نزف بعد سن اليأس. يُظهر التصوير بطانة رحم بسماكة 14 مم مع مسافات كيسية صغيرة متعددة. ما الاستقصاء الأنسب؟",
 o: ["Repeat ultrasound in 3 months, as tamoxifen typically causes this appearance", "Hysteroscopy and directed endometrial biopsy", "Stop tamoxifen and repeat ultrasound in 6 weeks", "MRI pelvis to measure the junctional zone", "Pipelle biopsy, with no further action if benign"],
 a: 1,
 r: ["The appearance is common (subendometrial cysts), but bleeding on tamoxifen must be investigated histologically.", "Right: tamoxifen increases the risk of polyps, hyperplasia and endometrial cancer (including sarcomas); ultrasound thickness is unreliable because of subendometrial oedema and cysts, so hysteroscopy with biopsy is preferred in symptomatic women. Asymptomatic women on tamoxifen do not need routine screening.", "Stopping tamoxifen is an oncology decision and does not replace investigation.", "Not the investigation of choice for bleeding.", "Blind sampling may miss polyps, which are common on tamoxifen."],
@@ -21,6 +23,7 @@ s: "نزف مع التاموكسيفين → تنظير رحم وخزعة موج
 },
 {
 q: "A 38-year-old with Lynch syndrome (MLH1 pathogenic variant) has completed her family. What gynaecological risk-reduction does BGCS/NICE guidance support?",
+qa: "امرأة عمرها 38 عاماً مصابة بمتلازمة لينش (متغير ممرض في MLH1) أكملت إنجاب أطفالها. أي إجراء نسائي لتقليل الخطر تدعمه إرشادات BGCS/NICE؟",
 o: ["Annual transvaginal ultrasound and CA-125 from age 25", "Risk-reducing hysterectomy with bilateral salpingo-oophorectomy, around 35–40 or once childbearing is complete", "Bilateral salpingectomy alone, keeping the uterus", "Annual endometrial biopsy as an equivalent alternative to surgery", "Hysterectomy only, keeping the ovaries until natural menopause"],
 a: 1,
 r: ["Screening has not been shown to reduce mortality and is not recommended.", "Right: Lynch carriers have a high lifetime risk of endometrial (up to about 40–60% for MLH1/MSH2) and ovarian cancer; risk-reducing hysterectomy and BSO is offered from about age 35–40 (later for MSH6/PMS2), with HRT until natural menopause age. Daily aspirin reduces colorectal cancer risk.", "Does not address endometrial risk.", "Surveillance biopsy is not equivalent and has no proven mortality benefit.", "Ovarian risk is also raised, especially with MLH1 and MSH2."],
@@ -31,6 +34,7 @@ s: "لينش (MLH1) واكتملت العائلة → استئصال الرحم 
 },
 {
 q: "A 64-year-old has stage IA endometrioid endometrial carcinoma (grade 2, <50% myometrial invasion, no LVSI). Molecular testing shows a pathogenic POLE mutation. What is the implication?",
+qa: "امرأة عمرها 64 عاماً لديها سرطانة بطانة رحم شبيهة بالبطانة من المرحلة IA (الدرجة 2، غزو أقل من 50% لعضلة الرحم، دون غزو لمفاوي وعائي). يُظهر الفحص الجزيئي طفرة ممرضة في POLE. ما الدلالة؟",
 o: ["Upstaging to stage III and adjuvant chemotherapy", "Excellent prognosis; adjuvant therapy can be omitted", "Lynch syndrome is confirmed; offer family testing", "Vaginal brachytherapy is mandatory because of the mutation", "Poor prognosis, similar to serous carcinoma"],
 a: 1,
 r: ["POLE-mutated tumours are downstaged (FIGO 2023 stage IAm-POLE), not upstaged.", "Right: the molecular classification (POLE-mutated, MMR-deficient, p53-abnormal, no specific molecular profile) predicts outcome; POLE-mutated tumours have an excellent prognosis and adjuvant treatment can usually be de-escalated. p53-abnormal tumours have the worst prognosis.", "POLE mutation is somatic and does not indicate Lynch syndrome (MMR deficiency suggests it).", "Brachytherapy is not required for low-risk POLE-mutated disease.", "That describes p53-abnormal disease."],
@@ -41,6 +45,7 @@ s: "سرطان بطانة مع طفرة POLE → إنذار ممتاز؛ يمك�
 },
 {
 q: "A 70-year-old with a BMI of 41 kg/m² has grade 1 endometrioid endometrial cancer confined to the uterus on MRI. Which surgical approach is recommended?",
+qa: "امرأة عمرها 70 عاماً ومؤشر كتلة جسمها 41 كغ/م² لديها سرطان بطانة رحم شبيه بالبطانة من الدرجة 1 محصور في الرحم في الرنين. أي مقاربة جراحية يوصى بها؟",
 o: ["Open total abdominal hysterectomy, because obesity contraindicates laparoscopy", "Total laparoscopic hysterectomy and BSO, with sentinel node mapping where available", "Radical hysterectomy with pelvic and para-aortic lymphadenectomy", "Vaginal hysterectomy without oophorectomy", "Primary radiotherapy, as surgery is too risky above a BMI of 40"],
 a: 1,
 r: ["Laparoscopy reduces wound complications and stay, especially in obese women.", "Right: the LACE and LAP2 trials showed equivalent survival with laparoscopic surgery and fewer complications. Sentinel lymph node mapping (indocyanine green) is increasingly used for staging; systematic lymphadenectomy gives no survival benefit in low-risk disease.", "Radical hysterectomy is not needed for disease confined to the uterus.", "Ovaries are removed (risk of metastasis and hormone production); vaginal hysterectomy is an option only when abdominal routes are unsuitable.", "Radiotherapy is reserved for women unfit for any surgery."],
@@ -51,6 +56,7 @@ s: "سرطان بطانة مبكر حتى مع البدانة → استئصال
 },
 {
 q: "A 33-year-old nulliparous woman has grade 1 endometrioid endometrial cancer on biopsy. MRI shows no myometrial invasion and normal ovaries. She strongly wants to conceive. What is the most appropriate management?",
+qa: "امرأة عمرها 33 عاماً لم تلد من قبل لديها سرطان بطانة رحم شبيه بالبطانة من الدرجة 1 في الخزعة. لا يُظهر الرنين غزواً لعضلة الرحم والمبيضان طبيعيان. ترغب بشدة في الحمل. ما التدبير الأنسب؟",
 o: ["Total hysterectomy with ovarian conservation, then surrogacy", "Progestogen (LNG-IUS ± oral) with 3-monthly hysteroscopic biopsy", "Endometrial ablation followed by IVF", "Observation with 6-monthly transvaginal ultrasound", "Pelvic radiotherapy with prior ovarian transposition"],
 a: 1,
 r: ["Ends her own pregnancy potential; surrogacy is not permitted in Jordan.", "Right: fertility-sparing treatment is an option for grade 1 endometrioid cancer without myometrial invasion, after MDT review: progestogen therapy with 3-monthly hysteroscopic sampling; conceive (often with ART) once regression is confirmed; hysterectomy after childbearing.", "Ablation is not a treatment for cancer and prevents surveillance.", "Unsafe without treatment.", "Ends fertility and is not indicated."],
@@ -61,6 +67,7 @@ s: "سرطان بطانة درجة 1 دون غزو عضلي مع رغبة بال
 },
 {
 q: "A 58-year-old postmenopausal woman has a multilocular ovarian cyst with solid areas, bilateral lesions and ascites. CA-125 is 100 U/mL. What is her Risk of Malignancy Index (RMI I), and what follows?",
+qa: "امرأة عمرها 58 عاماً بعد سن اليأس لديها كيس مبيضي متعدد الحجيرات مع مناطق صلبة، وآفات في الجانبين، وحبن. CA-125 بقيمة 100 U/mL. ما مؤشر خطر الخباثة لديها (RMI I)، وما الذي يتبع؟",
 o: ["RMI 300; repeat ultrasound in 4–6 weeks", "RMI 900; refer to a gynaecological oncology MDT", "RMI 100; manage in the general gynaecology unit", "RMI 450; laparoscopic cystectomy in the local unit", "RMI 2,700; palliative care referral"],
 a: 1,
 r: ["Miscalculated and wrong action.", "Right: U = 3 (two or more features: multilocular, solid areas, bilateral, ascites, metastases), M = 3 (postmenopausal), CA-125 = 100; RMI = 3 × 3 × 100 = 900. RMI ≥250 → refer to a specialist gynaecological oncology MDT (NICE CG122).", "Ignores the U and M scores.", "Miscalculated; cystectomy of a suspicious mass risks spillage.", "Miscalculated; and suspected ovarian cancer is managed with curative intent."],
@@ -71,6 +78,7 @@ s: "RMI = U × M × CA-125؛ ≥250 → فريق أورام نسائية."
 },
 {
 q: "A 63-year-old has an incidental 4-cm unilocular thin-walled simple ovarian cyst with no solid areas. CA-125 is 18 U/mL. According to RCOG GTG 34, what is the appropriate management?",
+qa: "امرأة عمرها 63 عاماً لديها كيس مبيضي بسيط عرضي بقطر 4 سم وحيد الحجيرة رقيق الجدار دون مناطق صلبة. CA-125 بقيمة 18 U/mL. وفق RCOG GTG 34، ما التدبير المناسب؟",
 o: ["Laparoscopic bilateral salpingo-oophorectomy", "Repeat ultrasound and CA-125 in 4–6 months", "Refer urgently to the gynaecological oncology MDT", "Ultrasound-guided aspiration for cytology", "Discharge, as simple cysts under 5 cm are never malignant after menopause"],
 a: 1,
 r: ["Surgery is not required for a small simple cyst with normal CA-125.", "Right: simple unilocular cysts <5 cm with normal CA-125 have a very low malignancy risk; conservative management with repeat ultrasound and CA-125 in 4–6 months; discharge if it resolves or remains unchanged over a year with normal CA-125.", "Not indicated with RMI <200.", "Aspiration is not recommended (poor diagnostic value, risk of spillage, high recurrence).", "Follow-up is recommended, although malignancy is very unlikely."],
@@ -81,6 +89,7 @@ s: "كيسة بسيطة <5 سم بعد سن اليأس + CA-125 طبيعي → �
 },
 {
 q: "A 36-year-old BRCA1 carrier has completed her family. She asks about reducing her ovarian cancer risk. Which advice is most accurate?",
+qa: "امرأة عمرها 36 عاماً حاملة لطفرة BRCA1 أكملت إنجاب أطفالها. تسأل عن تقليل خطر سرطان المبيض لديها. أي نصيحة هي الأدق؟",
 o: ["Risk-reducing salpingo-oophorectomy is advised at 45–50, as for BRCA2", "Risk-reducing salpingo-oophorectomy at 35–40, with HRT until about 51 if no personal breast cancer", "Annual CA-125 and ultrasound are as effective as surgery", "Hysterectomy is required for maximal risk reduction", "Salpingectomy alone gives equivalent proven protection"],
 a: 1,
 r: ["BRCA2 carriers can delay to about 40–45; BRCA1 carriers are advised 35–40.", "Right: BRCA1 lifetime ovarian cancer risk is about 40–45%; RRSO at 35–40 (BRCA2: 40–45) reduces ovarian cancer risk by about 80–96%. HRT until natural menopause age is advised for women without breast cancer. Peritoneal cancer can still occur.", "Screening has not been shown to reduce mortality.", "Hysterectomy is not routinely required (may be discussed for serous endometrial risk in BRCA1).", "Salpingectomy with delayed oophorectomy is being studied; it is not yet proven equivalent."],
@@ -91,6 +100,7 @@ s: "BRCA1 → استئصال البوقين والمبيضين الوقائي ف
 },
 {
 q: "A 57-year-old has had primary cytoreductive surgery with no residual disease for stage IIIC high-grade serous ovarian cancer and completed carboplatin–paclitaxel with a complete response. Tumour testing shows a BRCA1 mutation. What is recommended next?",
+qa: "امرأة عمرها 57 عاماً أُجريت لها جراحة إنقاص حجم ورم أولية دون مرض متبقٍ لسرطان مبيض مصلي عالي الدرجة من المرحلة IIIC، وأتمت الكاربوبلاتين والباكليتاكسيل مع استجابة كاملة. يُظهر فحص الورم طفرة BRCA1. بماذا يوصى بعد ذلك؟",
 o: ["Observation with CA-125 every 3 months and CT at relapse", "Maintenance olaparib for up to 2 years", "Six further cycles of carboplatin alone", "Whole-abdominal radiotherapy", "Maintenance letrozole, as for low-grade serous cancer"],
 a: 1,
 r: ["Maintenance therapy improves progression-free survival in BRCA-mutated disease.", "Right: SOLO-1 showed a large improvement in progression-free and overall survival with olaparib maintenance after response to first-line platinum in BRCA-mutated advanced ovarian cancer; bevacizumab may be combined in HRD-positive disease. Germline testing and cascade testing of relatives follow.", "More chemotherapy adds toxicity without benefit.", "Not used.", "Not standard maintenance for high-grade serous cancer."],
@@ -101,6 +111,7 @@ s: "سرطان مبيض متقدم مع BRCA بعد استجابة للبلات�
 },
 {
 q: "A 19-year-old has a rapidly enlarging 14-cm solid ovarian mass. AFP is markedly raised; hCG and LDH are normal. Staging shows disease confined to one ovary. What is the most appropriate management?",
+qa: "فتاة عمرها 19 عاماً لديها كتلة مبيضية صلبة بقطر 14 سم تتضخم بسرعة. AFP مرتفع بشدة؛ وhCG وLDH طبيعيان. يُظهر التصنيف المرحلي مرضاً محصوراً في مبيض واحد. ما التدبير الأنسب؟",
 o: ["Total hysterectomy and bilateral salpingo-oophorectomy with full staging", "Fertility-sparing unilateral salpingo-oophorectomy with staging, then BEP chemotherapy", "Laparoscopic cystectomy only", "Primary radiotherapy", "Neoadjuvant carboplatin–paclitaxel, then surgery"],
 a: 1,
 r: ["Germ cell tumours are highly chemosensitive; fertility can be preserved even in advanced disease.", "Right: raised AFP suggests a yolk sac tumour; treatment is fertility-sparing surgery (USO with staging) and adjuvant BEP (bleomycin, etoposide, cisplatin) for all stages except selected stage IA; cure rates are high. Follow up with AFP.", "Cystectomy is inadequate for a malignant germ cell tumour.", "Not used for yolk sac tumours.", "Regimen for epithelial cancer, not germ cell tumours."],
@@ -111,6 +122,7 @@ s: "شابة + كتلة مبيضية صلبة + AFP مرتفع → ورم الك
 },
 {
 q: "A 54-year-old has postmenopausal bleeding and a 9-cm solid unilateral ovarian mass. Endometrial biopsy shows complex hyperplasia. Inhibin B is markedly raised. What is the most likely diagnosis, and which feature of follow-up matters most?",
+qa: "امرأة عمرها 54 عاماً لديها نزف بعد سن اليأس وكتلة مبيضية صلبة وحيدة الجانب بقطر 9 سم. تُظهر خزعة بطانة الرحم فرط تنسج معقداً. الإنهيبين B مرتفع بشدة. ما التشخيص الأرجح، وأي جانب من المتابعة هو الأهم؟",
 o: ["Serous carcinoma; CA-125 surveillance for 2 years after surgery", "Adult granulosa cell tumour; long-term follow-up", "Fibroma; no follow-up after excision", "Dysgerminoma; LDH monitoring for 5 years", "Mucinous carcinoma; CEA monitoring"],
 a: 1,
 r: ["Serous carcinoma does not usually produce oestrogen or inhibin.", "Right: adult granulosa cell tumours secrete oestrogen (endometrial hyperplasia or carcinoma in up to about 10%) and inhibin; most present at stage I with good prognosis but can recur 10–20 years later, so follow-up with inhibin is long term. FOXL2 mutation is characteristic.", "Fibromas are hormonally inactive (Meigs syndrome: fibroma, ascites, pleural effusion).", "Dysgerminoma occurs in young women.", "Mucinous tumours do not produce inhibin or oestrogen."],
@@ -121,6 +133,7 @@ s: "كتلة مبيضية صلبة + فرط بطانة + إنهيبين مرتف
 },
 {
 q: "A 27-year-old who wants children has a unilateral 6-cm serous borderline ovarian tumour diagnosed after laparoscopic cystectomy. Peritoneal washings are negative. Which statement is most accurate?",
+qa: "امرأة عمرها 27 عاماً تريد أطفالاً شُخّص لديها ورم مبيضي مصلي حدّي وحيد الجانب بقطر 6 سم بعد استئصال الكيس بالمنظار. غسالة الصفاق سلبية. أي عبارة هي الأدق؟",
 o: ["Completion hysterectomy and BSO once the histology is known", "Fertility-sparing surgery; recurrence higher after cystectomy", "Adjuvant carboplatin for 3 cycles", "Borderline tumours do not recur after complete excision", "Contralateral wedge biopsy and omentectomy are mandatory"],
 a: 1,
 r: ["Not required in a young woman wanting fertility.", "Right: borderline tumours have an excellent prognosis; fertility-sparing surgery is appropriate. Recurrence (usually borderline and treatable) is more frequent after cystectomy than USO. Chemotherapy has no role. Mucinous borderline tumours require assessment of the appendix and GI tract.", "Chemotherapy is not effective in borderline tumours.", "Recurrence occurs, especially after cystectomy.", "Not indicated with a normal contralateral ovary."],
@@ -131,6 +144,7 @@ s: "ورم مبيضي حدي لدى شابة → جراحة حافظة للخص�
 },
 {
 q: "A 56-year-old reports persistent abdominal bloating on most days for the past 2 months and early satiety. Abdominal and pelvic examination are normal. According to NICE (CG122/NG12), what is the first test?",
+qa: "امرأة عمرها 56 عاماً تذكر انتفاخاً بطنياً مستمراً في معظم الأيام خلال الشهرين الماضيين مع شبع مبكر. فحص البطن والحوض طبيعي. وفق NICE (CG122/NG12)، ما الاختبار الأول؟",
 o: ["Pelvic ultrasound first, with CA-125 only if a mass is seen", "Serum CA-125; arrange ultrasound if ≥35 U/mL", "CT abdomen and pelvis", "Urgent suspected cancer referral without testing", "Faecal immunochemical test only"],
 a: 1,
 r: ["NICE sequences CA-125 first in primary care.", "Right: in women (especially ≥50) with persistent or frequent symptoms (bloating, early satiety, pelvic/abdominal pain, urinary urgency or frequency) more than 12 times a month, measure CA-125; if ≥35 U/mL, arrange abdominal and pelvic ultrasound; refer urgently if ultrasound suggests cancer. Ascites or a pelvic/abdominal mass prompts direct urgent referral.", "Not the first-line test in primary care.", "Direct referral is for ascites or a palpable mass not due to fibroids.", "May be appropriate for bowel symptoms but does not assess ovarian cancer."],

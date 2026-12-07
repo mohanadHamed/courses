@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-04", [
 {
 q: "A woman with type 1 diabetes at 16 weeks uses real-time continuous glucose monitoring. Over 14 days her time in range (3.5–7.8 mmol/L) is 52% and her time below 3.5 mmol/L is 6%. HbA1c is 50 mmol/mol. What is the most appropriate interpretation?",
+qa: "امرأة لديها سكري نوع 1 في الأسبوع 16 تستخدم المراقبة المستمرة للغلوكوز في الوقت الفعلي. خلال 14 يوماً كان الوقت ضمن المجال (3.5–7.8 mmol/L) 52% والوقت تحت 3.5 mmol/L بنسبة 6%. HbA1c بقيمة 50 mmol/mol. ما التفسير الأنسب؟",
 o: ["Her control meets the pregnancy target, because time in range above 50% is the agreed goal", "Reduce hypoglycaemia first, then raise time in range towards 70%", "HbA1c below 53 mmol/mol shows adequate control", "Up to 10% of time below 3.5 mmol/L is acceptable in pregnancy because of lower fasting glucose", "Switch to finger-prick testing"],
 a: 1,
 r: ["The >50% target is for older or high-risk non-pregnant adults; the pregnancy target is >70% in range.", "Right: NICE offers real-time CGM to all pregnant women with type 1 diabetes. The international consensus targets are >70% time in range 3.5–7.8 mmol/L and <4% below 3.5 mmol/L. Her 6% below range is the safety priority; then increase time in range (CONCEPTT linked higher time in range with less LGA and neonatal morbidity).", "HbA1c lags and hides hypoglycaemia and variability; CGM metrics add information.", "Time below 3.5 mmol/L should be under 4% (under 1% below 3.0 mmol/L).", "CGM is the recommended monitoring method for type 1 diabetes in pregnancy."],
@@ -11,6 +12,7 @@ s: "أهداف CGM في الحمل: >70% بين 3.5–7.8 و<4% تحت 3.5؛ ع�
 },
 {
 q: "A woman with type 1 diabetes at 30 weeks has had vomiting for 24 hours. Capillary glucose is 12 mmol/L, blood ketones 4.2 mmol/L, pH 7.16 and bicarbonate 10 mmol/L. CTG shows reduced variability with shallow late decelerations. What is the most appropriate management?",
+qa: "امرأة لديها سكري نوع 1 في الأسبوع 30 تتقيأ منذ 24 ساعة. السكر الشعري 12 mmol/L، وكيتونات الدم 4.2 mmol/L، وpH 7.16 والبيكربونات 10 mmol/L. يُظهر CTG تغيرية منخفضة مع تباطؤات متأخرة ضحلة. ما التدبير الأنسب؟",
 o: ["Category 1 caesarean for the abnormal CTG", "Treat DKA; do not expedite birth while she is acidotic", "Glucose of 12 mmol/L excludes DKA; give IV fluids and antiemetics only", "Variable-rate insulin infusion titrated to glucose alone, as ketones are unreliable in pregnancy", "Betamethasone first, then treat"],
 a: 1,
 r: ["Operating on an acidotic, hypovolaemic mother is dangerous; fetal heart changes usually resolve as maternal acidosis is corrected.", "Right: DKA in pregnancy develops faster and at lower glucose (\"euglycaemic\" DKA). Treat with IV fluids, a fixed-rate insulin infusion (0.1 unit/kg/h) with dextrose once glucose falls, potassium replacement, continued basal insulin and the cause treated. Fetal CTG abnormalities usually improve with maternal correction; delivery is considered only if they persist after stabilisation.", "DKA occurs at near-normal glucose in pregnancy; ketones and pH make the diagnosis.", "The JBDS protocol uses a fixed-rate infusion guided by ketones and bicarbonate, not glucose alone.", "Steroids worsen hyperglycaemia and ketosis; they are not a priority in an acutely acidotic mother."],
@@ -21,6 +23,7 @@ s: "حماض كيتوني في الحمل مع CTG شاذ → عالج الأم 
 },
 {
 q: "A woman had gestational diabetes treated with metformin in her last pregnancy. Her postnatal fasting glucose was normal. She books at 9 weeks in a new pregnancy. What does NICE recommend?",
+qa: "أصيبت امرأة بسكري الحمل الذي عولج بالميتفورمين في حملها الأخير. كان سكرها الصيامي بعد الولادة طبيعياً. تحجز في الأسبوع 9 في حمل جديد. بماذا توصي NICE؟",
 o: ["A 75 g OGTT at 24–28 weeks only, as for other risk factors", "Early self-monitoring or OGTT; if normal, OGTT at 24–28 weeks", "HbA1c at booking; if below 48 mmol/mol, no further testing is needed", "Start metformin now to prevent recurrence", "A 50 g glucose challenge test at 16 weeks, followed by OGTT only if abnormal"],
 a: 1,
 r: ["Previous GDM is managed differently from other risk factors because of a high recurrence rate.", "Right: NICE recommends early self-monitoring of blood glucose or a 75 g 2-hour OGTT as soon as possible after booking (first or second trimester), and a further OGTT at 24–28 weeks if the first is normal. Recurrence of GDM is around 30–50%.", "A normal HbA1c does not exclude GDM; HbA1c at booking helps identify pre-existing diabetes only.", "Prophylactic metformin is not recommended.", "The 50 g challenge test is not used in UK practice."],
@@ -31,6 +34,7 @@ s: "سكري حمل سابق → مراقبة ذاتية أو OGTT مبكر بع
 },
 {
 q: "A woman with gestational diabetes treated with insulin gives birth at 38 weeks. Her glucose on the postnatal ward is normal off insulin. What follow-up does NICE recommend?",
+qa: "امرأة لديها سكري حمل معالج بالأنسولين وَلدت في الأسبوع 38. سكرها في جناح ما بعد الولادة طبيعي دون أنسولين. أي متابعة توصي بها NICE؟",
 o: ["75 g OGTT at 6 weeks", "Fasting glucose at 6–13 weeks; HbA1c if later; then annual HbA1c", "HbA1c at the 6-week check, which reflects only postnatal glucose", "No follow-up if postnatal glucose is normal, as GDM resolves after birth", "Fasting glucose at 6 months, then only if she plans another pregnancy"],
 a: 1,
 r: ["Many international bodies use an OGTT at 4–12 weeks, but NICE does not recommend a routine OGTT postnatally.", "Right: NICE recommends stopping glucose-lowering treatment after birth, checking glucose before discharge, then a fasting plasma glucose at 6–13 weeks (or HbA1c after 13 weeks if this was missed). If normal, annual HbA1c is offered because the lifetime risk of type 2 diabetes is about 50%.", "HbA1c at 6 weeks is unreliable because it still reflects pregnancy (red cell turnover, blood loss).", "Women with previous GDM have a high long-term risk of type 2 diabetes and need follow-up.", "Testing is timed at 6–13 weeks and then yearly."],
@@ -41,6 +45,7 @@ s: "بعد سكري الحمل: سكر صائم في 6–13 أسبوعاً (أو
 },
 {
 q: "A woman with type 1 diabetes for 18 years has pre-proliferative retinopathy on her booking retinal screen at 10 weeks. Her HbA1c is 75 mmol/mol. Which statement about her retinal care is correct?",
+qa: "امرأة لديها سكري نوع 1 منذ 18 سنة يُظهر مسح الشبكية عند الحجز في الأسبوع 10 اعتلال شبكية قبل تكاثري. HbA1c لديها 75 mmol/mol. أي عبارة عن رعاية شبكيتها صحيحة؟",
 o: ["Elective caesarean section", "Extra screen at 16–20 weeks and at 28 weeks; vaginal birth allowed", "Lower HbA1c as quickly as possible, since rapid improvement protects the retina", "Defer further screening until after birth, as mydriatic drops are avoided in pregnancy", "Screen only at 28 weeks, as retinopathy progresses mainly in the third trimester"],
 a: 1,
 r: ["Diabetic retinopathy is not an indication for caesarean section.", "Right: NICE offers retinal assessment after booking and at 28 weeks; if any retinopathy is found at booking, an extra assessment at 16–20 weeks. Pre-proliferative or worse needs ophthalmology follow-up during pregnancy and for at least 6 months after birth. Retinopathy is not a contraindication to vaginal birth.", "Rapid tightening of glucose control can worsen retinopathy in the short term, though good control is still the goal.", "Digital imaging with mydriasis (tropicamide) is safe in pregnancy.", "Booking and 16–20-week screens are needed because progression can occur throughout pregnancy."],
@@ -51,6 +56,7 @@ s: "اعتلال شبكية عند الحجز → فحص إضافي في 16–20
 },
 {
 q: "A woman with type 1 diabetes and nephropathy took lisinopril until she found she was 7 weeks pregnant. Creatinine is 98 µmol/L and urine albumin:creatinine ratio is 280 mg/mmol. Which management is most appropriate?",
+qa: "امرأة لديها سكري نوع 1 واعتلال كلية تناولت الليزينوبريل حتى عرفت أنها حامل في الأسبوع 7. الكرياتينين 98 µmol/L ونسبة الألبومين إلى الكرياتينين في البول 280 mg/mmol. أي تدبير هو الأنسب؟",
 o: ["Continue lisinopril", "Stop ACE inhibitor; nephrology referral; consider LMWH", "Advise that the pregnancy cannot continue because ACE inhibitor exposure causes major defects", "Switch to losartan, which is safer than ACE inhibitors in pregnancy", "Refer to nephrology only if creatinine rises above 150 µmol/L"],
 a: 1,
 r: ["ACE inhibitors cause fetal renal damage, oligohydramnios and skull hypoplasia in the second and third trimesters; they should be stopped.", "Right: NICE advises stopping ACE inhibitors and ARBs before conception or as soon as pregnancy is confirmed, referral to a nephrologist if creatinine is abnormal (≥120 µmol/L), ACR >30 mg/mmol or eGFR <45, and thromboprophylaxis if protein excretion is above 5 g/day (ACR above about 220 mg/mmol). Aspirin is also indicated.", "First-trimester exposure carries at most a small increase in malformations; the risk is mainly fetotoxicity later.", "ARBs carry the same fetotoxic risk.", "NICE uses ACR >30 mg/mmol or creatinine ≥120 µmol/L as referral thresholds."],
@@ -61,6 +67,7 @@ s: "اعتلال كلية سكري: أوقف ACEi، أحل للكلية (ACR >30
 },
 {
 q: "A woman with Graves' disease, euthyroid on carbimazole 10 mg daily, has a positive pregnancy test at 5 weeks. Her TSH receptor antibody level is raised. What is the most appropriate action?",
+qa: "امرأة لديها داء غريفز، سوية الدرق على الكاربيمازول 10 ملغ يومياً، لديها اختبار حمل إيجابي في الأسبوع 5. مستوى أضداد مستقبل TSH لديها مرتفع. ما الإجراء الأنسب؟",
 o: ["Continue carbimazole", "Switch to propylthiouracil for the first trimester", "Change to block-and-replace with carbimazole and levothyroxine", "Stop treatment, since Graves' disease always remits in pregnancy", "Radioiodine in the second trimester"],
 a: 1,
 r: ["The window for carbimazole embryopathy is about 6–10 weeks, so it is now.", "Right: carbimazole/methimazole in early pregnancy is linked to aplasia cutis, choanal and oesophageal atresia and abdominal wall defects. Propylthiouracil is preferred in the first trimester (some switch back to carbimazole after 16 weeks because of PTU hepatotoxicity). With raised TRAb she should not stop treatment; use the lowest dose keeping free T4 at the upper end of normal.", "Block-and-replace needs higher antithyroid doses, which cross the placenta while levothyroxine crosses poorly, risking fetal hypothyroidism and goitre.", "Graves' often improves in the second half of pregnancy, but stopping now with raised TRAb risks relapse; stopping is considered only with low-dose treatment and low TRAb.", "Radioiodine is contraindicated in pregnancy (fetal thyroid ablation)."],
@@ -71,6 +78,7 @@ s: "غريفز على كاربيمازول وحمل مبكر → بدل إلى P
 },
 {
 q: "A woman with primary hypothyroidism on levothyroxine 100 µg daily had a TSH of 1.8 mU/L three months ago. She has a positive pregnancy test at 5 weeks. What is the most appropriate advice?",
+qa: "امرأة لديها قصور درق أولي على الليفوثيروكسين 100 µg يومياً كان TSH لديها 1.8 mU/L قبل ثلاثة أشهر. لديها اختبار حمل إيجابي في الأسبوع 5. ما النصيحة الأنسب؟",
 o: ["Keep the same dose and check TSH at the booking visit at 10–12 weeks", "Increase the dose by about 25–30% now; check TSH in 4 weeks", "Change only if TSH rises above the non-pregnant upper limit of 4.0 mU/L", "Switch to liothyronine, which crosses the placenta better", "Take levothyroxine with her prenatal iron to improve absorption"],
 a: 1,
 r: ["Requirements rise from about 5 weeks; waiting until booking risks maternal hypothyroxinaemia during fetal brain development.", "Right: levothyroxine requirements rise by 25–50% in early pregnancy. Increase the dose (e.g. by 25–50 µg/day, or two extra doses a week) as soon as pregnancy is confirmed and check TSH every 4–6 weeks, aiming for TSH within the trimester-specific range (generally below 2.5 mU/L).", "Pregnancy needs trimester-specific TSH targets, which are lower.", "The fetal brain depends on maternal T4, which crosses the placenta; T3 does not replace it.", "Iron and calcium reduce levothyroxine absorption; separate by about 4 hours."],
@@ -81,6 +89,7 @@ s: "قصور درق على ليفوثيروكسين وحمل مؤكد → ارف
 },
 {
 q: "At 14 weeks, a woman has paroxysmal headaches, sweating and blood pressure up to 190/115 mmHg. Plasma free metanephrines are markedly raised and MRI shows a 4 cm left adrenal mass. What is the most appropriate management?",
+qa: "في الأسبوع 14، لدى امرأة نوبات صداع وتعرق وضغط يصل إلى 190/115 mmHg. الميتانفرينات الحرة في البلازما مرتفعة بشدة ويُظهر الرنين كتلة كظرية يسرى بقطر 4 سم. ما التدبير الأنسب؟",
 o: ["Labetalol alone, as the preferred antihypertensive in pregnancy", "Alpha-blockade, then beta-blockade; adrenalectomy in the second trimester", "MIBG scintigraphy to confirm the lesion before starting treatment", "Start a beta-blocker first to control the tachycardia, then add an alpha-blocker", "Defer all treatment until after delivery and give magnesium sulfate for BP"],
 a: 1,
 r: ["Labetalol has more beta than alpha activity and can cause paradoxical hypertensive crisis in phaeochromocytoma.", "Right: phaeochromocytoma in pregnancy carries high maternal and fetal mortality if unrecognised. Start alpha-blockade (phenoxybenzamine or doxazosin) for 10–14 days, add a beta-blocker only after adequate alpha-blockade, and perform laparoscopic adrenalectomy in the second trimester (before about 24 weeks). If found later, delay surgery and deliver by caesarean section, removing the tumour at or after delivery.", "MIBG is a radionuclide study and is avoided in pregnancy; MRI is enough for localisation.", "Unopposed alpha stimulation after beta-blockade can precipitate a hypertensive crisis.", "Untreated catecholamine excess risks crisis during labour, anaesthesia or abdominal pressure."],
@@ -91,6 +100,7 @@ s: "ورم قواتم في الحمل → حاصر ألفا ثم بيتا، وا
 },
 {
 q: "At 18 weeks, a woman has nausea, constipation and polyuria. Adjusted calcium is 2.95 mmol/L, phosphate is low and PTH is raised. Ultrasound shows a single parathyroid adenoma. What is the most appropriate management?",
+qa: "في الأسبوع 18، لدى امرأة غثيان وإمساك وبوال. الكالسيوم المصحح 2.95 mmol/L، والفوسفات منخفض وPTH مرتفع. يُظهر التصوير ورماً غدياً دريقياً واحداً. ما التدبير الأنسب؟",
 o: ["Conservative care until birth", "Parathyroidectomy in the second trimester; watch the baby for hypocalcaemia", "Cinacalcet throughout pregnancy, avoiding surgery", "IV zoledronic acid to lower calcium quickly", "Sestamibi scan before surgery to confirm localisation"],
 a: 1,
 r: ["Surgery is preferred for symptomatic disease with calcium this high; the neonatal risk is hypocalcaemia, not hypercalcaemia, because fetal parathyroids are suppressed.", "Right: symptomatic primary hyperparathyroidism or calcium above about 2.85 mmol/L is treated with parathyroidectomy in the second trimester. Maternal risks include pancreatitis, nephrolithiasis, pre-eclampsia and hypercalcaemic crisis (especially postpartum); fetal risks include miscarriage and stillbirth. The neonate needs calcium monitoring because its parathyroid glands are suppressed.", "Cinacalcet crosses the placenta and has limited safety data; it is reserved for those unfit for surgery.", "Bisphosphonates cross the placenta and affect fetal bone; avoided.", "Sestamibi involves radiation; ultrasound localisation is preferred in pregnancy."],
@@ -101,6 +111,7 @@ s: "فرط دريقات أولي في الحمل → استئصال في الث�
 },
 {
 q: "A woman with classic congenital adrenal hyperplasia (21-hydroxylase deficiency) takes dexamethasone 0.5 mg at night for adrenal suppression. She plans a pregnancy; her partner is not a carrier. What is the most appropriate change to her glucocorticoid treatment?",
+qa: "امرأة لديها فرط تنسج الكظر الخلقي التقليدي (عوز 21-هيدروكسيلاز) تتناول الديكساميثازون 0.5 ملغ ليلاً لتثبيط الكظر. تخطط للحمل؛ وزوجها ليس حاملاً. ما التغيير الأنسب في علاجها بالغلوكوكورتيكويد؟",
 o: ["Continue dexamethasone, as it best suppresses adrenal androgens", "Switch to hydrocortisone or prednisolone", "Stop glucocorticoids, as pregnancy cortisol rises naturally", "Double the dexamethasone dose to protect a female fetus from virilisation", "Switch to fludrocortisone alone"],
 a: 1,
 r: ["Dexamethasone is not inactivated by placental 11β-HSD2 and fully exposes the fetus to glucocorticoid.", "Right: hydrocortisone and prednisolone are largely inactivated by placental 11β-hydroxysteroid dehydrogenase type 2, so the fetus is protected. Dexamethasone crosses the placenta and is used for the mother's own treatment only in specific circumstances. She needs stress-dose steroids in labour and monitoring of androgen levels. Because her partner is not a carrier, the fetus cannot be affected (only a carrier).", "She has adrenal insufficiency and needs continued glucocorticoid replacement.", "Prenatal dexamethasone to prevent virilisation of an affected female fetus is experimental and irrelevant here, as the fetus cannot be affected.", "Fludrocortisone replaces mineralocorticoid only and does not replace cortisol."],
@@ -111,6 +122,7 @@ s: "فرط تنسج الكظر وحمل → بدّلي الديكساميثاز�
 },
 {
 q: "At 34 weeks, a woman reports thirst and passing 6 litres of urine a day. Sodium is 148 mmol/L, plasma osmolality 300 mOsm/kg and urine osmolality 110 mOsm/kg. Glucose is normal. ALT is 180 U/L. What is the most appropriate management?",
+qa: "في الأسبوع 34، تذكر امرأة عطشاً وإخراج 6 لترات من البول يومياً. الصوديوم 148 mmol/L، والأسمولية البلازمية 300 mOsm/kg والأسمولية البولية 110 mOsm/kg. الغلوكوز طبيعي. ALT بقيمة 180 U/L. ما التدبير الأنسب؟",
 o: ["Arginine vasopressin infusion", "Desmopressin, and assess for AFLP or HELLP", "A water deprivation test to confirm the diagnosis before treatment", "Thiazide diuretic, as gestational diabetes insipidus is nephrogenic", "OGTT for gestational diabetes, the most likely cause of polyuria"],
 a: 1,
 r: ["Native vasopressin is broken down by placental vasopressinase, so it is ineffective.", "Right: transient gestational diabetes insipidus results from placental vasopressinase; it is more likely when hepatic clearance of the enzyme is reduced (AFLP, HELLP, pre-eclampsia, twins). Desmopressin resists vasopressinase and is the treatment. The raised ALT makes AFLP/HELLP important to exclude.", "Water deprivation is risky in pregnancy (dehydration, hypernatraemia) and is not needed here.", "Gestational DI is due to accelerated vasopressin breakdown, not renal resistance; desmopressin works.", "Glucose is normal and urine is dilute, which points to DI rather than osmotic diuresis."],
@@ -121,6 +133,7 @@ s: "بيلة تفهة حملية → ديسموبريسين (يقاوم الفا
 },
 {
 q: "At 22 weeks, a woman has new hypertension, purple striae, proximal myopathy and hypokalaemia. Cushing's syndrome is suspected. Which statement about investigation in pregnancy is correct?",
+qa: "في الأسبوع 22، لدى امرأة ارتفاع ضغط جديد وتشققات أرجوانية واعتلال عضلي قريب ونقص بوتاسيوم. يُشتبه بمتلازمة كوشينغ. أي عبارة عن الاستقصاء في الحمل صحيحة؟",
 o: ["Overnight dexamethasone suppression is the first-line screen", "Urinary free cortisol above 3× normal is diagnostic; dexamethasone tests mislead", "A 9 am serum cortisol above the non-pregnant range confirms the diagnosis", "Pituitary MRI with gadolinium is the first investigation", "Adrenal causes are rarer in pregnancy than outside pregnancy"],
 a: 1,
 r: ["Pregnancy blunts dexamethasone suppression (raised CBG and placental CRH), so false positives are common.", "Right: total and free cortisol rise physiologically in pregnancy. In the second and third trimesters, only a 24-hour urinary free cortisol above about three times the upper limit (or late-night salivary cortisol with pregnancy-adjusted thresholds) supports the diagnosis; dexamethasone suppression testing is unreliable. Distinguishing Cushing's from pre-eclampsia and GDM relies on features such as purple striae, bruising and myopathy.", "Raised serum cortisol is expected in normal pregnancy because of increased cortisol-binding globulin.", "Biochemical confirmation comes first; if imaging is needed, MRI without gadolinium is used.", "Adrenal causes (adenoma) account for a higher proportion of Cushing's in pregnancy (about 40–50%)."],
@@ -131,6 +144,7 @@ s: "كوشينغ في الحمل: كورتيزول بول 24 ساعة >3 أضع�
 },
 {
 q: "A woman with type 2 diabetes on insulin at 14 weeks asks whether adding metformin would help. Which statement best reflects the MiTy trial?",
+qa: "امرأة لديها سكري نوع 2 على الأنسولين في الأسبوع 14 تسأل هل تفيد إضافة الميتفورمين. أي عبارة تعكس أفضل تعبير تجربة MiTy؟",
 o: ["Metformin reduced composite neonatal morbidity by about a third", "Better control and fewer LGA babies, but more SGA babies", "First-trimester metformin doubled the rate of major congenital anomalies", "Offspring had twice the rate of obesity at 2 years", "Metformin had to be stopped at 20 weeks because it crosses the placenta"],
 a: 1,
 r: ["MiTy found no difference in the composite neonatal outcome.", "Right: in MiTy, adding metformin to insulin in type 2 diabetes improved glucose control, reduced insulin dose, maternal weight gain and caesarean birth, and reduced LGA, but increased small-for-gestational-age babies (about 13% vs 7%). This makes metformin less suitable when FGR or SGA is a concern.", "Metformin is not associated with an increase in major anomalies.", "Follow-up (MiTy Kids) did not show a difference in adiposity at 2 years.", "Metformin does cross the placenta, but it was continued until birth in the trial."],
@@ -141,6 +155,7 @@ s: "MiTy: الميتفورمين مع الإنسولين → ضبط أفضل و�
 },
 {
 q: "A healthy term baby is born to a mother with insulin-treated gestational diabetes. The baby is well and breastfeeding. What does NICE recommend for neonatal glucose care?",
+qa: "وُلد طفل سليم في تمام الحمل لأم لديها سكري حمل معالج بالأنسولين. الطفل بحالة جيدة ويرضع طبيعياً. بماذا توصي NICE لرعاية سكر الوليد؟",
 o: ["Admit to the neonatal unit", "Feed within 30 minutes; test glucose at 2–4 hours", "Test glucose at 30 minutes, when the physiological nadir occurs", "Give formula top-ups routinely to prevent hypoglycaemia", "Treat if any single glucose reading is below 2.6 mmol/L, even if the baby is well"],
 a: 1,
 r: ["Babies should stay with their mothers unless clinically indicated.", "Right: NICE advises feeding as soon as possible (within 30 minutes) and every 2–3 hours, with blood glucose testing 2–4 hours after birth. Further action (tube feeding or IV dextrose) is needed if glucose is below 2.0 mmol/L on two consecutive readings despite feeding, with clinical signs, or if any reading is below 1.0 mmol/L.", "Glucose normally dips in the first 1–2 hours; testing at 30 minutes would over-diagnose hypoglycaemia.", "Routine formula top-ups undermine breastfeeding; colostrum (including antenatally expressed) is preferred.", "NICE thresholds are below 2.0 mmol/L twice despite feeding or below 1.0 mmol/L once."],

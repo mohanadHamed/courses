@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-02", [
 {
 q: "A woman with an uncomplicated dichorionic diamniotic twin pregnancy at 36 weeks has twin A (the presenting twin) in breech presentation and twin B cephalic. Growth is concordant. She would like a vaginal birth. What does NICE NG137 advise?",
+qa: "امرأة لديها حمل توأم ثنائي المشيماء ثنائي السلى غير مختلط في الأسبوع 36، التوأم A (المتقدم) بمجيء مقعدي والتوأم B بمجيء رأسي. النمو متوافق. ترغب في ولادة مهبلية. بماذا تنصح NICE NG137؟",
 o: ["Vaginal birth is reasonable, as both twins are well grown", "Planned caesarean birth, as twin A is not cephalic", "External cephalic version of twin A at 36 weeks", "Induction at 37 weeks with continuous monitoring", "Vaginal birth only if twin B is larger than twin A"],
 a: 1,
 r: ["Vaginal birth is supported when the presenting twin is cephalic, not breech.", "Right: NICE NG137 advises planned caesarean birth for twins when the presenting twin is not cephalic. Vaginal birth can be considered for dichorionic or monochorionic diamniotic twins only when the first twin is cephalic and there are no other indications. With the first twin breech and the second cephalic there is also a rare risk of 'locked twins' (interlocking chins).", "ECV is not performed in twin pregnancies.", "Induction does not address the non-cephalic presenting twin.", "Relative size does not make vaginal breech birth of the first twin advisable."],
@@ -11,6 +12,7 @@ s: "توأم أول مقعدي وثانٍ رأسي → قيصرية مخططة (
 },
 {
 q: "Monochorionic diamniotic twins with a normal antenatal course (normal MCA Dopplers at 35 weeks) are born vaginally at 36 weeks. Twin A is pale with an Hb of 95 g/L, and twin B is plethoric with an Hb of 225 g/L. Reticulocyte counts are similar in both babies. What is the most likely diagnosis?",
+qa: "وُلد توأمان أحاديا المشيماء ثنائيا السلى بمسار طبيعي قبل الولادة (دوبلر MCA طبيعي في الأسبوع 35) مهبلياً في الأسبوع 36. التوأم A شاحب بخضاب 95 g/L، والتوأم B محتقن بخضاب 225 g/L. تعداد الشبكيات متماثل لدى الطفلين. ما التشخيص الأرجح؟",
 o: ["Twin anaemia–polycythaemia sequence (chronic)", "Acute peripartum twin–twin transfusion", "Twin–twin transfusion syndrome stage III", "Fetomaternal haemorrhage affecting both twins", "Alloimmune haemolysis in twin A"],
 a: 1,
 r: ["Chronic TAPS develops over weeks, giving a high reticulocyte count in the anaemic twin (ratio >1.7) and abnormal MCA Dopplers before birth.", "Right: acute peripartum transfusion occurs during labour, when blood shifts rapidly through large superficial (artery-to-artery or vein-to-vein) anastomoses, often with changes in uterine pressure or cord clamping order. Haemoglobin is discordant at birth, but reticulocyte counts are similar because there was no time for a marrow response. The anaemic twin may need transfusion and the polycythaemic twin a partial exchange if symptomatic. Placental injection studies confirm large superficial anastomoses.", "TTTS involves oligohydramnios–polyhydramnios sequence before birth.", "Fetomaternal haemorrhage would make both twins anaemic, not one polycythaemic.", "Alloimmunisation would affect both twins and cause jaundice, with a positive DAT."],
@@ -21,6 +23,7 @@ s: "توأمان أحاديا المشيماء: خضاب متفاوت عند ا�
 },
 {
 q: "A woman with a monochorionic monoamniotic twin pregnancy asks when the single embryo divided to produce her twins. Which timing is most consistent with monochorionic monoamniotic twins?",
+qa: "امرأة لديها حمل توأم أحادي المشيماء أحادي السلى تسأل متى انقسمت المضغة الواحدة لتعطي توأميها. أي توقيت هو الأكثر توافقاً مع التوأم أحادي المشيماء أحادي السلى؟",
 o: ["Days 0–3 after fertilisation", "Days 8–13 after fertilisation", "Days 4–8 after fertilisation", "After day 13", "Before fertilisation, in the oocyte itself"],
 a: 1,
 r: ["Division by day 3 (before the chorion forms) gives dichorionic diamniotic twins.", "Right: in monozygotic twins, the timing of division decides placentation. Division at days 0–3 gives dichorionic diamniotic twins (about a third). Days 4–8, after the chorion forms but before the amnion, gives monochorionic diamniotic twins (about two-thirds). Days 8–13, after the amnion has formed, gives monochorionic monoamniotic twins (about 1%). Division after day 13 results in conjoined twins.", "Days 4–8 give monochorionic diamniotic twins.", "Division after day 13 causes conjoined twins.", "Division before fertilisation is not possible; dizygotic twins come from two separate eggs."],
@@ -31,6 +34,7 @@ s: "توأمان أحاديا المشيماء والسلى → انقسام ف�
 },
 {
 q: "A twin pregnancy was labelled monochorionic diamniotic at 15 weeks because a single placental mass was seen; no first-trimester scan was done. The 20-week anomaly scan clearly shows one male and one female fetus. What is the most appropriate conclusion?",
+qa: "وُصف حمل توأم بأنه أحادي المشيماء ثنائي السلى في الأسبوع 15 لأنه شوهدت كتلة مشيمية واحدة؛ ولم يُجرَ تصوير في الثلث الأول. يُظهر تصوير التشوهات في الأسبوع 20 بوضوح جنيناً ذكراً وجنيناً أنثى. ما الاستنتاج الأنسب؟",
 o: ["They are monochorionic twins with discordant sex; continue fortnightly scans", "Dizygotic, so dichorionic with fused placentas", "One twin has a disorder of sex development, so amniocentesis is needed", "Chorionicity can only be confirmed after birth, so continue monochorionic care", "This suggests conjoined twins"],
 a: 1,
 r: ["Monochorionic twins are monozygotic and are almost always the same sex.", "Right: discordant fetal sex means the twins are dizygotic, and dizygotic twins are always dichorionic. Two placentas can lie side by side and appear as one mass, especially when chorionicity is assessed after 14 weeks. The pregnancy should be reclassified and managed as dichorionic diamniotic, with growth scans at the dichorionic interval. Very rarely, monozygotic twins can differ in sex because of post-zygotic chromosomal events.", "Discordant sex is far more likely to reflect dizygosity than a disorder of sex development.", "Ultrasound sex discordance is strong evidence; there is no need to wait for birth.", "Conjoined twins share one sex and are monoamniotic."],
@@ -41,6 +45,7 @@ s: "توأمان 'أحاديا المشيماء' بجنسين مختلفين →
 },
 {
 q: "A 29-year-old primigravida with a dichorionic twin pregnancy and no other medical history is seen at 11 weeks. Her BMI is 27 kg/m² and her BP is normal. What does NICE advise about aspirin?",
+qa: "امرأة عمرها 29 عاماً في حملها الأول لديها حمل توأم ثنائي المشيماء بلا سوابق طبية أخرى، تُرى في الأسبوع 11. BMI لديها 27 kg/m² وضغطها طبيعي. بماذا تنصح NICE بشأن الأسبرين؟",
 o: ["Aspirin is not indicated, as she has no high-risk factor", "Aspirin 75–150 mg from 12 weeks until birth", "Aspirin only if her uterine artery Doppler is abnormal at 20 weeks", "Aspirin from 28 weeks only", "Low-molecular-weight heparin instead of aspirin"],
 a: 1,
 r: ["Two moderate risk factors are enough to recommend aspirin.", "Right: NICE NG133 lists first pregnancy, age 40 or over, pregnancy interval over 10 years, BMI 35 or more, family history of pre-eclampsia and multiple pregnancy as moderate risk factors. Two or more moderate factors (or one high-risk factor) mean aspirin 75–150 mg daily from 12 weeks until birth. A primigravida with twins therefore qualifies.", "Aspirin is started from 12 weeks, ideally before 16, not after a Doppler result.", "Starting at 28 weeks is too late to change placentation.", "LMWH has no role in preventing pre-eclampsia here."],
@@ -51,6 +56,7 @@ s: "بكرية + توأم = عاملان متوسطان → أسبرين 75–15
 },
 {
 q: "A woman with an uncomplicated dichorionic twin pregnancy has a normal booking full blood count. According to NICE NG137, what additional blood test is recommended for twin pregnancies compared with singleton care?",
+qa: "امرأة لديها حمل توأم ثنائي المشيماء غير مختلط وتعداد دم كامل طبيعي في زيارة الحجز. حسب NICE NG137، أي فحص دم إضافي يوصى به لحمل التوأم مقارنة برعاية الحمل المفرد؟",
 o: ["Monthly ferritin from booking", "An extra full blood count at 20–24 weeks", "Weekly haemoglobin from 28 weeks", "Routine iron infusion at 28 weeks", "No extra tests; follow singleton schedules"],
 a: 1,
 r: ["Routine monthly ferritin is not recommended.", "Right: anaemia is more common in twin and triplet pregnancies because of greater plasma volume expansion and fetal iron demand. NICE NG137 recommends an extra full blood count at 20–24 weeks to identify women who need early iron or folic acid supplementation, repeated at 28 weeks as in routine care.", "Weekly testing is unnecessary.", "IV iron is for confirmed deficiency that does not respond to, or cannot be treated with, oral iron.", "NICE does recommend an additional test in multiple pregnancy."],
@@ -61,6 +67,7 @@ s: "حمل توأم → تعداد دم إضافي في 20–24 أسبوعاً (
 },
 {
 q: "An RhD-negative woman with no antibodies is offered routine antenatal anti-D prophylaxis. Cell-free fetal RHD testing is not available in her area. In which situation does NICE TA156 say it may be appropriate not to give routine prophylaxis?",
+qa: "امرأة سلبية RhD بلا أضداد يُعرض عليها وقاية anti-D الروتينية قبل الولادة. فحص RHD الجنيني من DNA الحر غير متاح في منطقتها. في أي حالة تقول NICE TA156 إنه قد يكون مناسباً عدم إعطاء الوقاية الروتينية؟",
 o: ["She has had anti-D in a previous pregnancy and is still protected", "Father certainly RhD negative, or planned sterilisation", "She is having her first baby", "Her antibody screen at booking was negative", "She plans to breastfeed"],
 a: 1,
 r: ["Previous prophylaxis does not give lasting protection; each pregnancy needs it.", "Right: NICE TA156 advises discussing situations where routine prophylaxis may not be needed: when the woman has chosen to be sterilised after the birth, when it is certain that the biological father is RhD negative, or when she is certain she will not have another child. Anti-D is still needed after sensitising events if paternity is not certain. Where available, cell-free fetal RHD genotyping is the preferred way to target prophylaxis.", "Primigravidae benefit most from prophylaxis.", "A negative antibody screen is the reason to give prophylaxis, not to omit it.", "Breastfeeding is irrelevant to the need for anti-D."],
@@ -71,6 +78,7 @@ s: "إسقاط Anti-D الروتيني → تعقيم مخطط، أو أب سل�
 },
 {
 q: "At 12 weeks, in a monochorionic diamniotic twin pregnancy, the nuchal translucency is 1.8 mm in twin A and 3.1 mm in twin B (a discordance of more than 20%). Combined screening gives a low chance of trisomy 21. What is the main clinical significance?",
+qa: "في الأسبوع 12، في حمل توأم أحادي المشيماء ثنائي السلى، الشفافية القفوية 1.8 مم لدى التوأم A و3.1 مم لدى التوأم B (تفاوت أكثر من 20%). يعطي المسح المركب احتمالاً منخفضاً للتثلث الصبغي 21. ما الأهمية السريرية الرئيسية؟",
 o: ["Trisomy 21 in twin B; recommend CVS", "Higher risk of TTTS and fetal loss; close surveillance", "No significance in monochorionic twins", "Dichorionic twins have been misclassified", "Twin B has a cardiac defect, so terminate the pregnancy"],
 a: 1,
 r: ["The combined screening risk is low, and NT discordance in monochorionic twins mainly reflects haemodynamic imbalance.", "Right: in monochorionic twins, nuchal translucency discordance of 20% or more (and crown–rump length discordance) is associated with a higher risk of TTTS and fetal loss. It is an early sign of unbalanced inter-twin blood flow. These pregnancies need close fortnightly (or more frequent) surveillance from 16 weeks for amniotic fluid, bladders and Dopplers, with fetal echocardiography for the twin with the thicker NT.", "NT discordance is a recognised marker in monochorionic twins.", "Chorionicity is set by the membrane at the placental insertion, not by NT.", "An increased NT raises the chance of a heart defect, which needs echocardiography, not termination."],
@@ -81,6 +89,7 @@ s: "توأمان أحاديا المشيماء + تفاوت الشفافية ا�
 },
 {
 q: "At 22 weeks, in a monochorionic diamniotic twin pregnancy, the smaller twin has an estimated weight below the 3rd centile with persistently absent end-diastolic flow in the umbilical artery (selective FGR type II). Amniotic fluid is normal in both sacs. What is the most appropriate approach?",
+qa: "في الأسبوع 22، في حمل توأم أحادي المشيماء ثنائي السلى، وزن التوأم الأصغر المقدر تحت المئين الثالث مع غياب مستمر للجريان في نهاية الانبساط في الشريان السري (تحدد نمو انتقائي من النمط II). السائل الأمنيوسي طبيعي في الكيسين. ما النهج الأنسب؟",
 o: ["Routine fortnightly scans, as for uncomplicated monochorionic twins, with delivery at 36 weeks", "Fetal medicine: weekly Doppler, delivery by 30–32 weeks, or reduction", "Immediate delivery of both twins", "Treat as TTTS with laser in all cases", "Aspirin and repeat growth scan in 4 weeks"],
 a: 1,
 r: ["Type II sFGR has a high risk of deterioration and needs much closer monitoring and earlier delivery.", "Right: type II selective FGR (persistent absent or reversed end-diastolic flow) has a high risk of death of the smaller twin, which can cause death or brain injury in the co-twin through the shared circulation. Options, after counselling in a fetal medicine centre, are close surveillance (at least weekly Doppler, including ductus venosus) with planned delivery around 30–32 weeks, selective reduction by cord occlusion to protect the larger twin, or laser ablation of the anastomoses. These options balance the outcomes for both twins.", "Delivery at 22 weeks is pre-viable for both twins.", "There is no oligohydramnios–polyhydramnios sequence, so this is not TTTS.", "Aspirin does not treat established sFGR, and 4 weeks is far too long an interval."],
@@ -91,6 +100,7 @@ s: "تقييد نمو انتقائي نوع II (غياب جريان انبساط
 },
 {
 q: "A woman in labour at 37 weeks with dichorionic twins is on a twin CTG monitor. The two traces have almost identical baseline, variability and accelerations, overlapping for long periods. What is the most appropriate action?",
+qa: "امرأة في المخاض في الأسبوع 37 بتوأم ثنائي المشيماء على جهاز CTG للتوأم. للتسجيلين خط أساس وتغيرية وتسارعات متطابقة تقريباً، متداخلين لفترات طويلة. ما الإجراء الأنسب؟",
 o: ["Reassure; concordant traces show that both twins are well", "Confirm two separate hearts by ultrasound; consider a scalp electrode", "Proceed to immediate caesarean section", "Stop monitoring twin B on the CTG and rely on intermittent auscultation for that twin", "Use a single transducer placed midway between the twins"],
 a: 1,
 r: ["Identical traces may mean the same heart, or the maternal pulse, is being recorded twice.", "Right: in twin labour, there is a risk of recording the same fetal heart twice or recording the maternal pulse. Nearly identical, overlapping traces should prompt ultrasound confirmation of each fetal heart, with the transducer positions adjusted. A fetal scalp electrode on twin A (after membrane rupture) separates the signals, and the maternal pulse should be recorded at the same time. Monitors with a twin offset function help to interpret the traces.", "There is no evidence of fetal compromise to justify immediate caesarean.", "Both twins need continuous monitoring in labour.", "One transducer cannot reliably record two heart rates."],
@@ -101,6 +111,7 @@ s: "شريطا CTG متطابقان في مخاض التوائم → تأكد ب
 },
 {
 q: "An RhD-negative woman with immune thrombocytopenia (platelets 28 × 10⁹/L) has a sensitising event at 30 weeks and needs anti-D immunoglobulin. What is the most appropriate way to give it?",
+qa: "امرأة سلبية RhD لديها قلة صفائح مناعية (صفائح 28 × 10⁹/L) تعرضت لحدث محسِّس في الأسبوع 30 وتحتاج إلى غلوبولين anti-D المناعي. ما الطريقة الأنسب لإعطائه؟",
 o: ["Intramuscular injection into the gluteal muscle as usual, with pressure afterwards", "An intravenous (or subcutaneous) preparation, not intramuscular", "Withhold anti-D because of the bleeding risk", "Give platelets first, then intramuscular anti-D in every case", "Oral anti-D tablets"],
 a: 1,
 r: ["Intramuscular injection risks haematoma in severe thrombocytopenia.", "Right: BSH guidance advises that women with bleeding disorders or severe thrombocytopenia should receive an anti-D preparation that can be given intravenously, or by the subcutaneous route, to avoid intramuscular haematoma. For intramuscular use in general, the deltoid is preferred because gluteal injections may only reach fat and be absorbed slowly. Large fetomaternal haemorrhages may also be treated with IV anti-D.", "Withholding anti-D risks alloimmunisation, with consequences for future pregnancies.", "Platelet transfusion is not needed just to give anti-D when an IV route is available.", "There is no oral form of anti-D."],
@@ -111,6 +122,7 @@ s: "نقص صفيحات شديد + حاجة لـAnti-D → مستحضر وريد
 },
 {
 q: "A 30-year-old RhD-positive woman had a negative red cell antibody screen at booking. She has had no transfusions or sensitising events. According to BSH guidance, when should her antibody screen be repeated?",
+qa: "امرأة عمرها 30 عاماً إيجابية RhD كان فحص أضداد الكريات الحمر لديها سلبياً في زيارة الحجز. لم تتلقَّ نقل دم ولم تتعرض لأحداث محسِّسة. حسب إرشادات BSH، متى يجب تكرار فحص الأضداد؟",
 o: ["No repeat is needed, as she is RhD positive", "At 28 weeks, as for all pregnant women", "Only if she has a sensitising event", "Monthly from 20 weeks", "Only at delivery"],
 a: 1,
 r: ["RhD-positive women can develop clinically significant non-D antibodies (such as anti-c or anti-K) later in pregnancy.", "Right: BSH guidance recommends a red cell antibody screen at booking and again at 28 weeks for all pregnant women, whatever their RhD type. This is because antibodies such as anti-c, anti-E or anti-K can appear during pregnancy and cause haemolytic disease of the fetus and newborn. Women with antibodies need more frequent monitoring.", "Sensitising events are not the only route to new antibodies.", "Monthly screening is only for women with clinically significant antibodies.", "Testing only at delivery misses the chance to monitor the fetus."],
@@ -121,6 +133,7 @@ s: "إيجابية RhD → تحري الأضداد عند الحجز وفي 28 �
 },
 {
 q: "A 26-year-old RhD-negative Jehovah's Witness with no antibodies is offered routine antenatal anti-D at 28 weeks. She says she refuses all blood. What is the most appropriate approach?",
+qa: "امرأة عمرها 26 عاماً سلبية RhD من شهود يهوه بلا أضداد يُعرض عليها anti-D الروتيني في الأسبوع 28. تقول إنها ترفض كل منتجات الدم. ما النهج الأنسب؟",
 o: ["Record that she refuses anti-D, as it is a blood product, without further discussion", "Explain it is a plasma fraction many accept; document her own decision", "Give anti-D anyway, as the fetus has rights", "Ask the hospital liaison committee to decide for her", "Give a reduced dose to minimise blood exposure"],
 a: 1,
 r: ["Assuming refusal without discussion may deny her a treatment she would accept.", "Right: Jehovah's Witnesses refuse whole blood and its main components (red cells, white cells, platelets and plasma). Fractions derived from plasma, such as anti-D immunoglobulin, albumin and clotting factors, are a matter of individual conscience, and many accept them. She should be given clear information about what anti-D is and why it is offered. Her decision should be respected and documented, and an advance decision or care plan agreed early in pregnancy.", "A competent adult may refuse treatment; the fetus has no separate legal rights in England before birth.", "The liaison committee can provide information and support, but the decision is hers.", "A reduced dose gives inadequate protection and does not address her beliefs."],
@@ -131,6 +144,7 @@ s: "شاهدة يهوه سلبية RhD → Anti-D مشتق مجزأ يقبله �
 },
 {
 q: "A woman with a monochorionic diamniotic twin pregnancy presents at 28+2 weeks with a tense, rapidly enlarging abdomen and breathlessness. Scan shows a deepest pool of 12 cm around twin A and 1.5 cm around twin B, with a visible bladder in twin B and normal Dopplers (TTTS stage I–II). What is the most appropriate management?",
+qa: "تراجع امرأة لديها حمل توأم أحادي المشيماء ثنائي السلى في الأسبوع 28+2 ببطن متوتر يتضخم بسرعة وضيق نفس. يُظهر التصوير أعمق جيب 12 سم حول التوأم A و1.5 سم حول التوأم B، مع مثانة مرئية لدى التوأم B ودوبلر طبيعي (متلازمة نقل الدم بين التوأمين من المرحلة I–II). ما التدبير الأنسب؟",
 o: ["Fetoscopic laser ablation is the standard treatment at this gestation", "Amnioreduction, steroids and close surveillance", "Immediate delivery without steroids", "Selective reduction of twin B", "Reassure and rescan in 2 weeks"],
 a: 1,
 r: ["Laser is mainly used at 16–26 weeks; beyond about 26–28 weeks it is technically harder and offered only in selected centres.", "Right: TTTS presenting late in the second or third trimester is usually managed with amnioreduction to relieve maternal symptoms and reduce the risk of preterm labour. Corticosteroids (and magnesium sulfate if birth is likely before 30 weeks) are given, with close monitoring. Delivery is planned according to progression and the fetal and maternal condition. Laser may be considered up to about 28 weeks in experienced centres.", "Delivery at 28 weeks without steroids increases neonatal morbidity.", "Selective reduction is not the usual approach for late TTTS with two viable twins.", "Two weeks is far too long with a symptomatic, progressing TTTS."],
@@ -141,6 +155,7 @@ s: "متلازمة نقل دم بين التوأمين في 28 أسبوعاً �
 },
 {
 q: "A fetus at 22 weeks with severe anti-D alloimmunisation has hydrops (ascites, skin oedema) and an MCA PSV of 1.9 MoM. Fetal blood sampling confirms a haemoglobin of 35 g/L. Which route of intrauterine transfusion is preferred?",
+qa: "جنين في الأسبوع 22 مع تمنيع anti-D شديد لديه استسقاء (حبن ووذمة جلدية) وMCA PSV بقيمة 1.9 MoM. يؤكد أخذ عينة دم جنينية خضاباً 35 g/L. أي طريق لنقل الدم داخل الرحم هو المفضل؟",
 o: ["Intraperitoneal transfusion, as it is technically easier", "Intravascular, into the umbilical vein", "Intracardiac transfusion", "Maternal plasma exchange alone", "Transfusion into the amniotic fluid"],
 a: 1,
 r: ["Intraperitoneal absorption is slow and unreliable, especially in a hydropic fetus with ascites.", "Right: intravascular transfusion into the umbilical vein, at the placental cord insertion or the intrahepatic portion, is the preferred route. It corrects anaemia directly and measurably, and has better survival than intraperitoneal transfusion, especially in hydrops, where absorption from the peritoneum is poor. Intraperitoneal transfusion may be combined or used when vascular access is not possible (for example very early in pregnancy). In severe anaemia, the haemoglobin is raised in stages to avoid volume overload.", "Intracardiac transfusion carries a high risk and is not the standard.", "Plasma exchange may delay severe disease early in pregnancy but does not treat fetal anaemia.", "Blood in the amniotic fluid does not reach the fetal circulation."],

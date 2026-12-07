@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-08", [
 {
 q: "A 32-year-old transgender man has taken testosterone for 6 years and has not had genital surgery. He is registered as male with his GP and has never been invited for cervical screening. He asks whether he needs it. What is the most appropriate advice?",
+qa: "رجل عابر جنسياً عمره 32 عاماً يتناول التستوستيرون منذ 6 سنوات ولم يُجرِ جراحة تناسلية. هو مسجل ذكراً لدى طبيبه العام ولم يُدعَ قط لمسح عنق الرحم. يسأل هل يحتاجه. ما النصيحة الأنسب؟",
 o: ["He is not eligible, as he is registered as male", "He is eligible because he has a cervix; offer screening", "Testosterone removes the risk of HPV-related cancer", "He needs annual colposcopy instead of screening", "Screening is only needed if he has receptive sex with cisgender men"],
 a: 1,
 r: ["Eligibility depends on having a cervix, not on the gender recorded.", "Right: trans men and non-binary people with a cervix aged 25–64 should be screened at the usual intervals. Those registered as male may not be invited automatically, so clinicians should offer it. Testosterone can cause atrophy, making examination uncomfortable and samples more often inadequate. A smaller speculum, a sensitive approach and sometimes a short course of vaginal oestrogen beforehand help. Self-sampling may be an option where available.", "Testosterone does not protect against HPV or cervical cancer.", "There is no indication for colposcopy without an abnormal result.", "HPV can be acquired through any sexual contact, and risk does not depend on the partner's gender."],
@@ -11,6 +12,7 @@ s: "رجل عابر لديه عنق رحم → مؤهل لتحري عنق الر
 },
 {
 q: "A 49-year-old completed pelvic chemoradiation for cervical cancer 10 months ago and is disease-free. She has watery, urgent diarrhoea four to six times a day, worse after fatty meals, with no blood. Stool cultures and coeliac serology are negative. What is the most likely cause and management?",
+qa: "امرأة عمرها 49 عاماً أكملت العلاج الكيميائي الشعاعي الحوضي لسرطان عنق الرحم قبل 10 أشهر وهي خالية من المرض. لديها إسهال مائي ملح أربع إلى ست مرات يومياً، يسوء بعد الوجبات الدسمة، بلا دم. مزارع البراز ومصليات الداء الزلاقي سلبية. ما السبب الأرجح والتدبير؟",
 o: ["Recurrent cervical cancer with bowel involvement; urgent PET-CT", "Bile acid malabsorption; SeHCAT or bile acid sequestrant", "Irritable bowel syndrome; reassurance only", "Clostridioides difficile; oral vancomycin", "Radiation proctitis; steroid enemas"],
 a: 1,
 r: ["Recurrence does not usually present with isolated watery diarrhoea; she needs investigation of the bowel cause first.", "Right: pelvic radiotherapy damages the terminal ileum, where bile acids are reabsorbed. Bile acids reaching the colon cause secretory diarrhoea, often urgent and worse after fatty meals. Bile acid malabsorption is common and under-recognised after pelvic radiation. It is confirmed with a SeHCAT scan (or a trial of treatment) and treated with a bile acid sequestrant such as colesevelam or colestyramine. A gastroenterology team experienced in pelvic radiation disease should be involved.", "Labelling post-radiation symptoms as IBS misses a treatable cause.", "There is no recent antibiotic use, and C. difficile testing is part of the work-up, not the presumed diagnosis.", "Proctitis usually causes bleeding, urgency and tenesmus rather than large-volume watery stools."],
@@ -21,6 +23,7 @@ s: "إسهال مائي مزمن بعد إشعاع حوضي → سوء امتص�
 },
 {
 q: "A 58-year-old has routine cervical screening. She is HPV-positive, and cytology reports '?glandular neoplasia of non-cervical (endometrial) type'. She has had no postmenopausal bleeding. What is the most appropriate next step?",
+qa: "امرأة عمرها 58 عاماً تُجري مسح عنق الرحم الروتيني. هي إيجابية لـ HPV، وتقرير الخلايا «?ورم غدي من نمط غير عنقي (بطاني رحمي)». لم يحدث لديها نزف بعد سن اليأس. ما الخطوة التالية الأنسب؟",
 o: ["Repeat HPV test in 12 months", "Urgent endometrial assessment with ultrasound and hysteroscopy", "Colposcopy alone; if it is normal, return her to routine recall", "LLETZ to exclude CGIN", "Reassure; these cells are normal after the menopause"],
 a: 1,
 r: ["Glandular neoplasia needs urgent assessment, not repeat testing.", "Right: in the NHS programme, '?glandular neoplasia of non-cervical type' suggests an endometrial (or other non-cervical) source. It needs urgent referral on a suspected cancer pathway for endometrial assessment: transvaginal ultrasound and hysteroscopy with biopsy, and further imaging if these are normal. '?Glandular neoplasia of endocervical type', by contrast, is referred for urgent colposcopy.", "Colposcopy assesses the cervix; it misses an endometrial or adnexal source.", "Excision targets cervical glandular disease, not an endometrial source.", "Abnormal glandular cells in a postmenopausal woman are never reassuring."],
@@ -31,6 +34,7 @@ s: "خلوية: أورام غدية غير عنقية (بطانية) → إحا�
 },
 {
 q: "A 44-year-old with HIV has had wide local excision of multifocal vulval HSIL (usual-type VIN). She now mentions perianal itching and occasional bleeding on wiping. What is the most appropriate next step?",
+qa: "امرأة عمرها 44 عاماً لديها HIV أُجري لها استئصال موضعي واسع لـ HSIL فرجية متعددة البؤر (VIN من النمط المعتاد). تذكر الآن حكة حول الشرج ونزفاً أحياناً عند المسح. ما الخطوة التالية الأنسب؟",
 o: ["Treat as haemorrhoids without examination", "Examine the anal canal and refer for high-resolution anoscopy", "Vulval surveillance only, as anal disease is unrelated to vulval HSIL", "Start topical steroid for perianal lichen simplex", "Repeat cervical screening only"],
 a: 1,
 r: ["Assuming haemorrhoids without examination risks missing anal HSIL or cancer.", "Right: HPV-related disease is often multizonal, affecting the cervix, vagina, vulva and anus. Women with vulval HSIL or cancer, especially if immunosuppressed (for example with HIV), have a much higher risk of anal HSIL and anal cancer. International (IANS) guidance recommends anal screening for them. Her anal symptoms need examination of the perianal area and anal canal and referral for high-resolution anoscopy with biopsy of abnormal areas.", "Anal and vulval HPV disease share the same cause.", "A steroid without diagnosis may mask neoplasia.", "Cervical screening does not assess the anus."],
@@ -41,6 +45,7 @@ s: "آفة فرجية عالية الدرجة + HIV + أعراض شرجية → 
 },
 {
 q: "A 30-year-old unmarried woman has never been sexually active and receives a cervical screening invitation. She is worried that speculum examination is not appropriate for her. What is the most appropriate advice?",
+qa: "امرأة عزباء عمرها 30 عاماً لم تمارس الجنس قط تلقت دعوة لمسح عنق الرحم. هي قلقة من أن الفحص بالمنظار المهبلي غير مناسب لها. ما النصيحة الأنسب؟",
 o: ["Screening is mandatory for all women aged 25–64", "Her risk is very low; she may make an informed choice to decline", "She should have colposcopy under anaesthesia instead", "She should have an HPV blood test instead", "Delay screening until she marries, then screen her annually thereafter"],
 a: 1,
 r: ["Screening is offered, not compulsory.", "Right: cervical cancer is almost always caused by HPV acquired through sexual contact. Someone who has never had any sexual contact has a very low (though not zero) risk. She can be given balanced information and choose to decline or opt out, and can rejoin later. If she does want screening, self-sampling (where available) or a small speculum with a sensitive approach can be used. Any symptoms, such as abnormal bleeding, should be assessed whatever her screening status.", "There is no indication for colposcopy under anaesthesia.", "No blood test replaces cervical HPV testing.", "Annual screening is not indicated after starting sexual activity; usual intervals apply."],
@@ -51,6 +56,7 @@ s: "لم تمارس الجنس قط → خطر منخفض جداً؛ يمكنه�
 },
 {
 q: "A 57-year-old had pelvic radiotherapy for cervical cancer 14 months ago. She now has intermittent bright red rectal bleeding mixed with stool and some urgency. What is the most appropriate approach?",
+qa: "امرأة عمرها 57 عاماً تلقت علاجاً شعاعياً حوضياً لسرطان عنق الرحم قبل 14 شهراً. لديها الآن نزف شرجي أحمر قانٍ متقطع ممزوج بالبراز مع بعض الإلحاح. ما النهج الأنسب؟",
 o: ["Treat as haemorrhoids with topical treatment; no investigation needed", "Endoscopy, avoiding biopsy of the anterior rectal wall", "Immediate abdominoperineal resection", "Long-term oral steroids", "Biopsy the anterior rectal wall at several sites"],
 a: 1,
 r: ["New rectal bleeding after pelvic radiation needs assessment; other causes, including cancer, must be excluded.", "Right: chronic radiation proctopathy causes bleeding from fragile mucosal telangiectasia, usually 6 months to several years after treatment. Endoscopy confirms it and excludes other causes such as cancer. Biopsy of the irradiated anterior rectal wall is avoided because it can cause a rectovaginal fistula. Treatment options include sucralfate enemas, argon plasma coagulation and hyperbaric oxygen, ideally led by a team experienced in pelvic radiation disease.", "Major surgery is for refractory complications such as stricture or fistula, not first-line.", "Steroids are not an effective treatment for chronic radiation proctopathy.", "Anterior wall biopsies in an irradiated field risk fistula."],
@@ -61,6 +67,7 @@ s: "نزف مستقيمي بعد إشعاع حوضي → تنظير، وتجنب
 },
 {
 q: "A 68-year-old in England has never had cervical screening. She stopped receiving invitations at 65 and now asks if she can still be tested. She has no symptoms. What is the correct advice?",
+qa: "امرأة عمرها 68 عاماً في إنجلترا لم تُجرِ مسح عنق الرحم قط. توقفت الدعوات عند سن 65 وتسأل الآن هل يمكن فحصها. لا أعراض لديها. ما النصيحة الصحيحة؟",
 o: ["No; screening ends at 64 for everyone", "Yes; women over 64 who have never been screened can request a test", "She needs annual tests until 75", "She should have a hysterectomy to remove the risk of cervical cancer", "Only if she is HPV-vaccinated"],
 a: 1,
 r: ["Routine invitations stop at 64, but never-screened women can still be tested.", "Right: in the NHS programme, women aged 65 or over who have never had a screening test, or who have not been screened since age 50, can ask for one. Those over 64 are otherwise invited only if a recent test was abnormal. A single HPV-negative result means no further screening is needed. Any symptoms, such as postmenopausal or postcoital bleeding, need clinical assessment rather than screening.", "There is no annual programme for older women.", "Prophylactic hysterectomy is not appropriate.", "Women of this age were not offered HPV vaccination, which does not determine eligibility."],
@@ -71,6 +78,7 @@ s: "فوق 64 ولم تُفحص قط → يمكنها طلب فحص HPV."
 },
 {
 q: "A 38-year-old in England was HPV-positive with negative cytology at three consecutive tests (baseline, 12 and 24 months) and was referred to colposcopy. Colposcopy is adequate, with a fully visible type 1 transformation zone and no abnormality. What is the recommended next step?",
+qa: "امرأة عمرها 38 عاماً في إنجلترا كانت إيجابية لـ HPV مع خلايا سلبية في ثلاثة فحوص متتالية (الأساسي، و12 و24 شهراً) وأُحيلت إلى التنظير المهبلي. التنظير كافٍ، مع منطقة تحول من النمط 1 مرئية بالكامل ولا شذوذ. ما الخطوة التالية الموصى بها؟",
 o: ["LLETZ, as HPV has persisted for 2 years", "Return to recall for an HPV test in 3 years", "Repeat colposcopy every 6 months until HPV clears", "Annual cytology for 10 years", "Hysterectomy"],
 a: 1,
 r: ["Treating without a lesion is overtreatment and raises preterm birth risk.", "Right: in the English programme, women referred with persistent high-risk HPV and negative cytology who have an adequate, normal colposcopy are returned to recall with an HPV test in 3 years. If a low-grade change is seen, it is managed according to the biopsy. Treatment is not given for HPV alone.", "Repeated colposcopy is not needed after a normal, adequate examination.", "Annual cytology is not part of HPV-primary screening.", "Hysterectomy is not indicated for HPV infection."],
@@ -81,6 +89,7 @@ s: "HPV مستمر + خلوية سلبية + تنظير طبيعي كافٍ → 
 },
 {
 q: "A 70-year-old has a 5-cm squamous carcinoma of the right labium majus, 3 cm from the midline, with 5-mm invasion. Groins are clinically and radiologically normal. She is fit for surgery. How should her groin nodes be managed?",
+qa: "امرأة عمرها 70 عاماً لديها سرطانة حرشفية بقطر 5 سم في الشفر الكبير الأيمن، على بعد 3 سم من الخط الناصف، بعمق غزو 5 مم. المغبنان طبيعيان سريرياً وشعاعياً. هي لائقة للجراحة. كيف تُدبَّر عقدها الإربية؟",
 o: ["Sentinel lymph node biopsy, as the groins are normal", "Inguinofemoral lymphadenectomy, as the tumour is 4 cm or larger", "No groin treatment, as the scans are normal", "Bilateral groin radiotherapy without surgery as the standard approach", "Pelvic lymphadenectomy"],
 a: 1,
 r: ["Sentinel node biopsy is validated for unifocal tumours under 4 cm with normal groins (GROINSS-V).", "Right: sentinel node biopsy is only recommended for unifocal vulval tumours smaller than 4 cm with clinically normal groins, because false negatives increase in larger tumours. With a 5-cm tumour and invasion over 1 mm, inguinofemoral lymphadenectomy is needed. For a lateral tumour, this is ipsilateral first, with the contralateral groin treated if ipsilateral nodes are positive.", "Imaging cannot exclude micrometastases; the groins must be assessed.", "Primary radiotherapy is an option for unfit women or very advanced disease, not the standard for a fit woman.", "Pelvic lymphadenectomy is not part of primary vulval cancer surgery."],
@@ -91,6 +100,7 @@ s: "سرطان فرج ≥4 سم → استئصال عقد أربية فخذية�
 },
 {
 q: "A 46-year-old finished chemoradiation and brachytherapy for stage IIB cervical cancer 6 months ago. A 3-month MRI or PET-CT showed complete response. She asks how she will be followed up and whether she needs regular smears. What does current guidance (ESGO) recommend?",
+qa: "امرأة عمرها 46 عاماً أنهت العلاج الكيميائي الشعاعي والمعالجة الكثبية لسرطان عنق رحم من المرحلة IIB قبل 6 أشهر. أظهر الرنين أو PET-CT بعد 3 أشهر استجابة تامة. تسأل كيف ستُتابع وهل تحتاج إلى لطاخات منتظمة. بماذا توصي الإرشادات الحالية (ESGO)؟",
 o: ["Cervical cytology every 3 months to detect recurrence", "Clinical review with imaging for symptoms; no routine cytology", "Routine PET-CT every 6 months for 5 years, even without symptoms", "Monthly CA-125 measurement", "No follow-up after a complete response"],
 a: 1,
 r: ["Cytology after radiotherapy is hard to interpret and does not improve the detection of recurrence.", "Right: after chemoradiation, follow-up is history and examination (including pelvic examination) every 3–6 months for 2 years, then every 6–12 months to 5 years. Imaging is used for symptoms or suspicious findings. Routine cytology is not recommended after radiotherapy because radiation changes make it unreliable. Follow-up also covers late effects, sexual health, vaginal dilators and psychosocial support.", "Routine scheduled PET-CT is not standard for all patients.", "CA-125 is not a marker for squamous cervical cancer.", "Follow-up is needed for recurrence and late effects."],
@@ -101,6 +111,7 @@ s: "متابعة بعد علاج كيميائي إشعاعي → فحص سرير
 },
 {
 q: "A 33-year-old who wants children has a cone biopsy showing stage IA1 squamous cervical cancer (depth 2 mm) with lymphovascular space invasion (LVSI). Margins are clear. According to ESGO (2023), what additional management is recommended?",
+qa: "امرأة عمرها 33 عاماً تريد أطفالاً تُظهر خزعة المخروط لديها سرطان عنق رحم حرشفياً من المرحلة IA1 (عمق 2 مم) مع غزو الحيز اللمفي الوعائي (LVSI). الحواف سليمة. حسب ESGO (2023)، أي تدبير إضافي يوصى به؟",
 o: ["No further treatment; the cone is sufficient", "Sentinel lymph node biopsy, keeping the cervix if nodes are negative", "Radical hysterectomy", "Chemoradiation", "Radical trachelectomy with pelvic lymphadenectomy to preserve fertility"],
 a: 1,
 r: ["Without LVSI a clear cone would be sufficient, but LVSI raises the risk of nodal spread.", "Right: for stage IA1 with LVSI, ESGO recommends a cone with clear margins plus pelvic lymph node assessment, preferably by sentinel node biopsy. If nodes are negative, fertility can be preserved without radical surgery to the cervix. Close follow-up is needed.", "Radical hysterectomy is overtreatment for IA1 and ends fertility.", "Chemoradiation is for locally advanced disease.", "Radical trachelectomy is not needed for IA1 disease with clear margins."],
@@ -111,6 +122,7 @@ s: "IA1 + LVSI → مخروط بحواف نظيفة + خزعة العقدة ال
 },
 {
 q: "On day 10 of weekly cisplatin chemoradiation for cervical cancer, a 42-year-old attends with a temperature of 38.4 °C and rigors. She looks unwell, with a pulse of 112. Her blood results, including neutrophil count, are pending. What is the most appropriate immediate action?",
+qa: "في اليوم 10 من العلاج الكيميائي الشعاعي بالسيسبلاتين الأسبوعي لسرطان عنق الرحم، تراجع امرأة عمرها 42 عاماً بحرارة 38.4 °م ونوافض. تبدو مريضة، ونبضها 112. نتائج دمها، ومنها تعداد العدلات، منتظرة. ما الإجراء الفوري الأنسب؟",
 o: ["Wait for the neutrophil count before deciding whether to give IV antibiotics", "IV piperacillin–tazobactam within 1 hour, without waiting for results", "Oral amoxicillin and review tomorrow", "Paracetamol and repeat temperature in 4 hours", "Give G-CSF alone"],
 a: 1,
 r: ["Waiting for results delays treatment; neutropenic sepsis can deteriorate rapidly.", "Right: NICE advises treating suspected neutropenic sepsis as a medical emergency. Empirical IV piperacillin–tazobactam (unless allergic or local policy differs) should be given within 1 hour of arrival, after cultures but without waiting for the neutrophil count. Antibiotics are reviewed once results and the clinical picture are known.", "Oral therapy is inappropriate for an unwell, febrile woman on chemotherapy.", "Treating the fever without assessment is dangerous.", "G-CSF is not a substitute for antibiotics and is not routinely needed."],
@@ -121,6 +133,7 @@ s: "حمى أثناء الكيميائي → بيبيراسيلين-تازوبا
 },
 {
 q: "A 61-year-old with recurrent squamous cervical cancer has 4 days of confusion, thirst, constipation and vomiting. Corrected calcium is 3.4 mmol/L, PTH is suppressed and eGFR is 48. Bone scan is negative. What is the most appropriate management?",
+qa: "امرأة عمرها 61 عاماً لديها سرطان عنق رحم حرشفي ناكس، ولديها منذ 4 أيام تخليط وعطش وإمساك وإقياء. الكالسيوم المصحح 3.4 mmol/L، وPTH مثبط، وeGFR بقيمة 48. مسح العظام سلبي. ما التدبير الأنسب؟",
 o: ["Oral calcium restriction only", "IV 0.9% saline, then an IV bisphosphonate (such as zoledronic acid)", "IV furosemide alone as first-line treatment to increase calcium excretion", "Urgent parathyroidectomy", "IV calcium gluconate"],
 a: 1,
 r: ["Dietary restriction does not treat malignant hypercalcaemia.", "Right: squamous cancers can secrete PTH-related peptide (humoral hypercalcaemia of malignancy), causing hypercalcaemia with a suppressed PTH even without bone metastases. Treatment is IV rehydration with 0.9% saline, then an IV bisphosphonate such as zoledronic acid (with the dose adjusted for kidney function), with monitoring of calcium and kidney function. Denosumab is an option for refractory cases. Ongoing management depends on treating the cancer and her goals of care.", "Loop diuretics are only used for fluid overload after rehydration, not as first-line treatment.", "With a suppressed PTH, this is not hyperparathyroidism.", "Giving calcium would worsen the hypercalcaemia."],
@@ -131,6 +144,7 @@ s: "سرطان حرشفي + تشوش + كالسيوم 3.4 + PTH مثبط → م�
 },
 {
 q: "A 52-year-old with an untreated, bleeding 5-cm cervical cancer (stage IIB) awaiting chemoradiation is diagnosed with a segmental pulmonary embolism. She is stable, with a haemoglobin of 98 g/L, ongoing moderate vaginal bleeding and normal kidney function. Which anticoagulant is most appropriate?",
+qa: "امرأة عمرها 52 عاماً لديها سرطان عنق رحم نازف غير معالج بقطر 5 سم (المرحلة IIB) تنتظر العلاج الكيميائي الشعاعي، شُخّص لديها انصمام رئوي قطعي. هي مستقرة، وخضابها 98 g/L، مع نزف مهبلي متوسط مستمر ووظائف كلى طبيعية. أي مضاد تخثر هو الأنسب؟",
 o: ["Apixaban, as DOACs are first-line for all cancer-associated VTE", "Low-molecular-weight heparin, given the bleeding tumour", "Warfarin", "No anticoagulation; insert an IVC filter in every case", "Thrombolysis"],
 a: 1,
 r: ["DOACs are often first-line for cancer-associated VTE, but they carry a higher bleeding risk with unresected tumours of the gastrointestinal and genitourinary tract.", "Right: NICE and international guidance support DOACs for many people with cancer-associated VTE. In women with an unresected, bleeding gynaecological or genitourinary tumour, low-molecular-weight heparin is generally preferred because trials showed more bleeding with DOACs in these tumours. LMWH is also easy to adjust or stop around procedures and can be quickly reversed in part. The bleeding is controlled with haemostatic measures such as vaginal packing or radiotherapy.", "Warfarin is less effective than LMWH in cancer and is hard to control with chemotherapy and poor nutrition.", "An IVC filter is only for those who cannot be anticoagulated; moderate bleeding alone is not a reason.", "Thrombolysis is for massive PE with haemodynamic compromise and is risky with a bleeding tumour."],
@@ -141,6 +155,7 @@ s: "انصمام رئوي + سرطان عنق نازف غير معالج → ه�
 },
 {
 q: "A 64-year-old who had a hysterectomy for fibroids 15 years ago has a 3-cm squamous carcinoma of the upper posterior vagina, invading the paravaginal tissue but not reaching the pelvic side wall (FIGO stage II). Nodes are negative on PET-CT. What is the most appropriate primary treatment?",
+qa: "امرأة عمرها 64 عاماً أُجري لها استئصال الرحم لأورام ليفية قبل 15 سنة لديها سرطانة حرشفية بقطر 3 سم في أعلى المهبل الخلفي، تغزو النسيج جانب المهبل لكنها لا تصل إلى جدار الحوض الجانبي (FIGO المرحلة II). العقد سلبية في PET-CT. ما العلاج الأولي الأنسب؟",
 o: ["Radical upper vaginectomy alone", "Chemoradiation with external beam and brachytherapy", "Chemotherapy alone", "Topical imiquimod", "Total pelvic exenteration with urinary and bowel diversion"],
 a: 1,
 r: ["Surgery alone is reserved for selected small stage I upper vaginal tumours, where clear margins can be achieved.", "Right: most primary vaginal cancers are treated with radiotherapy: external beam to the pelvis (and groins if the lower third is involved), plus brachytherapy, usually with concurrent cisplatin, extrapolated from cervical cancer. This gives good control while preserving the bladder and rectum. Primary vaginal cancer is rare, so metastasis from the cervix, vulva or endometrium must be excluded.", "Chemotherapy alone is palliative.", "Imiquimod is for intraepithelial disease (VaIN), not invasive cancer.", "Exenteration is reserved for central recurrence or selected stage IVA disease with fistula."],

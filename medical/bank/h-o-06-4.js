@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-06", [
 {
 q: "A woman at 36 weeks missed her RSV vaccination appointment at 28 weeks. She had the pertussis vaccine at 20 weeks. She asks whether it is too late to have the RSV vaccine. What is the most accurate advice?",
+qa: "امرأة في الأسبوع 36 فاتها موعد لقاح RSV في الأسبوع 28. تلقت لقاح الشاهوق في الأسبوع 20. تسأل هل فات الأوان لتلقي لقاح RSV. ما النصيحة الأدق؟",
 o: ["It is too late; the vaccine works only if given before 32 weeks", "Have it now; it works best ≥2 weeks before birth", "Wait and give the vaccine to the baby at 8 weeks instead", "It cannot be given within 4 weeks of the pertussis vaccine", "Have it only if the baby will be born in winter"],
 a: 1,
 r: ["In the UK it is offered from 28 weeks and can still be given later, up to birth.", "Right: the maternal RSV prefusion F vaccine works by transplacental transfer of antibody, protecting the baby for the first months of life (in the MATISSE trial, about 80% efficacy against severe RSV lower respiratory tract illness by 90 days). In the UK it is offered from 28 weeks of every pregnancy and can be given up to birth, but protection is best when given at least 2 weeks before delivery. It can be given at the same visit as pertussis, influenza or COVID-19 vaccines.", "The maternal vaccine is not given to infants; infant protection relies on maternal antibody or, in some programmes, a monoclonal antibody.", "There is no required interval between these inactivated vaccines.", "The UK programme is year-round, not seasonal."],
@@ -11,6 +12,7 @@ s: "لقاح RSV للحامل: من 28 أسبوعاً في كل حمل ويمك�
 },
 {
 q: "At 9 weeks, a woman who returned from Uganda 10 days ago has fever and headache. Blood film shows Plasmodium falciparum with 0.8% parasitaemia. She is alert, can take oral medicine, and has no features of severe malaria. What is the treatment recommended by WHO (2022)?",
+qa: "في الأسبوع 9، لدى امرأة عادت من أوغندا قبل 10 أيام حرارة وصداع. تُظهر لطاخة الدم Plasmodium falciparum بطفيليات 0.8%. هي يقظة، تستطيع تناول الدواء فموياً، ولا صفات ملاريا شديدة لديها. ما العلاج الذي توصي به WHO (2022)؟",
 o: ["Quinine with clindamycin for 7 days, as artemisinins are contraindicated in the first trimester", "Oral artemether–lumefantrine", "Chloroquine", "IV artesunate for every pregnant woman, whatever the severity", "Primaquine after the first-line drug to prevent relapse"],
 a: 1,
 r: ["This was the older recommendation; WHO changed it in 2022 because artemether–lumefantrine is at least as safe and more effective.", "Right: WHO (2022) recommends artemether–lumefantrine for uncomplicated falciparum malaria in the first trimester, as in the second and third trimesters, based on data showing no increase in miscarriage, stillbirth or malformations compared with quinine, and better efficacy and tolerance. Severe malaria at any gestation needs IV artesunate. Pregnant women with malaria should be admitted because of the risks of hypoglycaemia and rapid deterioration.", "Most falciparum malaria is chloroquine-resistant.", "IV artesunate is for severe malaria; this woman has uncomplicated disease.", "Primaquine is contraindicated in pregnancy (risk of haemolysis in a G6PD-deficient fetus) and is not needed for falciparum malaria."],
@@ -21,6 +23,7 @@ s: "ملاريا منجلية غير مختلطة في الثلث الأول: أ
 },
 {
 q: "A woman with HIV on tenofovir, emtricitabine and dolutegravir, with a viral load below 50 copies/mL for 3 years, has a positive pregnancy test at 6 weeks. She read about neural tube defects with dolutegravir and wants to stop it. What is the most appropriate advice?",
+qa: "امرأة لديها HIV على التينوفوفير والإمتريسيتابين والدولوتيغرافير، مع حمل فيروسي أقل من 50 نسخة/مل منذ 3 سنوات، لديها اختبار حمل إيجابي في الأسبوع 6. قرأت عن عيوب الأنبوب العصبي مع الدولوتيغرافير وتريد إيقافه. ما النصيحة الأنسب؟",
 o: ["Stop all ART until 12 weeks to protect the embryo", "Continue her current regimen, including dolutegravir", "Switch to efavirenz at once, as it has no NTD signal", "Switch dolutegravir to raltegravir, as dolutegravir is contraindicated until 12 weeks", "Stop dolutegravir"],
 a: 1,
 r: ["Stopping ART risks viral rebound and transmission to the baby.", "Right: the early neural tube defect signal with dolutegravir at conception (Tsepamo study, Botswana) became much smaller with more data, and the rate is now similar to other ART. BHIVA and WHO recommend dolutegravir-based regimens in pregnancy, and a woman who conceives with a suppressed viral load should continue her effective regimen. Folic acid should be taken. Changing a suppressive regimen in pregnancy risks viral rebound.", "Efavirenz is not a better option and switching a suppressive regimen risks rebound.", "Dolutegravir is not contraindicated in early pregnancy.", "Stopping risks loss of viral suppression."],
@@ -31,6 +34,7 @@ s: "حمل على الدولوتيغرافير مع حمل فيروسي مثبط
 },
 {
 q: "A woman at 14 weeks is HIV negative. Her husband was diagnosed with HIV last week, with a viral load of 45,000 copies/mL, and has just started ART. They do not use condoms. What is the most appropriate way to protect her and the baby?",
+qa: "امرأة في الأسبوع 14 سلبية لـ HIV. شُخّص زوجها بـ HIV الأسبوع الماضي، بحمل فيروسي 45,000 نسخة/مل، وبدأ العلاج للتو. لا يستخدمان الواقي. ما الطريقة الأنسب لحمايتها وحماية الطفل؟",
 o: ["Nothing until his viral load is measured again in 6 months", "Daily tenofovir/emtricitabine PrEP for her", "Start her on full three-drug ART now", "PrEP is contraindicated in pregnancy, so advise abstinence until birth", "Post-exposure prophylaxis after each act of sex"],
 a: 1,
 r: ["She is at high risk now; acute HIV in pregnancy carries a very high risk of transmission to the baby.", "Right: oral tenofovir/emtricitabine PrEP is recommended for HIV-negative women at substantial risk, including in pregnancy and breastfeeding, with no safety concerns for the fetus. She should continue it until her partner has had an undetectable viral load for at least 6 months (U=U), with repeat HIV testing during pregnancy (including in the third trimester) and condoms advised. Acute HIV infection in pregnancy leads to very high viral loads and a high risk of vertical transmission.", "Full ART is for treatment of HIV, not prevention in an HIV-negative woman.", "PrEP is safe in pregnancy and breastfeeding.", "Repeated PEP courses are not appropriate for ongoing exposure; PrEP is."],
@@ -41,6 +45,7 @@ s: "حامل سلبية HIV وزوجها مصاب غير مثبط: وقاية ق
 },
 {
 q: "A woman with no antenatal care arrives at 39 weeks in active labour, 7 cm dilated with intact membranes. A point-of-care HIV test is positive; confirmatory tests have been sent. What is the most appropriate immediate management?",
+qa: "امرأة بلا رعاية قبل الولادة تصل في الأسبوع 39 في مخاض نشط، بتوسع 7 سم وأغشية سليمة. اختبار HIV السريع إيجابي؛ وأُرسلت الفحوص التأكيدية. ما التدبير الفوري الأنسب؟",
 o: ["Wait for the confirmatory result before any treatment", "Immediate ART with IV zidovudine in labour", "Treat only the baby after birth", "Rupture the membranes to speed delivery", "Advise exclusive breastfeeding"],
 a: 1,
 r: ["A reactive point-of-care test in labour should be acted on at once; waiting loses the chance to reduce transmission.", "Right: BHIVA advises that a woman in labour with untreated HIV (or a reactive point-of-care test) starts ART at once, typically single-dose nevirapine with oral zidovudine, lamivudine and raltegravir (raltegravir crosses the placenta quickly), plus an IV zidovudine infusion for the duration of labour. Avoid unnecessary amniotomy, fetal blood sampling and scalp electrodes. Caesarean birth is considered depending on progress. The baby needs high-risk three-drug post-exposure prophylaxis, started as soon as possible, and formula feeding is advised.", "Infant-only prophylaxis is less effective than combined maternal and infant treatment.", "Amniotomy and other invasive procedures increase the baby's exposure.", "Breastfeeding is not advised with a high or unknown viral load."],
@@ -51,6 +56,7 @@ s: "فحص HIV سريع إيجابي في المخاض: علاج فوري ثلا
 },
 {
 q: "A woman with HIV on ART, with a viral load below 50 copies/mL at 36 weeks, has pre-labour rupture of membranes at 38+4 weeks. Liquor is clear, CTG is normal and she is apyrexial. What does BHIVA recommend?",
+qa: "امرأة لديها HIV على العلاج المضاد للفيروسات، بحمل فيروسي أقل من 50 نسخة/مل في الأسبوع 36، لديها تمزق أغشية قبل المخاض في الأسبوع 38+4. السائل صافٍ، وCTG طبيعي ولا حرارة لديها. بماذا توصي BHIVA؟",
 o: ["Immediate caesarean section because the membranes have ruptured", "Immediate induction of labour", "Expectant management for up to 96 hours", "IV zidovudine and caesarean section", "Wait 24 hours"],
 a: 1,
 r: ["With a suppressed viral load, ruptured membranes are not an indication for caesarean birth.", "Right: BHIVA advises that delivery is expedited after term pre-labour rupture of membranes in women with HIV. With a viral load below 50 copies/mL, immediate induction (or augmentation) is recommended, with a low threshold for treating intrapartum fever. If the viral load is 50–399 copies/mL, caesarean section is considered; at 400 copies/mL or above, caesarean section is recommended.", "Prolonged expectant management is not advised in HIV.", "IV zidovudine and caesarean are for a detectable viral load, not below 50 copies/mL.", "Waiting 24 hours delays birth unnecessarily."],
@@ -61,6 +67,7 @@ s: "تمزق أغشية قبل المخاض في تمام الحمل مع HIV م
 },
 {
 q: "A non-immune woman at 30 weeks developed chickenpox 3 days ago. She now has a cough, breathlessness, a respiratory rate of 28/min and oxygen saturation of 91% on air. Chest X-ray shows bilateral nodular infiltrates. What is the most appropriate management?",
+qa: "امرأة غير منيعة في الأسبوع 30 أصيبت بجدري الماء قبل 3 أيام. لديها الآن سعال وضيق نفس ومعدل تنفس 28/دقيقة وإشباع أكسجين 91% على هواء الغرفة. تُظهر صورة الصدر ارتشاحات عقيدية ثنائية. ما التدبير الأنسب؟",
 o: ["Oral aciclovir at home with review in 48 hours", "Admit; IV aciclovir and critical care input", "Varicella-zoster immunoglobulin", "Immediate caesarean section to improve ventilation", "Steroids"],
 a: 1,
 r: ["Varicella pneumonia is life-threatening and needs hospital treatment.", "Right: varicella pneumonia is more common and more severe in pregnancy (especially later in pregnancy and in smokers). RCOG Green-top 13 advises admission to hospital, IV aciclovir, a multidisciplinary team (obstetrician, physician or infectious diseases specialist, virologist, neonatologist) and early involvement of critical care. Delivery is not routinely needed and may worsen her condition; it is considered for obstetric reasons or if ventilation is compromised.", "VZIG has no role once chickenpox has developed.", "Delivery is not routinely indicated and adds risk; it is only for obstetric reasons or failing ventilation.", "Steroids are not the treatment."],
@@ -71,6 +78,7 @@ s: "التهاب رئة حماقي في الحمل: إدخال وأسيكلوف�
 },
 {
 q: "At 33 weeks, during the influenza season, a woman has had fever, myalgia and cough for 4 days. Oxygen saturation is 93% on air and chest X-ray shows right lower lobe consolidation. A nasopharyngeal PCR is positive for influenza A. What is the most appropriate treatment?",
+qa: "في الأسبوع 33، خلال موسم الإنفلونزا، لدى امرأة حرارة وألم عضلي وسعال منذ 4 أيام. إشباع الأكسجين 93% على هواء الغرفة وتُظهر صورة الصدر تكثفاً في الفص السفلي الأيمن. PCR الأنفي البلعومي إيجابي للإنفلونزا A. ما العلاج الأنسب؟",
 o: ["No antiviral, as it is more than 48 hours since symptoms began", "Oseltamivir now, plus antibiotics", "Zanamivir by inhaler only", "Antibiotics alone", "Amantadine"],
 a: 1,
 r: ["Pregnant women are a high-risk group; with severe or complicated influenza, antivirals are given whatever the time since onset.", "Right: pregnant women have higher rates of severe influenza, ICU admission and death, especially in the third trimester. Oseltamivir is recommended for pregnant women with influenza and, in complicated illness or pneumonia, should be started even after 48 hours. Consolidation suggests secondary bacterial pneumonia (often Staphylococcus aureus or pneumococcus), so antibiotics are added. Influenza vaccination is advised in any trimester.", "Inhaled zanamivir is not suitable for severe illness with pneumonia.", "Antibiotics alone do not treat the influenza.", "Amantadine is not used; influenza A is often resistant."],
@@ -81,6 +89,7 @@ s: "إنفلونزا مختلطة في الحمل: أوسيلتاميفير حت
 },
 {
 q: "At 16 weeks, a woman's routine midstream urine grows group B streptococcus at more than 10⁵ CFU/mL. She has no urinary symptoms. According to RCOG Green-top 36, what is the correct management?",
+qa: "في الأسبوع 16، نمت في عينة البول الوسطي الروتينية لامرأة مكورات عقدية من المجموعة B بأكثر من 10⁵ CFU/mL. لا أعراض بولية لديها. حسب RCOG Green-top 36، ما التدبير الصحيح؟",
 o: ["No treatment, as this is colonisation", "Treat now and offer antibiotics in labour", "Treat now; swab at 35–37 weeks decides IAP", "Continuous antibiotics from now until birth", "Treat only if symptoms develop, and give intrapartum antibiotics only if a later swab is positive"],
 a: 1,
 r: ["GBS bacteriuria needs treatment and marks heavy colonisation.", "Right: RCOG advises that GBS urinary infection or bacteriuria (more than 10⁵ CFU/mL) is treated at diagnosis and that intrapartum antibiotic prophylaxis is offered, because GBS in the urine indicates heavy colonisation and a higher risk of early-onset neonatal GBS disease. Further swabs to decide on IAP are not needed. Benzylpenicillin is the drug of choice in labour.", "A later swab is not needed; IAP is offered anyway.", "Continuous antibiotics do not eradicate GBS and are not advised.", "Asymptomatic bacteriuria in pregnancy should be treated, and IAP is offered whatever the later swab shows."],
@@ -91,6 +100,7 @@ s: "بيلة بالعقدية B في الحمل: عالج عند التشخيص 
 },
 {
 q: "A woman was diagnosed with early latent syphilis at 37 weeks (RPR 1:32) and received one dose of benzathine penicillin G 2.4 MU IM. She gave birth at 39 weeks. The baby is well on examination; the baby's RPR is 1:8 and the mother's is now 1:16. What is the most appropriate management of the baby?",
+qa: "شُخّص لدى امرأة زهري كامن مبكر في الأسبوع 37 (RPR 1:32) وتلقت جرعة واحدة من البنزاثين بنسلين G بمقدار 2.4 MU عضلياً. وَلدت في الأسبوع 39. الطفل بحالة جيدة في الفحص؛ RPR لدى الطفل 1:8 ولدى الأم الآن 1:16. ما التدبير الأنسب للطفل؟",
 o: ["No treatment, since the baby's RPR is lower than the mother's", "Treat the baby: maternal treatment was <4 weeks before birth", "Repeat the RPR at 18 months before deciding", "A single dose of oral amoxicillin", "Treat only if the baby develops a rash"],
 a: 1,
 r: ["A lower infant titre does not exclude congenital infection when maternal treatment was too late.", "Right: maternal treatment is considered adequate to prevent congenital syphilis only if a penicillin regimen was completed more than 4 weeks before delivery. Here it was 2 weeks, so the baby should be treated (usually 10 days of IV benzylpenicillin) and followed up with serology until it becomes negative. A baby whose RPR is fourfold or more above the mother's, or who has clinical signs, also needs treatment.", "Waiting 18 months risks untreated congenital syphilis.", "Oral amoxicillin is not an adequate treatment for congenital syphilis.", "Many infected babies are well at birth and develop signs later."],
@@ -101,6 +111,7 @@ s: "زهري عولجت أمه قبل الولادة بأقل من 4 أسابي�
 },
 {
 q: "At 11 weeks, a woman's booking serology (done at her request) shows Toxoplasma IgG positive and IgM positive. IgG avidity is high. She has no symptoms and her pregnancy is dated by a 7-week scan. What is the correct interpretation?",
+qa: "في الأسبوع 11، تُظهر مصليات الحجز لامرأة (أُجريت بطلبها) IgG إيجابياً وIgM إيجابياً للمقوسات. شراهة IgG مرتفعة. لا أعراض لديها وحُدد عمر حملها بتصوير في الأسبوع 7. ما التفسير الصحيح؟",
 o: ["Acute infection in pregnancy; start spiramycin and plan amniocentesis", "Infection before conception; no treatment needed", "IgM positivity alone proves infection in the last month", "Repeat IgM monthly and treat while it stays positive", "Start pyrimethamine and sulfadiazine at once"],
 a: 1,
 r: ["High avidity excludes infection in the previous few months, so the infection did not occur in this pregnancy.", "Right: IgM can persist for months to years after toxoplasma infection, so a positive IgM does not prove recent infection. High IgG avidity indicates that infection occurred more than about 3–5 months earlier (depending on the assay). At 11 weeks (about 9 weeks after conception), this means infection before conception, with negligible risk to the fetus in an immunocompetent woman. No treatment or amniocentesis is needed.", "IgM persists long after infection and is not proof of recent infection.", "Persistent IgM is common and is not a reason for treatment.", "Pyrimethamine–sulfadiazine is for confirmed fetal infection, and pyrimethamine is avoided in the first trimester."],
@@ -111,6 +122,7 @@ s: "مقوسات IgG وIgM إيجابيان مع شراهة عالية في ال
 },
 {
 q: "A 30-year-old received MMR vaccine at a pre-pregnancy visit and was advised to avoid pregnancy for 1 month. Her last period was 8 days before vaccination, and she is now 6 weeks pregnant. She is very anxious. What is the most appropriate advice?",
+qa: "امرأة عمرها 30 عاماً تلقت لقاح MMR في زيارة ما قبل الحمل ونُصحت بتجنب الحمل لمدة شهر. كانت آخر دورة قبل 8 أيام من التلقيح، وهي الآن حامل في الأسبوع 6. هي قلقة جداً. ما النصيحة الأنسب؟",
 o: ["Termination is recommended because of the rubella vaccine strain", "Reassure: no congenital rubella from the vaccine has been reported", "Give human normal immunoglobulin now to neutralise the vaccine virus", "Arrange amniocentesis at 16 weeks for rubella PCR", "Check rubella IgM monthly"],
 a: 1,
 r: ["Inadvertent MMR vaccination in pregnancy is not an indication for termination.", "Right: MMR is a live vaccine and is avoided in pregnancy as a precaution, but in hundreds of women vaccinated in early pregnancy no case of congenital rubella syndrome caused by the vaccine strain has been reported; the theoretical risk is very small. The UK Green Book states that inadvertent vaccination is not an indication for termination. She should be reassured and the exposure reported. Routine antenatal care continues.", "Immunoglobulin has no role after vaccination.", "Invasive testing is not indicated for vaccine exposure.", "Serial IgM tests would be expected to be positive after vaccination and would cause needless anxiety."],
@@ -121,6 +133,7 @@ s: "لقاح MMR غير مقصود في بداية الحمل: طمأنة؛ لم
 },
 {
 q: "At 24 weeks, a woman who returned from Pakistan 12 days ago has fever of 39 °C, headache, abdominal pain and a relative bradycardia. Blood cultures grow Salmonella Typhi resistant to ciprofloxacin, ceftriaxone and co-trimoxazole, and sensitive to azithromycin and meropenem. She is stable and can take oral medicine. What is the most appropriate treatment?",
+qa: "في الأسبوع 24، لدى امرأة عادت من باكستان قبل 12 يوماً حرارة 39 °م وصداع وألم بطني وبطء قلب نسبي. تنمو في مزارع الدم Salmonella Typhi مقاومة للسيبروفلوكساسين والسيفترياكسون والكوتريموكسازول، وحساسة للأزيثرومايسين والميروبينيم. هي مستقرة وتستطيع تناول الدواء فموياً. ما العلاج الأنسب؟",
 o: ["Ciprofloxacin", "Oral azithromycin", "IV ceftriaxone, as it is the standard treatment in pregnancy", "Chloramphenicol", "Co-trimoxazole for 14 days, which is safe after the first trimester"],
 a: 1,
 r: ["Fluoroquinolones are usually avoided in pregnancy, and this isolate is resistant.", "Right: extensively drug-resistant (XDR) typhoid, common in Pakistan, is resistant to fluoroquinolones and third-generation cephalosporins. For uncomplicated disease, oral azithromycin is used and is safe in pregnancy; severe or complicated disease needs IV meropenem (sometimes with azithromycin). Typhoid in pregnancy increases the risk of miscarriage, preterm birth and fetal infection, so treatment should be prompt and guided by sensitivities.", "Ceftriaxone is usually the empirical choice, but this XDR isolate is resistant.", "Chloramphenicol can cause grey baby syndrome near term and marrow suppression.", "The isolate is resistant, and co-trimoxazole is a folate antagonist."],
@@ -131,6 +144,7 @@ s: "تيفوئيد شديد المقاومة في الحمل: أزيثروماي
 },
 {
 q: "A woman at 20 weeks must travel urgently to care for a relative in a region with an active yellow fever outbreak; she cannot postpone the trip. She has never had yellow fever vaccine. What is the most appropriate advice?",
+qa: "امرأة في الأسبوع 20 مضطرة للسفر عاجلاً لرعاية قريب في منطقة فيها تفشٍّ نشط للحمى الصفراء؛ ولا تستطيع تأجيل الرحلة. لم تتلقَّ لقاح الحمى الصفراء قط. ما النصيحة الأنسب؟",
 o: ["Live vaccines are never given in pregnancy; issue an exemption letter and travel unvaccinated", "Give the yellow fever vaccine, as the risk justifies it", "Give human normal immunoglobulin instead of the vaccine", "Take doxycycline prophylaxis against yellow fever", "Delay the vaccine until after the trip"],
 a: 1,
 r: ["An exemption letter avoids a certificate problem but leaves her unprotected in an outbreak with high mortality.", "Right: yellow fever vaccine is live and is usually avoided in pregnancy, but it may be given when travel to a high-risk area is unavoidable and the risk of infection outweighs the small theoretical risk of the vaccine. Yellow fever carries a high mortality. She also needs strict mosquito bite avoidance (DEET is safe in pregnancy). If the risk is low, an exemption letter is issued instead. Vaccine virus can pass in breast milk, so vaccination is avoided while breastfeeding a baby under 6 months unless the risk is high.", "Immunoglobulin does not protect against yellow fever.", "Doxycycline does not prevent yellow fever (a viral infection) and is avoided in pregnancy.", "A vaccine given after the trip gives no protection during it."],
@@ -141,6 +155,7 @@ s: "سفر لا مفر منه إلى فاشية حمى صفراء في الحم�
 },
 {
 q: "A varicella-non-immune woman at 18 weeks spent an evening with her father, who has shingles of the T8 dermatome on his trunk, fully covered by clothing. He is otherwise healthy and not immunosuppressed. She is well. What is the most appropriate advice?",
+qa: "امرأة غير منيعة لجدري الماء في الأسبوع 18 أمضت أمسية مع والدها المصاب بالحلأ النطاقي في الجلدة T8 على جذعه، مغطى تماماً بالملابس. هو سليم عدا ذلك وغير مثبط المناعة. هي بحالة جيدة. ما النصيحة الأنسب؟",
 o: ["Varicella-zoster immunoglobulin within 10 days", "Not a significant exposure; no prophylaxis", "Oral aciclovir from day 7 to day 14", "Varicella vaccine within 5 days of the contact", "Admit for IV aciclovir"],
 a: 1,
 r: ["Prophylaxis is reserved for significant exposures.", "Right: localised shingles in an immunocompetent person, with the lesions covered, carries a very low risk of transmission and is not a significant exposure. A significant exposure to zoster is contact with disseminated zoster, exposed lesions (for example, ophthalmic zoster) or zoster in an immunosuppressed person. She should be advised to report any rash, and to avoid contact with uncovered lesions. Varicella vaccination is offered after birth.", "Oral antiviral prophylaxis is for significant exposures only.", "Varicella vaccine is live and is contraindicated in pregnancy.", "She is well and has not been significantly exposed."],

@@ -31,6 +31,8 @@ for (const q of B.questions) {
   for (const k of ["r", "ra"]) if (!Array.isArray(q[k]) || q[k].length !== 5 || q[k].some((x) => !x || typeof x !== "string")) bad(k + " needs 5 reasons");
   for (const k of ["x", "xa", "s"]) if (typeof q[k] !== "string" || q[k].length < 10) bad(k + " missing");
   if (q.ra && q.ra.some((x) => !AR.test(x))) bad("ra not Arabic");
+  const isHard = (B.chapters.find((c) => c.id === q.ch) || {}).src === "HARD";
+  if (isHard && (typeof q.qa !== "string" || !AR.test(q.qa))) bad("qa (the question in Arabic) missing");
   if (!AR.test(q.xa || "") || !AR.test(q.s || "")) bad("xa or s not Arabic");
   const key = (q.q || "").toLowerCase().replace(/\W+/g, " ").trim();
   if (stems.has(key)) bad("same question as " + stems.get(key));

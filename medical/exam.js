@@ -5,8 +5,9 @@
 // student chooses the number of questions (20–150, default 50) and the pass
 // mark (40–80%, default 60%); the time is 1.5 minutes a question, as in the
 // real exam (120 questions in 180 minutes). Unlike the real exam it teaches:
-// each answer is checked once, then the explanation is shown in English and
-// Arabic, and the student can only go on to the next question.
+// each answer is checked once, then the Arabic translation of the question
+// and the explanation in English and Arabic are shown, and the student can
+// only go on to the next question.
 // The questions are in bank/*.js (bank/chapters.js lists the chapters).
 (() => {
   const N_MIN = 20, N_MAX = 150, N_DEFAULT = 50;
@@ -144,7 +145,7 @@
           <li>Time: <b>${MIN_PER_Q}</b> minutes a question, as in the real exam (120 questions in 180 minutes)</li>
           <li><b>5</b> options, one best answer</li>
           <li>You choose the pass mark: <b>${PASS_CHOICES[0]}–${PASS_CHOICES[PASS_CHOICES.length - 1]}%</b> (default ${PASS_DEFAULT}%)</li>
-          <li>One try per question: choose, press <b>Check answer</b>, read the explanation, go on. You cannot go back.</li>
+          <li>One try per question: choose, press <b>Check answer</b>, read the Arabic translation of the question and the explanation, go on. You cannot go back.</li>
         </ul>
         <div class="mx-ar" dir="rtl" lang="ar">
           <ul class="mx-facts">
@@ -152,7 +153,7 @@
             <li>الوقت: <b>${MIN_PER_Q}</b> دقيقة لكل سؤال، كما في الامتحان الحقيقي (120 سؤالاً في 180 دقيقة)</li>
             <li><b>5</b> خيارات، إجابة واحدة هي الأفضل</li>
             <li>تختار علامة النجاح: من <b>${PASS_CHOICES[0]}%</b> إلى <b>${PASS_CHOICES[PASS_CHOICES.length - 1]}%</b> (الافتراضي ${PASS_DEFAULT}%)</li>
-            <li>محاولة واحدة لكل سؤال: اختر الإجابة، ثم اضغط <b>Check answer</b>، فيظهر الشرح بالإنجليزية والعربية، ثم انتقل إلى السؤال التالي. لا يمكن الرجوع إلى سؤال سابق.</li>
+            <li>محاولة واحدة لكل سؤال: اختر الإجابة، ثم اضغط <b>Check answer</b>، فتظهر ترجمة السؤال بالعربية والشرح بالإنجليزية والعربية، ثم انتقل إلى السؤال التالي. لا يمكن الرجوع إلى سؤال سابق.</li>
           </ul>
         </div>
         <div class="mx-actions">
@@ -261,6 +262,10 @@
     return `<button class="${cls}" data-oi="${oi}"${checked ? " disabled" : ""}><span class="mx-letter">${LETTERS[k]}</span><span class="mx-otext">${esc(q.o[oi])}</span></button>${why}`;
   }).join("");
 
+  // The Arabic translation of the question is shown only after the answer is
+  // checked: the real exam is in English only.
+  const stemArHtml = (q) => q.qa ? `<div class="mx-stem-ar" dir="rtl" lang="ar"><h4>ترجمة السؤال</h4><p>${esc(q.qa)}</p></div>` : "";
+
   const explanationHtml = (q, it) => {
     const c = chapter(q.ch);
     const right = it.chosen === q.a;
@@ -298,6 +303,7 @@
       <div class="mx-dots">${dots}</div>
       <section class="mx-card mx-q">
         <p class="mx-stem">${esc(q.q)}</p>
+        ${checked ? stemArHtml(q) : ""}
         <div class="mx-opts">${optionsHtml(q, it, checked)}</div>
         ${checked ? explanationHtml(q, it) : ""}
         <div class="mx-actions">
@@ -395,6 +401,7 @@
           <details class="mx-rev ${i.ok ? "mx-rev-ok" : "mx-rev-bad"}">
             <summary>${i.ok ? "✓" : "✗"} ${n + 1}. ${esc(i.q.q.length > 140 ? i.q.q.slice(0, 140) + "…" : i.q.q)}</summary>
             <p class="mx-stem">${esc(i.q.q)}</p>
+            ${stemArHtml(i.q)}
             <div class="mx-opts">${optionsHtml(i.q, Object.assign({}, i.x, { chosen: i.x.checked ? i.x.chosen : null }), true)}</div>
             ${explanationHtml(i.q, Object.assign({}, i.x, { chosen: i.x.checked ? i.x.chosen : null }))}
           </details>`).join("")}</div>

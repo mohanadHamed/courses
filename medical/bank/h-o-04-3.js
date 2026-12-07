@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-04", [
 {
 q: "Four women have a 75-g OGTT at 26 weeks. Which result meets the NICE NG3 diagnostic criteria for gestational diabetes?",
+qa: "أجرت أربع نساء اختبار تحمل غلوكوز فموي بـ 75 غ في الأسبوع 26. أي نتيجة تحقق معايير NICE NG3 لتشخيص سكري الحمل؟",
 o: ["Fasting 5.2 mmol/L; 2-hour 7.5 mmol/L", "Fasting 5.4 mmol/L; 2-hour 7.9 mmol/L", "Fasting 5.0 mmol/L; 1-hour 10.3 mmol/L; 2-hour 7.6 mmol/L", "Fasting 5.5 mmol/L; 2-hour 7.7 mmol/L", "Fasting 4.8 mmol/L; 2-hour 8.4 mmol/L at 30 minutes"],
 a: 1,
 r: ["A fasting glucose of 5.2 meets IADPSG (5.1) but not NICE (5.6) criteria, and the 2-hour value is below 7.8.", "Right: NICE diagnoses gestational diabetes when fasting plasma glucose is 5.6 mmol/L or more, or the 2-hour value is 7.8 mmol/L or more ('5-6-7-8'). Here the 2-hour value of 7.9 meets the criterion. IADPSG/WHO criteria use lower fasting (5.1) and a 1-hour value (10.0), and diagnose more women.", "A 1-hour value is used in IADPSG criteria but not by NICE.", "Neither value reaches the NICE thresholds.", "A 30-minute value is not part of the diagnostic test."],
@@ -11,6 +12,7 @@ s: "NICE: سكري حمل إذا الصائم ≥5.6 أو الساعتين ≥7.
 },
 {
 q: "A woman with gestational diabetes on metformin asks what capillary glucose targets NICE recommends. Which set is correct?",
+qa: "امرأة لديها سكري حمل على الميتفورمين تسأل عن أهداف السكر الشعري التي توصي بها NICE. أي مجموعة صحيحة؟",
 o: ["Fasting below 6.0; 1 hour after meals below 9.0 mmol/L", "Fasting 5.3; 1-hour 7.8 or 2-hour 6.4", "Fasting below 4.0; 2 hours after meals below 5.0 mmol/L", "Fasting below 7.0; 2 hours after meals below 8.5 mmol/L", "HbA1c below 48 mmol/mol is the only target needed"],
 a: 1,
 r: ["These are too permissive.", "Right: NICE NG3 targets are fasting 5.3 mmol/L, 1 hour after meals 7.8 mmol/L, or 2 hours after meals 6.4 mmol/L, keeping glucose above 4.0 mmol/L in women on insulin or glibenclamide. Women with pre-existing diabetes use the same targets, with CGM targets for type 1 diabetes.", "Fasting below 4.0 would mean hypoglycaemia.", "These are too high.", "HbA1c is not used to monitor GDM."],
@@ -21,6 +23,7 @@ s: "أهداف NICE: صائم 5.3، بعد ساعة 7.8، بعد ساعتين 6.
 },
 {
 q: "A woman with gestational diabetes does not meet glucose targets on metformin and declines insulin after full discussion. What does NICE NG3 suggest?",
+qa: "امرأة لديها سكري حمل لا تحقق أهداف السكر على الميتفورمين وترفض الأنسولين بعد نقاش كامل. ماذا تقترح NICE NG3؟",
 o: ["Add an SGLT2 inhibitor", "Consider glibenclamide", "Double the metformin dose above the licensed maximum", "Insulin is the only option; no alternative should be offered", "Add a GLP-1 receptor agonist"],
 a: 1,
 r: ["SGLT2 inhibitors are not used in pregnancy.", "Right: NICE advises considering glibenclamide for women with gestational diabetes whose targets are not met with metformin but who decline insulin, or who cannot tolerate metformin. Women should be warned about hypoglycaemia, and neonatal hypoglycaemia and macrosomia may be more frequent than with insulin.", "Metformin should not exceed the maximum dose.", "Women should be offered alternatives if they decline insulin.", "GLP-1 agonists are not used in pregnancy."],
@@ -31,6 +34,7 @@ s: "سكري حمل لم ينضبط بالميتفورمين وترفض الإن
 },
 {
 q: "A woman with risk factors has an OGTT at 14 weeks meeting WHO criteria for gestational diabetes. Her glucose values are in the higher diagnostic band. What did the TOBOGM trial show about treating GDM diagnosed before 20 weeks?",
+qa: "امرأة لديها عوامل خطورة أجرت اختبار تحمل غلوكوز في الأسبوع 14 يحقق معايير WHO لسكري الحمل. قيم سكرها في النطاق التشخيصي الأعلى. ماذا أظهرت تجربة TOBOGM بشأن علاج سكري الحمل المشخص قبل الأسبوع 20؟",
 o: ["Early treatment increased neonatal hypoglycaemia and SGA", "Early treatment modestly reduced adverse neonatal outcomes", "Early treatment had no effect, so testing should wait until 24–28 weeks", "Early treatment reduced caesarean birth by half", "Early treatment increased stillbirth"],
 a: 1,
 r: ["No increase in harm was found.", "Right: TOBOGM (NEJM 2023) randomised women diagnosed with GDM before 20 weeks to immediate or deferred treatment. Immediate treatment modestly reduced a composite of adverse neonatal outcomes (mainly respiratory distress), with greater benefit in women with higher glucose values. It did not significantly change pregnancy-related hypertension or neonatal lean body mass.", "There was a benefit in the composite outcome.", "Caesarean rates were not halved.", "Stillbirth was not increased."],
@@ -41,6 +45,7 @@ s: "TOBOGM: علاج سكري الحمل المشخص قبل 20 أسبوعاً �
 },
 {
 q: "A woman with type 1 diabetes at 12 weeks has had two mild hypoglycaemic episodes this week. She drives to work. What advice reflects DVLA guidance?",
+qa: "امرأة لديها سكري نوع 1 في الأسبوع 12 أصيبت بنوبتي نقص سكر خفيفتين هذا الأسبوع. تقود السيارة إلى عملها. أي نصيحة تعكس إرشادات DVLA؟",
 o: ["She can drive if her glucose was above 4.0 mmol/L at breakfast", "Check within 2 hours before and every 2 hours; drive only if above 5.0", "Pregnancy is a reason to stop driving until birth", "She need not check if she uses CGM, regardless of alerts", "Hypoglycaemia in pregnancy must be reported only if it occurs while driving"],
 a: 1,
 r: ["A morning reading does not cover later driving.", "Right: drivers on insulin should check glucose no more than 2 hours before driving and every 2 hours while driving, and drive only if glucose is above 5.0 mmol/L ('five to drive'). If it is 4.0–5.0 they should eat before driving; below 4.0 they must not drive and should wait 45 minutes after it has been corrected. Pregnancy increases hypoglycaemia risk, especially in the first trimester, so carrying glucose and glucagon is advised.", "Pregnancy alone is not a reason to stop driving.", "CGM can be used, but a finger-prick check is needed if glucose is 4.0 or lower or symptoms occur.", "Severe hypoglycaemia while awake must be reported to the DVLA regardless of when it occurs."],
@@ -51,6 +56,7 @@ s: "قيادة مع الإنسولين → افحصي خلال ساعتين قب
 },
 {
 q: "A woman with type 1 diabetes planning pregnancy has an HbA1c of 61 mmol/mol on multiple daily injections and CGM. What technology does NICE recommend offering?",
+qa: "امرأة لديها سكري نوع 1 تخطط للحمل HbA1c لديها 61 mmol/mol على حقن يومية متعددة ومراقبة مستمرة للغلوكوز. أي تقنية توصي NICE بعرضها؟",
 o: ["Insulin pump without sensor integration only after pregnancy", "Hybrid closed-loop system", "Switch from CGM back to finger-prick monitoring", "Inhaled insulin", "No change, as technology has no proven benefit in pregnancy"],
 a: 1,
 r: ["A standalone pump is not the recommended option here.", "Right: NICE TA943 recommends hybrid closed-loop systems for people with type 1 diabetes, including those who are pregnant or planning pregnancy. In AiDAPT, closed-loop therapy in pregnancy increased time in the target range (3.5–7.8 mmol/L) by about 10 percentage points compared with standard care, without more hypoglycaemia.", "CGM is recommended for all pregnant women with type 1 diabetes.", "Inhaled insulin is not used in pregnancy.", "Technology has proven glycaemic benefit."],
@@ -61,6 +67,7 @@ s: "سكري نوع أول وحمل/تخطيط → عرض الحلقة المغ�
 },
 {
 q: "At 10 weeks, a woman has a TSH of 1.8 mU/L (normal) and a free T4 just below the trimester-specific reference range. TPO antibodies are negative. What is the most appropriate management?",
+qa: "في الأسبوع 10، TSH لدى امرأة 1.8 mU/L (طبيعي) وT4 الحر تحت المجال المرجعي الخاص بالثلث بقليل. أضداد TPO سلبية. ما التدبير الأنسب؟",
 o: ["Start levothyroxine to prevent neurodevelopmental delay", "No levothyroxine; isolated hypothyroxinaemia has no proven benefit", "Start PTU", "Repeat TFTs monthly and start treatment if free T4 remains low at 20 weeks", "Measure reverse T3 before deciding"],
 a: 1,
 r: ["Trials (e.g. TSH and CATS) did not show improved child IQ with treatment.", "Right: isolated maternal hypothyroxinaemia (low free T4 with normal TSH) is not routinely treated, because randomised trials showed no benefit to child neurodevelopment. Free T4 assays are less reliable in pregnancy. Iodine sufficiency and repeat testing if clinically indicated are reasonable.", "PTU is for hyperthyroidism.", "Routine monthly testing and delayed treatment are not supported.", "Reverse T3 has no role."],
@@ -71,6 +78,7 @@ s: "نقص ثيروكسين معزول (FT4 منخفض، TSH طبيعي) → ل�
 },
 {
 q: "At 16 weeks, a woman has a 1.8-cm thyroid nodule. Fine-needle aspiration shows papillary thyroid carcinoma. There are no suspicious lymph nodes and no distant disease. What is the most appropriate management?",
+qa: "في الأسبوع 16، لدى امرأة عقيدة درقية بقطر 1.8 سم. يُظهر الرشف بالإبرة الدقيقة سرطانة درقية حليمية. لا عقد لمفية مريبة ولا مرض بعيد. ما التدبير الأنسب؟",
 o: ["Termination followed by total thyroidectomy", "Surgery now or after birth, with ultrasound surveillance", "Radioactive iodine ablation during pregnancy", "Immediate total thyroidectomy in all cases in the first trimester", "Deliver at 34 weeks to allow early surgery"],
 a: 1,
 r: ["Pregnancy does not worsen the prognosis of differentiated thyroid cancer.", "Right: differentiated thyroid cancer diagnosed in pregnancy usually has an excellent prognosis. If stable, surgery can be deferred until after birth, with ultrasound monitoring each trimester. If the tumour grows significantly or nodes appear before 24 weeks, thyroidectomy can be performed in the second trimester. Radioactive iodine is contraindicated in pregnancy and breastfeeding.", "Radioactive iodine destroys the fetal thyroid.", "First-trimester surgery has higher miscarriage risk and is not routinely required.", "Early delivery is unnecessary."],
@@ -81,6 +89,7 @@ s: "سرطان درق حليمي في الحمل → جراحة في الثلث 
 },
 {
 q: "A woman at 32 weeks with poorly controlled Graves' disease develops fever of 40 °C, agitation, a heart rate of 160 bpm, vomiting and diarrhoea after a chest infection. What is the most appropriate initial treatment?",
+qa: "امرأة في الأسبوع 32 لديها داء غريفز سيئ الضبط أصيبت بحرارة 40 °م وهياج ونبض 160/دقيقة وإقياء وإسهال بعد عدوى صدرية. ما العلاج الأولي الأنسب؟",
 o: ["Radioactive iodine", "PTU, propranolol, steroids; iodine 1 hour after PTU", "Immediate thyroidectomy", "Carbimazole alone and review in 24 hours", "Immediate caesarean section before treating the mother"],
 a: 1,
 r: ["Radioactive iodine is contraindicated in pregnancy.", "Right: this is thyroid storm, a medical emergency. Treatment in a critical care setting includes PTU (which also blocks peripheral T4-to-T3 conversion), a beta-blocker such as propranolol, glucocorticoids, and iodine given at least an hour after the thionamide, plus cooling, fluids and treatment of the precipitating infection. Maternal stabilisation comes before delivery.", "Surgery is not used in the acute crisis.", "Carbimazole alone is insufficient in thyroid storm.", "Delivery during an unstable crisis increases maternal and fetal risk."],
@@ -91,6 +100,7 @@ s: "عاصفة درقية في الحمل → PTU، بروبرانولول، س�
 },
 {
 q: "Three weeks after birth, a woman has severe headache, visual blurring, fatigue, hypotension and hyponatraemia. MRI shows symmetrical pituitary enlargement with a thickened stalk. There was no postpartum haemorrhage. What is the most likely diagnosis and first treatment?",
+qa: "بعد ثلاثة أسابيع من الولادة، لدى امرأة صداع شديد وتشوش رؤية وتعب وهبوط ضغط ونقص صوديوم. يُظهر الرنين تضخماً نخامياً متناظراً مع ساق ثخينة. لم يحدث نزف تالٍ للولادة. ما التشخيص الأرجح والعلاج الأول؟",
 o: ["Sheehan syndrome; no steroid needed until confirmed", "Lymphocytic hypophysitis; glucocorticoids now", "Pituitary macroadenoma; urgent transsphenoidal surgery", "Pituitary apoplexy from a prolactinoma; cabergoline alone", "Postpartum depression; SSRI"],
 a: 1,
 r: ["Sheehan syndrome follows major PPH and shows a small or empty sella later, not an enlarged gland.", "Right: lymphocytic hypophysitis typically occurs in late pregnancy or postpartum, with headache, visual disturbance and hypopituitarism (often ACTH deficiency first), sometimes with diabetes insipidus. MRI shows symmetrical enlargement and a thickened stalk. Glucocorticoids are started immediately (replacement, and higher doses for mass effect); surgery is reserved for progressive visual loss.", "Surgery is not first line, and the findings suggest inflammation.", "Cabergoline alone does not treat ACTH deficiency.", "Hypotension and hyponatraemia suggest cortisol deficiency, not depression."],
@@ -101,6 +111,7 @@ s: "صداع + قصور نخامى + نخامى متضخمة متناظرة بع
 },
 {
 q: "A woman with a booking BMI of 42 kg/m² attends at 12 weeks. Which measure is recommended by RCOG guidance on obesity in pregnancy?",
+qa: "امرأة BMI لديها في الحجز 42 kg/m² تراجع في الأسبوع 12. أي إجراء توصي به إرشادات RCOG حول البدانة في الحمل؟",
 o: ["Planned caesarean section at 39 weeks", "Antenatal anaesthetic review", "Folic acid 400 micrograms daily, as for all women", "A diet below 1,200 kcal/day to avoid weight gain", "Routine induction of labour at 38 weeks"],
 a: 1,
 r: ["Obesity alone is not an indication for caesarean birth.", "Right: women with a BMI of 40 or more should have an antenatal consultation with an obstetric anaesthetist, to plan for difficult venous access, neuraxial and airway management. Other measures include folic acid 5 mg, vitamin D, VTE risk assessment, an OGTT for gestational diabetes, aspirin if there is another moderate risk factor, and a manual handling assessment.", "Women with a BMI of 30 or more should take 5 mg folic acid.", "Dieting to lose weight in pregnancy is not recommended.", "Induction is not routine for obesity alone."],
@@ -111,6 +122,7 @@ s: "BMI ≥40 → مراجعة تخدير قبل الولادة، فوليك 5 �
 },
 {
 q: "A woman who had a Roux-en-Y gastric bypass 2 years ago is 26 weeks pregnant. She is due for gestational diabetes screening. What is the most appropriate method?",
+qa: "امرأة أُجريت لها مجازة معدية Roux-en-Y قبل سنتين حامل في الأسبوع 26. حان موعد مسح سكري الحمل. ما الطريقة الأنسب؟",
 o: ["Standard 75-g OGTT", "Capillary glucose profiles for about 1 week (or CGM)", "HbA1c alone", "50-g glucose challenge test", "No screening, as bariatric surgery prevents gestational diabetes"],
 a: 1,
 r: ["A glucose load can cause dumping syndrome and reactive hypoglycaemia after gastric bypass.", "Right: OGTT is not recommended after malabsorptive or bypass procedures because of dumping and post-load hypoglycaemia. Alternatives are home capillary glucose monitoring (fasting and post-meal) for about a week at 24–28 weeks, or CGM. Nutritional monitoring (iron, B12, folate, vitamin D, calcium) is also needed.", "HbA1c is unreliable in pregnancy and after bypass.", "A glucose challenge carries the same dumping risk.", "GDM can still occur after bariatric surgery."],
@@ -121,6 +133,7 @@ s: "بعد المجازة المعدية → لا OGTT (إغراق)؛ سكر ش�
 },
 {
 q: "A woman with type 1 diabetes had a vaginal birth an hour ago. Her pre-pregnancy insulin dose was 40 units/day; at 36 weeks she was taking 90 units/day. She plans to breastfeed. What is the most appropriate insulin adjustment?",
+qa: "امرأة لديها سكري نوع 1 وَلدت مهبلياً قبل ساعة. كانت جرعة الأنسولين قبل الحمل 40 وحدة/يوم؛ وفي الأسبوع 36 كانت تتناول 90 وحدة/يوم. تخطط للإرضاع. ما تعديل الأنسولين الأنسب؟",
 o: ["Continue 90 units/day for 6 weeks", "Reduce immediately to about pre-pregnancy dose; watch for hypos", "Stop insulin for 48 hours, as requirements fall to zero", "Reduce to 70 units/day and review in 1 week", "Switch to metformin while breastfeeding"],
 a: 1,
 r: ["Continuing late-pregnancy doses would cause severe hypoglycaemia.", "Right: insulin resistance falls abruptly after delivery of the placenta. NICE advises reducing insulin immediately after birth (to around the pre-pregnancy dose or lower) and monitoring glucose carefully. Breastfeeding increases hypoglycaemia risk, so women should eat before or during feeds and keep glucose available.", "Women with type 1 diabetes always need insulin.", "A 20% reduction is too small.", "Metformin cannot replace insulin in type 1 diabetes."],
@@ -131,6 +144,7 @@ s: "سكري نوع أول بعد الولادة → أنقصي الإنسولي
 },
 {
 q: "A woman with post-surgical hypoparathyroidism on calcitriol and calcium is 4 weeks postpartum and exclusively breastfeeding. She has nausea, polyuria and constipation; serum calcium is 3.0 mmol/L. What is the most likely explanation and action?",
+qa: "امرأة لديها قصور دريقات بعد الجراحة على الكالسيتريول والكالسيوم في الأسبوع الرابع بعد الولادة وترضع رضاعة حصرية. لديها غثيان وبوال وإمساك؛ وكالسيوم المصل 3.0 mmol/L. ما التفسير الأرجح والإجراء؟",
 o: ["Primary hyperparathyroidism has developed; refer for surgery", "Lactation PTHrP raised calcium; reduce calcitriol and recheck", "Milk-alkali syndrome from dairy intake; stop breastfeeding", "Vitamin D deficiency; increase calcitriol", "Laboratory error; no action needed"],
 a: 1,
 r: ["She has no parathyroid tissue to cause primary hyperparathyroidism.", "Right: during lactation, the breast produces PTH-related peptide, which raises calcium and reduces requirements for calcitriol and calcium supplements. Women with hypoparathyroidism are at risk of hypercalcaemia postpartum, so calcium should be monitored closely and calcitriol reduced. In pregnancy, requirements can also change, and maternal hypocalcaemia can cause fetal hyperparathyroidism.", "Breastfeeding need not stop; the dose should be adjusted.", "She is hypercalcaemic, not deficient.", "Symptoms match the result."],
@@ -141,6 +155,7 @@ s: "قصور دريقات مع إرضاع → فرط كالسيوم بـPTHrP؛ 
 },
 {
 q: "A woman with GCK-MODY (glucokinase monogenic diabetes) has a fasting glucose of 6.8 mmol/L at 26 weeks. Her partner does not carry the variant, and the fetal genotype is unknown. Growth scans show the abdominal circumference above the 90th centile. What is the most appropriate management?",
+qa: "امرأة لديها GCK-MODY (سكري أحادي الجين بالغلوكوكيناز) سكرها الصيامي 6.8 mmol/L في الأسبوع 26. زوجها لا يحمل المتغير، والنمط الجيني للجنين غير معروف. تُظهر تصويرات النمو محيط البطن فوق المئين 90. ما التدبير الأنسب؟",
 o: ["No treatment, as GCK-MODY never needs treatment", "Start insulin, as accelerated growth suggests the fetus did not inherit the variant", "Start metformin to normalise fasting glucose to 4.0 mmol/L in all cases", "Deliver at 34 weeks", "Stop monitoring growth, as it does not guide treatment"],
 a: 1,
 r: ["Treatment depends on the fetal genotype and growth.", "Right: a fetus that inherits the maternal GCK variant senses glucose at the same raised set point and grows normally; lowering maternal glucose can cause growth restriction. A fetus that does not inherit it responds to maternal hyperglycaemia with excess insulin and overgrowth. When the genotype is unknown, serial growth scans guide treatment: an AC above about the 75th centile suggests an unaffected fetus, and insulin is started.", "Aggressive glucose lowering may restrict growth if the fetus carries the variant.", "Preterm delivery is not indicated.", "Growth monitoring is the key guide to treatment."],

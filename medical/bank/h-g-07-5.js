@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-07", [
 {
 q: "A 61-year-old with biopsy-proven vulval lichen sclerosus completed 3 months of daily clobetasol propionate 0.05% ointment. Her itch has gone and the skin texture has improved, but some whitening remains. She asks if she can stop the ointment completely. What is the most appropriate advice?",
+qa: "امرأة عمرها 61 عاماً لديها حزاز متصلب فرجي مثبت بالخزعة أكملت 3 أشهر من مرهم clobetasol propionate 0.05% يومياً. زالت الحكة وتحسن ملمس الجلد، لكن بقي بعض الابيضاض. تسأل هل يمكنها إيقاف المرهم تماماً. ما النصيحة الأنسب؟",
 o: ["Stop completely; restart only if itching returns", "Long-term clobetasol once or twice weekly", "Switch to oestrogen cream long-term", "Stop steroids and use topical testosterone", "Continue daily clobetasol indefinitely"],
 a: 1,
 r: ["Symptom-led treatment alone allows silent disease activity, scarring and a higher cancer risk.", "Right: lichen sclerosus is chronic. After the initial course, guidance supports long-term maintenance with a potent topical steroid (for example once or twice weekly, adjusted to control the disease). In a large cohort, women who used maintenance treatment consistently had less scarring and a much lower rate of squamous cell carcinoma than those who used it only intermittently. She also needs annual review, and new lumps, ulcers or persistent changes should be biopsied.", "Oestrogen does not treat lichen sclerosus.", "Topical testosterone is ineffective and no longer used.", "Daily use indefinitely risks skin atrophy; a lower maintenance frequency is enough for most."],
@@ -11,6 +12,7 @@ s: "حزاز متصلب بعد العلاج الأولي → صيانة كلوب
 },
 {
 q: "A 6-year-old girl has had vulval itching, soreness and painful constipation for 4 months. There is a figure-of-eight white, atrophic patch around the vulva and anus, with some purpura. Her mother is worried because a relative suggested sexual abuse. What is the most appropriate management?",
+qa: "طفلة عمرها 6 سنوات لديها منذ 4 أشهر حكة وألم في الفرج وإمساك مؤلم. توجد بقعة بيضاء ضامرة على شكل الرقم 8 حول الفرج والشرج، مع بعض الفرفرية. أمها قلقة لأن قريباً لمّح إلى اعتداء جنسي. ما التدبير الأنسب؟",
 o: ["Refer to safeguarding as abuse is the likely cause; no treatment", "Lichen sclerosus; potent topical steroid, alert to safeguarding", "Vulval biopsy under general anaesthesia before any treatment", "Topical oestrogen cream", "Reassure; it always resolves at puberty"],
 a: 1,
 r: ["Purpura and fissuring are typical of lichen sclerosus itself and can be wrongly taken as signs of abuse.", "Right: childhood lichen sclerosus is diagnosed clinically. It often presents with itching, soreness and constipation from painful perianal fissures, and the fragile skin bruises easily, which can be mistaken for abuse. Treatment is clobetasol propionate 0.05% ointment (a potent steroid used safely for short courses), with gradual reduction and maintenance, plus help with constipation. Abuse and lichen sclerosus can coexist, so any concerning history or findings should still be explored.", "Biopsy is rarely needed in children when the picture is typical.", "Oestrogen does not treat lichen sclerosus.", "It may improve at puberty but often persists, and untreated disease can scar."],
@@ -21,6 +23,7 @@ s: "طفلة: بقعة بيضاء بشكل 8 حول الفرج والشرج + ف
 },
 {
 q: "A 52-year-old with long-standing vulval lichen sclerosus has painful intercourse because the posterior fourchette splits every time. Her disease has been well controlled on maintenance steroid for a year. Examination shows a tight, scarred introitus that admits one finger, with no suspicious lesion. Dilators have not helped. What is the most appropriate treatment?",
+qa: "امرأة عمرها 52 عاماً لديها حزاز متصلب فرجي قديم ولديها جماع مؤلم لأن الشوكة الخلفية تتشقق في كل مرة. مرضها مضبوط جيداً على الستيرويد الصيانة منذ سنة. يُظهر الفحص مدخلاً مهبلياً ضيقاً متندباً يسمح بإصبع واحد، دون آفة مريبة. لم تفد الموسعات. ما العلاج الأنسب؟",
 o: ["Stop steroids, as they have caused the narrowing", "Perineoplasty (Fenton's), with ongoing steroid", "Simple vulvectomy", "Laser vaginal rejuvenation", "Intralesional botulinum toxin into the perineal body"],
 a: 1,
 r: ["The narrowing is caused by the disease, not the steroid; stopping treatment would worsen scarring.", "Right: once lichen sclerosus is controlled, surgery can relieve introital narrowing. Perineoplasty (Fenton's procedure) incises the scarred posterior fourchette and closes it transversely to widen the introitus. Topical steroids must continue before and after surgery to prevent recurrence of disease in the scar. Post-operative dilator use helps keep the result.", "Vulvectomy is for malignancy or severe premalignant disease, not for benign scarring.", "Laser has no proven role here and may cause more scarring.", "Botulinum toxin treats muscle spasm, not fixed fibrous narrowing."],
@@ -31,6 +34,7 @@ s: "تضيق مدخل المهبل من حزاز متصلب مضبوط → رأ�
 },
 {
 q: "A 34-year-old has had a worsening itchy, red, weeping vulval and perianal rash for 3 months. She uses scented wet wipes several times a day since an episode of haemorrhoids. Swabs for candida and bacteria are negative, and a course of clotrimazole made it worse. What is the most appropriate next step?",
+qa: "امرأة عمرها 34 عاماً لديها منذ 3 أشهر طفح فرجي وحول الشرج متفاقم، حاك أحمر نازّ. تستخدم مناديل مبللة معطرة عدة مرات يومياً منذ نوبة بواسير. مسحات المبيضات والجراثيم سلبية، وزاد الكلوتريمازول الحالة سوءاً. ما الخطوة التالية الأنسب؟",
 o: ["A longer course of oral fluconazole", "Stop the wipes; arrange patch testing", "Vulval biopsy for lichen sclerosus", "Treat for genital herpes", "Start a high-potency steroid for 6 months"],
 a: 1,
 r: ["Swabs are negative, and antifungal creams can themselves cause irritant or allergic dermatitis.", "Right: the pattern suggests allergic contact dermatitis. Preservatives in wet wipes (such as methylisothiazolinone), fragrances and some topical medicines (including antifungals and local anaesthetics) are common causes. She should stop all possible irritants, use a bland emollient as a soap substitute and a short course of a topical steroid, and have patch testing to identify the allergen.", "The picture does not suggest lichen sclerosus; biopsy is not the first step.", "There are no vesicles or ulcers to suggest herpes.", "Prolonged high-potency steroid without removing the cause is inappropriate; a short course is enough."],
@@ -41,6 +45,7 @@ s: "التهاب فرجي مزمن + مناديل مبللة + سوء بمضاد
 },
 {
 q: "A 30-year-old has secondary syphilis (RPR 1:128) with a palmar rash. She also reports blurred vision and floaters in the right eye for 1 week. She has no headache or neurological signs. What is the most appropriate management?",
+qa: "امرأة عمرها 30 عاماً لديها زهري ثانوي (RPR 1:128) مع طفح راحي. تذكر أيضاً تشوش الرؤية وعوائم في العين اليمنى منذ أسبوع. لا صداع ولا علامات عصبية لديها. ما التدبير الأنسب؟",
 o: ["A single dose of benzathine penicillin IM, as for secondary syphilis", "Urgent eye review; treat as neurosyphilis", "Oral doxycycline for 14 days", "Topical steroid eye drops alone", "Wait for the rash to settle before assessing the eye"],
 a: 1,
 r: ["Benzathine penicillin does not reach adequate levels in the eye or the CSF.", "Right: ocular syphilis (such as uveitis or retinitis) can occur at any stage and can cause permanent visual loss. It is treated as neurosyphilis, for example with intravenous benzylpenicillin, or procaine penicillin with probenecid, for 14 days. She needs urgent ophthalmology review. CSF examination is usually advised but should not delay treatment. She also needs an HIV test and partner notification.", "Doxycycline is an alternative for early syphilis in penicillin allergy, not for ocular disease when penicillin can be used.", "Steroid drops alone leave the infection untreated.", "Delay risks permanent visual loss."],
@@ -51,6 +56,7 @@ s: "زهري + أعراض بصرية → زهري عيني؛ يُعالج كزه
 },
 {
 q: "A 33-year-old was treated with benzathine penicillin for early latent syphilis 12 months ago, when her RPR was 1:64. It is now 1:32. She reports no new sexual partners, and her husband was treated at the same time. What is the most appropriate interpretation and action?",
+qa: "امرأة عمرها 33 عاماً عولجت بالبنزاثين بنسلين لزهري كامن مبكر قبل 12 شهراً، حين كان RPR لديها 1:64. هو الآن 1:32. لا شركاء جنسيين جدد، وعولج زوجها في الوقت نفسه. ما التفسير والإجراء الأنسب؟",
 o: ["Adequate response; no further action", "Inadequate response; reassess and retreat", "Treponemal test positive, so active disease; retreat", "Normal serofast state; discharge", "Repeat RPR in 2 years"],
 a: 1,
 r: ["A one-dilution (twofold) fall is not an adequate response.", "Right: after treatment of early syphilis, a fourfold (two-dilution) fall in RPR or VDRL titre is expected within 6–12 months. A smaller fall suggests treatment failure or reinfection. She needs an HIV test, assessment for neurosyphilis (including CSF examination if there are neurological or ocular features or failure persists) and retreatment, often with three weekly doses of benzathine penicillin.", "Treponemal tests stay positive for life and do not show activity; the non-treponemal titre is used to monitor treatment.", "A serofast state is a stable low titre after an adequate fourfold fall, not a minimal fall from a high titre.", "Waiting another 2 years delays treatment of possible ongoing infection."],
@@ -61,6 +67,7 @@ s: "RPR انخفض ضعفين فقط بعد 12 شهراً من علاج زهري
 },
 {
 q: "A 23-year-old has her first episode of genital herpes, and typing shows HSV-1. Her symptoms have resolved with aciclovir. She is distressed and asks about the outlook. Which counselling is most accurate?",
+qa: "امرأة عمرها 23 عاماً لديها النوبة الأولى من الهربس التناسلي، والتنميط يُظهر HSV-1. زالت أعراضها بالأسيكلوفير. هي قلقة وتسأل عن المآل. أي مشورة هي الأدق؟",
 o: ["She will have monthly recurrences and needs lifelong suppression", "Genital HSV-1 recurs much less often than HSV-2", "Genital HSV-1 cannot pass to a partner", "She has a higher risk than with HSV-2 of passing it to a baby in all future pregnancies", "Recurrences can be prevented by a single dose of valaciclovir each year"],
 a: 1,
 r: ["Genital HSV-1 usually recurs infrequently; routine lifelong suppression is not needed.", "Right: genital HSV-1 infection, now a common cause of first-episode genital herpes, recurs much less often than HSV-2 (on average about once in the first year, and falling after that). Asymptomatic shedding is also less frequent. Most women need only episodic treatment. Transmission to partners is still possible, so condoms and avoiding sex during lesions are advised. The main neonatal risk is from a first infection acquired late in pregnancy.", "Transmission can occur, especially during recurrences or shedding.", "Risk to a baby is greatest with a first infection in late pregnancy, not from an established infection before pregnancy.", "No such annual prophylaxis exists."],
@@ -71,6 +78,7 @@ s: "هربس تناسلي HSV-1 → نكس أقل بكثير من HSV-2؛ علا
 },
 {
 q: "A 29-year-old returned from visiting family in South Asia with an extensive, very itchy annular rash spreading over the groin, vulva and buttocks. She used a combined steroid–antifungal cream there. Skin scrapings grow Trichophyton indotineae. A 4-week course of oral terbinafine has not helped. What is the most appropriate treatment?",
+qa: "امرأة عمرها 29 عاماً عادت من زيارة أهلها في جنوب آسيا بطفح حلقي واسع شديد الحكة ينتشر على المغبن والفرج والأرداف. استخدمت عليه كريماً مركباً من ستيرويد ومضاد فطري. نمت في كشاطة الجلد Trichophyton indotineae. لم يفد التيربينافين الفموي لمدة 4 أسابيع. ما العلاج الأنسب؟",
 o: ["A longer course of terbinafine at the same dose", "Oral itraconazole; stop topical steroids", "Potent topical steroid alone", "Oral fluconazole 150 mg single dose", "Topical nystatin cream"],
 a: 1,
 r: ["T. indotineae often carries squalene epoxidase mutations, so terbinafine frequently fails.", "Right: Trichophyton indotineae is an emerging dermatophyte, spread from South Asia, that causes extensive, inflamed tinea that resists terbinafine. Misuse of steroid–antifungal combination creams makes it worse. British Association of Dermatologists guidance advises oral itraconazole (often for 6–12 weeks, guided by response and with attention to drug interactions), stopping topical steroids, and checking household contacts.", "Steroid alone worsens fungal infection (tinea incognito).", "A single dose of fluconazole is for vaginal candidiasis, not extensive dermatophyte infection.", "Nystatin has no activity against dermatophytes."],
@@ -81,6 +89,7 @@ s: "سعفة واسعة في المغبن مقاومة للتيربينافين 
 },
 {
 q: "A 26-year-old attends a sexual assault referral centre 5 days after being raped vaginally by an acquaintance. She has showered several times and is unsure whether to report to the police. What is the most appropriate advice about forensic samples?",
+qa: "امرأة عمرها 24 عاماً تراجع مركز إحالة الاعتداء الجنسي بعد 5 أيام من اغتصاب مهبلي من شخص تعرفه. استحمت عدة مرات وهي غير متأكدة من إبلاغ الشرطة. ما النصيحة الأنسب حول العينات الجنائية؟",
 o: ["It is too late; vaginal samples are useful only within 48 hours", "Samples are useful to about 7 days and can be stored", "Samples can be taken only if she reports to the police today", "Showering makes forensic samples useless", "Samples should be delayed until after STI results are known"],
 a: 1,
 r: ["The window for vaginal samples is longer than 48 hours.", "Right: Faculty of Forensic and Legal Medicine guidance supports collecting vaginal samples up to about 7 days after vaginal penetration (shorter windows apply to oral and anal samples, about 2 and 3 days). Samples can be taken with her consent and stored securely while she decides whether to report. Care also includes emergency contraception, PEPSE and hepatitis B risk assessment, STI testing and psychological support with an independent sexual violence adviser.", "She does not have to report to the police first; samples can be stored.", "Showering reduces but does not remove the yield from internal samples.", "Forensic samples are time-critical and should not wait for STI results."],
@@ -91,6 +100,7 @@ s: "اغتصاب مهبلي قبل 5 أيام → العينات الشرعية 
 },
 {
 q: "A 24-year-old has fever, pain moving between her wrists, ankles and knees, painful swelling along the extensor tendons of her right hand, and a few painful pustules on a red base on her fingers. She has a new sexual partner. What is the most likely diagnosis and treatment?",
+qa: "امرأة عمرها 24 عاماً لديها حرارة وألم ينتقل بين الرسغين والكاحلين والركبتين، وتورم مؤلم على طول الأوتار الباسطة ليدها اليمنى، وبضع بثرات مؤلمة على قاعدة حمراء في أصابعها. لديها شريك جنسي جديد. ما التشخيص الأرجح والعلاج؟",
 o: ["Reactive arthritis; NSAIDs only", "Disseminated gonorrhoea; IV ceftriaxone", "Secondary syphilis; benzathine penicillin", "Acute HIV seroconversion; antiretroviral therapy", "Lyme disease; oral doxycycline"],
 a: 1,
 r: ["Pustules, tenosynovitis and fever point to bacteraemic infection, not reactive arthritis.", "Right: disseminated gonococcal infection causes the arthritis–dermatitis syndrome: fever, migratory polyarthralgia, tenosynovitis and a few acral pustules. It is commoner in women, especially during menstruation or pregnancy. Blood cultures and genital, rectal and pharyngeal NAATs and cultures are taken, and IV ceftriaxone 1 g daily is started (usually for 7 days, switching to oral therapy guided by sensitivities after improvement). Partner notification and screening for other STIs are needed.", "Secondary syphilis causes a widespread rash and lymphadenopathy, not tenosynovitis with pustules.", "HIV seroconversion causes a non-pustular rash and pharyngitis.", "Lyme disease follows tick exposure and does not cause this rash."],
@@ -101,6 +111,7 @@ s: "حمى + ألم مفاصل متنقل + التهاب غمد الوتر + ب�
 },
 {
 q: "A 27-year-old has uncomplicated genital gonorrhoea. She had anaphylaxis to ceftriaxone in the past. According to BASHH, what is the most appropriate treatment?",
+qa: "امرأة عمرها 27 عاماً لديها سيلان تناسلي غير مختلط. أصيبت سابقاً بتأق من السيفترياكسون. حسب BASHH، ما العلاج الأنسب؟",
 o: ["Ceftriaxone after an oral antihistamine", "Gentamicin IM plus oral azithromycin", "Ciprofloxacin 500 mg before sensitivities are known", "Doxycycline 100 mg twice daily for 7 days", "Amoxicillin with probenecid"],
 a: 1,
 r: ["Antihistamine premedication does not make it safe to give a drug that caused anaphylaxis.", "Right: BASHH recommends gentamicin 240 mg IM as a single dose plus azithromycin 2 g orally for people who cannot have ceftriaxone. Ciprofloxacin is only used when the isolate is known to be sensitive. Because alternatives are less reliable and resistance is a threat, a test of cure is essential (NAAT at least 2 weeks after treatment, or culture from 72 hours).", "Ciprofloxacin resistance is common; it is used only with known sensitivity.", "Doxycycline does not reliably cure gonorrhoea.", "Penicillin resistance is widespread, so amoxicillin is not used."],
@@ -111,6 +122,7 @@ s: "سيلان + تأق من السيفترياكسون → جنتامايسين
 },
 {
 q: "A 31-year-old wants HIV pre-exposure prophylaxis with tenofovir disoproxil/emtricitabine. Baseline tests show she is HBsAg positive (chronic hepatitis B, not on treatment), with normal kidney function. What is the most important advice?",
+qa: "امرأة عمرها 31 عاماً تريد الوقاية قبل التعرض لـ HIV بالتينوفوفير ديزوبروكسيل/إمتريسيتابين. تُظهر الفحوص الأولية أن HBsAg إيجابي (التهاب كبد B مزمن غير معالج)، ووظائف الكلى طبيعية. ما أهم نصيحة؟",
 o: ["PrEP is contraindicated with hepatitis B", "Daily PrEP only; stopping can cause a flare", "Event-based '2-1-1' dosing is preferred to protect the liver", "Take PrEP only during months when she is sexually active", "No special precautions; hepatitis B is irrelevant to PrEP"],
 a: 1,
 r: ["PrEP can be used, and its drugs are also active against hepatitis B.", "Right: tenofovir and emtricitabine both suppress hepatitis B. In a woman with chronic hepatitis B, PrEP should be taken daily (event-based dosing is not used for vaginal sex or with hepatitis B), with hepatology review. Stopping or taking it intermittently can trigger a severe hepatitis flare. Kidney function, HIV testing and liver tests are monitored.", "Event-based dosing is not recommended for vaginal exposure and is unsafe with hepatitis B.", "Stopping and starting increases the risk of hepatitis flares.", "Hepatitis B status changes how PrEP must be used and stopped."],
@@ -121,6 +133,7 @@ s: "PrEP + HBsAg إيجابي → يومياً فقط مع طب الكبد؛ ا�
 },
 {
 q: "A 48-year-old with type 2 diabetes and obesity has well-defined, slightly scaly, reddish-brown patches in both groins and the upper inner thighs, with no satellite lesions and only mild itch. Under Wood's lamp the patches fluoresce coral-red. What is the most likely diagnosis and treatment?",
+qa: "امرأة عمرها 48 عاماً لديها سكري نوع 2 وبدانة، ولديها بقع بنية محمرة محددة جيداً متقشرة قليلاً في المغبنين وأعلى الفخذين من الداخل، بلا آفات تابعة ومع حكة خفيفة فقط. تحت مصباح وود تتألق البقع بلون أحمر مرجاني. ما التشخيص الأرجح والعلاج؟",
 o: ["Tinea cruris; oral terbinafine", "Erythrasma; topical fusidic acid", "Inverse psoriasis; topical steroid", "Candidal intertrigo; clotrimazole", "Lichen sclerosus; clobetasol"],
 a: 1,
 r: ["Tinea has an active scaly edge and central clearing, and does not fluoresce coral-red.", "Right: erythrasma is a superficial infection with Corynebacterium minutissimum, common in skin folds in people with diabetes or obesity. The bacteria produce porphyrins that fluoresce coral-red under Wood's lamp. Treatment is a topical antibiotic such as fusidic acid or clindamycin (or topical azoles, which also work). Extensive disease may need oral clarithromycin or erythromycin.", "Psoriasis is brighter red and glazed, often with nail changes, and does not fluoresce.", "Candida causes moist, bright red patches with satellite pustules.", "Lichen sclerosus is white and atrophic and does not fluoresce."],
@@ -131,6 +144,7 @@ s: "بقع بنية محمرة في المغبن + تألق مرجاني بمص�
 },
 {
 q: "A 22-year-old has had episodes of painful, non-itchy swelling of the vulva lasting 2–3 days, often after intercourse or horse riding, and episodes of severe abdominal pain. There is never urticaria. The attacks became more frequent after she started the combined pill. Her father has similar swellings. Antihistamines do not help. What is the most likely diagnosis and step?",
+qa: "شابة عمرها 22 عاماً لديها نوبات تورم مؤلم غير حاك في الفرج تستمر 2–3 أيام، غالباً بعد الجماع أو ركوب الخيل، ونوبات ألم بطني شديد. لا شرى أبداً. ازدادت النوبات بعد بدء الحبوب المركبة. لدى والدها تورمات مماثلة. لا تفيد مضادات الهيستامين. ما التشخيص الأرجح والخطوة التالية؟",
 o: ["Allergic contact dermatitis; patch testing", "Hereditary angioedema; check C4", "Vulval Crohn's disease; colonoscopy", "Bartholin abscess; drainage", "Chronic urticaria; higher-dose antihistamines"],
 a: 1,
 r: ["Contact dermatitis itches and is eczematous, not deep, painless-to-painful swelling with abdominal attacks.", "Right: recurrent non-itchy angioedema without urticaria, triggered by local trauma, with abdominal attacks and a family history, suggests hereditary angioedema (C1-inhibitor deficiency, autosomal dominant). A low C4 with low C1-inhibitor level or function confirms it. Oestrogen worsens attacks, so the combined pill should be stopped and a progestogen-only method or IUD used. She needs immunology referral, an acute treatment plan (C1-inhibitor or icatibant) and prophylaxis before procedures.", "Crohn's disease causes chronic oedema with granulomas, not transient swellings.", "Bartholin abscess is unilateral, persistent and fluctuant.", "Urticaria itches, and antihistamines would help."],
@@ -141,6 +155,7 @@ s: "تورم فرجي متكرر بلا حكة ولا شرى + نوبات بطن
 },
 {
 q: "A 38-year-old has had recurrent painful, macerated, fissured plaques in the groins, vulva and armpits since her twenties, worse in summer and with sweating. Her mother had the same problem. Swabs grow only skin flora, and biopsy shows widespread suprabasal acantholysis ('dilapidated brick wall'). What is the most likely diagnosis?",
+qa: "امرأة عمرها 38 عاماً لديها منذ العشرينيات لويحات مؤلمة متعطنة متشققة ناكسة في المغبنين والفرج والإبطين، تسوء في الصيف ومع التعرق. أصيبت أمها بالمشكلة نفسها. لا تنمو في المسحات إلا فلورا الجلد، وتُظهر الخزعة انحلال شوكي واسع فوق القاعدي («جدار طوب متداعٍ»). ما التشخيص الأرجح؟",
 o: ["Inverse psoriasis of the flexures", "Hailey–Hailey disease", "Pemphigus vulgaris", "Hidradenitis suppurativa", "Extramammary Paget's disease"],
 a: 1,
 r: ["Psoriasis does not show widespread acantholysis on biopsy.", "Right: Hailey–Hailey disease is an autosomal dominant disorder (ATP2C1 mutation) causing loss of keratinocyte adhesion in friction areas. It causes recurrent painful, macerated, fissured plaques in the flexures, made worse by heat, sweating and friction, often with secondary infection. Histology shows 'dilapidated brick wall' acantholysis. Treatment includes topical steroids with antimicrobials, avoiding friction and heat, and procedures such as laser or botulinum toxin for refractory disease.", "Pemphigus vulgaris causes mucosal erosions and is not familial; immunofluorescence is positive.", "Hidradenitis causes nodules, abscesses and sinus tracts, not acantholysis.", "Extramammary Paget's disease is usually unilateral in older women, with Paget cells on biopsy."],

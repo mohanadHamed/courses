@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-07", [
 {
 q: "A 27-year-old cisgender woman has had gonorrhoea twice in the past year. She asks for doxycycline to take after sex to prevent bacterial STIs, as a friend was given it. What does current BASHH guidance advise?",
+qa: "امرأة عمرها 27 عاماً أُصيبت بالسيلان مرتين خلال السنة الماضية. تطلب الدوكسيسيكلين لتتناوله بعد الجماع للوقاية من الأمراض المنقولة جنسياً الجرثومية، لأن صديقتها أُعطيت إياه. بماذا تنصح إرشادات BASHH الحالية؟",
 o: ["Offer doxycycline 200 mg within 72 hours of condomless sex", "Do not offer it; trials in cis women showed no benefit", "Offer daily azithromycin instead", "Offer it only if she is also on HIV PrEP", "Offer it with ceftriaxone"],
 a: 1,
 r: ["Doxycycline PEP is not recommended for cis women.", "Right: doxycycline post-exposure prophylaxis reduced syphilis and chlamydia in gay, bisexual and other men who have sex with men and trans women, but the dPEP trial in Kenyan cis women showed no reduction in STIs. BASHH does not recommend it for cis women; concerns include antimicrobial resistance and effects on the microbiome. Focus on condoms, testing and partner notification.", "Azithromycin prophylaxis drives resistance and is not recommended.", "PrEP use does not change this advice for cis women.", "Prophylactic ceftriaxone is not used."],
@@ -11,6 +12,7 @@ s: "الوقاية بالدوكسيسيكلين بعد الجنس: لا تُعر
 },
 {
 q: "A 30-year-old has fever and lymphadenopathy, followed by deep-seated, umbilicated vesiculopustular lesions on the vulva, perianal area and palms. Her partner had a similar rash after travel. What is the most likely diagnosis and key advice?",
+qa: "امرأة عمرها 30 عاماً لديها حمى وتضخم عقد لمفية، تلتها آفات حويصلية بثرية عميقة متسررة على الفرج والمنطقة حول الشرج وراحتي اليدين. كان لدى شريكها طفح مشابه بعد سفر. ما التشخيص الأرجح والنصيحة الأساسية؟",
 o: ["Primary herpes; aciclovir and resume sex once the first lesions crust", "Mpox; isolate until all lesions have healed", "Secondary syphilis; benzathine penicillin and no isolation needed", "Chickenpox; no restrictions after 5 days of aciclovir", "Hand, foot and mouth disease"],
 a: 1,
 r: ["Herpes lesions are shallow, painful and not umbilicated pustules with a prodrome of fever and lymphadenopathy.", "Right: mpox causes a febrile prodrome with lymphadenopathy, then firm, umbilicated vesiculopustular lesions that often affect the genitals and palms. Confirm by PCR of a lesion swab. Advise isolation and no sexual contact until all scabs have fallen off and new skin has formed; tecovirimat is reserved for severe disease, and contacts may be offered MVA-BN vaccine.", "Secondary syphilis lesions are not vesiculopustular.", "Chickenpox lesions appear in crops at different stages and are mostly truncal.", "Hand, foot and mouth disease does not cause this pattern in adults."],
@@ -21,6 +23,7 @@ s: "آفات سرية بثرية تناسلية مع بادرة حمى: جدري
 },
 {
 q: "A 29-year-old in a monogamous relationship has had four episodes of BV in a year despite standard metronidazole. She asks whether her husband should be treated. What did a 2025 RCT (StepUp) show?",
+qa: "امرأة عمرها 29 عاماً في علاقة أحادية أُصيبت بأربع نوبات من التهاب المهبل الجرثومي خلال سنة رغم الميترونيدازول المعتاد. تسأل هل يجب علاج زوجها. ماذا أظهرت تجربة عشوائية عام 2025 (StepUp)؟",
 o: ["Treating male partners has no effect on BV recurrence", "Treating the partner orally and topically cut recurrence", "Partner treatment increased recurrence by disturbing her flora", "Only partner circumcision reduced recurrence", "The trial was stopped for partner toxicity"],
 a: 1,
 r: ["Older trials of oral-only partner treatment found no benefit, but the newer trial used combined treatment.", "Right: the StepUp trial treated male partners with oral metronidazole plus 2% clindamycin cream applied to the penile skin for 7 days, and BV recurrence in the women fell substantially; the trial stopped early for benefit. This supports BV as a sexually transmitted infection in this context.", "Recurrence fell, it did not rise.", "Circumcision was not the intervention.", "The trial stopped early because of benefit."],
@@ -31,6 +34,7 @@ s: "التهاب مهبل جرثومي ناكس: علاج الشريك الذك�
 },
 {
 q: "A 26-year-old has cyclical vulval burning, itching and a thick white discharge in the luteal phase. Repeated antifungals have made it worse. Vaginal pH is 3.8, and microscopy shows abundant lactobacilli, cell debris and bare nuclei with no yeast or clue cells. What is the most likely diagnosis?",
+qa: "امرأة عمرها 26 عاماً لديها حرقة فرجية دورية وحكة وإفرازات بيضاء سميكة في الطور الأصفري. زادتها مضادات الفطريات المتكررة سوءاً. درجة حموضة المهبل 3.8، ويُظهر المجهر عصيات لبنية وفيرة وحطاماً خلوياً ونوى عارية دون خمائر أو خلايا دليلية. ما التشخيص الأرجح؟",
 o: ["Recurrent vulvovaginal candidiasis", "Cytolytic vaginosis", "Desquamative inflammatory vaginitis", "Bacterial vaginosis", "Atrophic vaginitis"],
 a: 1,
 r: ["No yeast is seen, and symptoms worsen with antifungals.", "Right: cytolytic vaginosis is overgrowth of lactobacilli causing lysis of epithelial cells, with a low pH (3.5–4.5), cell fragments and bare nuclei, and no pathogens. It often mimics candidiasis and is luteal-phase dominant. Treatment is stopping antifungals and using sodium bicarbonate sitz baths or douches to raise the pH.", "DIV has a raised pH, many white cells and parabasal cells.", "BV has a pH over 4.5 and clue cells.", "Atrophic vaginitis has a high pH and parabasal cells."],
@@ -41,6 +45,7 @@ s: "حرقة دورية مع pH منخفض وعصيات لبنية كثيرة و
 },
 {
 q: "An asymptomatic 28-year-old had a private 'full STI panel' before marriage. It shows Ureaplasma urealyticum and Mycoplasma hominis, with negative chlamydia, gonorrhoea, M. genitalium and trichomonas. What is the most appropriate advice?",
+qa: "امرأة عمرها 28 عاماً بلا أعراض أجرت «لوحة كاملة للأمراض المنقولة جنسياً» في مختبر خاص قبل الزواج. تُظهر Ureaplasma urealyticum وMycoplasma hominis، مع نتائج سلبية للكلاميديا والسيلان وM. genitalium والمشعرات. ما النصيحة الأنسب؟",
 o: ["Treat her and her partner with doxycycline for 7 days", "No treatment; routine testing is not advised", "Treat with moxifloxacin for 10 days", "Repeat the test after treatment to confirm clearance", "Delay marriage until clear"],
 a: 1,
 r: ["Treating commensal organisms causes harm and resistance without benefit.", "Right: Ureaplasma and M. hominis are common commensals in the genital tract of sexually active women. BASHH and IUSTI advise against routine testing and treatment of asymptomatic people, as there is no proven benefit and treatment promotes resistance. M. genitalium is different and is a recognised pathogen.", "Moxifloxacin is for M. genitalium, not these commensals.", "No test of cure is needed for organisms not treated.", "There is no reason to delay marriage."],
@@ -51,6 +56,7 @@ s: "يوريابلازما ومايكوبلازما هومينيس لدى غير
 },
 {
 q: "A 70-year-old on long-term immunosuppression after a renal transplant has thick, crusted, hyperkeratotic plaques on the hands, buttocks and vulva, with mild itch. Several nursing staff now have itchy papules. What is the most appropriate treatment?",
+qa: "امرأة عمرها 70 عاماً تتناول مثبطات المناعة لفترة طويلة بعد زرع كلية لديها لويحات سميكة متقشرة مفرطة التقرن على اليدين والإليتين والفرج مع حكة خفيفة. لدى عدد من الممرضات الآن حطاطات حاكة. ما العلاج الأنسب؟",
 o: ["Single application of permethrin cream", "Ivermectin plus permethrin", "Potent topical steroids for psoriasis", "Oral antifungals", "Emollients only"],
 a: 1,
 r: ["A single topical application is inadequate for crusted scabies.", "Right: this is crusted (Norwegian) scabies, with huge mite numbers, in an immunosuppressed host. Treatment combines repeated oral ivermectin with topical permethrin (and a keratolytic), with isolation, environmental decontamination and treatment of all contacts, including staff.", "Steroids would worsen the infestation.", "This is not a fungal infection.", "Emollients do not kill mites."],
@@ -61,6 +67,7 @@ s: "جرب متقشر لدى مثبط المناعة: إيفرمكتين فمو�
 },
 {
 q: "A woman treated for pubic lice also has nits and lice on her eyelashes. What is the most appropriate treatment for the eyelashes?",
+qa: "امرأة تُعالج من قمل العانة لديها أيضاً صئبان وقمل على رموشها. ما العلاج الأنسب للرموش؟",
 o: ["Malathion lotion applied to the eyelids", "Occlusive eye ointment twice daily", "Permethrin 5% cream on the eyelashes", "Shaving the eyebrows", "Oral doxycycline"],
 a: 1,
 r: ["Insecticide lotions should not be applied near the eyes.", "Right: eyelash infestation (phthiriasis palpebrarum) is treated with an occlusive ophthalmic ointment such as petroleum jelly twice daily for about 10 days, or by mechanical removal; topical insecticides are avoided near the eye. In children, eyelash lice should raise the possibility of sexual abuse.", "Permethrin should not be used on eyelashes.", "Shaving does not remove eyelash lice.", "Doxycycline does not treat lice."],
@@ -71,6 +78,7 @@ s: "قمل الأهداب: مرهم عيني ساد (فازلين) مرتين ي
 },
 {
 q: "A 32-year-old has more than 30 genital molluscum contagiosum lesions and several large ones on her face. She has had recurrent shingles. What is the most important investigation?",
+qa: "امرأة عمرها 32 عاماً لديها أكثر من 30 آفة من المليساء المعدية التناسلية وعدة آفات كبيرة على وجهها. أُصيبت بالحزام الناري مراراً. ما أهم استقصاء؟",
 o: ["Skin biopsy of a facial lesion", "An HIV test", "Patch testing", "Serum IgE level", "Lesion PCR"],
 a: 1,
 r: ["The diagnosis is clinical; biopsy is not needed for classic lesions.", "Right: extensive, large or facial molluscum in an adult, especially with recurrent zoster, suggests immunosuppression. HIV testing is essential; BHIVA lists both as indicator conditions. Lesions improve with immune restoration.", "Patch testing is for contact dermatitis.", "IgE is not relevant.", "PCR is not needed; the diagnosis is clinical."],
@@ -81,6 +89,7 @@ s: "مليساء واسعة/وجهية + حزام متكرر لدى بالغة: 
 },
 {
 q: "A 6-year-old girl has painful, bright red, well-demarcated vulvitis and perianal erythema with a little discharge. Her brother had tonsillitis last week. What is the most appropriate management?",
+qa: "طفلة عمرها 6 سنوات لديها التهاب فرج مؤلم أحمر لامع محدد جيداً وحمامى حول الشرج مع إفرازات قليلة. أُصيب أخوها بالتهاب لوزتين الأسبوع الماضي. ما التدبير الأنسب؟",
 o: ["Topical clotrimazole", "Swab, then oral penicillin or amoxicillin", "Topical steroids", "Report sexual abuse immediately as the most likely cause", "Barrier cream only"],
 a: 1,
 r: ["This is not a yeast infection; candida is uncommon in prepubertal girls out of nappies.", "Right: group A streptococcus is a common cause of vulvovaginitis and perianal dermatitis in prepubertal girls, often after throat infection in the family. Take a swab and treat with oral penicillin V (or amoxicillin) for 10 days.", "Steroids would worsen an infection.", "GAS is a non-sexual cause; assess for safeguarding, but an STI organism is not suggested here.", "Barrier cream alone does not treat GAS."],
@@ -91,6 +100,7 @@ s: "التهاب فرج أحمر لامع لدى طفلة بعد التهاب ح
 },
 {
 q: "Which gynaecological diagnosis is listed by BHIVA as an indicator condition for which HIV testing should be offered routinely?",
+qa: "أي تشخيص نسائي تدرجه BHIVA كحالة مؤشرة يجب عندها عرض فحص HIV روتينياً؟",
 o: ["Uterine fibroids", "Cervical cancer or VIN", "Endometriosis", "Polycystic ovary syndrome", "Bacterial vaginosis"],
 a: 1,
 r: ["Fibroids are not linked to HIV.", "Right: BHIVA indicator conditions in gynaecology include cervical cancer, VIN and high-grade CIN, as well as STIs and recurrent candidiasis. People with indicator conditions should be offered an HIV test, as undiagnosed HIV prevalence is above 0.1%.", "Endometriosis is not an indicator condition.", "PCOS is not an indicator condition.", "BV alone is not listed."],
@@ -101,6 +111,7 @@ s: "حالات مؤشرة لفحص HIV: سرطان العنق وVIN وCIN عال
 },
 {
 q: "A man with recurrent genital herpes (HSV-2) is engaged to an HSV-2-seronegative woman. They ask how to reduce her risk of infection. Which advice is supported by RCT evidence?",
+qa: "رجل لديه هربس تناسلي متكرر (HSV-2) مخطوب لامرأة سلبية مصلياً لـ HSV-2. يسألان كيف يقللان خطر إصابتها. أي نصيحة يدعمها دليل التجارب العشوائية؟",
 o: ["Avoid sex only during visible outbreaks; no other measures help", "Daily valaciclovir for him halves transmission", "She should take daily aciclovir before exposure", "An HSV vaccine is available", "Transmission occurs only with lesions"],
 a: 1,
 r: ["Most transmission occurs during asymptomatic shedding.", "Right: in a landmark RCT, daily valaciclovir 500 mg in the infected partner reduced transmission to the susceptible partner by about half. Combining it with condoms and avoiding sex during recurrences reduces risk further.", "PrEP for HSV is not established.", "No HSV vaccine is available.", "Asymptomatic shedding causes most transmission."],
@@ -111,6 +122,7 @@ s: "زوجان متباينا الهربس: فالاسيكلوفير يومي ل
 },
 {
 q: "A 46-year-old has intense vulval itch, worse at night, for 2 years. The labia majora show thickened, leathery skin with exaggerated skin markings and excoriations. Biopsy shows acanthosis and hyperkeratosis without atypia or lichenoid change. What is the best treatment?",
+qa: "امرأة عمرها 46 عاماً لديها منذ سنتين حكة فرجية شديدة تسوء ليلاً. يُظهر الشفران الكبيران جلداً سميكاً جلدياً القوام مع خطوط جلدية مبالغ فيها وسحجات. تُظهر الخزعة شواكاً وفرط تقرن دون لا نمطية أو تغير حزازي. ما أفضل علاج؟",
 o: ["Surgical excision of the thickened, lichenified skin", "Potent steroid and a sedating antihistamine", "Topical imiquimod", "Topical oestrogen alone", "Long-term oral antifungals"],
 a: 1,
 r: ["Surgery is not appropriate for lichen simplex.", "Right: lichen simplex chronicus results from an itch–scratch cycle. Break the cycle with a potent topical steroid, a sedating antihistamine at night, emollients and soap substitutes, and identify triggers such as candida, irritants or contact allergy.", "Imiquimod is for warts or VIN.", "Oestrogen does not stop the itch–scratch cycle.", "There is no fungal cause shown."],
@@ -121,6 +133,7 @@ s: "حزاز بسيط مزمن فرجي: ستيرويد قوي + مضاد هيس
 },
 {
 q: "A 35-year-old has well-demarcated, glazed, bright red plaques on the labia majora and in the natal cleft, without scale. She has pitting of several fingernails. What is the most likely diagnosis?",
+qa: "امرأة عمرها 35 عاماً لديها لويحات حمراء لامعة محددة جيداً على الشفرين الكبيرين وفي الثلم بين الإليتين، دون قشور. لديها تنقر في عدة أظافر أصابع. ما التشخيص الأرجح؟",
 o: ["Vulval candidiasis", "Inverse psoriasis", "Lichen sclerosus", "Extramammary Paget's disease", "Erythrasma"],
 a: 1,
 r: ["Candida has satellite pustules and a less defined edge.", "Right: genital psoriasis is often flexural (inverse), with well-demarcated, glazed red plaques without scale because of moisture. Natal cleft involvement and nail pitting are clues. Treatment uses mild to moderate topical steroids, vitamin D analogues or calcineurin inhibitors.", "Lichen sclerosus causes white, atrophic skin.", "Paget's disease is usually in older women and less sharply glazed.", "Erythrasma fluoresces coral-red under Wood's light and is brown."],
@@ -131,6 +144,7 @@ s: "لويحات حمراء لامعة دون قشور في الفرج والش�
 },
 {
 q: "A 33-year-old has a yellow, purulent vaginal discharge with dyspareunia. pH is 6.0, the whiff test is negative, and microscopy shows reduced lactobacilli, many leucocytes, some parabasal cells and coccoid bacteria. Culture grows E. coli and group B streptococcus. Which treatment is most appropriate?",
+qa: "امرأة عمرها 33 عاماً لديها إفرازات مهبلية صفراء قيحية مع عسر جماع. درجة الحموضة 6.0، واختبار الرائحة سلبي، ويُظهر المجهر نقص العصيات اللبنية وكثيراً من الكريات البيض وبعض الخلايا قاعدية الجوار وجراثيم كروية. ينمو في الزرع E. coli والعقدية من المجموعة B. أي علاج هو الأنسب؟",
 o: ["Oral metronidazole for 7 days", "Vaginal clindamycin 2% cream", "Oral fluconazole", "Topical oestrogen alone", "No treatment; these are contaminants"],
 a: 1,
 r: ["Metronidazole targets anaerobes and is less effective for aerobic vaginitis.", "Right: this is aerobic vaginitis, with an aerobic (enteric and streptococcal) flora, inflammation and immature epithelial cells. Vaginal clindamycin (or kanamycin, where available) is used, sometimes with a topical steroid or oestrogen.", "It is not candida.", "Oestrogen alone does not treat the infection.", "With symptoms and inflammation, treatment is warranted."],
@@ -141,6 +155,7 @@ s: "التهاب مهبلي هوائي (pH مرتفع، كريات بيض، بك
 },
 {
 q: "A 25-year-old's husband has just been diagnosed with acute hepatitis B. They had unprotected sex 2 days ago. She has never been vaccinated, and her HBsAg is negative. What is the most appropriate management?",
+qa: "شُخّص زوج امرأة عمرها 25 عاماً للتو بالتهاب الكبد B الحاد. كان بينهما جماع دون وقاية قبل يومين. لم تتلقَّ اللقاح قط، وHBsAg لديها سلبي. ما التدبير الأنسب؟",
 o: ["Vaccine course only, starting in 2 weeks", "Immunoglobulin plus accelerated vaccine now", "Tenofovir for 28 days", "Test anti-HBs in 6 months and act on the result then", "Condoms only"],
 a: 1,
 r: ["Delay loses the window for prophylaxis.", "Right: after sexual exposure to acute hepatitis B, an unvaccinated contact should receive hepatitis B immunoglobulin (ideally within 48 hours, up to 7 days) and start an accelerated vaccine course. Condoms are advised until she has protective antibodies.", "Antivirals are not standard post-exposure prophylaxis for HBV.", "Waiting would miss the chance to prevent infection.", "Condoms alone do not address the exposure that has already happened."],

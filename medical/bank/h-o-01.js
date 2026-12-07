@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-01", [
 {
 q: "A 29-year-old primigravida has first-trimester combined screening at a crown–rump length of 62 mm. The nuchal translucency is 3.9 mm; PAPP-A and free β-hCG are normal and the computed chance of trisomy 21 is 1 in 2,800. The rest of the early anatomy scan looks normal. What is the most appropriate next step?",
+qa: "امرأة عمرها 29 عاماً في حملها الأول تُجري المسح المركب في الثلث الأول عند طول تاجي عجزي 62 مم. الشفافية القفوية 3.9 مم؛ وPAPP-A وβ-hCG الحر طبيعيان، والاحتمال المحسوب للتثلث الصبغي 21 هو 1 من 2,800. بقية تصوير التشريح المبكر طبيعية. ما الخطوة التالية الأنسب؟",
 o: ["Reassure her, because the combined result is low-chance", "Repeat the NT in 2 weeks", "Offer cfDNA screening and, if low-chance, continue routine antenatal care", "Offer CVS with microarray and a fetal echocardiogram", "Offer a second-trimester quadruple test to recalculate her chance"],
 a: 3,
 r: ["An NT of 3.5 mm or more is an indication for further assessment whatever the combined risk, because it is linked to cardiac defects, genetic syndromes and submicroscopic copy-number variants that the risk calculation does not capture.", "NT is measured in a defined window; repeating it does not remove the associations of a raised NT.", "cfDNA screens mainly for the common trisomies and misses many of the microarray and single-gene conditions associated with a raised NT.", "Right: an NT ≥3.5 mm (above the 99th centile) carries an increased risk of aneuploidy, copy-number variants (about 5% with a normal karyotype), Noonan syndrome and major heart defects, so CVS with microarray (± a RASopathy panel) and fetal echocardiography at about 20 weeks are offered.", "Adding a second-trimester test to a completed first-trimester test is not recommended and still ignores the non-aneuploid risks."],
@@ -11,6 +12,7 @@ s: "شفافية قفوية ≥3.5 ملم = إحالة لطب الجنين وف�
 },
 {
 q: "A 38-year-old woman has cell-free DNA screening at 11 weeks: 'high chance of trisomy 13'. The 12-week scan shows normal early anatomy with a normal nuchal translucency. She wants a definitive answer. Which confirmatory test is most appropriate?",
+qa: "امرأة عمرها 38 عاماً أجرت مسح DNA الجنيني الحر في الأسبوع 11: «احتمال مرتفع للتثلث الصبغي 13». يُظهر تصوير الأسبوع 12 تشريحاً مبكراً طبيعياً مع شفافية قفوية طبيعية. تريد جواباً قاطعاً. أي فحص تأكيدي هو الأنسب؟",
 o: ["CVS at 12 weeks with direct (short-term culture) preparation only", "Repeat cfDNA screening with a different laboratory", "Amniocentesis from 15 weeks", "Fetal blood sampling", "Detailed ultrasound at 20 weeks; no invasive test if it is normal"],
 a: 2,
 r: ["cfDNA comes from the cytotrophoblast, the same layer examined in a direct CVS preparation, so confined placental mosaicism can give a concordant false-positive result in both.", "Repeating a screening test cannot diagnose; the same placental source may give the same false result.", "Right: amniocentesis samples fetal cells (amniocytes), so it is preferred when confined placental mosaicism is likely, as with cfDNA results for trisomy 13, rare autosomal trisomies or sex-chromosome anomalies with a normal scan.", "Cordocentesis has a higher procedure-related loss rate and is not used for this.", "A normal scan lowers but does not exclude trisomy 13 and does not answer her request for a diagnosis."],
@@ -21,6 +23,7 @@ s: "نتيجة cfDNA إيجابية للتثلث 13 مع تصوير طبيعي �
 },
 {
 q: "A couple's first child has Down syndrome due to an unbalanced translocation. Parental karyotyping shows the father is 45,XY,der(21;21)(q10;q10) and the mother is 46,XX. What is the chance that a future pregnancy that continues to a live birth will have Down syndrome?",
+qa: "الطفل الأول لزوجين مصاب بمتلازمة داون بسبب انتقال صبغي غير متوازن. يُظهر النمط النووي للوالدين أن الأب 45,XY,der(21;21)(q10;q10) والأم 46,XX. ما احتمال أن يكون الحمل القادم الذي يستمر حتى ولادة حية مصاباً بمتلازمة داون؟",
 o: ["Under 1%, as for paternal Robertsonian carriers", "About 10–15%", "About 33%", "About 50%", "100%"],
 a: 4,
 r: ["The low paternal risk applies to carriers of non-homologous Robertsonian translocations such as rob(14;21).", "Roughly the observed risk for a mother carrying rob(14;21).", "A theoretical figure that is not observed for any common translocation.", "Not applicable.", "Right: a 21;21 translocation (or isochromosome 21q) can only produce gametes with two copies of 21q or none. Conceptions are therefore trisomy 21 or monosomy 21 (lethal), so every live-born child has Down syndrome."],
@@ -31,6 +34,7 @@ s: "حامل إزفاء 21;21 (أي من الوالدين) = 100% من المو�
 },
 {
 q: "A healthy woman's brother has cystic fibrosis. She has not been tested. Her partner is unrelated, has no family history and comes from a population with a carrier frequency of 1 in 25. Before any testing, what is the chance that their first child will have cystic fibrosis?",
+qa: "امرأة سليمة أخوها مصاب بالتليف الكيسي. لم تُفحص. زوجها ليس قريباً لها، ولا قصة عائلية لديه، ومن مجتمع تبلغ فيه نسبة الحمَلة 1 من 25. قبل أي فحص، ما احتمال أن يكون طفلهما الأول مصاباً بالتليف الكيسي؟",
 o: ["1 in 100", "1 in 150", "1 in 200", "1 in 600", "1 in 2,500"],
 a: 1,
 r: ["This would be the figure if she were a known carrier (1 × 1/25 × 1/4).", "Right: an unaffected sibling of an affected person has a 2/3 chance of being a carrier; 2/3 × 1/25 × 1/4 = 1/150.", "Wrong arithmetic: it uses 1/2 for her carrier chance.", "This uses 2/3 for her and 1/25 for him but 1/16 for the child, which is wrong.", "The general population risk (1/25 × 1/25 × 1/4) with no family history."],
@@ -41,6 +45,7 @@ s: "أخت مريض تليف كيسي غير مصابة: احتمال حملها
 },
 {
 q: "At 20 weeks, a scan shows severe asymmetric growth restriction (abdomen far smaller than head), oligohydramnios, a small placenta, and syndactyly of the third and fourth fingers. First-trimester PAPP-A and free β-hCG were both very low. What is the most likely karyotype?",
+qa: "في الأسبوع 20، يُظهر التصوير تحدد نمو شديداً غير متناظر (البطن أصغر بكثير من الرأس)، وقلة السائل الأمنيوسي، ومشيمة صغيرة، والتصاق الإصبعين الثالث والرابع. كان PAPP-A وβ-hCG الحر في الثلث الأول منخفضين جداً كلاهما. ما النمط النووي الأرجح؟",
 o: ["47,XX,+18", "47,XY,+13", "69,XXX of maternal origin (digynic triploidy)", "69,XXY of paternal origin (diandric triploidy)", "45,X"],
 a: 2,
 r: ["Trisomy 18 also causes FGR with low PAPP-A and hCG, but the classic hand sign is clenched fists with overlapping fingers, not 3–4 syndactyly.", "Trisomy 13 typically causes holoprosencephaly, facial clefts, polydactyly and cardiac defects.", "Right: digynic triploidy gives early severe asymmetric FGR, a small non-cystic placenta, very low PAPP-A and hCG and 3–4 syndactyly.", "Diandric triploidy gives a large cystic placenta (partial mole) with high hCG and a relatively well-grown fetus.", "Turner syndrome typically presents with cystic hygroma and hydrops."],
@@ -51,6 +56,7 @@ s: "تقييد نمو مبكر شديد غير متناظر + مشيمة صغي�
 },
 {
 q: "On a routine 20-week anomaly scan in a woman with a low-chance combined screening result, which one of these isolated findings should lead to referral to fetal medicine under the UK screening programme?",
+qa: "في تصوير التشوهات الروتيني في الأسبوع 20 لامرأة نتيجة مسحها المركب منخفضة الاحتمال، أي موجودة معزولة من هذه يجب أن تؤدي إلى الإحالة لطب الجنين وفق برنامج المسح البريطاني؟",
 o: ["An echogenic focus in the left ventricle of the heart", "Bilateral choroid plexus cysts", "A two-vessel umbilical cord with otherwise normal anatomy", "Lateral cerebral ventricular atrial width of 12 mm", "Renal pelvic anteroposterior diameter of 5 mm"],
 a: 3,
 r: ["An isolated echogenic intracardiac focus is a normal variant and is not reported as a marker in the UK.", "Isolated choroid plexus cysts are not reported as a marker when screening is low-chance.", "A single umbilical artery prompts growth surveillance (and a careful look at the heart and kidneys), not fetal medicine referral when isolated.", "Right: ventriculomegaly (atrial width ≥10 mm) is referred for further assessment: detailed neurosonography ± MRI, infection screening (CMV, toxoplasma) and offer of microarray.", "The UK threshold for reporting renal pelvic dilatation at 20 weeks is 7 mm or more."],
@@ -61,6 +67,7 @@ s: "توسع البطينات الدماغية ≥10 ملم يُحال لطب ا
 },
 {
 q: "A 19-year-old woman's 20-week scan shows free-floating loops of bowel in the amniotic fluid, emerging through a small defect to the right of a normally inserted umbilical cord, with no covering membrane. The rest of the anatomy is normal. Which statement about counselling and management is correct?",
+qa: "يُظهر تصوير الأسبوع 20 لامرأة عمرها 19 عاماً عرى معوية طافية بحرية في السائل الأمنيوسي، تخرج عبر عيب صغير يمين حبل سري مغروس طبيعياً، دون غشاء مغطٍّ. بقية التشريح طبيعية. أي عبارة عن المشورة والتدبير صحيحة؟",
 o: ["Invasive testing is strongly advised because about 30% have trisomy 18", "Elective caesarean section is needed to protect the exposed bowel", "Serial growth scans, and vaginal birth in a unit with neonatal surgery", "Monitor for neonatal hypoglycaemia as part of Beckwith–Wiedemann syndrome", "Termination is advised because survival is below 50% even with surgery"],
 a: 2,
 r: ["High aneuploidy rates belong to exomphalos, not gastroschisis.", "Caesarean section has not been shown to improve outcome; mode of birth follows obstetric indications.", "Right: gastroschisis is associated with young maternal age, a low aneuploidy risk, FGR, bowel dilatation or atresia and an increased risk of late stillbirth. Birth is planned in (or near) a unit with neonatal surgery, often around 37 weeks.", "Beckwith–Wiedemann (macroglossia, organomegaly, hypoglycaemia) is associated with exomphalos.", "Survival exceeds 90% in developed settings."],
@@ -71,6 +78,7 @@ s: "انشقاق البطن: يمين الحبل، بلا غشاء، أم صغي
 },
 {
 q: "A woman had in-utero (open fetal) repair of a fetal myelomeningocele at 25 weeks via hysterotomy. She now asks about birth in this pregnancy and in the future. What is the correct advice?",
+qa: "أُجري لامرأة إصلاح داخل الرحم (جراحة جنينية مفتوحة) لقيلة نخاعية سحائية جنينية في الأسبوع 25 عبر فتح الرحم. تسأل الآن عن الولادة في هذا الحمل وفي المستقبل. ما النصيحة الصحيحة؟",
 o: ["Vaginal birth if labour starts before 39 weeks", "Induction at 39 weeks", "Caesarean birth now and in all future pregnancies", "Caesarean birth this time only; future pregnancies may labour", "Classical caesarean section routinely at 32 weeks"],
 a: 2,
 r: ["The open fetal surgery hysterotomy is usually in the upper (contractile) segment, so labour is contraindicated.", "Labour is contraindicated; also, timing of birth does not alter shunt dependency.", "Right: the hysterotomy behaves like a classical uterine scar, with risks of dehiscence and rupture now and in later pregnancies, so pre-labour caesarean is planned (usually around 37 weeks).", "The scar persists in future pregnancies.", "Routine early delivery is not indicated; preterm birth is a complication, not a plan."],
@@ -81,6 +89,7 @@ s: "بعد إصلاح القيلة النخاعية داخل الرحم بشق �
 },
 {
 q: "In the second-trimester quadruple test, which pattern most strongly suggests trisomy 18?",
+qa: "في الاختبار الرباعي في الثلث الثاني، أي نمط يدل بأقوى شكل على التثلث الصبغي 18؟",
 o: ["AFP low, uE3 low, hCG high, inhibin-A high", "AFP low, uE3 low, hCG low, inhibin-A normal", "AFP high, uE3 normal, hCG normal, inhibin-A normal", "AFP normal, uE3 very low, hCG normal, inhibin-A normal", "AFP high, uE3 low, hCG high, inhibin-A high"],
 a: 1,
 r: ["This is the trisomy 21 pattern.", "Right: in trisomy 18, AFP, unconjugated oestriol and hCG are all low.", "Isolated raised AFP suggests an open neural tube defect, abdominal wall defect, wrong dates, multiple pregnancy or fetal death.", "A very low uE3 alone suggests steroid sulfatase deficiency (X-linked ichthyosis) or Smith–Lemli–Opitz syndrome.", "Not a recognised aneuploidy pattern."],
@@ -91,6 +100,7 @@ s: "التثلث 18 في الاختبار الرباعي: انخفاض AFP وuE3
 },
 {
 q: "Which woman planning pregnancy does NOT need the higher dose (5 mg daily) of folic acid under UK guidance?",
+qa: "أي امرأة تخطط للحمل لا تحتاج إلى الجرعة العالية (5 ملغ يومياً) من حمض الفوليك وفق الإرشادات البريطانية؟",
 o: ["A woman with a BMI of 33 kg/m²", "A woman taking lamotrigine 200 mg daily for epilepsy", "A woman with type 1 diabetes and normal renal function", "A woman with sickle cell disease (HbSS) on penicillin", "A woman on levothyroxine for hypothyroidism"],
 a: 4,
 r: ["BMI ≥30 is an indication for 5 mg.", "Antiepileptic drugs are an indication for 5 mg.", "Pre-existing diabetes is an indication for 5 mg.", "Haemoglobinopathies with haemolysis (sickle cell disease, thalassaemia) need 5 mg, continued throughout pregnancy.", "Right: hypothyroidism alone is not an indication; the standard 400 micrograms daily is advised from before conception to 12 weeks."],
@@ -101,6 +111,7 @@ s: "5 ملغ فوليك: BMI ≥30، الصرع، السكري، المنجلي/
 },
 {
 q: "According to the RCOG Green-top Guideline on amniocentesis and chorionic villus sampling (2021), which statement is correct?",
+qa: "حسب RCOG Green-top Guideline حول بزل السلى وأخذ عينة الزغابات المشيمية (2021)، أي عبارة صحيحة؟",
 o: ["The added miscarriage risk of either procedure is probably below 0.5%", "CVS can be done from 8 weeks, as the placenta is well formed by then", "Amniocentesis before 14+0 weeks is preferred, being safer than CVS", "CVS carries an added miscarriage risk of about 2%, twice that of amniocentesis", "Anti-D is not needed after CVS because no fetomaternal bleed occurs"],
 a: 0,
 r: ["Right: large meta-analyses show a procedure-related risk that is very low and probably under 0.5% for both; women are counselled with this figure.", "CVS before 10+0 weeks is associated with limb-reduction defects and oromandibular hypogenesis, so it is not performed.", "Early amniocentesis (before 14+0) increases talipes and pregnancy loss and is not performed.", "Older figures; current evidence shows similar, low risks for both.", "Rhesus-negative non-sensitised women should receive anti-D after either invasive procedure."],
@@ -111,6 +122,7 @@ s: "خطر الإسقاط الإضافي لبزل السلى وخزعة الزغ
 },
 {
 q: "A couple who are first cousins, with no known family history of genetic disease, ask about the risk to their first baby. What is the best estimate of the chance of a serious congenital anomaly or genetic disorder, compared with unrelated couples?",
+qa: "زوجان أبناء عم من الدرجة الأولى، بلا قصة عائلية معروفة لمرض جيني، يسألان عن الخطر على طفلهما الأول. ما أفضل تقدير لاحتمال تشوه خلقي خطير أو اضطراب جيني، مقارنة بالأزواج غير الأقارب؟",
 o: ["The same as unrelated couples, about 2–3%", "About 4–6%, roughly double the background risk", "About 12–15%", "About 25%, as for an autosomal recessive condition", "About 50%"],
 a: 1,
 r: ["Consanguinity does increase the risk.", "Right: for first cousins, the extra risk is about 2–3% on top of the 2–3% background (they share about 1/8 of their genes, so a child is homozygous at about 1/16 of loci).", "An overestimate for first cousins with no family history.", "This applies when both parents are known carriers of the same recessive condition.", "Not applicable."],
@@ -121,6 +133,7 @@ s: "أبناء العمومة: خطر التشوه أو المرض الوراث�
 },
 {
 q: "A 20-week scan shows a left-sided congenital diaphragmatic hernia with the stomach and part of the liver in the chest. The observed/expected lung-to-head ratio is 22%. Microarray and echocardiography are normal. Which option offers the best chance of improving survival?",
+qa: "يُظهر تصوير الأسبوع 20 فتقاً حجابياً خلقياً أيسر مع المعدة وجزء من الكبد في الصدر. نسبة الرئة إلى الرأس المرصودة/المتوقعة 22%. المصفوفة الدقيقة وتخطيط صدى القلب طبيعيان. أي خيار يعطي أفضل فرصة لتحسين البقيا؟",
 o: ["Delivery as soon as viability is reached, to allow early surgical repair", "Maternal corticosteroids from 24 weeks", "Referral for fetal endoscopic tracheal occlusion (FETO)", "Elective caesarean section at 34 weeks", "Termination as the only option, because survival is nil"],
 a: 2,
 r: ["Preterm birth worsens the outcome of pulmonary hypoplasia; repair is done after stabilisation, not as an emergency.", "Antenatal steroids have not been shown to improve outcome in CDH apart from the usual preterm indication.", "Right: in severe isolated left CDH (o/e LHR <25%), the TOTAL trial showed that FETO improved survival to discharge (about 40% vs 15%), at the cost of more preterm birth.", "Caesarean section and early delivery do not improve CDH outcome.", "Survival is poor but not nil; options including termination and FETO should both be discussed."],
@@ -131,6 +144,7 @@ s: "فتق حجابي أيسر شديد معزول (o/e LHR <25%) → السد �
 },
 {
 q: "At 21 weeks, the anomaly scan shows echogenic fetal bowel (as bright as bone) with otherwise normal anatomy and normal growth. Combined screening was low-chance. Which set of investigations is most appropriate?",
+qa: "في الأسبوع 21، يُظهر تصوير التشوهات أمعاء جنينية صدوية (بلمعان العظم) مع تشريح ونمو طبيعيين عدا ذلك. كان المسح المركب منخفض الاحتمال. أي مجموعة من الاستقصاءات هي الأنسب؟",
 o: ["No further investigation, because isolated echogenic bowel is a normal variant seen in many fetuses", "Maternal TORCH IgM screen alone, with a repeat anomaly scan in four weeks", "Parental CF carrier tests, maternal CMV serology, offer amniocentesis, growth scans", "Immediate amniocentesis for karyotype alone, without other investigations", "Fetal MRI of the abdomen to look for bowel atresia before any other test"],
 a: 2,
 r: ["Echogenic bowel of bone-like brightness is a referable marker.", "IgM alone is unreliable; CMV IgG with avidity (and comparison with booking serum) is needed. It also misses CF and aneuploidy.", "Right: the associations are aneuploidy (mainly trisomy 21), cystic fibrosis (meconium ileus), congenital infection (especially CMV), intra-amniotic bleeding (swallowed blood), fetal growth restriction and bowel atresia.", "Karyotype alone misses CF and infection; amniocentesis can include CMV PCR and CFTR testing if parents are carriers.", "MRI is not the first step."],
@@ -141,6 +155,7 @@ s: "أمعاء مفرطة الصدى: فحص التليف الكيسي للوا�
 },
 {
 q: "At a 12-week scan, a 30-year-old woman's fetus has a large septated cystic hygroma extending along the back, with skin oedema and pleural effusions (early hydrops). Which is the single most likely karyotype?",
+qa: "في تصوير الأسبوع 12، لدى جنين امرأة عمرها 30 عاماً ورم لمفي كيسي كبير مُحجَّز يمتد على طول الظهر، مع وذمة جلدية وانصبابات جنبية (استسقاء مبكر). ما النمط النووي الأرجح منفرداً؟",
 o: ["47,XXY", "45,X", "47,XX,+21", "46,XX with a 22q11 deletion", "47,XXX"],
 a: 1,
 r: ["Klinefelter syndrome is usually ultrasound-normal before birth.", "Right: septated cystic hygroma with hydrops in the first trimester is most strongly associated with Turner syndrome; most such pregnancies miscarry.", "Trisomy 21 is a common cause of raised NT, but large septated hygroma with hydrops is most typical of 45,X.", "22q11 deletion is linked with conotruncal heart defects.", "Triple X is usually normal on ultrasound."],

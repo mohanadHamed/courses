@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-02", [
 {
 q: "A 30-year-old man with lifelong chronic sinusitis, bronchiectasis and situs inversus has a normal sperm concentration on two semen analyses, but 0% progressive motility. What is the most appropriate plan for the couple's treatment?",
+qa: "رجل عمره 30 عاماً لديه التهاب جيوب مزمن منذ الولادة وتوسع قصبات وانقلاب الأحشاء، تركيز النطاف لديه طبيعي في تحليلين، لكن الحركة التقدمية 0%. ما الخطة الأنسب لعلاج الزوجين؟",
 o: ["Intrauterine insemination, because the sperm count is normal and only motility is affected", "Sperm viability testing, then ICSI with live sperm", "Antioxidant treatment for 3 months, which restores sperm motility in this condition", "Donor sperm only, because sperm with ciliary defects cannot fertilise an egg even with ICSI", "Varicocele repair"],
 a: 1,
 r: ["Immotile sperm cannot reach the egg, so IUI and conventional IVF will not work.", "Right: this is primary ciliary dyskinesia (Kartagener syndrome when situs inversus is present), in which sperm flagella share the ciliary defect. Live but immotile sperm can be selected with a viability test (for example the hypo-osmotic swelling test or laser-assisted selection) and used for ICSI, which gives reasonable fertilisation rates. Genetic counselling is advised because PCD is usually autosomal recessive.", "Antioxidants do not correct a structural ciliary defect.", "ICSI bypasses the need for motility; many couples succeed with their own sperm.", "There is no varicocele, and repair would not fix a structural defect."],
@@ -11,6 +12,7 @@ s: "حيوانات منوية ساكنة تماماً مع خلل هدبي → �
 },
 {
 q: "After two failed IVF cycles with good-quality embryos, a woman asks for an endometrial biopsy to test for chronic endometritis using CD138 staining, followed by antibiotics if it is positive. What does current ESHRE guidance on recurrent implantation failure advise?",
+qa: "بعد فشل دورتي أطفال أنابيب بأجنة جيدة النوعية، تطلب امرأة خزعة بطانة رحم لفحص التهاب بطانة الرحم المزمن بتلوين CD138، ثم مضادات حيوية إذا كان إيجابياً. بماذا تنصح إرشادات ESHRE الحالية حول فشل الانغراس المتكرر؟",
 o: ["Testing is essential, because chronic endometritis causes most cases of implantation failure", "Not recommended routinely; the evidence is insufficient", "Antibiotics should be given to every woman before her next transfer, without testing", "Testing should be done only by hysteroscopy, because biopsy and CD138 are unreliable", "Hysterectomy"],
 a: 1,
 r: ["The link between chronic endometritis and implantation failure is uncertain, and most cases have other causes.", "Right: ESHRE good practice recommendations on recurrent implantation failure (2023) do not recommend routine testing or treatment for chronic endometritis, because diagnostic criteria vary and trials have not shown that treatment improves live birth rates. Investigations of clear value include reviewing embryo quality and maternal age, assessing the uterine cavity and checking for treatable factors such as hydrosalpinx.", "Giving everyone antibiotics has no evidence of benefit and adds resistance and side effects.", "Hysteroscopic diagnosis is also not standardised, and testing is not routinely recommended at all.", "Hysterectomy is not a treatment for infertility."],
@@ -21,6 +23,7 @@ s: "طلب فحص التهاب البطانة المزمن بعد فشل الا�
 },
 {
 q: "A 33-year-old man has primary infertility. Semen volume is 0.6 mL with pH 6.8, no sperm and negative fructose on two samples. His testes are normal in size, FSH and testosterone are normal, and both vasa deferentia are palpable. What is the most appropriate next investigation?",
+qa: "رجل عمره 33 عاماً لديه عقم أولي. حجم السائل المنوي 0.6 مل ودرجة الحموضة 6.8، دون نطاف، والفركتوز سلبي في عينتين. خصيتاه بحجم طبيعي، وFSH والتستوستيرون طبيعيان، والأسهران قابلان للجس. ما الاستقصاء التالي الأنسب؟",
 o: ["Testicular biopsy, because low volume with normal testes always means non-obstructive azoospermia", "Transrectal ultrasound of the seminal vesicles and ducts", "Karyotype and Y-chromosome microdeletion testing as the first test", "A post-ejaculatory urine sample, which is diagnostic in every man with low volume", "Repeat in 1 year"],
 a: 1,
 r: ["Normal testes, FSH and palpable vasa point to obstruction, not testicular failure.", "Right: low-volume, acidic, fructose-negative azoospermic semen with palpable vasa suggests ejaculatory duct obstruction (the seminal vesicles provide alkaline, fructose-rich fluid). Transrectal ultrasound may show dilated seminal vesicles or a midline cyst. Treatment options are transurethral resection of the ejaculatory ducts or surgical sperm retrieval for ICSI.", "Genetic tests are for non-obstructive azoospermia or absent vasa (CFTR), not this picture.", "Post-ejaculatory urine is used for suspected retrograde ejaculation; here the acidic, fructose-negative semen points to obstruction.", "Waiting does not help an obstruction."],
@@ -31,6 +34,7 @@ s: "سائل منوي قليل حمضي بلا فركتوز وأسهران مج�
 },
 {
 q: "A man's semen analysis shows a normal sperm count and motility, but 2.5 million peroxidase-positive white cells per mL. He has no urinary or genital symptoms. What is the most appropriate management?",
+qa: "يُظهر تحليل السائل المنوي لرجل عدداً وحركة طبيعيين للنطاف، لكن مع 2.5 مليون خلية بيضاء إيجابية للبيروكسيداز لكل مل. لا أعراض بولية أو تناسلية لديه. ما التدبير الأنسب؟",
 o: ["Empirical antibiotics for 3 months for every man with white cells in the semen, to improve sperm function", "Semen culture and STI tests; antibiotics only for infection", "Proceed directly to ICSI, because white cells always cause severe DNA damage", "Ignore the finding completely, because white cells in semen are never clinically relevant", "Vasectomy"],
 a: 1,
 r: ["Empirical antibiotics have not been shown to improve pregnancy rates and add side effects.", "Right: leucocytospermia (more than 1 million peroxidase-positive white cells per mL) may reflect infection or inflammation of the male genital tract. Look for a cause with semen culture and urine or swab testing for chlamydia and gonorrhoea, and treat confirmed infection. Many men have no cause; the effect on fertility is uncertain.", "There is no indication for ICSI with normal count and motility.", "It can signal treatable infection, so it should be assessed.", "This has no role."],
@@ -41,6 +45,7 @@ s: "كريات بيض في المني بلا أعراض → زرع وفحص STI�
 },
 {
 q: "A 26-year-old in England with MRKH syndrome (absent uterus, normal ovaries) and her husband want a child who is genetically theirs. Which options are available to them in the UK?",
+qa: "امرأة عمرها 26 عاماً في إنجلترا مصابة بمتلازمة MRKH (غياب الرحم، مبيضان طبيعيان) وزوجها يريدان طفلاً منهما وراثياً. ما الخيارات المتاحة لهما في المملكة المتحدة؟",
 o: ["None, because women without a uterus cannot have genetically related children", "Surrogacy, or a uterus transplant in a research programme", "IVF with transfer of embryos into a rudimentary uterine horn found on MRI", "Ovarian transplantation into the husband's sister, who would carry the pregnancy", "Adoption only"],
 a: 1,
 r: ["Her ovaries work, so her eggs can be used to create embryos with her husband's sperm.", "Right: her own eggs can be collected by IVF. The embryos can be carried by a gestational surrogate (legal in the UK on an altruistic basis, with a parental order after birth), or she may join a uterus transplantation programme; the first UK birth after a living-donor transplant was in 2025. Both options need careful counselling. In some countries, including Jordan, surrogacy is not permitted.", "MRKH rudimentary horns are usually without a functioning cavity and cannot carry a pregnancy.", "This is not a recognised treatment.", "Adoption is an option, but it is not the only one for a genetic child."],
@@ -51,6 +56,7 @@ s: "MRKH وتريد طفلاً من جيناتها في بريطانيا → أ�
 },
 {
 q: "A couple are trying to conceive. The husband has chronic hepatitis B (HBsAg positive, HBeAg negative, low viral load, not on treatment). The wife's tests show she is HBsAg negative and anti-HBs negative. What is the most appropriate advice?",
+qa: "زوجان يحاولان الحمل. الزوج مصاب بالتهاب الكبد B المزمن (HBsAg إيجابي، HBeAg سلبي، حمل فيروسي منخفض، دون علاج). تُظهر تحاليل الزوجة HBsAg سلبياً وanti-HBs سلبياً. ما النصيحة الأنسب؟",
 o: ["They should have IVF with sperm washing, because natural conception will infect the wife", "Vaccinate the wife, check her anti-HBs, then try naturally", "Natural conception is safe with no action, because the virus is not present in semen", "Start the husband on antiviral treatment for 1 year before any attempt at pregnancy", "Donor sperm"],
 a: 1,
 r: ["Sperm washing and IVF are not needed; vaccination protects the wife effectively.", "Right: hepatitis B can be transmitted sexually, but a susceptible partner can be protected by vaccination. Vaccinate the wife (with condoms until she is immune), check that anti-HBs is at least 10 IU/L 1–2 months after the course, and then the couple can conceive naturally. The husband should be referred for hepatology assessment, and their baby will receive vaccination at birth as routine.", "HBV is present in semen and is sexually transmissible.", "Antiviral treatment depends on his liver disease, not on conception, and is not needed to protect a vaccinated partner.", "There is no reason to use donor sperm."],
@@ -61,6 +67,7 @@ s: "زوج حامل لالتهاب الكبد B وزوجة غير منيعة →
 },
 {
 q: "A 37-year-old has had three transfers of single good-quality blastocysts without a pregnancy. She asks whether she has 'recurrent implantation failure'. How does the 2023 ESHRE good practice paper define it?",
+qa: "امرأة عمرها 37 عاماً أُجري لها ثلاثة نقول لكيسة أريمية واحدة جيدة النوعية في كل مرة دون حمل. تسأل هل لديها «فشل انغراس متكرر». كيف تعرّفه ورقة الممارسة الجيدة لـ ESHRE لعام 2023؟",
 o: ["Any failure of a single embryo transfer, regardless of age or embryo quality", "No pregnancy after enough transfers to expect ≥60% success", "Failure after exactly six embryos, whatever the woman's age or the quality of the embryos", "Failure to conceive within 2 years of starting any fertility treatment", "Three miscarriages"],
 a: 1,
 r: ["A single failed transfer is common and expected; it is not RIF.", "Right: ESHRE defines recurrent implantation failure as failure to achieve a clinical pregnancy after transfer of enough embryos that the cumulative predicted chance of implantation, based on factors such as maternal age and embryo quality, is at least 60%. RIF is then confirmed only if further investigations or treatments are considered, so it is tailored to the woman.", "Fixed numbers ignore age and embryo quality, which change the expected chance.", "This describes subfertility, not RIF.", "Three miscarriages is recurrent pregnancy loss, a different condition."],
@@ -71,6 +78,7 @@ s: "تعريف فشل الانغراس المتكرر → لا حمل رغم ف�
 },
 {
 q: "A 41-year-old in England has 2 years of unexplained infertility and has never had IVF. Her AMH and antral follicle count are normal for her age. According to NICE (CG156), what NHS IVF provision should be offered?",
+qa: "امرأة عمرها 41 عاماً في إنجلترا لديها عقم غير مفسر منذ سنتين ولم تجرِ أطفال الأنابيب قط. AMH وعدد الجريبات الغارية طبيعيان لعمرها. وفق NICE (CG156)، ما الذي يجب أن يُقدَّم لها من أطفال الأنابيب في الخدمة الصحية الوطنية (NHS)؟",
 o: ["No NHS IVF at all, because IVF is not offered by the NHS to any woman over 40", "One full cycle, if criteria are met", "Three full cycles, as for women under 40, provided she has normal ovarian reserve", "Unlimited cycles until she reaches 45, as long as she pays for any embryo storage", "IUI only"],
 a: 1,
 r: ["NICE does recommend IVF for some women aged 40–42.", "Right: NICE advises offering one full cycle of IVF to women aged 40–42 who have been trying for 2 years (or had 12 cycles of artificial insemination), provided they have never had IVF before, there is no evidence of low ovarian reserve, and there has been a discussion of the extra risks of IVF and pregnancy at this age. Women under 40 are offered three cycles. Local commissioning may differ.", "Three cycles are offered only to women under 40.", "This is not NHS policy.", "NICE does not recommend IUI for unexplained infertility."],
@@ -81,6 +89,7 @@ s: "41 عاماً بلا أطفال أنابيب سابقة واحتياطي ط�
 },
 {
 q: "A couple have a single blastocyst transferred to avoid twins. They are surprised when the 7-week scan shows two embryos in one gestational sac. Which statement is correct?",
+qa: "نُقلت لزوجين كيسة أريمية واحدة لتجنب التوائم. يُفاجآن بأن تصوير الأسبوع 7 يُظهر مضغتين في كيس حملي واحد. أي عبارة صحيحة؟",
 o: ["This cannot happen after a single embryo transfer, so another embryo must have been transferred by mistake", "Monozygotic twinning is more common after ART", "Monozygotic twins after IVF are always dichorionic, because the embryo splits before day 3", "The risk of monozygotic twinning is lower after IVF than after natural conception", "Superfetation"],
 a: 1,
 r: ["A single embryo can split; this is a recognised event, not proof of an error.", "Right: monozygotic twinning occurs in about 1–2% of ART pregnancies, compared with about 0.4% after natural conception, and it seems more common after blastocyst culture and some laboratory procedures. Two embryos in one sac means a monochorionic monoamniotic twin pregnancy, which needs referral to a fetal medicine unit. Single embryo transfer greatly reduces, but does not abolish, twins.", "Splitting after the blastocyst stage gives monochorionic twins; one sac means monoamniotic.", "The risk is higher, not lower, after IVF.", "Superfetation (conceiving again during pregnancy) is extremely rare and would not give one sac."],
@@ -91,6 +100,7 @@ s: "توأم في كيس واحد بعد نقل كيسة أريمية واحدة
 },
 {
 q: "A woman with a 4-cm left endometrioma is about to have egg collection for IVF. The surgeon asks how to handle the cyst during the procedure. What does ESHRE (2022) advise?",
+qa: "امرأة لديها كيس بطاني مبيضي أيسر بقطر 4 سم على وشك سحب البويضات لأطفال الأنابيب. يسأل الجراح كيف يتعامل مع الكيس أثناء الإجراء. بماذا تنصح ESHRE (2022)؟",
 o: ["Aspirate the endometrioma routinely at egg collection to improve the oocyte yield", "Avoid puncturing it; give antibiotics if it is entered", "Postpone egg collection until the endometrioma has been removed laparoscopically", "Puncture the endometrioma first, then use the same needle to collect eggs from the other follicles", "Drain under CT"],
 a: 1,
 r: ["Aspirating endometriomas does not improve outcomes and risks infection and contamination of follicular fluid.", "Right: endometriomas should not be routinely aspirated at oocyte retrieval. If one is entered accidentally, prophylactic antibiotics are often given because of the risk of pelvic abscess. Surgery before IVF is not routinely advised for an endometrioma of this size, because it reduces ovarian reserve without improving live birth rates.", "Surgery before IVF is not recommended routinely and lowers ovarian reserve.", "Passing through the endometrioma first contaminates the needle and follicular fluid.", "There is no role for separate CT-guided drainage."],
@@ -101,6 +111,7 @@ s: "كيس بطان رحمي عند سحب البويضات → تجنب بزل�
 },
 {
 q: "A 32-year-old is having ovarian stimulation to freeze all her eggs before cancer-unrelated surgery. The clinic suggests oral medroxyprogesterone acetate during stimulation instead of a GnRH antagonist. What is the main purpose and limitation of this approach?",
+qa: "امرأة عمرها 32 عاماً تخضع لتنشيط المبيض لتجميد كل بويضاتها قبل جراحة لا علاقة لها بالسرطان. تقترح العيادة ميدروكسي بروجسترون أسيتات الفموي أثناء التنشيط بدلاً من مضاد GnRH. ما الغرض الرئيسي لهذه المقاربة وما قيدها؟",
 o: ["It increases the number of eggs collected, and it can be used before a fresh embryo transfer", "It prevents the LH surge, but rules out a fresh transfer", "It protects against OHSS completely, so a GnRH agonist trigger is never needed", "It improves egg quality, and it is the preferred protocol for all fresh IVF cycles", "Contraception"],
 a: 1,
 r: ["Egg numbers are similar, and the progestogen-exposed endometrium is unsuitable for fresh transfer.", "Right: progestogen-primed ovarian stimulation uses an oral progestogen to suppress the pituitary and prevent a premature LH surge. It is cheaper and oral, with similar numbers of oocytes, but the endometrium is out of phase, so it can only be used when all eggs or embryos are to be frozen.", "It does not by itself prevent OHSS; trigger choice still matters.", "It is not preferred for fresh cycles because fresh transfer is not possible.", "Its purpose is pituitary suppression during stimulation, not contraception."],
@@ -111,6 +122,7 @@ s: "بروجستوجين فموي أثناء التحفيز → يمنع ذرو�
 },
 {
 q: "Before a programmed frozen embryo transfer, a woman's endometrium measures only 5.5 mm after 14 days of oral oestradiol 6 mg daily. The cavity was normal on a previous hysteroscopy. What is the most appropriate next step?",
+qa: "قبل نقل جنين مجمد بدورة مبرمجة، تبلغ سماكة بطانة رحم امرأة 5.5 مم فقط بعد 14 يوماً من الإستراديول الفموي 6 ملغ يومياً. كان الجوف طبيعياً في تنظير رحم سابق. ما الخطوة التالية الأنسب؟",
 o: ["Intrauterine platelet-rich plasma or G-CSF, which are proven to improve live birth rates", "Extend or adjust oestrogen; consider another route", "Transfer the embryo now, because endometrial thickness has no relation to the chance of pregnancy", "Cancel all future transfers and advise surrogacy, as a thin endometrium cannot support pregnancy", "Sildenafil"],
 a: 1,
 r: ["These are experimental add-ons without good evidence of benefit.", "Right: a thin endometrium (usually below 7 mm) is linked with lower pregnancy rates, though pregnancies still occur. First steps are to extend the oestrogen phase, adjust the dose or change the route (for example vaginal or transdermal oestradiol), or try a natural-cycle transfer, after checking the cavity for adhesions. PRP, G-CSF and vaginal sildenafil remain unproven.", "Thickness does relate to the chance of pregnancy, so it is reasonable to try to improve it first.", "Many women with a thin endometrium still conceive; surrogacy is not the next step.", "Sildenafil is unproven."],
@@ -121,6 +133,7 @@ s: "بطانة 5.5 ملم قبل نقل مجمد → إطالة أو تعديل 
 },
 {
 q: "A clinic is reviewing its standard IVF protocol for women with a normal ovarian reserve. According to Cochrane evidence comparing GnRH antagonist protocols with the long GnRH agonist protocol, which statement is correct?",
+qa: "تراجع عيادة بروتوكول أطفال الأنابيب المعياري لديها للنساء ذوات المخزون المبيضي الطبيعي. وفق دليل كوكرين الذي يقارن بروتوكولات مضاد GnRH ببروتوكول ناهض GnRH الطويل، أي عبارة صحيحة؟",
 o: ["The long agonist protocol gives a much higher live birth rate and should be used for every woman", "Antagonist: similar live births, much less OHSS", "Antagonist protocols double the live birth rate but greatly increase OHSS", "Both protocols carry the same OHSS risk, so the choice makes no difference", "No evidence"],
 a: 1,
 r: ["Live birth rates are similar.", "Right: Cochrane review found no clear difference in live birth rate between GnRH antagonist and long agonist protocols, but a substantial reduction in OHSS with antagonists. Antagonist cycles are shorter and allow a GnRH agonist trigger in high responders, which almost eliminates early OHSS. Most clinics now use antagonist protocols as standard.", "Antagonists do not double live births and they reduce, rather than increase, OHSS.", "The OHSS risk differs clearly.", "There is good randomised evidence."],
@@ -131,6 +144,7 @@ s: "بروتوكول المضاد مقابل الناهض الطويل → ول�
 },
 {
 q: "A 30-year-old with regular 28-day cycles, no galactorrhoea and no symptoms of pituitary disease is being investigated for 14 months of subfertility. Her GP has added a serum prolactin to the routine tests. What does NICE fertility guidance advise?",
+qa: "امرأة عمرها 30 عاماً دوراتها منتظمة كل 28 يوماً، دون ثر حليب ودون أعراض مرض نخامي، تُستقصى لتأخر إنجاب منذ 14 شهراً. أضاف طبيبها البرولاكتين في المصل إلى التحاليل الروتينية. بماذا تنصح إرشادات NICE للخصوبة؟",
 o: ["Prolactin should be measured in every woman with subfertility, because hyperprolactinaemia is often silent", "Measure prolactin only with an ovulatory disorder, galactorrhoea or tumour", "Prolactin should be measured weekly through the cycle to detect intermittent rises", "Prolactin is only useful in men with subfertility, not in women", "Pituitary MRI"],
 a: 1,
 r: ["In women with regular ovulatory cycles, routine prolactin testing has a low yield and often finds clinically irrelevant mild rises.", "Right: NICE advises that women with subfertility should not be offered a prolactin test unless they have an ovulatory disorder, galactorrhoea or a pituitary tumour. Routine testing in ovulatory women mostly detects stress-related or macroprolactin rises, which cause unnecessary investigation.", "Serial testing has no role.", "Prolactin is relevant in women with ovulatory disorders and in men with low testosterone or reduced libido.", "Imaging is not indicated without a clinical reason or a confirmed significant rise."],
@@ -141,6 +155,7 @@ s: "تأخر إنجاب مع دورات منتظمة → لا فحص برولا�
 },
 {
 q: "An IVF unit is auditing its embryo transfer technique. According to Cochrane evidence, which practice improves clinical pregnancy and live birth rates compared with the 'clinical touch' method?",
+qa: "تدقق وحدة أطفال أنابيب في تقنية نقل الأجنة لديها. وفق دليل كوكرين، أي ممارسة تحسّن معدلات الحمل السريري والولادة الحية مقارنة بطريقة «اللمس السريري»؟",
 o: ["Leaving the woman lying flat for at least 1 hour after the transfer", "Transabdominal ultrasound guidance of the catheter", "Placing the embryo in contact with the fundus to make sure it reaches the top of the cavity", "Routine use of a tenaculum on the cervix for every transfer to straighten the canal", "Full anaesthesia"],
 a: 1,
 r: ["Bed rest after transfer does not help and may reduce success.", "Right: ultrasound-guided embryo transfer (usually transabdominal with a full bladder) improves clinical pregnancy and live birth rates compared with transfer guided by feel alone. It helps place the embryo about 1–2 cm below the fundus and avoids touching the fundus, which can cause contractions.", "Touching the fundus can stimulate contractions and is associated with lower success.", "A tenaculum can trigger uterine contractions and is used only if needed.", "Most transfers need no anaesthesia."],

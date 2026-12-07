@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-03", [
 {
 q: "A woman with chronic hypertension took labetalol 300 mg three times daily throughout the third trimester. She gives birth at 39 weeks to a well, appropriately grown baby (3.4 kg) who is breastfed. What does the BAPM framework advise for the baby?",
+qa: "امرأة لديها ارتفاع ضغط مزمن تناولت اللابيتالول 300 ملغ ثلاث مرات يومياً طوال الثلث الثالث. وَلدت في الأسبوع 39 طفلاً بحالة جيدة ونمو مناسب (3.4 كغ) يرضع طبيعياً. بماذا ينصح إطار BAPM بشأن الطفل؟",
 o: ["No extra monitoring, as labetalol is the preferred drug in pregnancy", "Early feeding, warmth and a pre-feed glucose before the second feed", "A cord blood glucose, then hourly capillary glucose for 24 hours", "Routine admission to the neonatal unit for IV dextrose for 24 hours", "A glucose check only if the baby shows signs of hypoglycaemia"],
 a: 1,
 r: ["Labetalol is preferred for the mother, but maternal beta-blockers are a listed risk factor for neonatal hypoglycaemia.", "Right: the BAPM framework lists maternal beta-blocker use in the third trimester or at birth (including labetalol) as a risk factor. Babies should feed within the first hour, be kept warm (skin-to-skin) and have a pre-feed blood glucose before the second feed (at 2–4 hours of age), with further checks guided by the result.", "Cord glucose does not reflect the postnatal nadir, and hourly testing is excessive for a well baby.", "A well baby stays with the mother; admission is only needed if hypoglycaemia is confirmed and not corrected.", "Waiting for signs is the approach for babies without risk factors; at-risk babies are tested even if well."],
@@ -11,6 +12,7 @@ s: "لابيتالول أمومي → سكر الوليد قبل الرضعة ا
 },
 {
 q: "At 26 weeks, a woman with a BMI of 41 has a blood pressure of 146/94 mmHg measured with a standard adult cuff on an automated device. Her mid-upper-arm circumference is 39 cm. She has no proteinuria or symptoms. What should happen next?",
+qa: "في الأسبوع 26، ضغط امرأة BMI لديها 41 هو 146/94 mmHg مقيساً بكُمّ بالغين قياسي على جهاز آلي. محيط منتصف عضدها 39 سم. لا بيلة بروتينية ولا أعراض. ماذا يجب أن يحدث بعد ذلك؟",
 o: ["Diagnose gestational hypertension and start labetalol", "Repeat the measurement using a large adult cuff", "Measure the BP on the forearm instead", "Arrange a PlGF-based test to assess for pre-eclampsia", "Accept the reading, as automated devices correct for arm size"],
 a: 1,
 r: ["The reading is likely to be falsely high, so a diagnosis should not be made yet.", "Right: a cuff that is too small for the arm overestimates blood pressure, often by 10 mmHg or more. An arm circumference over about 33 cm needs a large adult cuff (with the bladder covering at least 80% of the arm). BP should be re-measured with the correct cuff, seated, after rest, before diagnosing hypertension.", "Forearm readings are not validated for diagnosis in pregnancy and tend to read higher.", "PlGF testing is for suspected pre-eclampsia, which first needs a valid BP measurement.", "Automated devices do not correct for the wrong cuff; cuff size must match the arm."],
@@ -21,6 +23,7 @@ s: "ذراع 39 سم مع كفة عادية → أعد القياس بكفة ك�
 },
 {
 q: "A midwife measures a woman's blood pressure at 30 weeks with a manual sphygmomanometer. The sounds become muffled at 84 mmHg but remain audible all the way down to 0 mmHg. How should the diastolic pressure be recorded?",
+qa: "تقيس قابلة ضغط امرأة في الأسبوع 30 بمقياس يدوي. تصبح الأصوات مكتومة عند 84 mmHg لكنها تبقى مسموعة حتى 0 mmHg. كيف يجب تسجيل الضغط الانبساطي؟",
 o: ["As 0 mmHg, as Korotkoff phase V is the standard", "As 84 mmHg, using Korotkoff phase IV (muffling)", "As the mean of phase IV and phase V readings", "As unrecordable, so only systolic pressure is used", "As 84 mmHg minus 10 mmHg, to correct for phase IV"],
 a: 1,
 r: ["Phase V is standard only when the sounds disappear; a reading of zero is not a real diastolic pressure.", "Right: in pregnancy, diastolic BP is taken at Korotkoff phase V (disappearance of sounds). The high-output circulation of pregnancy means sounds sometimes persist to zero; phase IV (muffling) is then used and recorded as such.", "Averaging the two phases is not a recognised method.", "Diastolic pressure is needed to classify hypertension, so it should be recorded using phase IV.", "No correction factor is applied; the phase IV value is recorded as measured."],
@@ -31,6 +34,7 @@ s: "أصوات حتى الصفر → سجّل الانبساطي بمرحلة ك
 },
 {
 q: "At 32 weeks, a woman has new 2+ proteinuria on dipstick at a routine visit. Her urine protein:creatinine ratio is 48 mg/mmol. Her blood pressure has been 118/72 mmHg throughout and remains so. Midstream urine culture is pending. Her booking urinalysis was negative. What is the most appropriate approach?",
+qa: "في الأسبوع 32، لدى امرأة بيلة بروتينية جديدة 2+ في الشريط في زيارة روتينية. نسبة البروتين إلى الكرياتينين في البول 48 mg/mmol. كان ضغطها 118/72 mmHg طوال الوقت وما زال كذلك. مزرعة البول الوسطي منتظرة. كان تحليل البول في الحجز سلبياً. ما النهج الأنسب؟",
 o: ["Reassure her, as isolated proteinuria without hypertension is physiological", "Treat as possible evolving pre-eclampsia, with closer surveillance", "Diagnose pre-eclampsia and plan birth at 34 weeks", "Start labetalol to prevent the onset of hypertension", "Refer for renal biopsy to exclude glomerulonephritis"],
 a: 1,
 r: ["New significant proteinuria is not physiological; normal pregnancy excretion stays below the uPCR threshold of 30 mg/mmol.", "Right: new-onset proteinuria without hypertension does not meet the definition of pre-eclampsia, but it can be its first sign, and a substantial proportion go on to develop it. After excluding infection, she needs increased surveillance (more frequent BP, symptoms, bloods and fetal growth). Persistent proteinuria after birth needs renal review.", "Pre-eclampsia requires hypertension; this does not yet meet the criteria for diagnosis or early birth.", "Antihypertensives are not given to normotensive women to prevent hypertension.", "Renal biopsy is rarely done in pregnancy and is not first-line for isolated proteinuria."],
@@ -41,6 +45,7 @@ s: "بيلة بروتينية جديدة بضغط طبيعي → مراقبة م
 },
 {
 q: "Recent genetic and biochemical work has linked hyperemesis gravidarum to growth differentiation factor 15 (GDF15), produced mainly by the fetoplacental unit and acting on GFRAL receptors in the maternal hindbrain. Which group of women, consistent with this mechanism, has a markedly lower risk of severe nausea and vomiting in pregnancy?",
+qa: "ربطت أبحاث جينية وكيميائية حيوية حديثة التقيؤ الحملي المفرط بعامل التمايز والنمو 15 (GDF15)، الذي تنتجه أساساً الوحدة الجنينية المشيمية ويعمل على مستقبلات GFRAL في الدماغ الخلفي للأم. أي فئة من النساء، بما يتوافق مع هذه الآلية، لديها خطر أقل بكثير للغثيان والإقياء الشديدين في الحمل؟",
 o: ["Women carrying a rare variant that lowers baseline GDF15", "Women with β-thalassaemia, who have chronically high GDF15", "Women with a twin pregnancy and high placental mass", "Women whose previous pregnancy was complicated by hyperemesis gravidarum", "Women with a female fetus and higher placental output"],
 a: 1,
 r: ["Low pre-pregnancy GDF15 increases sensitivity to the rise in pregnancy, so these women have a higher risk.", "Right: hyperemesis is associated with high fetal GDF15 combined with maternal sensitivity to it. Women with chronically high GDF15 before pregnancy, such as those with β-thalassaemia, appear desensitised and have very low rates of severe symptoms. Women with low pre-pregnancy levels (e.g. carriers of a rare GDF15 variant) are at higher risk. This suggests desensitisation or GDF15 blockade as future strategies.", "Multiple pregnancy increases fetoplacental hormone output and the risk of hyperemesis.", "Previous hyperemesis is the strongest risk factor for recurrence.", "A female fetus is associated with a higher, not lower, risk of hyperemesis."],
@@ -51,6 +56,7 @@ s: "GDF15 والقيء المفرط: بيتا ثلاسيميا (GDF15 مرتفع
 },
 {
 q: "A 29-year-old woman had an MRI showing a typical 4.5-cm focal nodular hyperplasia (FNH) with a central scar, found while investigating abdominal pain. Her liver function is normal and she plans to conceive within the year. What is the most appropriate advice?",
+qa: "أُجري لامرأة عمرها 29 عاماً رنين أظهر فرط تنسج عقيدي بؤري (FNH) نموذجياً بقطر 4.5 سم مع ندبة مركزية، وُجد أثناء استقصاء ألم بطني. وظائف كبدها طبيعية وتخطط للحمل خلال السنة. ما النصيحة الأنسب؟",
 o: ["Resect the lesion before pregnancy, as it is over 4 cm", "No delay to pregnancy and no imaging surveillance is needed", "Ultrasound every trimester to monitor for growth or rupture", "Plan a caesarean birth to avoid the risk of rupture in labour", "Avoid pregnancy until the lesion has regressed on repeat MRI"],
 a: 1,
 r: ["Resection before pregnancy applies to hepatocellular adenomas over 5 cm, not to typical FNH.", "Right: FNH is a benign, non-hormone-dependent lesion with negligible risk of rupture or malignant change. When the diagnosis is typical on MRI, European (EASL) guidance does not require follow-up, and pregnancy and vaginal birth are not restricted.", "Trimester ultrasound is the approach for hepatocellular adenoma, which can grow under the influence of oestrogen.", "FNH does not affect mode of birth, which is decided on obstetric grounds.", "FNH often stays stable for years; regression is not required before pregnancy."],
@@ -61,6 +67,7 @@ s: "فرط تنسج عقيدي بؤري نموذجي → لا مراقبة ول�
 },
 {
 q: "A woman at 33 weeks has generalised itching without a rash, worse on her palms and soles. The day unit has booked her for a fasting bile acid test the next morning, so she is told to fast overnight. What does the RCOG guideline (2022) on intrahepatic cholestasis of pregnancy advise?",
+qa: "امرأة في الأسبوع 33 لديها حكة معممة بلا طفح، أسوأ في الراحتين والأخمصين. حجزت لها الوحدة النهارية فحص الأحماض الصفراوية صائمة صباح الغد، فقيل لها أن تصوم ليلاً. بماذا تنصح إرشادات RCOG (2022) حول الركودة الصفراوية داخل الكبد في الحمل؟",
 o: ["Fasting samples are needed, as food falsely raises bile acids", "A non-fasting sample is appropriate and can be taken now", "Only liver transaminases are needed, without bile acids", "Bile acids should be taken 2 hours after a standard meal", "Testing should wait until 34 weeks, when ICP is commoner"],
 a: 1,
 r: ["Fasting is not required; RCOG advises a non-fasting sample.", "Right: the RCOG guideline (2022) advises measuring non-fasting (random) total bile acids. Bile acids rise after eating, and non-fasting levels better capture the peak that predicts stillbirth risk. A diagnosis of ICP needs a peak of 19 µmol/L or more. Fasting causes unnecessary delay and inconvenience.", "Raised bile acids are required for the diagnosis; transaminases alone are not enough.", "A timed post-meal test is not required; a random sample is used.", "Delaying testing in a symptomatic woman is not advised."],
@@ -71,6 +78,7 @@ s: "اشتباه ركود صفراوي → أحماض صفراوية دون صي
 },
 {
 q: "A 21-year-old woman at 9 weeks is admitted with hyperemesis and given IV metoclopramide 10 mg three times daily. On day 2 she develops sustained upward deviation of the eyes, neck twisting and jaw stiffness. She is alert and talking. What is the most appropriate management?",
+qa: "امرأة عمرها 21 عاماً في الأسبوع 9 قُبلت للتقيؤ المفرط وأُعطيت الميتوكلوبراميد الوريدي 10 ملغ ثلاث مرات يومياً. في اليوم الثاني أصيبت بانحراف مستمر للعينين للأعلى والتواء العنق وتيبس الفك. هي يقظة وتتكلم. ما التدبير الأنسب؟",
 o: ["IV lorazepam, as this is a focal seizure", "Stop metoclopramide and give IM or IV procyclidine", "Urgent CT venogram for cerebral venous thrombosis", "IV thiamine for Wernicke encephalopathy", "Continue metoclopramide and add an antihistamine at night"],
 a: 1,
 r: ["She is alert with sustained postures, which fits an acute dystonic reaction rather than a seizure.", "Right: this is an oculogyric crisis, an acute dystonic reaction to metoclopramide. Young women are at higher risk. Treatment is to stop the drug and give an anticholinergic such as procyclidine 5–10 mg IM or IV, which works within minutes. The MHRA limits metoclopramide to 5 days at a maximum of 30 mg in 24 hours, and an alternative antiemetic should be used.", "CVT is a real risk in hyperemesis, but this drug-related dystonic picture needs no imaging first.", "Wernicke causes ophthalmoplegia, ataxia and confusion, not sustained dystonic postures.", "Continuing the causative drug risks recurrence; it should be stopped."],
@@ -81,6 +89,7 @@ s: "ميتوكلوبراميد وأزمة شخوص بصري → إيقاف + ب�
 },
 {
 q: "A woman had severe hyperemesis in her first pregnancy, needing three admissions and corticosteroids. She is planning a second pregnancy and asks what can be done. What is the most appropriate advice?",
+qa: "أصيبت امرأة بتقيؤ مفرط شديد في حملها الأول احتاجت فيه إلى ثلاثة قبولات وإلى الكورتيكوستيرويدات. تخطط لحمل ثانٍ وتسأل ما الذي يمكن فعله. ما النصيحة الأنسب؟",
 o: ["Recurrence is uncommon, so a wait-and-see plan is reasonable", "Recurrence is common; plan early or pre-emptive antiemetics", "Start prednisolone at conception to prevent recurrence", "Avoid all antiemetics until after 10 weeks to reduce fetal risk", "Defer pregnancy until any next pregnancy can be risk-free"],
 a: 1,
 r: ["Recurrence rates are high, and waiting until symptoms are severe makes control harder.", "Right: hyperemesis recurs in a large proportion of women, especially after severe disease. The RCOG advises discussing this before conception and making a plan, including early contact and starting antiemetics at the first symptoms or pre-emptively. Pre-emptive treatment has been shown to reduce severity. Psychological support should also be offered.", "Corticosteroids are reserved for refractory hyperemesis, not used for prevention from conception.", "First-line antiemetics have good safety data and should not be withheld.", "There is no way to guarantee a risk-free pregnancy, so this is not useful advice."],
@@ -91,6 +100,7 @@ s: "قيء مفرط سابق → خطة مضادات قيء مبكرة/استب�
 },
 {
 q: "A woman had a normotensive pregnancy and an uncomplicated vaginal birth at 39 weeks. Twenty hours later she has epigastric pain and a BP of 152/102 mmHg. Platelets are 68 × 10⁹/L, ALT 280 U/L, LDH 950 U/L, with fragmented red cells on the film. Creatinine is 70 µmol/L and glucose is normal. What is the most appropriate management?",
+qa: "كان حمل امرأة سوي الضغط مع ولادة مهبلية غير مختلطة في الأسبوع 39. بعد عشرين ساعة لديها ألم شرسوفي وضغط 152/102 mmHg. الصفائح 68 × 10⁹/L، وALT بقيمة 280 U/L، وLDH بقيمة 950 U/L، مع كريات حمر مجزأة في اللطاخة. الكرياتينين 70 µmol/L والغلوكوز طبيعي. ما التدبير الأنسب؟",
 o: ["Plasma exchange for presumed thrombotic thrombocytopenic purpura", "Magnesium sulfate and BP control for postpartum HELLP syndrome", "Eculizumab for presumed atypical haemolytic uraemic syndrome", "No magnesium, as eclampsia does not occur once the baby is born", "Supportive care for acute fatty liver of pregnancy"],
 a: 1,
 r: ["TTP is suggested by profound thrombocytopenia with neurological features; this picture fits HELLP.", "Right: a good proportion of HELLP cases present after birth, usually within 48 hours, and some women had no hypertension before birth. It is managed like antenatal HELLP: magnesium sulfate for seizure prophylaxis, antihypertensives and close monitoring. Most improve within 48–72 hours; failure to improve should prompt a search for TTP or aHUS.", "aHUS typically presents later postpartum with severe AKI; her creatinine is normal.", "Eclampsia can occur postpartum, so magnesium is indicated for postpartum HELLP.", "AFLP usually presents antenatally with hypoglycaemia, coagulopathy and renal impairment."],
@@ -101,6 +111,7 @@ s: "HELLP بعد ولادة بلا ارتفاع ضغط سابق → مغنيسي
 },
 {
 q: "A woman is discharged on enalapril after pre-eclampsia with birth at 35 weeks. She asks how her blood pressure will be managed. Which postnatal approach was shown in a randomised trial (POP-HT) to give lower blood pressure that persisted months after the intervention ended?",
+qa: "خرجت امرأة على الإينالابريل بعد ما قبل الإرجاج مع الولادة في الأسبوع 35. تسأل كيف سيُدبّر ضغطها. أي نهج بعد الولادة أظهرت تجربة عشوائية (POP-HT) أنه يعطي ضغطاً أخفض يستمر أشهراً بعد انتهاء التدخل؟",
 o: ["Stopping antihypertensives on discharge if BP is below 140/90 mmHg", "Home BP self-monitoring with physician-guided titration of treatment", "Switching all women to nifedipine to avoid ACE-inhibitor side effects", "Low-dose aspirin continued for 6 months after birth", "A single GP review at 6–8 weeks with no home readings"],
 a: 1,
 r: ["Stopping treatment early was not the tested strategy and risks rebound hypertension.", "Right: in the POP-HT trial, women with gestational hypertension or pre-eclampsia who self-monitored their BP at home, with remote physician-guided dose titration, had lower diastolic BP at 9 months than those with usual care. Cardiac imaging also showed more favourable remodelling. This suggests the postnatal weeks are a window to influence long-term cardiovascular risk.", "The trial tested a self-management strategy, not a particular drug.", "Aspirin is for prevention in pregnancy and has no role in postnatal BP control.", "Usual care with a single review was the comparator arm, which had higher BP at 9 months."],
@@ -111,6 +122,7 @@ s: "POP-HT: مراقبة ذاتية للضغط بعد الولادة + تعدي�
 },
 {
 q: "A woman at 10 weeks has been admitted with hyperemesis and has eaten little for a week. Her bilirubin is 46 µmol/L (conjugated 6 µmol/L). ALT, ALP and albumin are normal. Hb is 132 g/L, with a normal reticulocyte count, blood film and LDH. What is the most likely explanation for the bilirubin?",
+qa: "امرأة في الأسبوع 10 قُبلت للتقيؤ المفرط ولم تأكل إلا قليلاً منذ أسبوع. البيليروبين لديها 46 µmol/L (المقترن 6 µmol/L). ALT وALP والألبومين طبيعية. الخضاب 132 g/L، مع تعداد شبكيات ولطاخة دم وLDH طبيعية. ما التفسير الأرجح للبيليروبين؟",
 o: ["Hyperemesis-related hepatocellular injury needing liver biopsy", "Gilbert syndrome unmasked by fasting and vomiting", "Haemolysis from a red cell enzyme defect", "Early acute fatty liver of pregnancy", "Intrahepatic cholestasis of pregnancy"],
 a: 1,
 r: ["The transaminases are normal and the hyperbilirubinaemia is unconjugated, so this is not hepatocellular injury, and biopsy is not indicated.", "Right: an isolated unconjugated hyperbilirubinaemia with normal liver enzymes and no evidence of haemolysis suggests Gilbert syndrome (reduced UGT1A1 activity). Fasting and vomiting raise unconjugated bilirubin, unmasking it. It is benign, needs no treatment and does not affect the pregnancy; treatment of the hyperemesis continues.", "A normal reticulocyte count, film and LDH make haemolysis unlikely.", "AFLP occurs in the third trimester with raised transaminases, hypoglycaemia and coagulopathy.", "ICP presents with itching and raised bile acids, usually in the third trimester."],
@@ -121,6 +133,7 @@ s: "قيء مفرط + بيليروبين غير مقترن معزول → جيل
 },
 {
 q: "A woman at 9 weeks with hyperemesis gravidarum has 3+ ketonuria and 7% weight loss. Sodium is 127 mmol/L and potassium 2.9 mmol/L. She has been given IV thiamine. Which IV fluid regimen does the RCOG recommend?",
+qa: "امرأة في الأسبوع 9 لديها تقيؤ حملي مفرط مع كيتونات بولية 3+ وفقدان وزن 7%. الصوديوم 127 mmol/L والبوتاسيوم 2.9 mmol/L. أُعطيت الثيامين وريدياً. أي نظام سوائل وريدية توصي به RCOG؟",
 o: ["5% glucose, to correct the ketosis and provide calories", "0.9% sodium chloride with potassium chloride in each bag", "1.8% hypertonic saline to correct the low sodium quickly", "Hartmann's solution alone, as it contains enough potassium", "10% glucose with insulin to suppress ketone production"],
 a: 1,
 r: ["Glucose-containing fluids can precipitate Wernicke encephalopathy and worsen hyponatraemia; they are not appropriate unless sodium is normal and thiamine has been given.", "Right: the RCOG advises normal saline (0.9% sodium chloride) with potassium chloride added to each bag, guided by daily electrolytes. This corrects both the hyponatraemia and the hypokalaemia. Sodium should be corrected slowly to avoid osmotic demyelination.", "Rapid correction of chronic hyponatraemia risks osmotic demyelination; hypertonic saline is not used.", "Hartmann's contains only 5 mmol/L of potassium, too little to correct a potassium of 2.9 mmol/L.", "Insulin and glucose are not used to treat the ketosis of starvation in hyperemesis."],
@@ -131,6 +144,7 @@ s: "قيء مفرط مع نقص صوديوم وبوتاسيوم → ملحي 0.9
 },
 {
 q: "A 26-year-old woman at 8 weeks is admitted with hyperemesis gravidarum for IV fluids and antiemetics. She has a BMI of 24, no personal or family history of VTE, and no other risk factors. What does the RCOG advise about thromboprophylaxis?",
+qa: "امرأة عمرها 26 عاماً في الأسبوع 8 قُبلت لتقيؤ حملي مفرط لتلقي السوائل الوريدية ومضادات الإقياء. BMI لديها 24، ولا سوابق شخصية أو عائلية للانصمام الخثاري الوريدي، ولا عوامل خطورة أخرى. بماذا تنصح RCOG بشأن الوقاية من الخثار؟",
 o: ["None, as she has fewer than four antenatal risk factors", "LMWH while she is an inpatient, unless contraindicated", "LMWH from now until 6 weeks after birth", "Graduated compression stockings only, as LMWH is unsafe this early", "Aspirin 75 mg daily until the vomiting settles"],
 a: 1,
 r: ["Hospital admission in pregnancy is itself an indication for thromboprophylaxis, regardless of the score.", "Right: hyperemesis is a transient VTE risk factor through dehydration and immobility. The RCOG advises that pregnant women admitted to hospital, including with hyperemesis, should usually be offered LMWH unless there is a contraindication. It can usually stop on discharge once the hyperemesis resolves.", "Prophylaxis throughout pregnancy and postpartum is for women at higher persistent risk, not for a transient admission.", "LMWH is safe in the first trimester; stockings alone are not the standard here.", "Aspirin is not recommended for VTE prophylaxis in pregnancy."],
@@ -141,6 +155,7 @@ s: "قبول بقيء مفرط → هيبارين وقائي أثناء القب
 },
 {
 q: "At 11 weeks, a woman with severe hyperemesis in a wanted pregnancy asks for a termination. She has had ondansetron and cyclizine, but not metoclopramide or corticosteroids. She has capacity and says she cannot continue. What is the most appropriate response?",
+qa: "في الأسبوع 11، تطلب امرأة لديها تقيؤ مفرط شديد في حمل مرغوب إنهاء الحمل. تلقت الأوندانسيترون والسيكليزين، لكن ليس الميتوكلوبراميد ولا الكورتيكوستيرويدات. هي ذات أهلية وتقول إنها لا تستطيع الاستمرار. ما الاستجابة الأنسب؟",
 o: ["Decline the termination until corticosteroids have been tried", "Offer all untried treatments and senior review, then respect her choice", "Arrange the termination today without further discussion", "Require a formal psychiatric assessment before termination can be considered", "Ask for her partner's agreement before arranging a termination"],
 a: 1,
 r: ["Refusing her request would be coercive; she is entitled to make her own decision.", "Right: some women with hyperemesis end wanted pregnancies, often because they were not offered all treatments. The RCOG advises that, before termination, women should be offered all therapeutic options (including second-line antiemetics and corticosteroids) and the chance to discuss with a senior clinician. A woman with capacity then makes her own informed decision, which should be respected.", "Proceeding without offering untried treatments risks a decision she may later regret.", "Psychiatric assessment is not a requirement for termination for hyperemesis.", "A partner's consent is not required for a woman with capacity."],

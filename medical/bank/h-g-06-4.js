@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-06", [
 {
 q: "A 56-year-old has taken pentosan polysulfate for bladder pain syndrome for 6 years. She now has difficulty reading and takes a long time to adjust to dim light. What is the most likely cause, and what should be done?",
+qa: "امرأة عمرها 56 عاماً تتناول بنتوسان بوليسلفات لمتلازمة ألم المثانة منذ 6 سنوات. تجد الآن صعوبة في القراءة وتحتاج وقتاً طويلاً للتأقلم مع الضوء الخافت. ما السبب الأرجح، وماذا يجب أن يُفعل؟",
 o: ["Normal presbyopia; reassure and advise reading glasses", "Maculopathy; stop it and refer to ophthalmology", "Cataract from long-term bladder instillations", "Migraine", "Optic neuritis that requires high-dose steroids"],
 a: 1,
 r: ["Difficulty with dark adaptation is not explained by presbyopia, and long-term pentosan use is a known risk.", "Right: long-term pentosan polysulfate is associated with a pigmentary maculopathy that causes difficulty reading, slow dark adaptation and reduced vision; the risk rises with cumulative dose. The MHRA advises a baseline eye examination and regular reviews, and stopping the drug if maculopathy develops. Changes may not fully reverse after stopping.", "Bladder instillations do not cause cataracts.", "The symptoms are constant, not episodic.", "Optic neuritis causes painful loss of vision and colour desaturation."],
@@ -11,6 +12,7 @@ s: "بوليسلفات البنتوسان طويل الأمد: اعتلال صب
 },
 {
 q: "On the first day after a right sacrospinous fixation, a 70-year-old has severe, burning pain in the right buttock shooting down the back of her thigh, with numbness of the perineum. The pain does not respond to regular opioids. What is the most appropriate management?",
+qa: "في اليوم الأول بعد تثبيت عجزي شوكي أيمن، تعاني امرأة عمرها 70 عاماً من ألم حارق شديد في الإلية اليمنى ينتشر إلى خلف الفخذ، مع خدر في العجان. لا يستجيب الألم للأفيونات المنتظمة. ما التدبير الأنسب؟",
 o: ["Reassure her that buttock pain is common and resolves within 6 weeks", "Return to theatre early to remove the suture", "Start gabapentin and review in 3 months", "Physiotherapy", "MRI of the lumbar spine to look for a disc prolapse"],
 a: 1,
 r: ["Mild buttock pain after sacrospinous fixation is common and usually settles, but severe neuropathic pain with sensory loss is different.", "Right: severe neuropathic pain radiating down the posterior thigh or into the perineum after sacrospinous fixation suggests entrapment of the sciatic (S3–S4 roots) or pudendal nerve by the suture. Early removal of the suture gives the best chance of recovery, while delay risks permanent nerve damage. Mild, localised gluteal pain, reported in up to about 10–15% of women, is managed with analgesia and usually resolves within 6 weeks.", "Delaying removal risks permanent nerve injury.", "Physiotherapy does not relieve nerve entrapment.", "The timing and distribution point to the suture, not the spine."],
@@ -21,6 +23,7 @@ s: "ألم عصبي شديد في الإلية والفخذ الخلفي مع خ
 },
 {
 q: "Six weeks after a laparoscopic sacrocolpopexy with mesh, a 62-year-old has severe low back pain that is worse on movement, a temperature of 38.2 °C and a CRP of 140 mg/L. The vaginal vault looks normal. What is the most likely diagnosis?",
+qa: "بعد ستة أسابيع من تثبيت المهبل بالعجز بالمنظار باستخدام الشبكة، تعاني امرأة عمرها 62 عاماً من ألم شديد أسفل الظهر يسوء بالحركة، وحرارة 38.2 °م، وCRP بقيمة 140 mg/L. قبة المهبل تبدو طبيعية. ما التشخيص الأرجح؟",
 o: ["Mechanical back pain from positioning in theatre", "Lumbosacral spondylodiscitis", "Urinary tract infection", "Vault haematoma", "Pelvic abscess from an unrelated bowel perforation that is always obvious on examination"],
 a: 1,
 r: ["Mechanical pain does not cause fever and a high CRP.", "Right: spondylodiscitis (infection of the L5–S1 disc and vertebrae) is a rare but serious complication of sacrocolpopexy, from infection tracking along the mesh or sutures fixed to the anterior longitudinal ligament. It presents days to months later with severe back pain, fever and raised inflammatory markers. MRI confirms it. Treatment is prolonged antibiotics guided by cultures, often with removal of the mesh, and input from spinal surgeons.", "A UTI does not cause severe back pain worse on movement.", "A haematoma does not usually present at 6 weeks with back pain.", "Bowel perforation is not always obvious, but the clinical picture points to the spine."],
@@ -31,6 +34,7 @@ s: "ألم ظهر شديد مع حمى وارتفاع CRP بعد تثبيت ال
 },
 {
 q: "During filling cystometry, the trace shows the detrusor pressure (Pdet) rising by 15 cmH2O. At the same moment, the vesical pressure (Pves) stays flat and the abdominal (rectal) pressure (Pabd) falls by 15 cmH2O. She feels no urgency. How should this be interpreted?",
+qa: "أثناء قياس ضغط المثانة بالملء، يُظهر المخطط ارتفاع ضغط العضلة الدافعة (Pdet) بمقدار 15 cmH2O. في اللحظة نفسها يبقى ضغط المثانة (Pves) ثابتاً وينخفض ضغط البطن (المستقيم) (Pabd) بمقدار 15 cmH2O. لا تشعر بإلحاح. كيف يُفسَّر ذلك؟",
 o: ["Detrusor overactivity, which needs antimuscarinic treatment", "Rectal artefact, not detrusor overactivity", "Low bladder compliance", "Stress leak", "Bladder outlet obstruction, which needs a pressure–flow study only"],
 a: 1,
 r: ["True detrusor overactivity raises Pves while Pabd is unchanged.", "Right: Pdet is calculated as Pves − Pabd. A fall in rectal pressure (for example when a rectal contraction relaxes) makes Pdet appear to rise even though the bladder pressure has not changed. A rectal contraction does the opposite, producing a negative dip in Pdet. Only a rise in Pves with a stable Pabd shows a real detrusor contraction, so both lines must be checked before diagnosing detrusor overactivity.", "Poor compliance causes a steady rise in Pves and Pdet during filling.", "Nothing here shows leakage with raised abdominal pressure.", "Obstruction is assessed during voiding, not filling."],
@@ -41,6 +45,7 @@ s: "ارتفاع Pdet مع ثبات Pves وانخفاض Pabd في قياس ضغ�
 },
 {
 q: "A 33-year-old had a retropubic mid-urethral sling 2 years ago and is cured of stress incontinence. She is now 30 weeks pregnant and asks whether she needs a caesarean section to protect the sling. What is the best advice?",
+qa: "امرأة عمرها 33 عاماً وُضع لها شريط منتصف الإحليل خلف العانة قبل سنتين وشُفيت من السلس الجهدي. هي الآن حامل في الأسبوع 30 وتسأل هل تحتاج إلى قيصرية لحماية الشريط. ما أفضل نصيحة؟",
 o: ["An elective caesarean is mandatory after any continence surgery", "Decide on obstetric grounds; vaginal birth is not ruled out", "The sling must be cut before labour to prevent urethral injury", "Induce at 37 weeks", "Vaginal birth will certainly cause the sling to fail"],
 a: 1,
 r: ["There is no evidence that caesarean section protects a sling.", "Right: limited observational evidence suggests that most women stay continent after pregnancy following a mid-urethral sling, and there is no clear evidence that caesarean section protects the result. The mode of birth is decided on obstetric grounds after discussion. NICE advises that women who plan future pregnancies are told this, and conservative treatment is often preferred until the family is complete.", "The sling does not need to be divided.", "There is no reason to induce early.", "Failure after vaginal birth is not certain, and risks are similar."],
@@ -51,6 +56,7 @@ s: "الحمل بعد شريط الإحليل الأوسط: تُقرر طريق�
 },
 {
 q: "A 26-year-old with spina bifida had an ileal augmentation cystoplasty in childhood and empties her bladder by self-catheterisation. She is 34 weeks pregnant, and the baby is breech. A caesarean section is planned. What is the most important precaution?",
+qa: "امرأة عمرها 26 عاماً مصابة بالسنسنة المشقوقة أُجري لها توسيع المثانة بالدقاق في الطفولة وتفرغ مثانتها بالقثطرة الذاتية. هي حامل في الأسبوع 34 والجنين بمجيء مقعدي. القيصرية مخطط لها. ما أهم احتياط؟",
 o: ["No precautions are needed; the bladder is not affected by caesarean", "Urologist present; protect the bowel segment's pedicle", "Remove the augmentation at the time of caesarean", "Classical incision", "Stop self-catheterisation for the rest of the pregnancy"],
 a: 1,
 r: ["The augmented bladder and its pedicle may lie over the lower segment.", "Right: in women with an augmentation cystoplasty, the bowel segment and its mesenteric blood supply can be stretched over the lower uterine segment, where they may be injured at caesarean. Vaginal birth is preferred when obstetric factors allow. If a caesarean is needed, it should be planned with a urologist present, with preoperative imaging, and the incision may need to be placed to avoid the pedicle. Pregnancy also increases the risk of UTI, pyelonephritis and upper tract obstruction.", "The augmentation is never removed at caesarean.", "A classical incision is not routinely required; placement depends on findings.", "She still needs to empty her bladder by catheter."],
@@ -61,6 +67,7 @@ s: "قيصرية لامرأة بتوسيع مثانة بقطعة معوية: ح�
 },
 {
 q: "A 79-year-old with a complete procidentia that she has not mentioned for years is admitted with confusion. Her creatinine is 310 µmol/L (65 µmol/L 2 years ago), and ultrasound shows bilateral hydronephrosis. What is the most appropriate first step?",
+qa: "امرأة عمرها 79 عاماً لديها هبوط رحمي كامل لم تذكره منذ سنوات تُقبل بتخليط ذهني. الكرياتينين 310 µmol/L (كان 65 µmol/L قبل سنتين)، ويُظهر التصوير استسقاء كلية في الجانبين. ما الخطوة الأولى الأنسب؟",
 o: ["Bilateral nephrostomies as the only option", "Reduce the prolapse with a pessary or catheter", "Start haemodialysis and leave the prolapse", "Colpocleisis today", "Treat as chronic kidney disease and refer to the renal clinic in 3 months"],
 a: 1,
 r: ["Nephrostomies are needed only if reducing the prolapse does not relieve the obstruction.", "Right: in complete procidentia, the ureters can be pulled down and kinked or compressed, causing bilateral hydronephrosis and obstructive renal failure. Reducing the prolapse (with a pessary or packing, plus a urethral catheter) often relieves the obstruction, and renal function and imaging should be rechecked. Definitive treatment (a pessary or surgery such as colpocleisis) follows once she is stable.", "Dialysis without relieving the obstruction is inappropriate.", "Surgery should wait until renal function and her general condition improve.", "Obstructive renal failure needs relief now, not routine referral."],
@@ -71,6 +78,7 @@ s: "هبوط رحمي كامل مع موه كلية ثنائي وفشل كلوي
 },
 {
 q: "An 84-year-old with dementia is brought from a care home with foul, bloodstained discharge. Her family thinks a Gellhorn pessary was fitted about 6 years ago and never changed. On examination it is partly covered by granulation tissue and cannot be removed easily. What is the most appropriate management?",
+qa: "تُحضر امرأة عمرها 84 عاماً مصابة بالخرف من دار رعاية بإفرازات كريهة مدماة. تظن عائلتها أن فرزجة Gellhorn وُضعت قبل نحو 6 سنوات ولم تُغيّر قط. عند الفحص، يغطيها نسيج حبيبي جزئياً ولا يمكن نزعها بسهولة. ما التدبير الأنسب؟",
 o: ["Pull it out forcibly in clinic", "Vaginal oestrogen, then remove under anaesthesia", "Leave it in place and give long-term antibiotics", "Hysterectomy", "Remove it and fit a new one immediately without further examination"],
 a: 1,
 r: ["Forced removal can tear the vagina, bladder or rectum.", "Right: a neglected pessary can become embedded in the vaginal wall, causing ulceration, bleeding and infection, and sometimes fistula or cancer. A short course of vaginal oestrogen can reduce inflammation before removal, which is usually done under anaesthesia (sometimes by cutting the pessary). The vagina should then be checked for fistulae and suspicious lesions biopsied. Care home staff need a plan for regular pessary review.", "Leaving it in place risks fistula and malignancy.", "Hysterectomy is not the first step.", "Ulcers, fistulae and cancer must be excluded before refitting."],
@@ -81,6 +89,7 @@ s: "فرزجة مهملة منغرسة: إستروجين مهبلي ثم إزا�
 },
 {
 q: "A 52-year-old has incomplete rectal emptying and needs to press on her perineum to open her bowels. Examination shows only a stage 1 rectocele. Evacuation proctography shows a high-grade internal rectal intussusception with a normal-sized rectocele. What is the most appropriate management?",
+qa: "امرأة عمرها 52 عاماً لديها إفراغ غير كامل للمستقيم وتحتاج إلى الضغط على عجانها لتتغوط. يُظهر الفحص قيلة مستقيمية من المرحلة 1 فقط. يُظهر تصوير الإفراغ الشرجي انغلافاً داخلياً عالي الدرجة للمستقيم مع قيلة مستقيمية بحجم طبيعي. ما التدبير الأنسب؟",
 o: ["Posterior colporrhaphy with levatorplasty", "Colorectal pelvic floor team; biofeedback first", "Transvaginal mesh posterior repair", "Laxatives only", "Sacrocolpopexy, which corrects intussusception in most women"],
 a: 1,
 r: ["A posterior repair corrects the rectocele, not an intussusception, and levatorplasty causes dyspareunia.", "Right: obstructed defecation has several causes, and a small rectocele may not explain the symptoms. When proctography (or MR defecography) shows high-grade internal rectal intussusception, she should be referred to a colorectal pelvic floor multidisciplinary team. Biofeedback and bowel management come first; selected women benefit from laparoscopic ventral mesh rectopexy.", "Transvaginal mesh for posterior prolapse is not recommended.", "Laxatives alone do not address the cause, although they help in bowel management.", "Sacrocolpopexy suspends the vault and does not correct rectal intussusception."],
@@ -91,6 +100,7 @@ s: "انسداد التغوط مع انغلاف مستقيمي داخلي عال
 },
 {
 q: "A 54-year-old had visible haematuria with dysuria. A urine culture grew E. coli, and her symptoms resolved after antibiotics. Two weeks later she has visible haematuria again, and a repeat culture is negative. What does NICE NG12 advise?",
+qa: "امرأة عمرها 54 عاماً لديها بيلة دموية مرئية مع عسر تبول. نمت E. coli في زرع البول، وزالت أعراضها بعد المضادات الحيوية. بعد أسبوعين عادت البيلة الدموية المرئية، وكان الزرع المتكرر سلبياً. بماذا تنصح NICE NG12؟",
 o: ["A further course of antibiotics for a presumed relapse", "Suspected cancer pathway referral", "Repeat the urine culture in 3 months", "Vaginal oestrogen", "Routine urogynaecology referral for urodynamics"],
 a: 1,
 r: ["The culture is negative, so there is no infection to treat.", "Right: NICE NG12 advises a suspected cancer pathway referral for bladder or kidney cancer in people aged 45 or over with unexplained visible haematuria without UTI, or with visible haematuria that persists or recurs after successful treatment of a UTI. She needs cystoscopy and upper tract imaging.", "Waiting 3 months could delay a cancer diagnosis.", "Vaginal oestrogen does not explain or treat visible haematuria.", "Urodynamics have no role here."],
@@ -101,6 +111,7 @@ s: "بيلة دموية مرئية تعود بعد علاج ناجح لعدوى 
 },
 {
 q: "A 58-year-old with long-standing type 1 diabetes and peripheral neuropathy has frequent small-volume leaks, recurrent UTIs and no sense of bladder fullness. Her post-void residual is 450 mL. Which description and treatment fits best?",
+qa: "امرأة عمرها 58 عاماً مصابة بالسكري من النمط الأول منذ زمن طويل مع اعتلال أعصاب محيطي لديها تسربات متكررة صغيرة الحجم والتهابات بولية متكررة وغياب الإحساس بامتلاء المثانة. البول المتبقي بعد التبول 450 مل. أي وصف وعلاج هو الأنسب؟",
 o: ["Detrusor overactivity; start oxybutynin at bedtime", "Diabetic cystopathy; timed voiding, consider CISC", "Stress incontinence needing a mid-urethral sling", "UTI only", "Interstitial cystitis needing hydrodistension"],
 a: 1,
 r: ["Antimuscarinics would worsen retention.", "Right: diabetic cystopathy results from autonomic neuropathy. It causes reduced bladder sensation, increased capacity, weak detrusor contraction and a large residual, which lead to overflow leakage and recurrent infection. Management is timed voiding (for example every 2–3 hours), double voiding and clean intermittent self-catheterisation when the residual stays high. Upper tract imaging and renal function should also be checked.", "Overflow leakage is not stress incontinence, and a sling would worsen retention.", "Recurrent UTIs are a result of the large residual, not the cause.", "Bladder pain syndrome causes pain and frequency, not loss of sensation."],
@@ -111,6 +122,7 @@ s: "اعتلال المثانة السكري: نقص الإحساس وثمالة
 },
 {
 q: "A 41-year-old with known fibroids presents in acute urinary retention just before her period, the second episode in 3 months. Examination shows a retroverted uterus filling the pouch of Douglas, and ultrasound confirms an 8-cm posterior fundal fibroid. What is the mechanism and definitive management?",
+qa: "امرأة عمرها 41 عاماً معروف لديها أورام ليفية تراجع باحتباس بول حاد قبيل دورتها، وهي النوبة الثانية خلال 3 أشهر. يُظهر الفحص رحماً مقلوباً للخلف يملأ رتج دوغلاس، ويؤكد التصوير ورماً ليفياً خلفياً قاعياً بقطر 8 سم. ما الآلية والتدبير النهائي؟",
 o: ["Detrusor failure; lifelong self-catheterisation only", "Fibroid compressing the bladder neck; remove it", "Urethral stricture needing urethrotomy", "Psychogenic", "Bladder cancer needing cystectomy"],
 a: 1,
 r: ["The detrusor is not the problem; the outlet is blocked.", "Right: a large posterior or cervical fibroid in a retroverted uterus can become impacted in the pouch of Douglas, pushing the cervix forward against the bladder neck and urethra and causing retention, often around menstruation when the uterus is engorged. After catheter drainage, definitive treatment is myomectomy or hysterectomy depending on her fertility wishes; a GnRH analogue can shrink the fibroid while she waits.", "There is no stricture; the cause is extrinsic.", "There is a clear mechanical cause.", "Nothing suggests bladder cancer."],
@@ -121,6 +133,7 @@ s: "احتباس بول مع ورم ليفي خلفي منحشر في رتج د�
 },
 {
 q: "Two days after a difficult total laparoscopic hysterectomy, a 47-year-old has abdominal distension, low urine output and a serum creatinine that has risen from 70 to 240 µmol/L. Ultrasound shows free fluid. Fluid from her abdominal drain has a creatinine of 4,500 µmol/L. What is the most likely diagnosis?",
+qa: "بعد يومين من استئصال رحم كامل بالمنظار صعب، لدى امرأة عمرها 47 عاماً انتفاخ بطن ونقص إنتاج البول وارتفاع الكرياتينين في المصل من 70 إلى 240 µmol/L. يُظهر التصوير سائلاً حراً. الكرياتينين في سائل المفجر البطني 4,500 µmol/L. ما التشخيص الأرجح؟",
 o: ["Acute tubular necrosis from hypotension in theatre", "Intraperitoneal bladder injury", "Lymphocele", "Ascites", "Ureteric ligation, which always causes anuria"],
 a: 1,
 r: ["Acute tubular necrosis does not cause free fluid with a very high creatinine.", "Right: intraperitoneal urine leakage (from a missed bladder or ureteric injury) is absorbed across the peritoneum, so serum creatinine and urea rise even though the kidneys may be working ('pseudo-renal failure'). A drain fluid creatinine much higher than serum confirms urine. A CT cystogram (or CT urogram) locates the leak. Intraperitoneal bladder injuries usually need surgical repair.", "Lymph has a creatinine similar to serum.", "Ascitic fluid has a creatinine similar to serum.", "Unilateral ureteric ligation does not cause anuria, although ureteric injury can also leak urine."],
@@ -131,6 +144,7 @@ s: "ارتفاع الكرياتينين مع سائل حر بعد استئصال
 },
 {
 q: "A 49-year-old reports leaking with coughing and sneezing and wants a mid-urethral sling. On urodynamics, each strong cough is followed after a few seconds by a rise in detrusor pressure, with leakage at that point. No leakage occurs at the moment of coughing. What is the diagnosis, and what should she be told?",
+qa: "امرأة عمرها 49 عاماً تذكر تسرب البول مع السعال والعطاس وتريد شريط منتصف الإحليل. في دراسة ديناميكية البول، يتبع كل سعلة قوية بعد بضع ثوانٍ ارتفاع في ضغط العضلة الدافعة مع تسرب عندها. لا يحدث تسرب لحظة السعال. ما التشخيص وبماذا يجب أن تُخبر؟",
 o: ["Urodynamic stress incontinence; a sling will cure her", "Cough-provoked overactivity; a sling may not help", "Intrinsic sphincter deficiency needing a bulking agent", "Normal", "Bladder outlet obstruction needing urethral dilatation"],
 a: 1,
 r: ["Stress leakage occurs at the moment of the cough, without a detrusor contraction.", "Right: in cough-provoked detrusor overactivity, a cough triggers a detrusor contraction, and leakage follows after a delay. The history sounds like stress incontinence, but the cause is detrusor overactivity, so a sling may not cure the leakage and may worsen urgency. She should be treated as for overactive bladder first, and the findings explained before any surgery.", "Bulking agents treat sphincter weakness, not detrusor overactivity.", "A detrusor contraction with leakage is abnormal.", "Nothing suggests outflow obstruction."],
@@ -141,6 +155,7 @@ s: "تسرب يتلو السعال بعد ثوانٍ مع تقلص النافص�
 },
 {
 q: "A grand multipara at 11 weeks of gestation has a uterine prolapse with the cervix protruding 3 cm beyond the introitus. The cervix is oedematous but not ulcerated. What is the most appropriate management?",
+qa: "امرأة كثيرة الولادات في الأسبوع 11 من الحمل لديها هبوط رحمي مع بروز العنق 3 سم خارج المدخل المهبلي. العنق متوذم لكنه غير متقرح. ما التدبير الأنسب؟",
 o: ["Termination of pregnancy because the prolapse will cause miscarriage", "Reduce it and fit a pessary until the uterus rises", "Manchester repair now", "Caesarean at 37 weeks", "Sacrohysteropexy in the second trimester"],
 a: 1,
 r: ["In Jordan, termination is permitted only to protect the mother's life or health, and prolapse in pregnancy usually improves.", "Right: uterine prolapse in early pregnancy usually improves after the first trimester, when the growing uterus rises out of the pelvis. Management is conservative: reduce the prolapse, use a pessary and treat cervical oedema or infection. The prolapse may return after birth. Vaginal birth is usually possible, although cervical oedema or dystocia can occur.", "Prolapse surgery is not done during pregnancy.", "Caesarean is decided on obstetric grounds, not because of prolapse alone.", "Surgery in pregnancy carries unnecessary risk."],

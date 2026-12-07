@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-01", [
 {
 q: "A 27-year-old Jordanian woman with transfusion-dependent β-thalassaemia major has secondary amenorrhoea. LH, FSH and oestradiol are low; ferritin is 2,800 µg/L. She wants to conceive. What is the priority before ovulation induction?",
+qa: "امرأة أردنية عمرها 27 عاماً مصابة بالثلاسيميا بيتا الكبرى المعتمدة على نقل الدم، لديها انقطاع طمث ثانوي. LH وFSH والإستراديول منخفضة؛ والفيريتين 2,800 µg/L. تريد الحمل. ما الأولوية قبل تحريض الإباضة؟",
 o: ["Start clomifene now, as she is anovulatory", "Cardiac T2* MRI and optimised chelation first", "IVF with donor oocytes because her ovaries have failed", "Pulsatile GnRH alone, as this is a hypothalamic problem", "Proceed directly to gonadotrophins; iron overload is irrelevant to pregnancy"],
 a: 1,
 r: ["Clomifene and letrozole need an intact hypothalamic–pituitary axis and do not work in iron-induced hypogonadotrophic hypogonadism.", "Right: iron deposition in the pituitary causes hypogonadotrophic hypogonadism. Before pregnancy, assess cardiac iron (T2* MRI) and heart function, liver and endocrine status, and optimise chelation. Oral chelators are stopped before conception (desferrioxamine may be used from the second trimester if needed). Ovulation is induced with gonadotrophins.", "Her ovaries usually function when stimulated with gonadotrophins; donor eggs are also not permitted in Jordan.", "The defect is mainly pituitary, so pulsatile GnRH often fails; gonadotrophins are used.", "Iron-related cardiomyopathy is the main cause of maternal death in thalassaemia; it must be assessed first."],
@@ -11,6 +12,7 @@ s: "ثلاسيميا كبرى مع قصور غدد ناقص المنشطات: ر
 },
 {
 q: "A 16-year-old 46,XX girl has primary amenorrhoea, no breast development, BP 160/100 and a potassium of 2.9 mmol/L. LH and FSH are high. Which enzyme defect is most likely?",
+qa: "فتاة عمرها 16 عاماً بنمط نووي 46,XX لديها انقطاع طمث أولي وغياب نمو الثديين، وضغط الدم 160/100، والبوتاسيوم 2.9 mmol/L. LH وFSH مرتفعان. أي عيب إنزيمي هو الأرجح؟",
 o: ["21-hydroxylase deficiency", "17α-hydroxylase deficiency", "11β-hydroxylase deficiency", "Aromatase deficiency", "5α-reductase deficiency"],
 a: 1,
 r: ["21-hydroxylase deficiency causes virilisation and salt wasting, not hypertension with absent puberty.", "Right: 17α-hydroxylase deficiency blocks cortisol and sex steroid production. Excess mineralocorticoid (deoxycorticosterone) causes hypertension and hypokalaemia, and absent sex steroids cause sexual infantilism with high gonadotrophins.", "11β-hydroxylase deficiency causes hypertension but with virilisation from excess androgens.", "Aromatase deficiency causes virilisation and does not cause hypertension.", "5α-reductase deficiency affects 46,XY individuals."],
@@ -21,6 +23,7 @@ s: "انقطاع طمث أولي + لا بلوغ + ارتفاع ضغط ونقص 
 },
 {
 q: "A 2-year-old 46,XY child raised as a girl has partial androgen insensitivity (PAIS) with clitoromegaly. The family, after counselling, wish to continue a female gender. How does the management of the gonads differ from complete AIS?",
+qa: "طفل عمره سنتان بنمط نووي 46,XY رُبّي كأنثى، مصاب بعدم الحساسية الجزئية للأندروجين (PAIS) مع تضخم البظر. ترغب العائلة بعد الإرشاد في الاستمرار بالجنس الأنثوي. كيف يختلف تدبير الغدد التناسلية عن عدم الحساسية الكاملة للأندروجين؟",
 o: ["Gonads can always be kept until after puberty, as in CAIS", "Earlier gonadectomy, before puberty", "Gonads should never be removed in PAIS", "Gonadectomy is deferred until age 40", "Only one gonad needs removal"],
 a: 1,
 r: ["Deferring gonadectomy in CAIS is acceptable because tumour risk before adulthood is low and the gonads induce breast development; PAIS differs.", "Right: in PAIS raised as female, the gonads produce androgens that the partially responsive tissues will respond to at puberty, causing unwanted virilisation. The germ cell tumour risk is also higher than in CAIS (around 15%). Gonadectomy is therefore usually advised before puberty, after full MDT discussion.", "Gonadectomy is often recommended in PAIS raised as female.", "Delaying gonadectomy to 40 exposes her to virilisation and tumour risk.", "Both gonads carry the same risks."],
@@ -31,6 +34,7 @@ s: "PAIS مع التربية كأنثى: استئصال المناسل عادة 
 },
 {
 q: "At 34 weeks, a woman develops hirsutism, acne and a deepening voice. Testosterone is markedly raised. Ultrasound shows a 6-cm solid unilateral ovarian mass. What is the most likely diagnosis and management?",
+qa: "في الأسبوع 34 من الحمل تظهر لدى امرأة شعرانية وحب شباب وخشونة في الصوت. التستوستيرون مرتفع بشدة. يُظهر التصوير كتلة مبيضية صلبة وحيدة الجانب بقطر 6 سم. ما التشخيص الأرجح والتدبير؟",
 o: ["Granulosa cell tumour; urgent laparotomy", "Pregnancy luteoma; conservative care", "Theca lutein cysts from multiple pregnancy; drainage", "Sertoli–Leydig cell tumour; immediate oophorectomy", "Maternal CAH; dexamethasone"],
 a: 1,
 r: ["Granulosa cell tumours usually produce oestrogen, not androgens.", "Right: a pregnancy luteoma is a benign hCG-driven solid ovarian lesion, often bilateral, that can produce androgens. It regresses after birth and is managed conservatively unless there are complications such as torsion. A female fetus may be virilised (risk is high when the mother is virilised).", "Theca lutein cysts are multicystic and occur with high hCG, e.g. molar or multiple pregnancy.", "Surgery is not needed unless malignancy is suspected or complications occur.", "Maternal CAH would have been apparent before pregnancy and does not cause a solid ovarian mass."],
@@ -41,6 +45,7 @@ s: "ترجيل في الحمل + كتلة مبيضية صلبة = ورم أصف�
 },
 {
 q: "A 30-year-old with PCOS and a BMI of 38 has lost 9 kg on weekly semaglutide and now wants to conceive. What is the correct advice?",
+qa: "امرأة عمرها 30 عاماً مصابة بتكيس المبايض ومؤشر كتلة جسمها 38 فقدت 9 كغ على السيماغلوتايد الأسبوعي وتريد الآن الحمل. ما النصيحة الصحيحة؟",
 o: ["Continue semaglutide until a positive pregnancy test, then stop", "Stop semaglutide at least 2 months before trying to conceive", "Continue semaglutide throughout pregnancy to prevent gestational diabetes", "Switch to orlistat during pregnancy", "Stop semaglutide 1 week before conception"],
 a: 1,
 r: ["Animal data show harm and there are few human data; exposure in pregnancy is avoided.", "Right: GLP-1 receptor agonists are not recommended in pregnancy. Semaglutide has a long half-life, so it should be stopped at least 2 months before a planned pregnancy, with effective contraception until then. GLP-1 agonists can reduce the effectiveness of oral contraceptives through delayed gastric emptying in some cases.", "There is no evidence for its use in pregnancy, and it is avoided.", "Weight-loss drugs are not used in pregnancy.", "One week is too short given its long half-life."],
@@ -51,6 +56,7 @@ s: "سيماغلوتيد: أوقفه قبل شهرين على الأقل من م
 },
 {
 q: "A 29-year-old Jordanian woman with non-classic CAH (21-hydroxylase deficiency) has irregular cycles and wishes to conceive. Her husband is her first cousin. What is the most appropriate plan?",
+qa: "امرأة أردنية عمرها 29 عاماً مصابة بفرط تنسج الكظر الخلقي غير التقليدي (عوز 21-هيدروكسيلاز) لديها دورات غير منتظمة وترغب في الحمل. زوجها ابن عمها. ما الخطة الأنسب؟",
 o: ["Dexamethasone from conception to protect a female fetus", "Prednisolone and test her husband", "No treatment, as non-classic CAH does not affect fertility", "IVF as first-line treatment", "Fludrocortisone alone"],
 a: 1,
 r: ["Dexamethasone crosses the placenta and is not recommended for this purpose outside research.", "Right: glucocorticoids that are inactivated by the placenta (hydrocortisone or prednisolone) can restore ovulation and lower miscarriage risk in NCAH. Because she carries a severe allele in many cases and her husband is a relative, he should be tested for CYP21A2 carrier status to assess the risk of classic CAH in a child.", "NCAH often causes anovulation and subfertility.", "Simple glucocorticoid therapy or ovulation induction is tried first.", "Salt wasting is not a feature of NCAH."],
@@ -61,6 +67,7 @@ s: "NCAH ترغب بالحمل: هيدروكورتيزون/بريدنيزولو�
 },
 {
 q: "A 19-year-old with classic galactosaemia, diagnosed in the neonatal period and managed with a strict diet, has secondary amenorrhoea. What is the most likely cause?",
+qa: "فتاة عمرها 19 عاماً مصابة بالغالاكتوزيميا التقليدية، شُخّصت في فترة الوليد وتُدار بحمية صارمة، لديها انقطاع طمث ثانوي. ما السبب الأرجح؟",
 o: ["Hypothalamic amenorrhoea from dietary restriction", "Premature ovarian insufficiency", "Hyperprolactinaemia", "PCOS from dietary lactose exclusion", "Asherman syndrome"],
 a: 1,
 r: ["Diet does not usually cause hypothalamic amenorrhoea in galactosaemia.", "Right: most women with classic galactosaemia develop premature ovarian insufficiency despite good dietary control, likely from toxic galactose metabolites affecting the ovary from fetal life. Expect high FSH and low AMH; HRT is needed for bone and general health.", "Galactosaemia does not cause hyperprolactinaemia.", "PCOS is not linked with galactosaemia.", "There is no uterine cause."],
@@ -71,6 +78,7 @@ s: "غالاكتوزيميا تقليدية → قصور مبيض مبكر في 
 },
 {
 q: "A 33-year-old has amenorrhoea. Results show free T4 high, TSH low, and oestradiol and testosterone unexpectedly high, inconsistent with her clinical picture. She takes a hair and nail supplement. What is the most likely explanation?",
+qa: "امرأة عمرها 33 عاماً لديها انقطاع طمث. تُظهر النتائج T4 حراً مرتفعاً وTSH منخفضاً، والإستراديول والتستوستيرون مرتفعين على غير المتوقع ولا يتوافقان مع صورتها السريرية. تتناول مكملاً للشعر والأظافر. ما التفسير الأرجح؟",
 o: ["Thyroid hormone resistance", "Biotin assay interference", "A TSH-secreting pituitary adenoma", "Exogenous thyroxine and testosterone use", "Laboratory sample mix-up"],
 a: 1,
 r: ["Thyroid hormone resistance gives a raised or inappropriately normal TSH.", "Right: high-dose biotin in supplements interferes with streptavidin–biotin immunoassays. Competitive assays (e.g. free T4, oestradiol, testosterone) give falsely high results and sandwich assays (e.g. TSH) falsely low ones. Stop biotin for at least 2 days (longer with high doses) and repeat.", "A TSH-secreting adenoma gives a raised TSH.", "Exogenous testosterone would cause clinical virilisation.", "A sample mix-up is possible, but the pattern fits biotin interference."],
@@ -81,6 +89,7 @@ s: "نتائج هرمونية غير متوافقة مع السريريات + م
 },
 {
 q: "A 22-year-old with functional hypothalamic amenorrhoea (BMI 18.5, low energy availability) has a lumbar spine Z-score of −2.3. She does not want pregnancy now. Nutritional and psychological support have started. What does Endocrine Society guidance suggest for bone protection if amenorrhoea persists?",
+qa: "امرأة عمرها 22 عاماً لديها انقطاع طمث وطائي وظيفي (مؤشر كتلة الجسم 18.5، نقص توفر الطاقة) وقيمة Z للفقرات القطنية −2.3. لا تريد الحمل الآن. بدأ الدعم الغذائي والنفسي. بماذا توصي إرشادات Endocrine Society لحماية العظام إذا استمر انقطاع الطمث؟",
 o: ["Combined oral contraceptive pill", "Short-term transdermal oestradiol with cyclic oral progestogen", "Bisphosphonate as first-line treatment", "Testosterone patches", "Calcium and vitamin D only, with no hormone treatment ever"],
 a: 1,
 r: ["The COCP gives regular bleeds that may mask recovery, and oral ethinylestradiol suppresses IGF-1; it has not been shown to improve bone density in FHA.", "Right: if amenorrhoea persists despite addressing energy deficiency, short-term transdermal oestradiol with cyclic progestogen is suggested to support bone. Restoring energy balance remains the main treatment.", "Bisphosphonates are avoided in young women of reproductive age because they persist in bone for years and may affect a future fetus.", "Testosterone is not recommended.", "Calcium and vitamin D help, but transdermal oestrogen is suggested if amenorrhoea persists with low bone density."],
@@ -91,6 +100,7 @@ s: "FHA مع كثافة عظم منخفضة: إستراديول عبر الجل�
 },
 {
 q: "A 58-year-old woman has had a 6-mm microprolactinoma treated with cabergoline since age 40. She is postmenopausal and asymptomatic, with stable MRI findings. What is the most appropriate management?",
+qa: "امرأة عمرها 58 عاماً لديها ورم برولاكتيني صغير بقطر 6 مم يُعالج بالكابرغولين منذ عمر 40 عاماً. هي بعد سن اليأس وبلا أعراض، وموجودات الرنين مستقرة. ما التدبير الأنسب؟",
 o: ["Continue cabergoline indefinitely", "Trial without cabergoline", "Transsphenoidal surgery", "Switch to bromocriptine", "Pituitary radiotherapy"],
 a: 1,
 r: ["Lifelong treatment is not needed for most microadenomas after menopause.", "Right: the main reason to treat a microprolactinoma is hypogonadism (and fertility). After menopause, hypogonadism is physiological and microadenomas rarely grow, so cabergoline can usually be stopped, with follow-up of prolactin and imaging if levels rise markedly.", "Surgery is not indicated for a stable microadenoma.", "Bromocriptine is no better and has more side effects.", "Radiotherapy is not indicated."],
@@ -101,6 +111,7 @@ s: "ورم برولاكتيني صغير بعد سن اليأس: جرّب إيق
 },
 {
 q: "A 21-year-old with complete androgen insensitivity syndrome has had a gonadectomy and needs hormone replacement. What is the most appropriate regimen?",
+qa: "امرأة عمرها 21 عاماً مصابة بمتلازمة عدم الحساسية الكاملة للأندروجين أُجري لها استئصال الغدد التناسلية وتحتاج إلى تعويض هرموني. ما النظام الأنسب؟",
 o: ["Combined oestrogen and progestogen HRT", "Oestrogen alone", "Testosterone alone", "No replacement needed, as adrenal androgens are enough", "Tibolone"],
 a: 1,
 r: ["A progestogen is only needed to protect an endometrium; she has no uterus.", "Right: after gonadectomy in CAIS, oestrogen-only replacement is given to maintain bone health, breast development and wellbeing. There is no uterus, so no progestogen is needed. Some women report better wellbeing with testosterone, but evidence is limited and it is not first line.", "Testosterone is not first line, although some studies explore it.", "Without replacement, she will develop menopausal symptoms and bone loss.", "Tibolone is not standard in this setting."],
@@ -111,6 +122,7 @@ s: "CAIS بعد استئصال المناسل: إستروجين وحده (لا �
 },
 {
 q: "A 26-year-old with a 5-mm microprolactinoma has amenorrhoea and mild galactorrhoea. She does not want pregnancy for several years and could not tolerate cabergoline or bromocriptine. What is an acceptable option?",
+qa: "امرأة عمرها 26 عاماً لديها ورم برولاكتيني صغير بقطر 5 مم مع انقطاع طمث وثر حليب خفيف. لا تريد الحمل لعدة سنوات ولم تتحمل الكابرغولين ولا البروموكريبتين. ما الخيار المقبول؟",
 o: ["Transsphenoidal surgery is the only remaining option", "COCP with prolactin monitoring", "No treatment; amenorrhoea is harmless", "Pituitary radiotherapy", "Increase the dopamine agonist dose despite intolerance"],
 a: 1,
 r: ["Surgery is an option for intolerance, but not the only one.", "Right: in microprolactinoma, the aim is to correct hypogonadism and its effects on bone. When dopamine agonists are not tolerated and fertility is not wanted, oestrogen replacement (e.g. the combined pill) is acceptable, with periodic prolactin checks. Growth of microadenomas on oestrogen is rare.", "Untreated hypogonadism leads to bone loss.", "Radiotherapy is not indicated for microadenomas.", "Increasing a drug she cannot tolerate is not reasonable."],
@@ -121,6 +133,7 @@ s: "ورم برولاكتيني صغير دون رغبة بالحمل وعدم �
 },
 {
 q: "In the late follicular phase of a normal cycle, what triggers the LH surge?",
+qa: "في أواخر الطور الجريبي من دورة طبيعية، ما الذي يحرض ذروة LH؟",
 o: ["A fall in oestradiol below a threshold", "High oestradiol, positive feedback", "A rise in progesterone from the corpus luteum", "Inhibin A secretion from the dominant follicle", "A fall in FSH"],
 a: 1,
 r: ["A fall in oestradiol does not trigger the surge.", "Right: when oestradiol from the dominant follicle stays above about 200 pg/mL (roughly 700 pmol/L) for around 2 days, feedback on the hypothalamus and pituitary switches from negative to positive. This triggers the LH surge, and ovulation follows about 36 hours after its onset.", "Progesterone rises mainly after ovulation, although a small pre-ovulatory rise helps amplify the surge.", "Inhibin A suppresses FSH; it does not trigger the LH surge.", "A fall in FSH helps select the dominant follicle; it does not trigger the surge."],
@@ -131,6 +144,7 @@ s: "ذروة LH: إستراديول مرتفع مستمر يقلب التغذي�
 },
 {
 q: "A 24-year-old has moderate hirsutism. Her cycles are regular (every 28 days with mid-luteal progesterone confirming ovulation), testosterone and DHEAS are normal, and ovaries are normal on ultrasound. What is the most likely diagnosis?",
+qa: "امرأة عمرها 24 عاماً لديها شعرانية متوسطة. دوراتها منتظمة (كل 28 يوماً مع بروجسترون منتصف الطور الأصفري يؤكد الإباضة)، والتستوستيرون وDHEAS طبيعيان، والمبيضان طبيعيان بالأمواج فوق الصوتية. ما التشخيص الأرجح؟",
 o: ["PCOS", "Idiopathic hirsutism", "Non-classic CAH, without further testing", "Androgen-secreting tumour", "Cushing syndrome"],
 a: 1,
 r: ["PCOS needs two of oligo/anovulation, hyperandrogenism (clinical or biochemical) and polycystic ovaries; she has only clinical hyperandrogenism.", "Right: hirsutism with regular ovulatory cycles, normal androgens and normal ovaries is idiopathic hirsutism, probably due to increased skin sensitivity to androgens. NCAH should still be excluded by 17-OHP in high-risk groups. Treatment is cosmetic measures, the COCP or antiandrogens with contraception.", "A 17-OHP level is needed before diagnosing NCAH, especially in consanguineous families.", "Normal testosterone makes a tumour very unlikely.", "Cushing syndrome would have other clinical features."],
@@ -141,6 +155,7 @@ s: "شعرانية + دورات إباضية منتظمة + أندروجينات
 },
 {
 q: "A woman with PCOS conceived on letrozole. She asks whether to continue metformin in pregnancy to prevent miscarriage, gestational diabetes or preterm birth. What does the 2023 International PCOS Guideline say?",
+qa: "امرأة مصابة بتكيس المبايض حملت على الليتروزول. تسأل هل تستمر على الميتفورمين في الحمل للوقاية من الإجهاض أو سكري الحمل أو الولادة المبكرة. ماذا يقول الدليل الدولي لتكيس المبايض لعام 2023؟",
 o: ["Metformin should be continued in all women with PCOS to prevent miscarriage", "Metformin is not recommended routinely in pregnancy for these outcomes", "Metformin is contraindicated in pregnancy", "Metformin should be switched to insulin in all cases", "Metformin prevents gestational diabetes in PCOS and is recommended"],
 a: 1,
 r: ["Trials have not shown that metformin prevents miscarriage in PCOS.", "Right: the 2023 guideline states that metformin is not routinely recommended in pregnancy for women with PCOS for preventing miscarriage, gestational diabetes or preterm birth. It may increase the risk of higher childhood BMI in exposed offspring. It may still be used for other indications, such as treating diabetes.", "Metformin is not contraindicated; it is used for gestational diabetes.", "Insulin is not needed unless there is diabetes requiring treatment.", "Trials have not shown that metformin prevents gestational diabetes in PCOS."],

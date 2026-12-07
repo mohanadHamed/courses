@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-05", [
 {
 q: "A 31-year-old single woman has bilateral 4–5 cm endometriomas with severe pain despite medical treatment, and surgery is planned. Her AMH is 5 pmol/L, low for her age. She wants children in the future. What is the most appropriate step before surgery?",
+qa: "امرأة عزباء عمرها 31 عاماً لديها أكياس بطانة رحم مبيضية ثنائية الجانب بقطر 4–5 سم مع ألم شديد رغم العلاج الدوائي، والجراحة مخططة. AMH لديها 5 pmol/L، وهو منخفض لعمرها. تريد أطفالاً في المستقبل. ما الخطوة الأنسب قبل الجراحة؟",
 o: ["Proceed with bilateral cystectomy; ovarian reserve is unaffected", "Discuss oocyte cryopreservation before surgery", "Bilateral oophorectomy for definitive treatment", "Drain both cysts by ultrasound-guided aspiration instead", "Defer all treatment until she has a partner"],
 a: 1,
 r: ["Cystectomy removes some healthy ovarian tissue and lowers AMH, especially when both sides are operated on and the reserve is already low.", "Right: ESHRE (2022) advises that women with endometriomas be told that surgery can reduce ovarian reserve, particularly with bilateral cysts, repeat surgery or low baseline AMH. The pros and cons of fertility preservation (oocyte cryopreservation) should be discussed before surgery. Surgeons should use ovary-sparing techniques and minimal diathermy to the ovarian bed.", "Removing both ovaries ends fertility and causes surgical menopause at 31; it is not appropriate.", "Aspiration alone has very high recurrence and infection risks.", "Severe pain needs treatment; delaying everything is not reasonable."],
@@ -11,6 +12,7 @@ s: "كيسات بطانية ثنائية + AMH منخفض + رغبة بالإن�
 },
 {
 q: "A 36-year-old with surgically confirmed endometriosis has severe pain despite excisional surgery, a progestogen and then a GnRH agonist with add-back therapy. She is not trying to conceive. According to ESHRE (2022), which additional medical option may be considered?",
+qa: "امرأة عمرها 36 عاماً لديها انتباذ بطاني رحمي مؤكد جراحياً، ولديها ألم شديد رغم الجراحة الاستئصالية والبروجستوجين ثم ناهض GnRH مع العلاج الإضافي (add-back). لا تحاول الحمل. حسب ESHRE (2022)، أي خيار دوائي إضافي يمكن أن يُنظر فيه؟",
 o: ["Letrozole alone without any ovarian suppression", "Aromatase inhibitor plus ovarian suppression", "Long-term opioids as first-line add-on therapy", "Danazol at high dose for 2 years", "Tamoxifen to block oestrogen receptors"],
 a: 1,
 r: ["Alone in a premenopausal woman, an aromatase inhibitor raises FSH and can stimulate the ovaries, causing cysts.", "Right: endometriotic lesions can make their own oestrogen through aromatase. For pain that does not respond to other medical or surgical treatment, ESHRE recommends that aromatase inhibitors may be prescribed, combined with a combined pill, a progestogen, or a GnRH agonist or antagonist. Bone loss and side effects mean that this is a specialist option, used with monitoring.", "Opioids carry dependence risks; they are not a recommended disease-directed treatment.", "Danazol has marked androgenic side effects and is rarely used; long high-dose use is not appropriate.", "Tamoxifen has partial oestrogen agonist effects on the endometrium and is not used for endometriosis."],
@@ -21,6 +23,7 @@ s: "ألم انتباذ معند → مثبط أروماتاز + تثبيط مب
 },
 {
 q: "A 29-year-old has had laparoscopic excision of a 6-cm endometrioma. She does not want to conceive for at least 3 years. What does ESHRE (2022) recommend to reduce the risk of the endometrioma coming back?",
+qa: "امرأة عمرها 29 عاماً أُجري لها استئصال كيس بطانة رحم مبيضي بقطر 6 سم بالمنظار. لا تريد الحمل لمدة 3 سنوات على الأقل. بماذا توصي ESHRE (2022) لتقليل خطر عودة الكيس؟",
 o: ["No treatment; recurrence is rare after excision", "Long-term combined pill (or an LNG-IUS)", "Six months of GnRH agonist, then stop", "Repeat laparoscopy every year", "Ovarian cyst aspiration if any cyst appears"],
 a: 1,
 r: ["Endometrioma recurrence after surgery is common, up to about 30–50% within 5 years without suppression.", "Right: for women not seeking immediate pregnancy, ESHRE recommends long-term hormonal suppression after endometrioma surgery, typically a combined pill (cyclic or continuous) for at least 18–24 months, as secondary prevention. This reduces endometrioma recurrence and dysmenorrhoea. An LNG-IUS also reduces the return of painful periods.", "A short course of GnRH agonist does not give lasting prevention, and recurrence follows when it stops.", "Routine repeat surgery is harmful to ovarian reserve and not indicated.", "Aspiration is not a preventive strategy."],
@@ -31,6 +34,7 @@ s: "بعد استئصال كيسة بطانية ولا رغبة بالحمل ق�
 },
 {
 q: "A 37-year-old is listed for open myomectomy of a 14-cm intramural fibroid to keep her fertility. Her haemoglobin is 86 g/L despite oral iron. Surgery can wait 3 months. What is the most appropriate preoperative plan?",
+qa: "امرأة عمرها 37 عاماً مدرجة لاستئصال ورم ليفي مفتوح لورم داخل الجدار بقطر 14 سم للحفاظ على خصوبتها. خضابها 86 g/L رغم الحديد الفموي. يمكن تأجيل الجراحة 3 أشهر. ما الخطة الأنسب قبل الجراحة؟",
 o: ["Operate now and transfuse as needed", "GnRH agonist for 3 months, with iron", "Ulipristal acetate for 3 months", "Uterine artery embolisation the day before myomectomy", "Tranexamic acid alone and operate next week"],
 a: 1,
 r: ["Operating on an anaemic woman increases transfusion and complications when there is time to optimise her.", "Right: 3 months of a GnRH agonist stops bleeding, allows anaemia to be corrected with iron (intravenous if needed), shrinks the fibroid and reduces blood loss and the size of the incision. The drawbacks are softer, less distinct tissue planes and possibly missing small fibroids, which may raise recurrence. Women should be counselled about these.", "Ulipristal is now restricted because of rare severe liver injury. It is not used for pre-operative treatment in women who can have surgery.", "Pre-myomectomy embolisation is not routine and may harm the uterus and fertility.", "Tranexamic acid alone will not correct an Hb of 86 within a week."],
@@ -41,6 +45,7 @@ s: "فقر دم قبل استئصال ورم ليفي كبير → ناهض GnRH
 },
 {
 q: "A 40-year-old with heavy menstrual bleeding has had three infusions of ferric carboxymaltose over the past year. She now has bone pain, muscle weakness and a stress fracture of the foot. Serum phosphate is 0.4 mmol/L (low). What is the most likely cause and management?",
+qa: "امرأة عمرها 40 عاماً لديها نزف حيضي غزير تلقت ثلاث تسريبات من ferric carboxymaltose خلال السنة الماضية. لديها الآن ألم عظمي وضعف عضلي وكسر إجهادي في القدم. فوسفات المصل 0.4 mmol/L (منخفض). ما السبب الأرجح والتدبير؟",
 o: ["Primary hyperparathyroidism; refer for urgent parathyroidectomy", "Iron-related low phosphate; replace it, switch iron", "Iron overload; start chelation", "Early menopause; start HRT only", "Vitamin B12 deficiency; give hydroxocobalamin"],
 a: 1,
 r: ["The raised FGF23 effect lowers phosphate without the high calcium of hyperparathyroidism.", "Right: ferric carboxymaltose raises intact FGF23, which causes renal phosphate wasting. Hypophosphataemia is common and, with repeated doses, can cause osteomalacia and fractures (MHRA and EMA warnings). Management is phosphate and vitamin D replacement, checking phosphate before further doses, switching to a preparation less linked to this effect (such as ferric derisomaltose), and treating the cause of iron loss — her heavy bleeding.", "Iron overload does not cause low phosphate and is unlikely with ongoing heavy bleeding.", "This picture is metabolic bone disease, not menopause.", "B12 deficiency does not cause hypophosphataemia or osteomalacia."],
@@ -51,6 +56,7 @@ s: "حديد وريدي متكرر (كربوكسي مالتوز) + ألم عظا
 },
 {
 q: "A 32-year-old has chronic pelvic pain and deep dyspareunia. Laparoscopy 1 year ago was normal, and hormonal suppression did not help. On vaginal examination, pressing on the levator ani muscles reproduces her pain, with tight, tender bands. What is the most appropriate treatment?",
+qa: "امرأة عمرها 32 عاماً لديها ألم حوضي مزمن وعسر جماع عميق. كان تنظير البطن قبل سنة طبيعياً، ولم يفد التثبيط الهرموني. في الفحص المهبلي، الضغط على عضلات الرافعة الشرجية يعيد ألمها، مع أشرطة مشدودة مؤلمة. ما العلاج الأنسب؟",
 o: ["Repeat laparoscopy with adhesiolysis and excision", "Pelvic floor physiotherapy", "Total hysterectomy with bilateral oophorectomy", "Presacral neurectomy", "Long-term GnRH agonist with add-back"],
 a: 1,
 r: ["Laparoscopy was normal; repeat surgery is unlikely to help myofascial pain and may add adhesions.", "Right: myofascial pelvic pain from overactive, tender pelvic floor muscles is a common and often missed cause of chronic pelvic pain and dyspareunia, especially when laparoscopy is negative. Pelvic floor physiotherapy with internal myofascial release, down-training and relaxation is first-line, with psychological support. Trigger point injections or botulinum toxin may be used in specialist settings.", "Hysterectomy does not treat a muscular pain generator and may leave her with persistent pain.", "Presacral neurectomy is for selected midline dysmenorrhoea and is not indicated here.", "Hormonal suppression has already failed and does not treat muscle pain."],
@@ -61,6 +67,7 @@ s: "ألم حوضي مزمن + تنظير طبيعي + رافعة شرج مشد�
 },
 {
 q: "A 42-year-old with heavy bleeding and pressure symptoms wants to avoid hysterectomy. MRI shows a 9-cm pedunculated subserosal fibroid attached to the fundus by a narrow (1.5 cm) stalk, and no other fibroids. Which treatment is most appropriate?",
+qa: "امرأة عمرها 42 عاماً لديها نزف غزير وأعراض ضغط وتريد تجنب استئصال الرحم. يُظهر الرنين المغناطيسي ورماً ليفياً معنَّقاً تحت المصلية بقطر 9 سم متصلاً بقاع الرحم بسويقة ضيقة (1.5 سم)، ولا أورام ليفية أخرى. أي علاج هو الأنسب؟",
 o: ["Uterine artery embolisation", "Laparoscopic myomectomy", "Hysteroscopic resection", "Endometrial ablation", "MR-guided focused ultrasound"],
 a: 1,
 r: ["After embolisation, a pedunculated fibroid on a narrow stalk can necrose and detach into the peritoneal cavity, causing infection or peritonitis. This makes it a poor choice.", "Right: a pedunculated subserosal fibroid on a narrow stalk is relatively unsuitable for embolisation because of the risk of detachment and peritonitis. It is easy to remove laparoscopically, as the stalk can be divided with little myometrial damage, so laparoscopic myomectomy is the best option.", "A subserosal fibroid on the outer surface cannot be reached hysteroscopically.", "Ablation treats the endometrium and does nothing for a subserosal fibroid causing pressure.", "Focused ultrasound is less suitable for pedunculated fibroids and very large ones."],
@@ -71,6 +78,7 @@ s: "ورم ليفي تحت مصلي معنق بسويقة ضيقة → استئ�
 },
 {
 q: "A 30-year-old has migraine without aura that occurs only on day 1 of her periods each month and lasts 3 days. Her cycles are regular. Acute treatment with a triptan and an NSAID is not effective enough. Which preventive strategy is recommended?",
+qa: "امرأة عمرها 30 عاماً لديها شقيقة دون نسمة تحدث فقط في اليوم الأول من الدورة كل شهر وتستمر 3 أيام. دوراتها منتظمة. العلاج الحاد بالتريبتان ومضاد الالتهاب غير الستيرويدي غير فعال بما يكفي. أي استراتيجية وقائية يوصى بها؟",
 o: ["Daily topiramate throughout the month", "Perimenstrual frovatriptan or zolmitriptan", "A cyclical combined pill with the usual 7-day break", "Hysterectomy and oophorectomy", "Oestrogen gel only on the day the migraine starts"],
 a: 1,
 r: ["Continuous daily prophylaxis exposes her to side effects for a problem confined to a few predictable days.", "Right: for predictable menstrual migraine that does not respond to acute treatment, NICE and BASH suggest short-term perimenstrual prevention with frovatriptan (2.5 mg twice daily) or zolmitriptan, starting about 2 days before the expected period and continuing for about 5–6 days. Women without aura can also use combined hormonal contraception continuously, without the hormone-free interval, to avoid oestrogen withdrawal.", "The 7-day break causes oestrogen withdrawal, the usual trigger. If a combined method is used, it should be continuous.", "Surgery is grossly disproportionate.", "Oestrogen gel needs to be started before the drop in oestrogen, not at the onset of the headache."],
@@ -81,6 +89,7 @@ s: "صداع نصفي طمثي دون هالة → فروفاتريبتان/زو
 },
 {
 q: "A 27-year-old with focal epilepsy on lamotrigine has seizure clusters only in the 2 days before and the first 2 days of each period, confirmed on a seizure–menstrual diary. Between periods she is seizure-free. What is the most appropriate additional treatment?",
+qa: "امرأة عمرها 27 عاماً لديها صرع بؤري على اللاموتريجين، تحدث لديها عناقيد نوبات فقط في اليومين قبل الدورة واليومين الأولين منها، مؤكدة بمفكرة النوبات والدورة. بين الدورات لا نوبات لديها. ما العلاج الإضافي الأنسب؟",
 o: ["Double her lamotrigine dose permanently", "Intermittent perimenstrual clobazam", "Bilateral oophorectomy", "Start a combined pill with a 7-day break", "Stop lamotrigine and start valproate"],
 a: 1,
 r: ["A permanent increase adds side effects throughout the month for a problem confined to a few days.", "Right: this is catamenial epilepsy (the perimenstrual pattern), linked to progesterone withdrawal and relative oestrogen excess. Intermittent clobazam (for example 10–20 mg daily for about 7–10 days around menstruation) is an effective, well-tolerated option. Acetazolamide is an alternative, and menstrual suppression may help some women. Seizure management should be shared with her neurologist.", "Oophorectomy is not a treatment for catamenial epilepsy.", "A combined pill lowers lamotrigine levels, and the hormone-free interval can trigger seizures.", "Valproate should be avoided in women who could become pregnant, unless there is no alternative, under the MHRA pregnancy prevention programme."],
@@ -91,6 +100,7 @@ s: "نوبات صرع حول الطمث فقط → كلوبازام متقطع �
 },
 {
 q: "A 45-year-old with heavy menstrual bleeding has completed her family and wants endometrial ablation. Her history includes a classical caesarean section 12 years ago. Ultrasound shows a normal-sized uterus with no fibroids. What is the most appropriate advice?",
+qa: "امرأة عمرها 45 عاماً لديها نزف حيضي غزير أكملت إنجاب أطفالها وتريد استئصال بطانة الرحم. في سوابقها عملية قيصرية كلاسيكية قبل 12 سنة. يُظهر التصوير رحماً طبيعي الحجم بلا أورام ليفية. ما النصيحة الأنسب؟",
 o: ["Thermal balloon ablation is safe once the cavity is normal", "Avoid global ablation; offer an LNG-IUS or hysterectomy", "Ablation is fine if the scar is not visible on ultrasound", "Perform ablation under laparoscopic guidance as routine", "Only microwave ablation is affected by previous scars"],
 a: 1,
 r: ["A normal cavity does not remove the risk of heat passing through a thin upper-segment scar.", "Right: a previous classical caesarean or transmural myomectomy is a contraindication to most global (second-generation) ablation devices. The scar in the upper segment may be thin, so thermal energy can pass through the wall and injure bowel. An LNG-IUS (first-line medical option) or hysterectomy is a safer choice.", "Ultrasound cannot reliably assess a thin classical scar.", "Laparoscopic guidance is not standard and does not make the device safe to use against its contraindications.", "The contraindication applies to most global ablation devices, not just microwave."],
@@ -101,6 +111,7 @@ s: "قيصرية كلاسيكية سابقة → لا استئصال شامل ل
 },
 {
 q: "A 39-year-old has heavy menstrual bleeding with regular cycles. Her periods have always been normal until 2 years ago. She has no symptoms of thyroid disease or bleeding disorders, and examination is normal. According to NICE (NG88), which blood test should be done routinely?",
+qa: "امرأة عمرها 39 عاماً لديها نزف حيضي غزير مع دورات منتظمة. كانت دوراتها طبيعية دائماً حتى قبل سنتين. لا أعراض لمرض درقي أو اضطرابات نزفية، والفحص طبيعي. حسب NICE (NG88)، أي فحص دم يجب إجراؤه روتينياً؟",
 o: ["Thyroid function tests", "A full blood count", "FSH and LH", "Coagulation screen and von Willebrand factor", "Serum ferritin, oestradiol and progesterone"],
 a: 1,
 r: ["Thyroid tests are only advised if there are signs or symptoms of thyroid disease.", "Right: NICE NG88 recommends a full blood count for all women with heavy menstrual bleeding. Thyroid tests are only for those with thyroid symptoms. Coagulation tests (including von Willebrand factor) are for those with heavy bleeding since menarche or a personal or family history suggesting a bleeding disorder. Hormone tests are not recommended. NICE does not advise routine ferritin testing, although many clinicians check it if the full blood count shows anaemia or symptoms suggest iron deficiency.", "Gonadotrophin levels do not guide management of heavy bleeding.", "Coagulation tests are not routine without suggestive history.", "Routine ferritin and sex hormone tests are not recommended by NICE."],
@@ -111,6 +122,7 @@ s: "نزف طمثي غزير → تعداد دم كامل روتينياً فق�
 },
 {
 q: "A 38-year-old with PCOS and a BMI of 46 kg/m² has heavy, irregular bleeding with intermenstrual bleeding for 6 months. Transvaginal ultrasound shows an endometrial thickness of 11 mm, which is hard to assess. What is the most appropriate next step?",
+qa: "امرأة عمرها 38 عاماً لديها PCOS وBMI بقيمة 46 kg/m² ولديها نزف غزير غير منتظم مع نزف بين الدورات منذ 6 أشهر. يُظهر التصوير المهبلي سماكة بطانة 11 مم يصعب تقييمها. ما الخطوة التالية الأنسب؟",
 o: ["LNG-IUS without further assessment, as she is under 45", "Hysteroscopy with endometrial biopsy", "Repeat the ultrasound in 6 months", "Start the combined pill and review in a year", "CA-125 and pelvic MRI only"],
 a: 1,
 r: ["Being under 45 does not remove the need for biopsy when there are risk factors and persistent intermenstrual bleeding.", "Right: NICE advises endometrial biopsy for persistent intermenstrual bleeding, and RCOG and BGCS highlight obesity, PCOS and unopposed oestrogen as major risk factors for endometrial hyperplasia and cancer, even before 45. In women with severe obesity, ultrasound is often unreliable. Hysteroscopy with biopsy assesses the cavity and samples the endometrium before an LNG-IUS is fitted.", "Waiting 6 months risks delaying the diagnosis of hyperplasia or cancer.", "Starting hormones without a tissue diagnosis may mask disease.", "CA-125 and MRI do not replace endometrial sampling."],
@@ -121,6 +133,7 @@ s: "نزف بين الطمثين + سمنة شديدة + تكيس مبايض ب�
 },
 {
 q: "A 56-year-old with a history of endometriosis, on HRT for 4 years, has a new 6-cm left ovarian cyst with ground-glass contents and a 12-mm vascular solid papillary projection. CA-125 is 48 U/mL. What is the most appropriate management?",
+qa: "امرأة عمرها 56 عاماً لها سوابق انتباذ بطاني رحمي، وتتناول العلاج الهرموني البديل منذ 4 سنوات، لديها كيس مبيضي أيسر جديد بقطر 6 سم بمحتوى زجاجي المظهر ونتوء حليمي صلب موعّى بقطر 12 مم. CA-125 بقيمة 48 U/mL. ما التدبير الأنسب؟",
 o: ["Reassure her, as a postmenopausal endometrioma needs no action", "Salpingo-oophorectomy, with gynae-oncology input", "Stop HRT and rescan in 6 months", "Ultrasound-guided aspiration for cytology", "Start a GnRH agonist to shrink it"],
 a: 1,
 r: ["A new cyst with a vascular solid component after the menopause is suspicious and needs removal.", "Right: endometriosis-associated cancers (clear cell and endometrioid) arise mainly in endometriomas, and the risk is higher after 45–50 and with growing cysts or solid vascular parts. ESHRE advises surgery for a suspected endometrioma after the menopause, especially with solid parts. Bilateral salpingo-oophorectomy (or at least removal of the affected adnexa) with MDT and gynae-oncology input is appropriate.", "Stopping HRT and waiting delays the diagnosis of possible cancer.", "Aspirating a possibly malignant cyst risks spillage and gives unreliable cytology.", "GnRH agonists are irrelevant after the menopause and would not treat cancer."],
@@ -131,6 +144,7 @@ s: "كيسة بطانية جديدة بعد سن اليأس مع جزء صلب �
 },
 {
 q: "A 34-year-old has had laparoscopic excision of stage III endometriosis. Her left tube is blocked, the right tube and ovary are scarred, and her Endometriosis Fertility Index (EFI) is 3. Her partner's semen analysis is normal. She asks about trying naturally. What is the most appropriate advice?",
+qa: "امرأة عمرها 34 عاماً أُجري لها استئصال انتباذ بطاني رحمي من الدرجة III بالمنظار. بوقها الأيسر مسدود، والبوق والمبيض الأيمنان متندبان، ومؤشر خصوبة الانتباذ البطاني الرحمي (EFI) لديها 3. تحليل السائل المنوي لزوجها طبيعي. تسأل عن المحاولة الطبيعية. ما النصيحة الأنسب؟",
 o: ["Try naturally for 2 years before considering any IVF", "Low chance of natural pregnancy; proceed to IVF", "Start 6 months of GnRH agonist, then try naturally", "Intrauterine insemination for six cycles first", "Repeat laparoscopy in 1 year if not pregnant"],
 a: 1,
 r: ["With a low EFI, the chance of natural conception is small, and waiting 2 years reduces success with age.", "Right: the EFI, calculated at the end of surgery from age, years of infertility, previous pregnancy, tube and ovary function scores and the AFS score, predicts natural pregnancy after surgery. With an EFI of 3, the chance of natural pregnancy is low (about 10–20% over 3 years). ESHRE supports using the EFI to counsel women and proceeding to assisted reproduction (IVF) promptly.", "Postoperative hormonal suppression does not improve natural conception and delays it.", "IUI depends on functioning tubes and is unlikely to help with this tubal damage.", "Repeat surgery reduces ovarian reserve and does not improve fertility here."],
@@ -141,6 +155,7 @@ s: "EFI منخفض (≤3) بعد جراحة الانتباذ → أطفال ال
 },
 {
 q: "A 35-year-old has an 8-mm endometrial polyp found incidentally on ultrasound performed for a urinary symptom. She has regular, normal periods, no intermenstrual bleeding, no subfertility and no risk factors for endometrial cancer. What is the most appropriate management?",
+qa: "امرأة عمرها 35 عاماً لديها سليلة بطانة رحم بقطر 8 مم وُجدت مصادفة في تصوير أُجري لعرض بولي. دوراتها منتظمة وطبيعية، بلا نزف بين الدورات ولا نقص خصوبة ولا عوامل خطورة لسرطان بطانة الرحم. ما التدبير الأنسب؟",
 o: ["Urgent hysteroscopic polypectomy within 2 weeks, as for cancer", "Expectant care; remove it if symptoms arise", "Endometrial ablation", "Start a progestogen to make it regress", "Annual endometrial biopsy"],
 a: 1,
 r: ["The risk of cancer in a small, asymptomatic polyp before the menopause is very low (well under 1%); urgent removal is not needed.", "Right: small asymptomatic polyps in premenopausal women often regress spontaneously (about a quarter within a year), and the risk of malignancy is very low. Expectant management is reasonable, with removal if she develops abnormal bleeding or subfertility, or if the polyp grows.", "Ablation is a treatment for heavy bleeding, not for a polyp in a woman with normal periods.", "Medical treatment does not reliably remove polyps.", "Routine biopsy surveillance is not indicated."],

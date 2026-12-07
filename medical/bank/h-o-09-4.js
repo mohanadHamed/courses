@@ -1,6 +1,7 @@
 MEDBANK.add("h-o-09", [
 {
 q: "A health ministry wants to reduce severe postpartum haemorrhage after vaginal birth. In the E-MOTIVE cluster-randomised trial (2023), what intervention was tested, and what was the result?",
+qa: "تريد وزارة صحة تقليل نزف ما بعد الولادة الشديد بعد الولادة المهبلية. في تجربة E-MOTIVE العنقودية العشوائية (2023)، أي تدخل اختُبر، وما النتيجة؟",
 o: ["Routine tranexamic acid for every woman at birth; no effect", "Calibrated drape plus a bundle; severe PPH cut 60%", "Carbetocin instead of oxytocin; fewer transfusions", "Routine uterine massage alone after every birth", "Balloon tamponade by midwives; fewer hysterectomies"],
 a: 1,
 r: ["E-MOTIVE was not a trial of routine prophylactic tranexamic acid.", "Right: E-MOTIVE (NEJM 2023, 80 hospitals in Africa) combined early detection of PPH with a calibrated blood-collection drape and a bundle given together at once: uterine massage, oxytocic drugs, tranexamic acid, IV fluids, examination and escalation. The composite of severe PPH (1 litre or more), laparotomy for bleeding or death fell from about 4.3% to 1.6% (relative risk about 0.40). WHO now recommends objective measurement of blood loss and the bundle as soon as PPH is diagnosed.", "Heat-stable carbetocin was tested in the CHAMPION trial, not E-MOTIVE.", "Massage alone was one element, not the intervention tested.", "Balloon tamponade was not part of the bundle."],
@@ -11,6 +12,7 @@ s: "تجربة E-MOTIVE: ملاءة مدرجة للكشف المبكر مع حز
 },
 {
 q: "During a caesarean section with the uterus exteriorised and the table tilted head-up, the woman suddenly becomes hypotensive and hypoxic, the end-tidal CO2 falls abruptly, and a 'mill-wheel' murmur is heard. What is the most appropriate immediate action?",
+qa: "أثناء قيصرية مع إخراج الرحم وإمالة الطاولة والرأس للأعلى، تصبح المرأة فجأة منخفضة الضغط وناقصة الأكسجة، وينخفض CO2 نهاية الزفير فجأة، وتُسمع نفخة \"دولاب الطاحونة\". ما الإجراء الفوري الأنسب؟",
 o: ["Give IV adrenaline and continue the operation unchanged", "Flood the field with saline, tilt head-down, 100% oxygen", "Thrombolysis for massive pulmonary embolism", "Treat as anaphylaxis with IM adrenaline and IV chlorphenamine", "Raise the head of the table further to improve ventilation"],
 a: 1,
 r: ["Continuing without stopping air entry allows more air to enter.", "Right: sudden cardiovascular collapse with a fall in end-tidal CO2 and a mill-wheel murmur during caesarean section (especially with the uterus exteriorised and the wound above the heart) suggests venous air embolism. Stop further air entry by flooding the field with saline and lowering the wound below the heart (head-down), give 100% oxygen, return the uterus to the abdomen, consider left lateral positioning (Durant's manoeuvre) and aspirate air through a central line if present; start CPR if needed.", "PE is a differential, but the timing, surgical context and murmur point to air embolism; thrombolysis would be dangerous at surgery.", "There is no rash, bronchospasm or trigger drug to suggest anaphylaxis.", "Raising the head increases the pressure gradient for air entry."],
@@ -21,6 +23,7 @@ s: "انهيار مفاجئ وهبوط CO2 الزفيري ونفخة دولاب 
 },
 {
 q: "A woman with sickle cell disease (HbSS) at 30 weeks has fever of 38.4 °C, pleuritic chest pain, oxygen saturation of 90% on air and a new right lower zone infiltrate on chest X-ray. What is the most appropriate management?",
+qa: "امرأة مصابة بفقر الدم المنجلي (HbSS) في الأسبوع 30 لديها حرارة 38.4 °C، وألم صدري جنبي، وإشباع أكسجين 90% على هواء الغرفة وارتشاح جديد في المنطقة السفلية اليمنى بصورة الصدر. ما التدبير الأنسب؟",
 o: ["Diuretics for pulmonary oedema", "Oxygen, antibiotics, haematology for transfusion", "Restart hydroxycarbamide now", "Immediate caesarean section to improve her breathing", "IV fluids at 250 mL/hour"],
 a: 1,
 r: ["A new infiltrate with fever and hypoxia in sickle cell disease is acute chest syndrome, not pulmonary oedema.", "Right: acute chest syndrome (fever or respiratory symptoms with a new pulmonary infiltrate) is a leading cause of death in sickle cell disease. RCOG Green-top 61 advises oxygen, IV antibiotics (covering atypical organisms), analgesia, incentive spirometry, thromboprophylaxis and urgent haematology review; top-up or exchange transfusion is often needed. PE is a differential and may need imaging. Critical care input is needed if hypoxia persists.", "Hydroxycarbamide is avoided in pregnancy.", "Delivery is not a treatment for acute chest syndrome.", "Fluids should be given carefully; over-hydration can worsen the lung injury."],
@@ -31,6 +34,7 @@ s: "متلازمة صدرية حادة في الحمل (حمى ونقص أكسج
 },
 {
 q: "At 28 weeks, a woman with asthma has acute severe asthma: she cannot complete sentences, peak flow is 40% of best, respiratory rate 28/min and SpO2 93% on air. The CTG is normal. Which management is correct?",
+qa: "في الأسبوع 28، لدى امرأة مصابة بالربو نوبة ربو حادة شديدة: لا تستطيع إكمال الجمل، وذروة الجريان 40% من أفضل قيمة لها، ومعدل التنفس 28/دقيقة وSpO2 93% على هواء الغرفة. CTG طبيعي. أي تدبير صحيح؟",
 o: ["Avoid oral or IV steroids, as they cause cleft palate at this stage", "Treat as non-pregnant: oxygen, nebulisers, steroids", "Avoid salbutamol, as it causes fetal tachycardia", "Delivery is the definitive treatment of severe asthma", "Avoid IV magnesium sulfate, as it is reserved for eclampsia"],
 a: 1,
 r: ["Steroids should not be withheld; any cleft risk relates to first-trimester exposure and is small.", "Right: BTS/SIGN advise treating acute asthma in pregnancy exactly as in non-pregnant patients: oxygen to keep saturation at 94–98%, nebulised salbutamol and ipratropium, prednisolone 40–50 mg (or IV hydrocortisone), and IV magnesium sulfate for acute severe asthma, with early critical care review. Continuous fetal monitoring is advised in acute severe asthma. Hypoxia is the main danger to the fetus.", "Beta-agonists are safe and essential.", "Delivery is not a treatment for asthma.", "IV magnesium is used for acute severe asthma in pregnancy as outside it."],
@@ -41,6 +45,7 @@ s: "ربو حاد شديد في الحمل: يُعالج كخارج الحمل (
 },
 {
 q: "During an elective caesarean under spinal anaesthesia, after the baby is delivered, the woman says she can feel sharp pain as the uterus is repaired. The block was tested before surgery. What is the most appropriate response?",
+qa: "أثناء قيصرية اختيارية تحت التخدير النخاعي، بعد إخراج الطفل، تقول المرأة إنها تشعر بألم حاد أثناء إصلاح الرحم. اختُبر التخدير قبل الجراحة. ما الاستجابة الأنسب؟",
 o: ["Reassure her that it is only pressure and continue the operation", "Acknowledge it; give analgesia and offer GA", "Give IV midazolam to sedate her", "Finish quickly, since only skin closure remains", "Give a second spinal injection at once"],
 a: 1,
 r: ["Dismissing pain during caesarean section causes harm and is a common source of complaints and litigation.", "Right: pain during caesarean section under regional anaesthesia must be acknowledged and acted on. Pause surgery if possible, give supplementary analgesia (such as nitrous oxide or IV opioid) and offer conversion to general anaesthesia, respecting her choice. Document the events and her decisions, and offer a debrief afterwards. Guidance from the Obstetric Anaesthetists' Association stresses this.", "Sedation does not treat pain and can impair airway protection.", "Continuing while she is in pain is unacceptable.", "A repeat spinal during surgery is not a standard rescue and carries a risk of high block."],
@@ -51,6 +56,7 @@ s: "ألم أثناء القيصرية تحت التخدير الشوكي: اع�
 },
 {
 q: "During a category 1 caesarean section under general anaesthesia (suxamethonium and sevoflurane), the anaesthetist notes a rapidly rising end-tidal CO2 despite increased ventilation, tachycardia, masseter rigidity and a temperature rising to 39.5 °C. Potassium is 6.4 mmol/L. What is the specific treatment?",
+qa: "أثناء قيصرية من الفئة 1 تحت التخدير العام (suxamethonium وsevoflurane)، يلاحظ طبيب التخدير ارتفاعاً سريعاً في CO2 نهاية الزفير رغم زيادة التهوية، وتسرع قلب، وتصلب العضلة الماضغة وارتفاع الحرارة إلى 39.5 °C. البوتاسيوم 6.4 mmol/L. ما العلاج النوعي؟",
 o: ["Paracetamol and active cooling only", "Stop volatile agents; give IV dantrolene", "IV antibiotics for sepsis", "Naloxone", "Increase the sevoflurane to deepen anaesthesia"],
 a: 1,
 r: ["Cooling helps but does not stop the hypermetabolic reaction.", "Right: this is malignant hyperthermia, triggered by volatile anaesthetics or suxamethonium in susceptible people (often RYR1 variants). Stop the trigger, switch to total intravenous anaesthesia, ventilate with 100% oxygen at high flow, give IV dantrolene 2.5 mg/kg (repeated as needed), cool actively, and treat hyperkalaemia, acidosis and arrhythmias. Refer the woman and her family for testing.", "Sepsis does not cause this rapid intraoperative rise in end-tidal CO2 and rigidity after a trigger.", "There is no opioid toxicity.", "Volatile agents are the trigger and must be stopped."],
@@ -61,6 +67,7 @@ s: "ارتفاع CO2 الزفيري وصمل وحرارة وفرط بوتاسي�
 },
 {
 q: "Three days after an emergency caesarean section, a woman has marked abdominal distension with little pain and no peritonism. She is passing small amounts of flatus. X-ray shows a grossly dilated colon with a caecal diameter of 13 cm and no free gas. Electrolytes have been corrected and opioids stopped, but there is no improvement after 48 hours of conservative management. What is the most appropriate next step?",
+qa: "بعد ثلاثة أيام من قيصرية إسعافية، لدى امرأة انتفاخ بطني واضح مع ألم قليل ودون علامات تهيج صفاقي. تُخرج كميات قليلة من الغازات. تُظهر الصورة الشعاعية قولوناً متوسعاً بشدة مع قطر أعور 13 سم ودون غاز حر. صُححت الشوارد وأُوقفت الأفيونات، لكن لا تحسن بعد 48 ساعة من التدبير المحافظ. ما الخطوة التالية الأنسب؟",
 o: ["Oral lactulose and senna", "IV neostigmine with cardiac monitoring", "Immediate laparotomy and right hemicolectomy", "Metoclopramide", "Continue conservative care for another week"],
 a: 1,
 r: ["Laxatives can worsen distension and are not effective in pseudo-obstruction.", "Right: this is acute colonic pseudo-obstruction (Ogilvie's syndrome), which can follow caesarean section. First-line care is conservative (nil by mouth, nasogastric tube, IV fluids, correction of potassium and magnesium, stopping opioids and anticholinergics). If the caecum is above about 10–12 cm or there is no improvement in 24–48 hours, IV neostigmine (with cardiac monitoring and atropine available) or colonoscopic decompression is used. Surgery is for perforation or ischaemia.", "Surgery is reserved for perforation, ischaemia or failure of other treatment.", "Prokinetics such as metoclopramide are not effective for colonic pseudo-obstruction.", "With a caecum of 13 cm, further delay risks perforation."],
@@ -71,6 +78,7 @@ s: "انتفاخ قولوني بعد القيصرية مع أعور 13 سم وف
 },
 {
 q: "In winter in Amman, a woman at 30 weeks is brought in with her children after a night in a closed room with a gas heater. She has headache, nausea and confusion. Pulse oximetry reads 99%. Carboxyhaemoglobin is 18%. The CTG shows reduced variability. What is the most appropriate management?",
+qa: "في الشتاء في عمّان، أُحضرت امرأة في الأسبوع 30 مع أطفالها بعد ليلة في غرفة مغلقة مع مدفأة غاز. لديها صداع وغثيان وتشوش. يقرأ مقياس الأكسجة النبضي 99%. carboxyhaemoglobin 18%. يُظهر CTG انخفاض التغيرية. ما التدبير الأنسب؟",
 o: ["Reassure, since her oxygen saturation is 99%", "100% oxygen; discuss hyperbaric oxygen", "Oxygen until her carboxyhaemoglobin is below 10%, then discharge", "Immediate caesarean section", "Paracetamol for the headache and observation"],
 a: 1,
 r: ["Pulse oximetry cannot distinguish carboxyhaemoglobin from oxyhaemoglobin and is falsely normal.", "Right: in carbon monoxide poisoning the fetus is at greater risk than the mother: fetal haemoglobin binds CO more strongly, fetal carboxyhaemoglobin rises higher and falls more slowly. Give 100% oxygen by tight-fitting non-rebreather mask at once, and continue it for longer than the maternal level alone would suggest. Hyperbaric oxygen is considered at a lower threshold in pregnancy (for example, carboxyhaemoglobin above about 15–20%, neurological symptoms or signs of fetal distress). Check the children and report the heater hazard.", "Stopping when maternal levels fall leaves the fetus exposed, as fetal elimination is slower.", "Delivery does not treat CO poisoning; treat the mother first.", "Headache and confusion are features of CO toxicity, not a simple headache."],
@@ -81,6 +89,7 @@ s: "تسمم بأول أكسيد الكربون في الحمل: الجنين أ
 },
 {
 q: "A woman at 24 weeks took 40 paracetamol 500 mg tablets 6 hours ago after an argument. She is well. Her 4-hour paracetamol level is above the treatment line. What is the most appropriate management?",
+qa: "امرأة في الأسبوع 24 تناولت 40 قرصاً من paracetamol 500 mg قبل 6 ساعات بعد شجار. هي بحالة جيدة. مستوى الباراسيتامول بعد 4 ساعات فوق خط العلاج. ما التدبير الأنسب؟",
 o: ["Avoid acetylcysteine, because it is teratogenic", "IV acetylcysteine, as for non-pregnant", "Deliver the baby to protect its liver", "Treat only if ALT becomes abnormal", "Activated charcoal alone"],
 a: 1,
 r: ["Acetylcysteine is not teratogenic and is used in pregnancy.", "Right: paracetamol overdose in pregnancy is treated with IV acetylcysteine using the same criteria and regimen as outside pregnancy. Acetylcysteine crosses the placenta and protects the fetal liver too; untreated overdose risks maternal liver failure and fetal death. Also assess suicide risk and safeguarding, involve perinatal mental health services, and look for domestic abuse.", "Delivery at 24 weeks adds extreme prematurity and does not treat the overdose.", "Waiting for liver injury loses the protective window of acetylcysteine.", "Charcoal is only useful within about 1 hour and does not replace acetylcysteine."],
@@ -91,6 +100,7 @@ s: "جرعة باراسيتامول زائدة في الحمل: أسيتيل س�
 },
 {
 q: "At 28 weeks, a woman with known epilepsy, whose lamotrigine levels fell in pregnancy, has a generalised tonic–clonic seizure that has lasted 6 minutes. BP is 122/76 mmHg, urine is clear of protein and capillary glucose is 5.4 mmol/L. IV access is in place. What is the most appropriate first drug?",
+qa: "في الأسبوع 28، امرأة معروفة بالصرع انخفضت مستويات lamotrigine لديها في الحمل أصابتها نوبة اختلاج توترية رمعية معممة مستمرة منذ 6 دقائق. الضغط 122/76 mmHg، والبول خالٍ من البروتين وسكر الدم الشعري 5.4 mmol/L. خط وريدي موجود. ما الدواء الأول الأنسب؟",
 o: ["Magnesium", "IV lorazepam", "IV phenytoin before any benzodiazepine", "Immediate caesarean section to stop the seizure", "Wait until the seizure has lasted 30 minutes"],
 a: 1,
 r: ["With normal BP and no proteinuria in a known epileptic, eclampsia is unlikely; magnesium is not the first-line antiepileptic.", "Right: a seizure lasting 5 minutes or more is status epilepticus and is treated as outside pregnancy: IV lorazepam (or buccal midazolam or rectal diazepam without IV access), repeated once if needed, then a second-line drug such as levetiracetam or phenytoin (valproate is avoided in pregnancy where possible). Give oxygen, use left lateral tilt and monitor the fetus once the mother is stable. If eclampsia cannot be excluded, magnesium sulfate is also given.", "A benzodiazepine comes first; phenytoin is second-line.", "Delivery does not stop status epilepticus; stabilise the mother first.", "Treatment should begin at 5 minutes, not 30."],
@@ -101,6 +111,7 @@ s: "حالة صرعية في الحمل مع صرع معروف وضغط طبيع
 },
 {
 q: "Ten minutes after combined spinal–epidural analgesia (with intrathecal fentanyl) in labour at 5 cm, the fetal heart rate falls to 80 bpm and stays there. The uterus is firmly contracted between contractions. Maternal BP is 128/80 mmHg and pulse 84/min. What is the most appropriate immediate step after left lateral positioning?",
+qa: "بعد عشر دقائق من تسكين نخاعي فوق جافي مشترك (مع fentanyl داخل القراب) في المخاض بتوسع 5 سم، ينخفض معدل قلب الجنين إلى 80 bpm ويبقى كذلك. الرحم منقبض بشدة بين التقلصات. ضغط الأم 128/80 mmHg ونبضها 84/دقيقة. ما الخطوة الفورية الأنسب بعد وضعها على الجانب الأيسر؟",
 o: ["IV ephedrine for spinal hypotension", "SC terbutaline 250 µg", "Increase the oxytocin infusion", "IV naloxone to reverse the fentanyl", "Fetal blood sampling"],
 a: 1,
 r: ["The maternal BP is normal, so hypotension is not the cause.", "Right: rapid onset of analgesia after a combined spinal–epidural (especially with intrathecal opioid) causes a sudden fall in circulating adrenaline, whose beta-2 effect relaxes the uterus. The result can be uterine hypertonus and fetal bradycardia, even with normal maternal BP. Treat with a tocolytic such as subcutaneous terbutaline 250 µg (or GTN), stop any oxytocin, and prepare for urgent birth if the bradycardia does not recover.", "Oxytocin would worsen the hypertonus; it should be stopped.", "Naloxone would reverse the analgesia and does not treat the hypertonus.", "FBS is not appropriate during a prolonged bradycardia."],
@@ -111,6 +122,7 @@ s: "بطء قلب جنيني مع فرط توتر رحمي بعد تخدير ش�
 },
 {
 q: "A 36-year-old with a BMI of 33 had a vaginal birth complicated by a 1,800 mL postpartum haemorrhage needing 3 units of red cells. Bleeding has now stopped and her coagulation tests are normal. She has no other risk factors. According to RCOG Green-top 37a, what thromboprophylaxis is recommended?",
+qa: "امرأة عمرها 36 عاماً ومؤشر كتلة جسمها 33 ولدت مهبلياً مع نزف بعد الولادة 1,800 مل احتاج 3 وحدات من الكريات الحمر. توقف النزف الآن واختبارات التخثر طبيعية. ليس لديها عوامل خطر أخرى. حسب RCOG Green-top 37a، أي وقاية من الخثار يوصى بها؟",
 o: ["None, because the recent haemorrhage makes LMWH unsafe for 6 weeks", "LMWH for 10 days once bleeding is controlled", "LMWH for 6 weeks", "Aspirin 75 mg for 6 weeks", "Compression stockings only"],
 a: 1,
 r: ["Recent PPH increases, rather than removes, the need for thromboprophylaxis once bleeding is controlled.", "Right: she has at least three postnatal risk factors: age over 35, BMI 30 or above, and PPH over 1 litre or blood transfusion. Two or more postnatal risk factors mean LMWH for at least 10 days. It is started once the bleeding is controlled and there is no coagulopathy; mechanical methods are used until then. Six weeks of LMWH is for higher-risk women (such as previous VTE or high-risk thrombophilia).", "Six weeks is for high-risk women, such as those with previous VTE.", "Aspirin is not recommended for VTE prophylaxis.", "Stockings alone are not enough when LMWH is indicated; they bridge until LMWH can start."],
@@ -121,6 +133,7 @@ s: "بعد نزف فوق لتر مع عمر فوق 35 وBMI فوق 30: هيبا�
 },
 {
 q: "A woman with severe mitral stenosis (valve area 0.9 cm², pulmonary artery systolic pressure 50 mmHg) on bisoprolol is having a planned caesarean section at 37 weeks. Which uterotonic approach is most appropriate after delivery of the baby?",
+qa: "امرأة لديها تضيق تاجي شديد (مساحة الصمام 0.9 cm²، الضغط الانقباضي للشريان الرئوي 50 mmHg) على bisoprolol تخضع لقيصرية مخططة في الأسبوع 37. أي نهج للمقبضات الرحمية هو الأنسب بعد إخراج الطفل؟",
 o: ["Ergometrine 500 µg IV for its strong, quick effect", "Slow low-dose oxytocin, no rapid bolus", "Oxytocin 10 IU rapid IV bolus", "Carboprost 250 µg IM as first-line", "No uterotonic"],
 a: 1,
 r: ["Ergometrine causes vasoconstriction and hypertension, and can precipitate pulmonary oedema; it is avoided in heart disease.", "Right: rapid IV oxytocin boluses cause vasodilatation, hypotension and tachycardia, which are poorly tolerated in stenotic valve lesions and pulmonary hypertension. ESC and RCOG advise giving oxytocin slowly (for example a low dose over several minutes, or a low-dose infusion). Ergometrine is avoided, and carboprost is used with caution (it raises pulmonary pressure). Mechanical measures and tranexamic acid are used if needed.", "A rapid bolus can cause dangerous hypotension and tachycardia in mitral stenosis.", "Carboprost can raise pulmonary artery pressure and is not first-line.", "Omitting a uterotonic risks PPH, which these women tolerate badly."],
@@ -131,6 +144,7 @@ s: "مقبض الرحم في مرض قلبي (تضيق تاجي شديد): أو�
 },
 {
 q: "A woman at 36 weeks has a cardiac arrest on the ward. Massive pulmonary embolism is strongly suspected. A perimortem caesarean section is done at 4 minutes, and alteplase is given during CPR at 10 minutes. There is still no return of spontaneous circulation at 20 minutes. What does resuscitation guidance advise?",
+qa: "امرأة في الأسبوع 36 أصابها توقف قلب في الجناح. يُشتبه بشدة بانصمام رئوي كبير. أُجريت قيصرية عند الوفاة في الدقيقة 4، وأُعطي alteplase أثناء الإنعاش في الدقيقة 10. لا عودة للدوران العفوي في الدقيقة 20. بماذا تنصح إرشادات الإنعاش؟",
 o: ["Stop now, since 20 minutes without ROSC is futile", "Continue CPR for 60–90 minutes after thrombolysis", "Stop after the next rhythm check if it is asystole", "Stop at 30 minutes", "Give a second full dose of alteplase and stop at 30 minutes"],
 a: 1,
 r: ["After thrombolysis for PE, prolonged CPR is recommended because the drug needs time to work.", "Right: Resuscitation Council UK and ERC guidance advises that when thrombolysis is given during cardiac arrest for suspected PE, CPR should be continued for 60–90 minutes before stopping, as survival with good outcome has been reported after prolonged resuscitation. Mechanical CPR devices and extracorporeal CPR (where available) can help. The perimortem caesarean (resuscitative hysterotomy) has already removed aortocaval compression.", "A single rhythm check does not decide when to stop after thrombolysis.", "There is no basis for stopping at 30 minutes after thrombolysis.", "Repeat dosing is not standard; prolonged CPR is."],
@@ -141,6 +155,7 @@ s: "توقف قلب مع انصمام رئوي وأُعطي الحل الخثر�
 },
 {
 q: "In a rural health centre in southern Jordan, 2 hours from the nearest hospital, a woman has a PPH of about 1,200 mL from atony after a home birth. She has had oxytocin, misoprostol and tranexamic acid, and bimanual compression is being performed. She is tachycardic and hypotensive, and the ambulance is arriving. Which additional measure does WHO recommend as a temporising measure during transfer?",
+qa: "في مركز صحي ريفي في جنوب الأردن، على بعد ساعتين من أقرب مستشفى، لدى امرأة نزف بعد الولادة نحو 1,200 مل من الونى بعد ولادة في البيت. تلقت الأوكسيتوسين والميزوبروستول وحمض الترانيكساميك، ويُجرى ضغط ثنائي اليد. لديها تسرع قلب وانخفاض ضغط، وسيارة الإسعاف تصل. أي إجراء إضافي توصي به WHO كإجراء مؤقت أثناء النقل؟",
 o: ["Stop bimanual compression for the journey", "Non-pneumatic anti-shock garment", "Ergometrine IV bolus every 15 minutes during transfer", "Elevate the legs only", "Wait for blood before moving her"],
 a: 1,
 r: ["Compression should continue where possible; stopping it can increase bleeding.", "Right: WHO recommends the non-pneumatic anti-shock garment (NASG) as a temporising measure for women with PPH and shock while awaiting transfer or definitive treatment. It compresses the lower body and abdomen, increasing venous return and reducing bleeding. Uterine balloon tamponade is another WHO-recommended option for atony unresponsive to uterotonics. Continue IV fluids and communicate with the receiving hospital.", "Repeated ergometrine boluses are not recommended and add risk.", "Leg elevation alone is inadequate.", "Delaying transfer for blood that is not available is dangerous."],

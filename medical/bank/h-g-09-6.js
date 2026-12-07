@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-09", [
 {
 q: "A 62-year-old has a total hysterectomy and BSO for an incidental 3-cm solid left ovarian mass. Histology shows nests of transitional (urothelial-like) epithelium with longitudinal nuclear grooves ('coffee-bean' nuclei) in a dense fibrous stroma, with no atypia or invasion. What is the diagnosis?",
+qa: "امرأة عمرها 62 عاماً أُجري لها استئصال الرحم والملحقات لكتلة مبيضية يسرى صلبة بقطر 3 سم وُجدت مصادفة. يُظهر التشريح المرضي أعشاشاً من ظهارة انتقالية (تشبه الظهارة البولية) مع أخاديد نووية طولية (نوى «حبة البن») في سدى ليفي كثيف، دون لانمطية أو غزو. ما التشخيص؟",
 o: ["Granulosa cell tumour, which needs lifelong inhibin monitoring", "Benign Brenner tumour; no further treatment needed", "High-grade serous carcinoma, requiring 6 cycles of carboplatin–paclitaxel", "Krukenberg tumour from a gastric primary, requiring endoscopy", "Dysgerminoma"],
 a: 1,
 r: ["Granulosa cell tumours also show nuclear grooves but have Call–Exner bodies, not urothelial nests in fibrous stroma.", "Right: Brenner tumours are transitional-cell tumours, usually small, solid, unilateral and found incidentally in older women. Most are benign and are cured by removal. They are thought to arise from Walthard cell nests near the tubo-ovarian junction. Borderline and malignant Brenner tumours are rare.", "There is no atypia or invasion to suggest carcinoma.", "Krukenberg tumours contain signet-ring cells and are usually bilateral.", "Dysgerminoma affects young women and has large clear cells with lymphocytes."],
@@ -11,6 +12,7 @@ s: "أعشاش ظهارة انتقالية بنوى حبة البن في سدى 
 },
 {
 q: "A 58-year-old with ovarian cancer is to receive carboplatin at a target AUC of 5. Her glomerular filtration rate, measured by an isotope (EDTA) clearance study, is 75 mL/min. Using the Calvert formula, what is the correct dose?",
+qa: "امرأة عمرها 58 عاماً لديها سرطان مبيض ستتلقى الكاربوبلاتين بهدف AUC بقيمة 5. معدل الرشح الكبيبي لديها، المقيس بدراسة تصفية النظائر (EDTA)، هو 75 mL/min. باستخدام معادلة Calvert، ما الجرعة الصحيحة؟",
 o: ["375 mg, calculated as AUC × GFR", "500 mg, calculated as AUC × (GFR + 25)", "750 mg, calculated as AUC × 150, regardless of renal function", "Dose by body surface area: 400 mg/m², as for paclitaxel", "250 mg"],
 a: 1,
 r: ["The formula adds 25 mL/min to account for non-renal clearance.", "Right: the Calvert formula is dose (mg) = target AUC × (GFR + 25). Here 5 × (75 + 25) = 500 mg. Carboplatin is cleared mainly by the kidneys, so dosing by renal function gives more predictable exposure and toxicity (especially thrombocytopenia) than dosing by body surface area. A measured GFR is preferred over estimated values.", "Carboplatin dose depends on renal function.", "Carboplatin is dosed by AUC, not body surface area.", "This underdoses her."],
@@ -21,6 +23,7 @@ s: "كاربوبلاتين AUC 5 مع GFR 75 → 5 × (75+25) = 500 ملغ."
 },
 {
 q: "A 52-year-old has had three 'endometrial polyps' removed hysteroscopically over 2 years, each recurring quickly. The latest histology shows benign-looking glands with periglandular stromal cuffing ('cambium layer'), leaf-like (phyllodes) architecture and mildly atypical stroma with a few mitoses. What is the most likely diagnosis?",
+qa: "امرأة عمرها 52 عاماً استُؤصلت لديها ثلاث «سلائل بطانة رحم» بالتنظير خلال سنتين، وتعود كل منها بسرعة. يُظهر التشريح المرضي الأخير غدداً حميدة المظهر مع تكثف سدوي حول الغدد («طبقة كامبيوم»)، وبنية ورقية الشكل (phyllodes)، وسدى لانمطياً قليلاً مع بعض الانقسامات. ما التشخيص الأرجح؟",
 o: ["Simple endometrial polyp, requiring only repeated hysteroscopic removal", "Müllerian adenosarcoma; hysterectomy and BSO advised", "Adenomyosis, treated with an LNG-IUS", "Endometrial hyperplasia without atypia, treated with progestogens", "Carcinosarcoma"],
 a: 1,
 r: ["Recurrent 'polyps' with stromal cuffing and phyllodes architecture are not simple polyps.", "Right: Müllerian adenosarcoma is a biphasic tumour of benign glands and low-grade malignant stroma, with stromal condensation around glands and a leaf-like pattern. It often presents as recurrent polyps. Treatment is total hysterectomy with BSO (the tumour is often hormone-sensitive). Sarcomatous overgrowth and deep myometrial invasion indicate a worse prognosis.", "Adenomyosis is glands within the myometrium, not a polypoid tumour.", "The abnormal component is stromal, not glandular.", "Carcinosarcoma has malignant epithelium as well as malignant stroma."],
@@ -31,6 +34,7 @@ s: "سلائل رحمية ناكسة مع تكثف سدوي ونمط ورقي �
 },
 {
 q: "A 66-year-old has new ascites. Paracentesis shows ascitic albumin 28 g/L with serum albumin 34 g/L (serum–ascites albumin gradient 6 g/L), and the fluid contains atypical cells. Liver ultrasound is normal. What does the gradient suggest?",
+qa: "امرأة عمرها 66 عاماً لديها حبن جديد. يُظهر البزل ألبومين الحبن 28 g/L وألبومين المصل 34 g/L (فرق ألبومين المصل-الحبن 6 g/L)، ويحتوي السائل على خلايا لانمطية. تصوير الكبد طبيعي. علامَ يدل هذا الفرق؟",
 o: ["Portal hypertension from cirrhosis, as the gradient is above 11 g/L", "Low gradient: peritoneal cause such as carcinomatosis", "Heart failure, which always causes a low gradient with malignant cells", "Nephrotic syndrome, which causes a high-protein exudate", "Normal"],
 a: 1,
 r: ["Her gradient is 6 g/L, below the 11 g/L threshold.", "Right: a serum–ascites albumin gradient (SAAG) of 11 g/L or more suggests portal hypertension (cirrhosis, heart failure, Budd–Chiari). A gradient below 11 g/L suggests a peritoneal cause, such as peritoneal carcinomatosis (commonly from ovarian cancer), tuberculosis or pancreatitis. With atypical cells, she needs CT and tissue diagnosis.", "Heart failure causes a high gradient.", "Nephrotic syndrome usually causes low-protein ascites with a low gradient, but not malignant cells.", "New ascites is never normal."],
@@ -41,6 +45,7 @@ s: "فرق ألبومين 6 غ/ل مع خلايا غير نمطية → سبب �
 },
 {
 q: "A 59-year-old with advanced ovarian cancer is receiving carboplatin, paclitaxel and bevacizumab before interval debulking surgery. The surgery is planned for 2 weeks after her next cycle. What is the most important consideration about bevacizumab?",
+qa: "امرأة عمرها 59 عاماً لديها سرطان مبيض متقدم تتلقى الكاربوبلاتين والباكليتاكسيل والبيفاسيزوماب قبل جراحة الاستئصال المرحلية. الجراحة مخططة بعد أسبوعين من دورتها القادمة. ما أهم اعتبار بشأن البيفاسيزوماب؟",
 o: ["Continue bevacizumab with every cycle up to the day of surgery to prevent progression", "Omit it before surgery: gap of at least 4–6 weeks needed", "Bevacizumab increases bleeding only, so a platelet transfusion before surgery is enough", "Double the bevacizumab dose before surgery to shrink the tumour further", "No issue"],
 a: 1,
 r: ["Giving it close to surgery risks serious wound and bowel complications.", "Right: bevacizumab, an anti-VEGF antibody, impairs wound healing and increases the risk of anastomotic leak, bowel perforation and bleeding. It is usually omitted from the cycle before interval surgery, leaving at least 4–6 weeks before surgery (its half-life is about 20 days), and restarted only after the wound has healed (usually at least 4 weeks after surgery). Blood pressure and urine protein should be monitored during treatment.", "Its main surgical risks are poor healing and perforation, not only bleeding.", "Increasing the dose would increase complications.", "This timing issue is important."],
@@ -51,6 +56,7 @@ s: "بيفاسيزوماب قبل جراحة فاصلة → إيقافه 4–6 �
 },
 {
 q: "After four cycles of 3-weekly carboplatin–paclitaxel for ovarian cancer, a 63-year-old reports numbness and tingling in her fingers and toes. She now struggles to do up buttons and has started to stumble. What is the most likely cause and appropriate action?",
+qa: "بعد أربع دورات من الكاربوبلاتين-باكليتاكسيل كل 3 أسابيع لسرطان المبيض، تذكر امرأة عمرها 63 عاماً خدراً ونمَلاً في أصابع يديها وقدميها. تجد الآن صعوبة في إغلاق الأزرار وبدأت تتعثر. ما السبب الأرجح والإجراء المناسب؟",
 o: ["Carboplatin ototoxicity spreading to the peripheral nerves; double the carboplatin dose", "Paclitaxel neuropathy: reduce or omit it; docetaxel is an option", "Vitamin B12 deficiency caused by carboplatin; give intramuscular B12 and continue unchanged", "Brain metastases; arrange urgent whole-brain radiotherapy", "Anxiety"],
 a: 1,
 r: ["Carboplatin causes little neuropathy; its main toxicity is myelosuppression.", "Right: paclitaxel causes a dose-dependent, length-dependent sensory neuropathy (glove-and-stocking) by disrupting microtubules in axons. Neuropathy that affects function (grade 2 or more) usually requires dose reduction, delay or stopping paclitaxel; docetaxel, which causes less neuropathy, can be substituted. Symptoms may improve slowly after stopping, but can be permanent.", "Chemotherapy does not cause B12 deficiency, and continuing unchanged would worsen the neuropathy.", "A symmetrical glove-and-stocking pattern is not typical of brain metastases.", "This is a recognised drug toxicity, not anxiety."],
@@ -61,6 +67,7 @@ s: "تنميل الأصابع وصعوبة الأزرار بعد كاربوبل�
 },
 {
 q: "A 48-year-old with a history of endometriosis has a 12-cm unilateral ovarian mass. Histology shows clear cell carcinoma arising in an endometrioma. Which statement about this tumour type is correct?",
+qa: "امرأة عمرها 48 عاماً لها سوابق انتباذ بطاني رحمي لديها كتلة مبيضية وحيدة الجانب بقطر 12 سم. يُظهر التشريح المرضي سرطانة رائقة الخلايا ناشئة في كيس بطانة رحم مبيضي. أي عبارة عن هذا النمط من الأورام صحيحة؟",
 o: ["It is the most chemosensitive ovarian cancer and usually responds completely to carboplatin", "Linked to endometriosis, ARID1A, VTE and hypercalcaemia; less platinum-sensitive", "It is caused by BRCA1 mutations in most cases, so PARP inhibitors are always first-line", "It occurs mainly in teenagers and produces AFP", "Benign"],
 a: 1,
 r: ["Clear cell carcinoma is relatively resistant to platinum chemotherapy, especially in advanced stages.", "Right: ovarian clear cell carcinoma (like endometrioid carcinoma) is associated with endometriosis and often carries ARID1A and PIK3CA mutations. It is linked to venous thromboembolism and paraneoplastic hypercalcaemia, is more common in East Asian women, and responds less well to platinum. Early-stage disease has a reasonable prognosis, but advanced disease does poorly.", "BRCA-associated cancers are usually high-grade serous.", "AFP-producing yolk sac tumours occur in young women.", "It is a carcinoma, not benign."],
@@ -71,6 +78,7 @@ s: "سرطانة رائقة الخلايا من كيس بطاني → ARID1A و�
 },
 {
 q: "A 61-year-old has intermittent profuse, watery, blood-tinged vaginal discharge, colicky lower abdominal pain that is relieved when the discharge comes, and a right adnexal mass. Endometrial sampling is normal. Which diagnosis does this triad suggest?",
+qa: "امرأة عمرها 61 عاماً لديها إفراز مهبلي مائي غزير متقطع مشوب بالدم، وألم مغصي أسفل البطن يخف عند خروج الإفراز، وكتلة ملحقية يمنى. عينة بطانة الرحم طبيعية. على أي تشخيص يدل هذا الثالوث؟",
 o: ["Atrophic vaginitis, which explains all three features", "Fallopian tube carcinoma (Latzko's triad)", "Bacterial vaginosis with a coincidental benign ovarian cyst", "Vesicovaginal fistula after a previous hysterectomy", "Endometrioma"],
 a: 1,
 r: ["Atrophic vaginitis does not cause an adnexal mass or colicky pain relieved by discharge.", "Right: Latzko's triad (intermittent watery or serosanguinous discharge, colicky pain relieved by the discharge, and an adnexal mass) suggests primary fallopian tube carcinoma. Fluid collects in the obstructed tube and drains periodically through the uterus (hydrops tubae profluens). The full triad is uncommon. Tubal carcinoma is managed like high-grade serous ovarian cancer.", "BV causes thin discharge but no mass or colic.", "A fistula causes continuous urinary leakage.", "Endometriomas do not usually cause watery discharge in a 61-year-old."],
@@ -81,6 +89,7 @@ s: "إفرازات مائية متقطعة تخفف المغص مع كتلة م�
 },
 {
 q: "A 64-year-old has ascites, omental caking and a CA-125 of 1,800 U/mL. At laparoscopy, both ovaries are normal in size with only superficial surface deposits, while the peritoneum and omentum are extensively involved. Biopsy shows high-grade serous carcinoma, and both fallopian tubes look normal. How is this classified and managed?",
+qa: "امرأة عمرها 64 عاماً لديها حبن وتكتل الثرب وCA-125 بقيمة 1,800 U/mL. في تنظير البطن، المبيضان طبيعيا الحجم مع ترسبات سطحية فقط، بينما الصفاق والثرب مصابان بشكل واسع. تُظهر الخزعة سرطانة مصلية عالية الدرجة، ويبدو البوقان طبيعيين. كيف يُصنّف هذا ويُدبّر؟",
 o: ["Mesothelioma, which needs pleural assessment and pemetrexed", "Primary peritoneal HGSC; treat as ovarian cancer", "Metastatic breast cancer, because the ovaries are normal-sized", "Benign endosalpingiosis, which needs no treatment", "Pseudomyxoma"],
 a: 1,
 r: ["Mesothelioma is calretinin-positive and WT1-positive but lacks the serous carcinoma features (PAX8).", "Right: when the ovaries are normal-sized with only surface involvement and the bulk of disease is peritoneal, high-grade serous carcinoma is classed as primary peritoneal carcinoma (many arise from the tubal fimbria). It is staged with FIGO ovarian criteria and treated in the same way: cytoreductive surgery with carboplatin–paclitaxel, BRCA/HRD testing and maintenance therapy.", "Breast cancer metastases are possible but the histology here is serous carcinoma.", "Endosalpingiosis is benign glands, not high-grade carcinoma.", "Pseudomyxoma produces mucinous ascites, not serous carcinoma."],
@@ -91,6 +100,7 @@ s: "سرطانة مصلية صفاقية واسعة مع مبيضين طبيعي
 },
 {
 q: "A 55-year-old has flushing, diarrhoea and wheeze. Urinary 5-HIAA is raised. CT shows a 6-cm solid right ovarian mass with no liver lesions, and gut imaging is normal. How can a carcinoid syndrome occur without liver metastases?",
+qa: "امرأة عمرها 55 عاماً لديها توهج وإسهال وأزيز. 5-HIAA البولي مرتفع. يُظهر التصوير المقطعي كتلة مبيضية يمنى صلبة بقطر 6 سم بلا آفات كبدية، وتصوير الأمعاء طبيعي. كيف يمكن أن تحدث المتلازمة السرطاوية دون نقائل كبدية؟",
 o: ["It cannot; the CT must have missed liver metastases", "Ovarian veins drain systemically, bypassing the liver", "The ovary converts serotonin into a more potent hormone that the liver cannot break down", "The symptoms come from an associated phaeochromocytoma", "Coincidence"],
 a: 1,
 r: ["Primary ovarian carcinoids can cause the syndrome without liver metastases.", "Right: carcinoid tumours of the gut release serotonin into the portal vein, where the liver inactivates it, so the syndrome usually needs liver metastases. A primary ovarian carcinoid (often within a mature teratoma) drains through the ovarian veins directly to the systemic circulation, so it can cause carcinoid syndrome, including carcinoid heart disease, without liver spread. Removal of the tumour usually cures the symptoms.", "The ovary does not convert serotonin into a different hormone.", "Phaeochromocytoma causes hypertensive episodes and raised metanephrines, not raised 5-HIAA.", "The association with the ovarian mass is not coincidental."],
@@ -101,6 +111,7 @@ s: "متلازمة سرطاوية مع كتلة مبيضية دون نقائل �
 },
 {
 q: "After three cycles of neoadjuvant carboplatin–paclitaxel and interval debulking for high-grade serous ovarian cancer, the pathologist reports an omental chemotherapy response score (CRS) of 3. What does this mean?",
+qa: "بعد ثلاث دورات من الكاربوبلاتين-باكليتاكسيل قبل الجراحة واستئصال مرحلي لسرطان مبيض مصلي عالي الدرجة، يذكر المشرّح المرضي نقاط استجابة الثرب للعلاج الكيميائي (CRS) بقيمة 3. ماذا يعني ذلك؟",
 o: ["No response to chemotherapy, predicting platinum resistance", "Little or no residual tumour; better prognosis", "Residual tumour of more than 5 cm in the omentum, requiring further surgery", "The tumour has become low-grade serous after chemotherapy", "BRCA status"],
 a: 1,
 r: ["CRS 1 indicates minimal response.", "Right: the chemotherapy response score grades the omental response to neoadjuvant chemotherapy. CRS 1 means minimal response, CRS 2 partial response, and CRS 3 complete or near-complete response (no residual tumour or only scattered tumour foci up to 2 mm). CRS 3 predicts longer progression-free and overall survival and better platinum sensitivity.", "The score describes histological response, not the size of residual tumour.", "Chemotherapy does not change the tumour grade or type.", "CRS does not indicate BRCA status, although CRS 3 is commoner in BRCA carriers."],
@@ -111,6 +122,7 @@ s: "CRS 3 في الثرب بعد العلاج المسبق → استجابة ش
 },
 {
 q: "Ten days after surgery for endometrial cancer including para-aortic lymphadenectomy, a 58-year-old has increasing abdominal distension. Paracentesis yields milky white fluid with triglycerides of 4.5 mmol/L. She is well and afebrile. What is the most appropriate first-line management?",
+qa: "بعد عشرة أيام من جراحة لسرطان بطانة الرحم شملت استئصال العقد جانب الأبهر، لدى امرأة عمرها 58 عاماً انتفاخ بطني متزايد. يعطي البزل سائلاً أبيض حليبياً بشحوم ثلاثية 4.5 mmol/L. هي بحالة جيدة بلا حرارة. ما التدبير الأول الأنسب؟",
 o: ["Immediate laparotomy to tie off the leaking lymphatic", "Low-fat MCT diet ± octreotide, with drainage if needed", "IV antibiotics for presumed bacterial peritonitis", "Start a high-fat, high-protein diet to replace the lost fat", "Diuretics only"],
 a: 1,
 r: ["Most chylous leaks settle without surgery.", "Right: milky fluid with high triglycerides (usually over 2.3 mmol/L, or 200 mg/dL) after para-aortic node dissection is chylous ascites from injury to lymphatic channels or the cisterna chyli. First-line management is a low-fat diet with medium-chain triglycerides (absorbed directly into the portal system), with octreotide, total parenteral nutrition or drainage if needed. Surgery or lymphangiography with embolisation is reserved for persistent leaks.", "There are no features of infection.", "Long-chain fats increase lymph flow and worsen the leak.", "Diuretics do not stop a lymphatic leak."],
@@ -121,6 +133,7 @@ s: "حبن حليبي بعد تجريف عقد جانب الأبهر → حبن 
 },
 {
 q: "A 57-year-old has had three episodes of painful, tender cords in superficial veins of different limbs over 2 months, each resolving and appearing elsewhere. She has lost 5 kg and has abdominal bloating. What is the most important next step?",
+qa: "امرأة عمرها 57 عاماً أصيبت خلال شهرين بثلاث نوبات من حبال مؤلمة ممضة في الأوردة السطحية لأطراف مختلفة، تزول كل منها وتظهر في مكان آخر. فقدت 5 كغ ولديها نفخة بطنية. ما الخطوة التالية الأهم؟",
 o: ["Reassure her that superficial thrombophlebitis is benign and needs no investigation", "Look for occult cancer (e.g. CT, CA-125); consider anticoagulation", "Start long-term aspirin and review in 6 months", "Arrange varicose vein surgery to stop the recurrences", "Compression"],
 a: 1,
 r: ["Recurrent migratory thrombophlebitis with weight loss is a red flag for malignancy.", "Right: migratory superficial thrombophlebitis (Trousseau syndrome) is a paraneoplastic hypercoagulable state, classically linked to pancreatic cancer and also to ovarian, lung and gastric adenocarcinomas. With weight loss and bloating, she needs investigation for an occult cancer, including CA-125 and CT of the chest, abdomen and pelvis. Anticoagulation with LMWH is often needed; warfarin is less effective in cancer-associated thrombosis.", "Aspirin is inadequate and delays the diagnosis.", "Migratory thrombophlebitis in different limbs is not caused by varicose veins.", "Compression treats symptoms but not the underlying cause."],
@@ -131,6 +144,7 @@ s: "التهاب وريد خثاري مهاجر مع فقدان وزن وانت�
 },
 {
 q: "A 64-year-old has stage I endometrioid endometrial cancer and asks whether removing all her pelvic lymph nodes will help her live longer. What did the ASTEC and Italian randomised trials of systematic lymphadenectomy show?",
+qa: "امرأة عمرها 64 عاماً لديها سرطان بطانة رحم بطاني النمط من المرحلة I تسأل هل يساعدها استئصال كل عقدها اللمفية الحوضية على العيش أطول. ماذا أظهرت تجربة ASTEC والتجربة الإيطالية العشوائيتان لاستئصال العقد المنهجي؟",
 o: ["Lymphadenectomy improved overall survival by about 20% and should be done in every woman", "No survival benefit; more lymphoedema; sentinel nodes now used", "Lymphadenectomy reduced local recurrence to zero but increased mortality", "Lymphadenectomy was beneficial only in grade 1 tumours with no myometrial invasion", "Not studied"],
 a: 1,
 r: ["Neither trial showed a survival benefit.", "Right: the ASTEC trial and an Italian trial found that systematic pelvic lymphadenectomy in apparent early endometrial cancer did not improve overall or recurrence-free survival, and it increased morbidity, especially lymphoedema and lymphocysts. Sentinel lymph node biopsy now gives staging information (important for adjuvant decisions) with much less morbidity.", "Local recurrence was not reduced to zero, and mortality was not increased.", "No subgroup showed a clear survival benefit.", "These were large randomised trials."],
@@ -141,6 +155,7 @@ s: "تجريف العقد المنهجي في سرطان بطانة مبكر →
 },
 {
 q: "Two sisters are both carriers of pathogenic variants: one has BRCA1 and the other BRCA2. They ask how their lifetime (to age 80) risks of ovarian cancer compare. Which answer is most accurate?",
+qa: "أختان كلتاهما حاملتان لمتغيرات ممرضة: إحداهما BRCA1 والأخرى BRCA2. تسألان كيف يتقارن خطر سرطان المبيض مدى الحياة (حتى سن 80) لديهما. أي إجابة هي الأدق؟",
 o: ["Both have the same risk, about 10%", "BRCA1 about 40–45%; BRCA2 about 15–20%", "BRCA2 carries a higher ovarian risk than BRCA1, about 60% vs 20%", "Neither has an increased ovarian risk; BRCA genes affect only breast cancer", "Over 90%"],
 a: 1,
 r: ["Their risks differ considerably.", "Right: by age 80, the ovarian cancer risk is about 40–45% for BRCA1 carriers and about 15–20% for BRCA2 carriers (general population about 1–2%). Ovarian cancers occur earlier in BRCA1 carriers, which is why risk-reducing salpingo-oophorectomy is advised at 35–40 for BRCA1 and 40–45 for BRCA2.", "BRCA1 carries the higher ovarian risk.", "Both genes raise ovarian as well as breast cancer risk.", "Lifetime risk is high but not over 90%."],

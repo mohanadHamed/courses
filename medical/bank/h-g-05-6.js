@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-05", [
 {
 q: "A 38-year-old with severe premenstrual syndrome, confirmed on 2 months of symptom diaries, has not improved with an SSRI or a drospirenone-containing combined pill. She has a uterus. Her gynaecologist plans to suppress ovulation with transdermal oestradiol 100 µg patches. According to RCOG Green-top Guideline 48, what else does she need?",
+qa: "امرأة عمرها 38 عاماً لديها متلازمة ما قبل الحيض شديدة، مؤكدة بمفكرة أعراض لمدة شهرين، لم تتحسن بمثبط استرداد السيروتونين الانتقائي ولا بحبوب مركبة تحوي الدروسبيرينون. لديها رحم. يخطط طبيبها لتثبيط الإباضة بلصاقات الإستراديول الجلدية 100 µg. حسب RCOG Green-top Guideline 48، ماذا تحتاج أيضاً؟",
 o: ["Nothing else, because transdermal oestradiol does not stimulate the endometrium", "Progestogen protection of the endometrium, ideally an LNG-IUS", "A GnRH agonist given monthly alongside the patches to boost ovarian suppression", "Danazol 200 mg daily to prevent the hyperplasia caused by the patches", "Ferritin"],
 a: 1,
 r: ["Unopposed oestrogen at any route causes endometrial hyperplasia.", "Right: transdermal oestradiol (100–200 µg patches or gel) suppresses ovulation and can treat severe PMS. A woman with a uterus needs progestogen for endometrial protection. Because systemic progestogens can bring back PMS-like symptoms, a 52-mg LNG-IUS is preferred; otherwise a short course of oral progestogen each cycle is used. She also needs contraception, which the LNG-IUS provides.", "GnRH agonists are a separate option used with add-back HRT, not with oestradiol patches.", "Danazol has androgenic side effects and is not used for endometrial protection.", "Iron status is not related to this treatment."],
@@ -11,6 +12,7 @@ s: "لصاقات إستراديول لمتلازمة ما قبل الحيض → 
 },
 {
 q: "A 40-year-old with heavy menstrual bleeding and no structural cause declines hormonal treatment and starts tranexamic acid 1 g three times daily during her periods. How does tranexamic acid reduce menstrual blood loss?",
+qa: "امرأة عمرها 40 عاماً لديها نزف حيضي غزير بلا سبب بنيوي، ترفض العلاج الهرموني وتبدأ حمض الترانيكساميك 1 غ ثلاث مرات يومياً خلال الدورة. كيف يقلل حمض الترانيكساميك فقدان الدم الحيضي؟",
 o: ["It inhibits cyclo-oxygenase, lowering endometrial prostaglandins and causing vasoconstriction", "It blocks plasminogen's lysine sites, so clots are not broken down", "It thins the endometrium by blocking oestrogen receptors in the stroma", "It activates factor VIII and von Willebrand factor release from the endothelium", "Vasoconstrictor"],
 a: 1,
 r: ["This describes NSAIDs such as mefenamic acid, which reduce blood loss by about 25–30%.", "Right: tranexamic acid is an antifibrinolytic. It binds the lysine-binding sites on plasminogen, preventing it from binding to fibrin and being converted to plasmin, so endometrial clots are not broken down. It reduces menstrual blood loss by about 40–50%, is taken only during the period, and is not a contraceptive.", "It has no hormonal action on the endometrium.", "This describes desmopressin.", "It does not act directly on blood vessel tone."],
@@ -21,6 +23,7 @@ s: "حمض الترانيكساميك → يمنع تحول البلازمينو
 },
 {
 q: "A 27-year-old with laparoscopically confirmed endometriosis has migraine with aura. She does not want to conceive at present and wants hormonal treatment for pain. Which option is most appropriate?",
+qa: "امرأة عمرها 27 عاماً لديها انتباذ بطاني رحمي مؤكد بالمنظار ولديها شقيقة مع نسمة. لا تريد الحمل حالياً وتريد علاجاً هرمونياً للألم. أي خيار هو الأنسب؟",
 o: ["A continuous combined oral contraceptive pill, because continuous use avoids oestrogen withdrawal migraine", "Progestogen-only treatment, such as dienogest 2 mg daily", "A GnRH agonist alone for 2 years without add-back, as it avoids all oestrogen", "Danazol 600 mg daily as the long-term first-line treatment", "Nothing"],
 a: 1,
 r: ["Migraine with aura is UKMEC 4 for combined hormonal contraception because of stroke risk.", "Right: with migraine with aura, oestrogen-containing methods are contraindicated. Progestogens are recommended first-line hormonal treatment for endometriosis pain (ESHRE 2022). Dienogest 2 mg daily is licensed for endometriosis; other choices include desogestrel, the LNG-IUS or norethisterone. Common side effects include irregular bleeding and mood change.", "GnRH agonists beyond 6 months need add-back therapy to protect bone, and are second-line.", "Danazol has androgenic side effects and is no longer first-line.", "Effective hormonal treatment is available."],
@@ -31,6 +34,7 @@ s: "بطان رحمي مع شقيقة بأورة → بروجستيرون وحد
 },
 {
 q: "A 44-year-old has heavy menstrual bleeding with intermenstrual spotting. Her uterus is normal-sized on examination. The history suggests a possible endometrial polyp or submucosal fibroid. According to NICE NG88, which first investigation is recommended?",
+qa: "امرأة عمرها 44 عاماً لديها نزف حيضي غزير مع تبقيع بين الدورات. رحمها طبيعي الحجم في الفحص. يشير التاريخ إلى احتمال سليلة بطانة رحم أو ورم ليفي تحت المخاطية. حسب NICE NG88، أي استقصاء أول يوصى به؟",
 o: ["Pelvic MRI, because it is the most accurate test for every cause of heavy bleeding", "Outpatient hysteroscopy, with biopsy if indicated", "Dilatation and curettage under general anaesthetic to sample the whole cavity", "Transabdominal ultrasound only, followed by watchful waiting", "CA-125"],
 a: 1,
 r: ["MRI is not a first-line test for heavy bleeding.", "Right: NICE recommends outpatient hysteroscopy (with endometrial biopsy if needed) for women with HMB whose history suggests submucosal fibroids, polyps or endometrial pathology. Pelvic ultrasound is preferred first when the uterus is large or adenomyosis is suspected, or if hysteroscopy is declined. Dilatation and curettage alone should not be used as a diagnostic or treatment tool.", "D&C alone is not recommended for diagnosis or treatment.", "A transabdominal scan alone misses many intracavity lesions.", "CA-125 has no role in investigating heavy menstrual bleeding."],
@@ -41,6 +45,7 @@ s: "نزف غزير مع شك بسليلة أو ليفي تحت مخاطي → �
 },
 {
 q: "A 35-year-old says her periods have become heavy: she changes protection every 2 hours, has to plan her work around her periods and avoids social events. Her haemoglobin is normal. A junior doctor wants to measure her menstrual blood loss before diagnosing heavy menstrual bleeding. According to NICE, how is heavy menstrual bleeding defined?",
+qa: "امرأة عمرها 35 عاماً تقول إن دوراتها أصبحت غزيرة: تغيّر الفوطة كل ساعتين، وتضطر لتنظيم عملها حول دورتها، وتتجنب المناسبات الاجتماعية. خضابها طبيعي. يريد طبيب مقيم قياس فقدان الدم الحيضي قبل تشخيص النزف الحيضي الغزير. حسب NICE، كيف يُعرَّف النزف الحيضي الغزير؟",
 o: ["Measured blood loss over 80 mL per cycle, confirmed by the alkaline haematin method", "Excessive loss that harms physical, social, emotional or material quality of life", "Any period lasting longer than 5 days, regardless of its effect on the woman", "Blood loss that causes iron deficiency anaemia with a haemoglobin below 100 g/L", "Over 8 pads"],
 a: 1,
 r: ["The 80-mL threshold is used in research but not in clinical practice.", "Right: NICE defines HMB as excessive menstrual blood loss that interferes with a woman's physical, social, emotional and/or material quality of life. Measuring blood loss is not needed for diagnosis or to choose treatment. Treatment aims to improve quality of life.", "Duration alone does not define HMB.", "HMB can be present with a normal haemoglobin; anaemia is a complication, not the definition.", "Pad counts are a poor measure of blood loss."],
@@ -51,6 +56,7 @@ s: "تعريف النزف الحيضي الغزير (NICE) → أثره على �
 },
 {
 q: "A 30-year-old with chronic pelvic pain tells you, near the end of the consultation, that she was sexually abused as a teenager. She becomes tearful when a vaginal examination is mentioned. What is the most appropriate approach?",
+qa: "امرأة عمرها 30 عاماً لديها ألم حوضي مزمن تخبرك قرب نهاية الاستشارة بأنها تعرضت لاعتداء جنسي في مراهقتها. تبكي عند ذكر الفحص المهبلي. ما النهج الأنسب؟",
 o: ["Proceed with the examination today, because delaying it will miss serious pathology", "Trauma-informed care: offer control, defer if needed, offer support", "Tell her that past abuse is the cause of her pain and no gynaecological tests are needed", "Refer her to the police first; her care cannot proceed until the abuse is reported", "Ultrasound only"],
 a: 1,
 r: ["An examination without her full, freely given consent could re-traumatise her.", "Right: women with chronic pelvic pain are more likely to have experienced abuse. A trauma-informed approach means acknowledging the disclosure, explaining that she controls the pace and can stop at any time, offering a chaperone of her choice, deferring the examination or using alternatives such as ultrasound if she prefers, and offering psychological support. Abuse does not mean the pain is 'psychological', and organic causes should still be considered.", "Past abuse does not exclude organic causes.", "Reporting is her choice as an adult, unless there is a current safeguarding risk to her or others.", "Ultrasound may help, but the key is a trauma-informed approach and support."],
@@ -61,6 +67,7 @@ s: "ألم حوض مزمن مع إساءة جنسية سابقة → رعاية 
 },
 {
 q: "A 62-year-old has a 4-cm uterine mass found on ultrasound for an unrelated reason. MRI shows a well-defined intramural mass that loses signal on fat-suppressed sequences, with no other suspicious features. She has no bleeding or pain. What is the most likely diagnosis?",
+qa: "امرأة عمرها 62 عاماً لديها كتلة رحمية بقطر 4 سم وُجدت في تصوير لسبب آخر. يُظهر الرنين المغناطيسي كتلة داخل الجدار محددة جيداً تفقد إشارتها في متواليات كبت الدهون، دون صفات مريبة أخرى. لا نزف ولا ألم لديها. ما التشخيص الأرجح؟",
 o: ["Uterine leiomyosarcoma, because any uterine mass after the menopause is malignant until removed", "Lipoleiomyoma, a benign fat-containing fibroid", "An ovarian dermoid cyst that has invaded the myometrium", "Endometrial carcinoma with fatty infiltration of the myometrium", "Adenomyoma"],
 a: 1,
 r: ["Most postmenopausal uterine masses are benign; fat within a well-defined intramural mass points to a benign lesion.", "Right: lipoleiomyoma is an uncommon benign variant of fibroid containing mature fat, seen mostly in postmenopausal women. On MRI, fat-containing areas lose signal on fat-suppressed sequences. It is usually managed conservatively if asymptomatic. The main differential of a fat-containing pelvic mass is an ovarian dermoid, which arises from the ovary, not the myometrium.", "Dermoids arise from the ovary and do not invade the myometrium.", "Endometrial cancer does not contain fat and usually presents with bleeding.", "Adenomyomas contain glands and smooth muscle, not fat."],
@@ -71,6 +78,7 @@ s: "كتلة رحمية فيها دهن بالرنين → ورم ليفي شح�
 },
 {
 q: "A 36-year-old with MRI-confirmed diffuse adenomyosis plans her first pregnancy. She asks whether adenomyosis affects pregnancy outcomes. What is the most accurate counselling?",
+qa: "امرأة عمرها 36 عاماً لديها عضال غدي (adenomyosis) منتشر مؤكد بالرنين المغناطيسي تخطط لحملها الأول. تسأل هل يؤثر العضال الغدي في نتائج الحمل. ما المشورة الأدق؟",
 o: ["Adenomyosis has no effect on pregnancy once conception has occurred", "Higher risks of miscarriage, preterm birth and pre-eclampsia", "Pregnancy is contraindicated and she should consider surrogacy", "It causes fetal anomalies, so she needs an amniocentesis", "Uterine rupture"],
 a: 1,
 r: ["Adenomyosis is linked to several adverse outcomes.", "Right: systematic reviews link adenomyosis with higher rates of miscarriage, preterm birth, pre-eclampsia, small-for-gestational-age babies and malpresentation. Most women still have a good outcome. Pregnancy care should include awareness of these risks, and women conceiving after adenomyomectomy have an added risk of uterine rupture.", "Pregnancy is not contraindicated; in Jordan surrogacy is not permitted in any case.", "Adenomyosis does not cause fetal anomalies.", "Uterine rupture is mainly a risk after adenomyomectomy, not with adenomyosis alone."],
@@ -81,6 +89,7 @@ s: "عضال غدي وتخطط للحمل → خطر أعلى للإجهاض و�
 },
 {
 q: "A 31-year-old with deep endometriosis has persistent pain despite surgery and hormonal treatment. Her GP has increased her oral morphine to 60 mg daily over 6 months, and she asks for a higher dose. What is the most appropriate approach?",
+qa: "امرأة عمرها 31 عاماً لديها انتباذ بطاني رحمي عميق مع ألم مستمر رغم الجراحة والعلاج الهرموني. رفع طبيبها العام جرعة المورفين الفموي إلى 60 ملغ يومياً خلال 6 أشهر، وهي تطلب جرعة أعلى. ما النهج الأنسب؟",
 o: ["Increase morphine further, because opioids are the most effective long-term treatment for endometriosis pain", "Plan an opioid taper with a multidisciplinary pain team", "Change to transdermal fentanyl, which carries no risk of dependence", "Stop all opioids at once and discharge her from the gynaecology clinic", "Pethidine"],
 a: 1,
 r: ["Opioids have no proven long-term benefit in chronic pelvic pain and carry risks.", "Right: long-term opioids for chronic non-cancer pain, including endometriosis, have little evidence of benefit and cause dependence, tolerance, opioid-induced hyperalgesia, constipation and hormonal suppression. She should be referred to a multidisciplinary pain service for a gradual, agreed taper, with pain education, physiotherapy, psychological approaches and continued review of her gynaecological treatment.", "Fentanyl is also an opioid with the same risks.", "Stopping suddenly causes withdrawal, and she still needs gynaecological follow-up.", "Pethidine has toxic metabolites and is not suitable for chronic pain."],
@@ -91,6 +100,7 @@ s: "مورفين متزايد لألم بطان رحمي مزمن → إنقاص
 },
 {
 q: "A 22-year-old has had sharp, one-sided lower abdominal pain lasting 6–24 hours in the middle of each cycle for a year, sometimes with light spotting. The side varies. Examination, pregnancy test and ultrasound are normal. What is the most likely diagnosis, and what is the treatment if she wants it?",
+qa: "شابة عمرها 22 عاماً لديها منذ سنة ألم حاد في جانب واحد أسفل البطن يستمر 6–24 ساعة في منتصف كل دورة، أحياناً مع تبقيع خفيف. يتغير الجانب. الفحص واختبار الحمل والتصوير طبيعية. ما التشخيص الأرجح، وما العلاج إن أرادته؟",
 o: ["Recurrent ectopic pregnancy; she needs serial hCG and methotrexate each month", "Mittelschmerz (ovulation pain); an NSAID, or the pill to stop ovulation", "Ovarian torsion that untwists each month; she needs laparoscopic oophoropexy", "Endometriosis; she needs diagnostic laparoscopy before any treatment", "Appendicitis"],
 a: 1,
 r: ["Her pregnancy test is negative and the pattern is cyclical.", "Right: mid-cycle pain that changes side, lasts hours to a day, and may come with spotting from the mid-cycle oestrogen fall is typical of mittelschmerz (ovulation pain). It is benign. An NSAID usually helps; a combined pill or other method that stops ovulation prevents it.", "Intermittent torsion causes severe pain with vomiting, usually on one side, not a regular mid-cycle pattern.", "Endometriosis pain is mainly around menstruation; laparoscopy is not needed for typical ovulation pain.", "Appendicitis does not recur monthly and is not left-sided half the time."],
@@ -101,6 +111,7 @@ s: "ألم في منتصف الدورة يتبدل جانبه → ألم الإ�
 },
 {
 q: "A myomectomy specimen from a 41-year-old shows a fibroid whose centre has a glassy, homogeneous, pink acellular appearance between the smooth muscle bundles. There is no necrosis or atypia. What is the most common type of fibroid degeneration, which this represents?",
+qa: "تُظهر عينة استئصال ورم ليفي لامرأة عمرها 41 عاماً ورماً ليفياً مركزه زجاجي المظهر متجانس وردي لاخلوي بين حزم العضلات الملساء. لا نخر ولا لانمطية. ما أشيع نوع لتنكس الورم الليفي، والذي تمثله هذه الصورة؟",
 o: ["Red (carneous) degeneration, which is the commonest type outside pregnancy", "Hyaline degeneration", "Sarcomatous change, which occurs in about 10% of fibroids", "Myxoid degeneration, the commonest form after the menopause", "Calcification"],
 a: 1,
 r: ["Red degeneration is typical of pregnancy and is uncommon otherwise.", "Right: hyaline degeneration is the most common type of fibroid degeneration (most degenerating fibroids show it). Smooth muscle is replaced by homogeneous, eosinophilic, acellular hyaline tissue as the fibroid outgrows its blood supply. Other types include cystic, myxoid, red (in pregnancy) and calcific (often after the menopause). True malignant change is very rare (well under 1%).", "Sarcomatous change is very rare.", "Myxoid degeneration is uncommon and needs careful sampling to exclude myxoid leiomyosarcoma.", "Calcification is a later change, seen most in older women."],
@@ -111,6 +122,7 @@ s: "مركز زجاجي وردي خالٍ من الخلايا في ورم ليف
 },
 {
 q: "A research team sequences a series of sporadic uterine fibroids from women without any hereditary syndrome. Which genetic change is found most often?",
+qa: "يُجري فريق بحثي تحليلاً جينياً لسلسلة من الأورام الليفية الرحمية المتفرقة لدى نساء بلا أي متلازمة وراثية. أي تغير جيني يوجد بأكبر تواتر؟",
 o: ["Germline fumarate hydratase mutations, present in most sporadic fibroids", "Somatic MED12 mutations, in about 70% of fibroids", "BRCA1 mutations, which explain the oestrogen sensitivity of fibroids", "TP53 mutations, present in almost all fibroids", "KRAS"],
 a: 1,
 r: ["FH-deficient fibroids are uncommon and suggest hereditary leiomyomatosis and renal cell cancer when germline.", "Right: somatic mutations in exon 2 of MED12 (a subunit of the Mediator complex) are found in about 70% of sporadic fibroids. Other subgroups include HMGA2 rearrangements, FH deficiency and COL4A5/6 deletions. Each fibroid is monoclonal, arising from a single smooth muscle cell.", "BRCA mutations are not a feature of fibroids.", "TP53 mutation is a feature of leiomyosarcoma, not ordinary fibroids.", "KRAS is not typical of fibroids."],
@@ -121,6 +133,7 @@ s: "أشيع تغير جيني في الأورام الليفية المتفرق
 },
 {
 q: "A 33-year-old with endometriosis asks why her disease has not responded to a progestogen, and why it can persist even when ovarian oestrogen is suppressed. Which molecular features of endometriotic lesions best explain this?",
+qa: "امرأة عمرها 33 عاماً لديها انتباذ بطاني رحمي تسأل لماذا لم يستجب مرضها للبروجستوجين، ولماذا قد يستمر حتى عند تثبيط إستروجين المبيض. أي صفات جزيئية لآفات الانتباذ البطاني الرحمي تفسر ذلك أفضل تفسير؟",
 o: ["Lesions lack oestrogen receptors entirely, so they grow independently of hormones", "Progesterone resistance and local oestrogen made by aromatase", "Lesions convert progesterone to testosterone, which drives their growth", "Lesions are malignant clones that no longer respond to any hormone", "Infection"],
 a: 1,
 r: ["Endometriotic lesions do express oestrogen receptors, especially ERβ.", "Right: endometriotic lesions show reduced progesterone receptor (especially PR-B) expression, causing progesterone resistance. They also express aromatase and lack 17β-HSD type 2, so they make and keep their own oestradiol locally. These features explain why some women do not respond to progestogens, and why aromatase inhibitors are considered for refractory disease.", "Androgen production does not drive endometriosis.", "Endometriosis is benign, although some lesions carry somatic mutations.", "Endometriosis is not an infection."],
@@ -131,6 +144,7 @@ s: "فشل البروجستيرون في البطان الرحمي → مقاو�
 },
 {
 q: "A 53-year-old with two known asymptomatic intramural fibroids (4 and 5 cm) has severe vasomotor symptoms and wants HRT. She has an intact uterus. What is the most appropriate advice?",
+qa: "امرأة عمرها 53 عاماً لديها ورمان ليفيان معروفان داخل الجدار بلا أعراض (4 و5 سم) ولديها أعراض وعائية حركية شديدة وتريد العلاج الهرموني البديل. رحمها سليم. ما النصيحة الأنسب؟",
 o: ["HRT is absolutely contraindicated because fibroids are oestrogen-dependent", "HRT can be used; fibroids may grow slightly, so review symptoms", "She must have a hysterectomy before HRT can be started", "Only oestrogen-only HRT is safe, because progestogens make fibroids grow", "Tibolone only"],
 a: 1,
 r: ["Fibroids are not a contraindication to HRT.", "Right: HRT can be used in women with fibroids. Fibroids may enlarge a little or cause bleeding on HRT, so symptoms should be reviewed and unscheduled bleeding investigated. A woman with a uterus needs a progestogen; the LNG-IUS may be unsuitable if fibroids distort the cavity. Most fibroids shrink after the menopause despite HRT.", "Surgery is not needed before HRT.", "Unopposed oestrogen in a woman with a uterus causes endometrial hyperplasia.", "Tibolone is an option, but not the only one."],
@@ -141,6 +155,7 @@ s: "أورام ليفية وتريد علاجاً هرمونياً → مسمو�
 },
 {
 q: "Which observation best supports the view that progesterone, and not only oestrogen, drives the growth of uterine fibroids?",
+qa: "أي ملاحظة تدعم أكثر الرأي القائل إن البروجستيرون، لا الإستروجين وحده، يحفز نمو الأورام الليفية الرحمية؟",
 o: ["Fibroids grow fastest in the proliferative phase and shrink in the secretory phase of every cycle", "SPRMs and antiprogestins such as mifepristone shrink fibroids", "Fibroids grow rapidly in girls before menarche, when progesterone is absent", "Progestogen-only pills always make fibroids regress completely within 3 months", "Fibroid size is unrelated to any hormone"],
 a: 1,
 r: ["Mitotic activity in fibroids is actually higher in the secretory (progesterone) phase.", "Right: fibroid cells show more mitotic activity in the secretory phase. Progesterone, acting through its receptor, stimulates growth factors and extracellular matrix production, and oestrogen increases progesterone receptor expression. Blocking progesterone action with ulipristal acetate or mifepristone shrinks fibroids, which supports this role.", "Fibroids are rare before menarche.", "Progestogen-only treatments do not reliably shrink fibroids.", "Fibroids are hormone-dependent and shrink after the menopause."],

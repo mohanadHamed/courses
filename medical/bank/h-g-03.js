@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-03", [
 {
 q: "A woman at 6 weeks by dates has mild pain and an empty uterus on transvaginal scan with no adnexal mass and no free fluid. Serum hCG is 1,500 IU/L, and 48 hours later it is 1,700 IU/L. She is stable. What does NICE NG126 recommend?",
+qa: "امرأة في الأسبوع 6 حسب التاريخ لديها ألم خفيف ورحم فارغ في التصوير المهبلي دون كتلة ملحقية ودون سائل حر. hCG في المصل 1,500 IU/L، وبعد 48 ساعة أصبح 1,700 IU/L. حالتها مستقرة. بماذا توصي NICE NG126؟",
 o: ["Reassure her and repeat the scan in 2 weeks", "Clinical review in the early pregnancy unit within 24 hours", "Methotrexate now, as this is an ectopic pregnancy", "Urine pregnancy test in 3 weeks", "Diagnostic laparoscopy today"],
 a: 1,
 r: ["A suboptimal rise is not reassuring; ectopic pregnancy has not been excluded.", "Right: a change between a 50% fall and a 63% rise is indeterminate; NICE recommends referral for clinical review within 24 hours. A rise >63% suggests a developing intrauterine pregnancy (scan in 7–14 days or once hCG exceeds about 1,500); a fall >50% suggests failure (urine test in 2 weeks).", "Ectopic pregnancy is not yet confirmed; methotrexate should not be given to a woman who may have a viable intrauterine pregnancy.", "This is for a falling hCG of more than 50%.", "Not indicated in a stable woman without an adnexal mass or significant pain."],
@@ -11,6 +12,7 @@ s: "حمل مجهول الموقع وارتفاع hCG بين −50% و+63% → �
 },
 {
 q: "A stable woman with a 28-mm unruptured right tubal ectopic pregnancy, no fetal heartbeat, minimal pain and an hCG of 2,800 IU/L asks about treatment. What does NICE recommend?",
+qa: "امرأة مستقرة لديها حمل بوقي أيمن غير متمزق بقطر 28 مم دون نبض قلب جنيني، وألم خفيف جداً، وhCG بقيمة 2,800 IU/L، تسأل عن العلاج. بماذا توصي NICE؟",
 o: ["Expectant management only", "Offer a choice of methotrexate or laparoscopic surgery", "Methotrexate is contraindicated above an hCG of 1,500", "Laparotomy and salpingectomy", "Two-dose methotrexate regimen only, without discussing surgery, because the hCG is above 2,000"],
 a: 1,
 r: ["Expectant management requires hCG ≤1,500 IU/L and falling.", "Right: NICE: with no significant pain, an unruptured mass <35 mm, no visible heartbeat and hCG 1,500–5,000 IU/L, offer a choice of methotrexate or surgery (methotrexate first-line if hCG <1,500). Methotrexate needs follow-up and avoidance of pregnancy for 3 months.", "Methotrexate can be offered up to 5,000 IU/L.", "Laparoscopy is preferred over laparotomy in stable women.", "NICE describes a single-dose regimen and a choice with surgery."],
@@ -21,6 +23,7 @@ s: "حمل خارج الرحم مستقر، <35 ملم، دون نبض، hCG ب�
 },
 {
 q: "At laparoscopy for an ectopic pregnancy in the left tube, the right tube is found to be distally blocked with hydrosalpinx from previous infection. The woman wants future children. What is the most appropriate procedure?",
+qa: "عند تنظير البطن لحمل خارج الرحم في البوق الأيسر، وُجد البوق الأيمن مسدوداً من نهايته البعيدة مع استسقاء بوق بسبب عدوى سابقة. تريد المرأة أطفالاً في المستقبل. ما الإجراء الأنسب؟",
 o: ["Left salpingectomy, as for any ectopic", "Left salpingotomy, with serial hCG follow-up", "Bilateral salpingectomy", "Leave the ectopic in situ and give methotrexate", "Convert to laparotomy for a microsurgical tubal reanastomosis of both tubes at the same sitting"],
 a: 1,
 r: ["Salpingectomy is preferred when the contralateral tube is healthy.", "Right: NICE: consider salpingotomy if the woman has other fertility risk factors such as contralateral tubal damage; about 1 in 5 need further treatment (persistent trophoblast), so hCG must be followed.", "Would remove all chance of natural conception.", "Not a standard approach at surgery.", "Not appropriate."],
@@ -31,6 +34,7 @@ s: "حمل خارج الرحم مع بوق مقابل متضرر → شق الب
 },
 {
 q: "Histology after evacuation of a suspected molar pregnancy shows diffuse villous oedema and trophoblast hyperplasia with no fetal tissue; p57 immunostaining is negative. Which statement is correct?",
+qa: "يُظهر التشريح المرضي بعد تفريغ حمل عنقودي مشتبه وذمة زغابية منتشرة وفرط تنسج الأرومة الغاذية دون نسيج جنيني؛ وتلوين p57 المناعي سلبي. أي عبارة صحيحة؟",
 o: ["This is a partial mole with a triploid karyotype", "This is a complete mole: diploid, paternal genome only", "p57 negativity indicates the maternal genome is present", "No hCG follow-up is needed after a complete mole", "Complete moles carry a lower GTN risk than partial moles, so follow-up is limited to one hCG at 4 weeks"],
 a: 1,
 r: ["Partial moles have fetal tissue, focal changes and are p57 positive.", "Right: complete mole is androgenetic (usually 46,XX from duplication of one sperm), so the maternally expressed p57 is absent. GTN risk after complete mole is about 15% versus 0.5–1% after partial mole.", "p57 is paternally imprinted and maternally expressed; negativity means no maternal genome.", "Registration and hCG surveillance are essential.", "The opposite is true."],
@@ -41,6 +45,7 @@ s: "لا نسيج جنيني + p57 سلبي → رحى كاملة (ثنائية 
 },
 {
 q: "After evacuation of a complete mole, weekly hCG values are 1,850, 1,790, 1,820 and 1,800 IU/L over 3 weeks. Imaging shows no metastases, and the FIGO prognostic score is 2. What is the appropriate management?",
+qa: "بعد تفريغ حمل عنقودي كامل، كانت قيم hCG الأسبوعية 1,850 و1,790 و1,820 و1,800 IU/L خلال 3 أسابيع. لا يُظهر التصوير نقائل، ونقاط الإنذار حسب FIGO هي 2. ما التدبير المناسب؟",
 o: ["Continue weekly hCG; it will fall eventually", "Diagnose post-molar GTN; methotrexate with folinic acid", "Repeat suction evacuation of the uterus", "Hysterectomy as first-line treatment", "Multi-agent EMA-CO chemotherapy because any GTN after a complete mole is classified as high-risk disease"],
 a: 1,
 r: ["A plateau meets FIGO criteria for GTN.", "Right: FIGO: plateau of hCG over four values in 3 weeks, or a rise ≥10% over three values in 2 weeks, defines GTN. Low-risk (score 0–6) is treated with single-agent methotrexate (with folinic acid rescue); cure rates approach 100%.", "Repeat evacuation is rarely useful and risks perforation.", "Not first-line; may be considered in women who have completed their family.", "EMA-CO is for high-risk disease (score ≥7)."],
@@ -51,6 +56,7 @@ s: "ثبات hCG بعد الرحى (4 قيم في 3 أسابيع) → ورم أ�
 },
 {
 q: "A woman with one previous miscarriage presents at 8 weeks with vaginal bleeding. Ultrasound shows a viable intrauterine pregnancy. What does NICE (2021 update) recommend?",
+qa: "امرأة لديها إجهاض سابق واحد تراجع في الأسبوع 8 بنزف مهبلي. يُظهر التصوير حملاً حياً داخل الرحم. بماذا توصي NICE (تحديث 2021)؟",
 o: ["Bed rest until bleeding settles", "Vaginal micronised progesterone 400 mg twice daily until 16 weeks", "Oral dydrogesterone in all women with bleeding", "Aspirin and LMWH", "No treatment, because progesterone has been shown not to help any woman with bleeding in early pregnancy"],
 a: 1,
 r: ["No evidence of benefit.", "Right: based on the PRISM trial, NICE recommends vaginal micronised progesterone 400 mg twice daily for women with early pregnancy bleeding, a confirmed intrauterine pregnancy and a previous miscarriage, continued to 16 weeks; benefit was greatest with ≥3 previous miscarriages.", "NICE recommends vaginal micronised progesterone, not routine dydrogesterone.", "For antiphospholipid syndrome, not this situation.", "PRISM showed benefit in this subgroup."],
@@ -61,6 +67,7 @@ s: "نزف حمل مبكر + حمل داخل الرحم + إجهاض سابق �
 },
 {
 q: "A woman has a missed miscarriage (crown–rump length 12 mm, no heartbeat) and chooses medical management. Which regimen does NICE recommend?",
+qa: "امرأة لديها إجهاض فائت (الطول من التاج إلى العجز 12 مم، دون نبض قلب) وتختار التدبير الدوائي. أي نظام توصي به NICE؟",
 o: ["Misoprostol 600 µg alone", "Mifepristone 200 mg, then misoprostol 800 µg 48 hours later", "Mifepristone 600 mg alone", "Methotrexate 50 mg/m² then misoprostol", "Misoprostol 200 µg every 4 hours until the products of conception have been passed, with no limit on the number of doses"],
 a: 1,
 r: ["Misoprostol 600 µg alone is for incomplete miscarriage.", "Right: NICE (2019 update, based on the MifeMiso trial): for missed miscarriage, offer mifepristone 200 mg orally, then misoprostol 800 µg (vaginal, oral or sublingual) 48 hours later. Do a urine pregnancy test 3 weeks later.", "Not an effective regimen alone.", "Not recommended for miscarriage.", "Not the recommended regimen."],
@@ -71,6 +78,7 @@ s: "إجهاض فائت دوائياً → ميفيبريستون 200 ملغ ث�
 },
 {
 q: "A rhesus-negative woman is 9 weeks pregnant. In which of these situations does NICE recommend anti-D immunoglobulin?",
+qa: "امرأة سلبية العامل الريصي حامل في الأسبوع 9. في أي من هذه الحالات توصي NICE بالغلوبولين المناعي المضاد لـ D؟",
 o: ["Threatened miscarriage with light bleeding", "Surgical management of a miscarriage", "Complete miscarriage managed expectantly", "Medical management of an ectopic pregnancy with methotrexate", "Pregnancy of unknown location that resolves without treatment, after an hCG fall of more than 50%"],
 a: 1,
 r: ["Not recommended for threatened miscarriage before 12 weeks.", "Right: NICE: offer anti-D (250 IU) to rhesus-negative women having surgical procedures to manage an ectopic pregnancy or a miscarriage; do not offer it for medical management, threatened miscarriage, complete miscarriage or PUL.", "Not recommended.", "Not recommended by NICE.", "Not recommended."],
@@ -81,6 +89,7 @@ s: "Anti-D قبل 12 أسبوعاً → فقط للتدبير الجراحي ل�
 },
 {
 q: "A woman with two previous caesareans is 7 weeks pregnant. Ultrasound shows an empty uterine cavity and cervical canal, with a gestational sac with a heartbeat embedded in the anterior lower segment at the scar, with a thin (2 mm) myometrium towards the bladder. What is the most appropriate management?",
+qa: "امرأة لديها عمليتان قيصريتان سابقتان حامل في الأسبوع 7. يُظهر التصوير جوف رحم وقناة عنق فارغين، مع كيس حملي فيه نبض قلب مغروس في الجزء السفلي الأمامي عند الندبة، وطبقة عضلية رقيقة (2 مم) باتجاه المثانة. ما التدبير الأنسب؟",
 o: ["Expectant management and rescan in 4 weeks", "Counsel about risks; offer surgical removal, such as ultrasound-guided suction or excision", "Reassure her that this is a low intrauterine pregnancy", "Blind dilatation and curettage", "Continue to term with planned caesarean, as the risk of rupture or accreta is no higher than usual"],
 a: 1,
 r: ["Continuation risks rupture, haemorrhage and placenta accreta spectrum.", "Right: caesarean scar pregnancy (RCOG 2022 opinion paper and ISUOG guidance): offer surgical management (ultrasound-guided suction evacuation, hysteroscopic or laparoscopic excision), possibly with local methotrexate; expectant management carries high risks. Because continuation threatens the mother's life, treatment is acceptable under Jordanian rules.", "The location at the scar with thin myometrium is diagnostic of scar pregnancy.", "Risk of massive haemorrhage.", "Not true; the risks are much higher."],
@@ -91,6 +100,7 @@ s: "حمل في ندبة القيصرية → استشارة وتدبير جرا
 },
 {
 q: "A woman with three consecutive first-trimester miscarriages has products of conception from the third showing an unbalanced translocation. What is the next step?",
+qa: "امرأة لديها ثلاثة إجهاضات متتالية في الثلث الأول، وتُظهر محصولات الحمل من الإجهاض الثالث انتقالاً صبغياً غير متوازن. ما الخطوة التالية؟",
 o: ["No further tests; this explains all her losses", "Offer karyotyping of both parents", "Start aspirin and heparin in the next pregnancy", "Karyotyping is never indicated", "Hysteroscopic septum resection before the next pregnancy, which is effective in all women with recurrent loss"],
 a: 1,
 r: ["A parental balanced translocation must be sought.", "Right: RCOG GTG 17 (2023): parental karyotyping is recommended only if cytogenetic testing of pregnancy tissue shows an unbalanced structural abnormality. Carriers should be referred to a clinical geneticist; options include natural conception (good cumulative live birth rate) or PGT-SR.", "Not indicated without antiphospholipid syndrome.", "Indicated here.", "Septum resection is not indicated without a septum and has uncertain benefit."],
@@ -101,6 +111,7 @@ s: "انتقال غير متوازن في نسيج الإجهاض → نمط ن�
 },
 {
 q: "A woman with a twin pregnancy at 14 weeks has a complete mole coexisting with a normal fetus and placenta (normal fetal karyotype). She wishes to continue. Which counselling is correct?",
+qa: "امرأة لديها حمل توأمي في الأسبوع 14 فيه حمل عنقودي كامل يتعايش مع جنين ومشيمة طبيعيين (النمط النووي للجنين طبيعي). ترغب في الاستمرار. أي إرشاد صحيح؟",
 o: ["Continuation is never possible and evacuation is required", "About 40% achieve a live birth; risks include pre-eclampsia, bleeding and GTN", "The fetus will be triploid", "The risk of GTN is lower than after a singleton mole", "The mole will regress spontaneously by mid-pregnancy, with no extra monitoring or risks for her"],
 a: 1,
 r: ["Continuation is reasonable after counselling with specialist input.", "Right: RCOG GTG 38: about 40% of women achieve a live birth; risks include early severe pre-eclampsia, haemorrhage, preterm birth and fetal loss. The risk of GTN does not appear to be increased by continuing the pregnancy. Refer to a specialist centre.", "The fetus has a normal karyotype.", "Not lower.", "The mole does not regress."],
@@ -111,6 +122,7 @@ s: "توأم مع رحى كاملة وجنين طبيعي → يمكن الاس�
 },
 {
 q: "A woman with recurrent miscarriage is found to have lupus anticoagulant positive on two occasions 12 weeks apart. She has no history of thrombosis. What should be offered in her next pregnancy?",
+qa: "وُجد لدى امرأة لديها إجهاض متكرر مضاد تخثر الذئبة إيجابياً في مناسبتين بفاصل 12 أسبوعاً. لا قصة خثار لديها. ماذا يجب أن يُعرض عليها في حملها القادم؟",
 o: ["Aspirin alone from 20 weeks", "Low-dose aspirin and prophylactic LMWH from a positive test", "Prednisolone and IVIG", "Warfarin throughout pregnancy", "Hydroxychloroquine alone, which is first-line in obstetric antiphospholipid syndrome"],
 a: 1,
 r: ["Too late and insufficient.", "Right: RCOG GTG 17: offer low-dose aspirin (preconception or from a positive test) plus prophylactic heparin from confirmation of a fetal heartbeat or a positive test, usually until 34–36 weeks; this improves live birth rates. Postnatal thromboprophylaxis is also needed.", "Steroids and IVIG are not recommended.", "Warfarin is teratogenic in the first trimester.", "Hydroxychloroquine is under study as an add-on, not first-line."],
@@ -121,6 +133,7 @@ s: "متلازمة أضداد الفسفوليبيد الولادية → أسب
 },
 {
 q: "A woman 5 weeks after IVF embryo transfer has a live intrauterine pregnancy on scan, but she is pale and hypotensive with abdominal pain and free fluid. What is the most likely diagnosis and management?",
+qa: "امرأة بعد 5 أسابيع من نقل جنين في أطفال الأنابيب لديها حمل حي داخل الرحم في التصوير، لكنها شاحبة وضغطها منخفض مع ألم بطني وسائل حر. ما التشخيص الأرجح والتدبير؟",
 o: ["Ruptured corpus luteum; conservative management", "Heterotopic pregnancy; laparoscopy with salpingectomy, preserving the intrauterine pregnancy", "OHSS; paracentesis", "Miscarriage; evacuation of the uterus", "Ovarian torsion with an intrauterine pregnancy; urgent CT before deciding on any surgery"],
 a: 1,
 r: ["Possible, but a ruptured heterotopic ectopic is the key diagnosis to exclude in a shocked woman after ART.", "Right: heterotopic pregnancy is rare naturally (about 1 in 30,000) but up to about 1 in 100 after ART. A shocked woman needs urgent surgery; the ectopic is removed while minimising uterine handling.", "OHSS causes ascites, not haemorrhagic shock.", "The intrauterine pregnancy is viable; evacuation is not indicated.", "CT delays surgery in a shocked woman and involves radiation."],
@@ -131,6 +144,7 @@ s: "صدمة بعد أطفال الأنابيب مع حمل داخل الرحم 
 },
 {
 q: "Seven months after a term vaginal birth, a woman has irregular vaginal bleeding and breathlessness. Chest X-ray shows multiple 'cannonball' lesions and hCG is 85,000 IU/L. What is the most likely diagnosis?",
+qa: "بعد سبعة أشهر من ولادة مهبلية في تمام الحمل، تعاني امرأة من نزف مهبلي غير منتظم وضيق نفس. تُظهر صورة الصدر آفات متعددة بشكل «قذائف المدفع» وhCG بقيمة 85,000 IU/L. ما التشخيص الأرجح؟",
 o: ["Retained products of conception", "Choriocarcinoma (gestational trophoblastic neoplasia)", "Placental site trophoblastic tumour", "Metastatic breast cancer", "Lung abscesses from postpartum endometritis, with hCG from an unrecognised new pregnancy"],
 a: 1,
 r: ["Does not cause lung metastases.", "Right: choriocarcinoma can follow any pregnancy; very high hCG with lung metastases is typical. Biopsy is avoided because of haemorrhage risk; register with a GTD centre and stage with the FIGO score; multi-agent chemotherapy (EMA-CO) if high risk.", "PSTT usually has a relatively low hCG and is less chemosensitive; treated surgically.", "hCG is not produced by breast cancer at this level.", "Not consistent with the picture."],

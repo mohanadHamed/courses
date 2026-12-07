@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-01", [
 {
 q: "A 28-year-old has oligomenorrhoea since menarche at 13 and biochemical hyperandrogenism. Thyroid, prolactin and 17-OHP are normal. The only available transvaginal scan is technically poor. According to the 2023 International PCOS Guideline, what can be used instead of ultrasound to define polycystic ovarian morphology?",
+qa: "امرأة عمرها 28 عاماً لديها قلة طمث منذ الحيضة الأولى بعمر 13 عاماً وفرط أندروجين كيميائي حيوي. الدرق والبرولاكتين و17-OHP طبيعية. التصوير المهبلي الوحيد المتاح رديء تقنياً. وفق الدليل الدولي لتكيس المبايض لعام 2023، ما الذي يمكن استخدامه بدلاً من الأمواج فوق الصوتية لتحديد الشكل المتكيس للمبيض؟",
 o: ["LH:FSH ratio above 2", "Serum AMH", "Fasting insulin", "Pelvic MRI", "Nothing; ultrasound is mandatory for all three Rotterdam criteria"],
 a: 1,
 r: ["The LH:FSH ratio is not a diagnostic criterion.", "Right: the 2023 guideline allows serum anti-Müllerian hormone (AMH), using assay-specific cut-offs, to be used instead of ultrasound to define polycystic ovarian morphology in adults. AMH should not be used as a single test for PCOS and must not be used in adolescents (within 8 years of menarche). Here, she already meets two criteria (ovulatory dysfunction and hyperandrogenism), so imaging is not essential for diagnosis.", "Insulin resistance is common but not a diagnostic criterion.", "MRI is not used to define PCOM.", "Only two of three Rotterdam criteria are required, and AMH is an alternative to ultrasound."],
@@ -11,6 +12,7 @@ s: "دليل PCOS 2023: يمكن استخدام AMH بدل الأمواج لدى
 },
 {
 q: "A 25-year-old with PCOS and moderate hirsutism has taken a combined oral contraceptive for 6 months with little improvement. She does not plan pregnancy. What is the most appropriate next step?",
+qa: "امرأة عمرها 25 عاماً مصابة بتكيس المبايض وشعرانية متوسطة تتناول حبوب منع الحمل المركبة منذ 6 أشهر مع تحسن قليل. لا تخطط للحمل. ما الخطوة التالية الأنسب؟",
 o: ["Stop the pill and start metformin alone", "Add spironolactone, continuing the pill", "Switch to a progestogen-only pill with antiandrogenic activity", "Start finasteride without contraception", "Refer for laparoscopic ovarian drilling"],
 a: 1,
 r: ["Metformin has only a modest effect on hirsutism and is less effective than the pill.", "Right: the 2023 International PCOS Guideline recommends the COC as first-line for hirsutism and adding an antiandrogen (e.g. spironolactone) if the response is inadequate after 6 months. Antiandrogens must be combined with effective contraception because they can feminise a male fetus. Direct hair removal (laser, electrolysis) and topical eflornithine for facial hair are useful adjuncts.", "Progestogen-only pills do not suppress ovarian androgens or raise SHBG as the COC does.", "Finasteride is teratogenic to a male fetus and requires effective contraception.", "Ovarian drilling is for ovulation induction, not hirsutism."],
@@ -21,6 +23,7 @@ s: "شعرانية مع PCOS بعد 6 أشهر من الحبوب المركبة 
 },
 {
 q: "A 30-year-old with schizophrenia, stable on risperidone, has had amenorrhoea and galactorrhoea for 8 months. Prolactin is 2,800 mU/L, pregnancy test is negative and TSH is normal. She has no headache or visual symptoms. What is the most appropriate next step?",
+qa: "امرأة عمرها 30 عاماً مصابة بالفصام ومستقرة على الريسبيريدون، لديها انقطاع طمث وثر حليب منذ 8 أشهر. البرولاكتين 2,800 mU/L، واختبار الحمل سلبي، وTSH طبيعي. لا صداع ولا أعراض بصرية. ما الخطوة التالية الأنسب؟",
 o: ["Start cabergoline and continue risperidone unchanged", "Discuss a prolactin-sparing antipsychotic with her psychiatrist", "Stop risperidone immediately and recheck prolactin in a week to confirm the cause", "Pituitary surgery referral", "Combined pill only, as the cause is clearly drug-related"],
 a: 1,
 r: ["Dopamine agonists may worsen psychosis and are used only if the antipsychotic cannot be changed.", "Right: risperidone and amisulpride commonly cause marked hyperprolactinaemia. Management involves her psychiatrist: switching to a prolactin-sparing drug (e.g. aripiprazole) or adding aripiprazole, then rechecking prolactin. If the drug cannot be changed or prolactin does not fall, a pituitary MRI is needed to exclude a coexisting adenoma. Hypo-oestrogenism also needs attention for bone health.", "Stopping an antipsychotic abruptly risks relapse; changes should be made by her psychiatrist.", "Surgery is not indicated for drug-induced hyperprolactinaemia.", "The pill treats oestrogen deficiency but not the cause, and a coexisting adenoma should be excluded if prolactin stays high."],
@@ -31,6 +34,7 @@ s: "فرط برولاكتين على ريسبيريدون → ناقش دواء�
 },
 {
 q: "A 45-year-old has headaches and a bitemporal hemianopia. MRI shows a 3.5 cm sellar mass with suprasellar extension. Serum prolactin is reported as 1,200 mU/L. What is the most appropriate next step?",
+qa: "امرأة عمرها 45 عاماً لديها صداع وعمى شقي صدغي مزدوج. يُظهر الرنين المغناطيسي كتلة سرجية بقطر 3.5 سم تمتد فوق السرج. البرولاكتين في المصل 1,200 mU/L. ما الخطوة التالية الأنسب؟",
 o: ["Diagnose a non-functioning adenoma causing stalk compression and refer for surgery", "Repeat prolactin with serial dilution", "Start cabergoline at a low dose", "Check macroprolactin", "Repeat prolactin after 30 minutes of rest"],
 a: 1,
 r: ["A stalk effect is likely only once the hook effect has been excluded; giant prolactinomas respond to dopamine agonists and do not need surgery first.", "Right: very high prolactin concentrations can saturate the antibodies in two-site immunoassays and give a falsely low result (the hook effect). With a large macroadenoma and only modestly raised prolactin, the sample should be re-measured after serial dilution. If prolactin is then very high, this is a macroprolactinoma and cabergoline is first-line, even with visual field loss.", "Treatment depends on the true prolactin; starting before clarifying could delay surgery for a non-functioning adenoma.", "Macroprolactin causes falsely high, not falsely low, results.", "Cannulated rest sampling is for mild hyperprolactinaemia from stress."],
@@ -41,6 +45,7 @@ s: "ورم نخامي كبير مع برولاكتين مرتفع قليلاً �
 },
 {
 q: "A 32-year-old has premature ovarian insufficiency confirmed on two FSH measurements. Karyotype and fragile X premutation testing are normal. She is not ready for pregnancy yet but hopes to conceive later. Which advice is correct?",
+qa: "امرأة عمرها 32 عاماً لديها قصور مبيض مبكر مؤكد بقياسين لـ FSH. النمط النووي وفحص الطفرة الأولية للصبغي X الهش طبيعيان. ليست مستعدة للحمل بعد لكنها تأمل أن تحمل لاحقاً. أي نصيحة صحيحة؟",
 o: ["Spontaneous pregnancy is impossible, so contraception is unnecessary", "Spontaneous pregnancy occurs in about 5%; HRT is not contraceptive", "HRT should be stopped at 45, the age of early menopause", "The combined pill is contraindicated in POI", "Oocyte cryopreservation now is highly effective"],
 a: 1,
 r: ["Ovarian function is intermittent in POI, and spontaneous pregnancy can occur.", "Right: about 5% of women with POI conceive spontaneously, so contraception is needed if pregnancy is not wanted, and HRT does not provide contraception. ESHRE recommends hormone replacement until at least the average age of natural menopause (about 51) to protect bone, cardiovascular and cognitive health. The COC is an alternative. Fertility options with her own eggs are very limited.", "HRT should continue until about the average age of menopause.", "The COC is an acceptable alternative to HRT, though HRT may be better for bone and blood pressure.", "With established POI, few oocytes remain and egg freezing has very low success."],
@@ -51,6 +56,7 @@ s: "قصور المبيض المبكر: حمل عفوي نحو 5%؛ العلاج
 },
 {
 q: "A 16-year-old has primary amenorrhoea and no breast development. She is of normal height. A uterus is seen on ultrasound. FSH is 85 IU/L and the karyotype is 46,XY. What is the most appropriate management?",
+qa: "فتاة عمرها 16 عاماً لديها انقطاع طمث أولي وغياب نمو الثديين. طولها طبيعي. يُرى رحم بالأمواج فوق الصوتية. FSH بقيمة 85 IU/L والنمط النووي 46,XY. ما التدبير الأنسب؟",
 o: ["Oestrogen only; gonadectomy can wait until after puberty", "Prompt laparoscopic gonadectomy, then oestrogen and progestogen", "Testosterone replacement to match her karyotype", "Gonadal biopsy and annual tumour markers, preserving the gonads for hormone production", "Vaginal dilators; no hormone treatment is needed"],
 a: 1,
 r: ["Deferring gonadectomy until after puberty applies to complete androgen insensitivity, where tumour risk before puberty is low and the testes produce oestrogen.", "Right: this is 46,XY complete gonadal dysgenesis (Swyer syndrome): female phenotype, a uterus (no anti-Müllerian hormone), streak gonads and no puberty. The dysgenetic gonads carry a high risk of gonadoblastoma and dysgerminoma (about 15–35%), so gonadectomy is recommended at diagnosis. Puberty is induced with incremental oestrogen, then progestogen added for endometrial protection.", "Gender identity is female; testosterone is not indicated.", "Surveillance is not adequate given the high malignancy risk.", "The vagina is normal; she needs puberty induction."],
@@ -61,6 +67,7 @@ s: "46,XY مع رحم ومناسل شريطية (سواير) → استئصال 
 },
 {
 q: "A 15-year-old raised as a girl from a consanguineous family presents with primary amenorrhoea, deepening voice and clitoral enlargement. She has no breast development and no uterus. Karyotype is 46,XY and testosterone is in the male range. Which test best confirms the most likely diagnosis?",
+qa: "فتاة عمرها 15 عاماً رُبّيت كأنثى، من عائلة فيها زواج أقارب، تراجع بانقطاع طمث أولي وخشونة الصوت وتضخم البظر. لا نمو للثديين ولا يوجد رحم. النمط النووي 46,XY والتستوستيرون ضمن المدى الذكري. أي اختبار يؤكد التشخيص الأرجح على أفضل وجه؟",
 o: ["Serum 17-hydroxyprogesterone", "Testosterone-to-DHT ratio after hCG stimulation", "Androgen receptor gene sequencing as the first test", "Serum AMH", "Pelvic MRI to look for ovotestes"],
 a: 1,
 r: ["17-OHP is raised in 21-hydroxylase deficiency, which virilises 46,XX individuals.", "Right: 5α-reductase type 2 deficiency (autosomal recessive, more common with consanguinity) causes undervirilised genitalia at birth and virilisation at puberty, as testosterone rises. The diagnosis is supported by a raised testosterone-to-dihydrotestosterone ratio, particularly after hCG stimulation, and confirmed by SRD5A2 gene testing. Gender identity and decisions about surgery need specialist multidisciplinary care.", "Androgen insensitivity causes breast development and no virilisation at puberty (complete form), so receptor sequencing is not the first test here.", "AMH confirms the presence of testicular tissue but does not identify the cause.", "Imaging does not establish the biochemical cause."],
@@ -71,6 +78,7 @@ s: "46,XY مع ترجيل عند البلوغ وقرابة → عوز 5α-ريد
 },
 {
 q: "A 14-year-old has no breast development. Her height is below the 2nd centile, she has a wide carrying angle and a history of recurrent otitis media. FSH is 70 IU/L and LH 38 IU/L. What is the most appropriate next investigation?",
+qa: "فتاة عمرها 14 عاماً لا يوجد لديها نمو للثديين. طولها تحت المئين الثاني، ولديها زاوية حمل واسعة للمرفق وقصة التهاب أذن وسطى متكرر. FSH بقيمة 70 IU/L وLH بقيمة 38 IU/L. ما الاستقصاء التالي الأنسب؟",
 o: ["Pituitary MRI", "Karyotype", "Repeat FSH in 6 months, as this may be constitutional delay", "Bone age only", "Pelvic MRI to look for Müllerian anomalies"],
 a: 1,
 r: ["High gonadotrophins indicate primary ovarian failure, not a pituitary cause.", "Right: absent breast development by 13 needs investigation. Raised FSH and LH indicate hypergonadotrophic hypogonadism, and short stature with these features strongly suggests Turner syndrome. A karyotype (counting at least 30 cells to detect mosaicism) is the key test; Y material must be excluded because of the gonadoblastoma risk. She will then need cardiac and renal assessment, puberty induction and growth hormone review.", "Constitutional delay causes low or normal gonadotrophins, not raised.", "Bone age helps assess growth but does not establish the cause.", "Müllerian anomalies do not cause absent breast development or raised FSH."],
@@ -81,6 +89,7 @@ s: "غياب الثدي بعمر 14 مع قصر وFSH مرتفع → نمط نو
 },
 {
 q: "A 33-year-old has been treated with cabergoline 0.5 mg twice weekly for a 7 mm microprolactinoma for 3 years. Prolactin has been normal for over 2 years and MRI shows no visible tumour. She asks whether treatment can stop. What is the most appropriate advice?",
+qa: "امرأة عمرها 33 عاماً تُعالج بالكابرغولين 0.5 ملغ مرتين أسبوعياً منذ 3 سنوات بسبب ورم برولاكتيني صغير قطره 7 مم. البرولاكتين طبيعي منذ أكثر من سنتين ولا يُظهر الرنين ورماً مرئياً. تسأل هل يمكن إيقاف العلاج. ما النصيحة الأنسب؟",
 o: ["Lifelong treatment is needed, as prolactinomas always recur", "A trial of tapering and stopping, with prolactin monitoring", "Stop abruptly and repeat MRI only if symptoms recur", "Switch to bromocriptine before stopping", "Continue cabergoline because of the risk of valvular heart disease if it is stopped"],
 a: 1,
 r: ["Many women remain in remission after withdrawal.", "Right: Endocrine Society guidance suggests that after at least 2 years of normal prolactin with no visible tumour on MRI, dopamine agonists can be tapered and stopped, with prolactin monitored (e.g. every 3 months in the first year, then yearly). Recurrence occurs in roughly a third to a half, mostly in the first year. Menopause and pregnancy can also lead to remission.", "Withdrawal should be gradual, with prolactin monitoring rather than waiting for symptoms.", "There is no reason to switch to bromocriptine, which is less effective and less well tolerated.", "Valvulopathy is a risk of high cumulative doses (as used in Parkinson's disease), not of stopping treatment."],
@@ -91,6 +100,7 @@ s: "ورم برولاكتيني صغير مع برولاكتين طبيعي ≥�
 },
 {
 q: "A 24-year-old has just been diagnosed with PCOS. According to the 2023 International PCOS Guideline, which assessment should be offered to all women at diagnosis?",
+qa: "امرأة عمرها 24 عاماً شُخّصت حديثاً بتكيس المبايض. وفق الدليل الدولي لتكيس المبايض لعام 2023، أي تقييم يجب أن يُقدَّم لجميع النساء عند التشخيص؟",
 o: ["Polysomnography for obstructive sleep apnoea", "Screening for depression and anxiety", "Pelvic MRI to exclude ovarian tumours", "Endometrial biopsy", "Annual lipid profile regardless of other risk factors"],
 a: 1,
 r: ["Sleep apnoea screening is recommended only if there are symptoms, using a validated tool first.", "Right: depressive and anxiety symptoms are more common in PCOS, and the guideline recommends screening for them at diagnosis (and considering eating disorders and body image concerns). Cardiometabolic assessment includes weight, BP, glycaemic status (OGTT preferred in higher-risk women) and a lipid profile at diagnosis, with frequency of repeat testing based on risk.", "Imaging is not needed unless an androgen-secreting tumour is suspected.", "Endometrial assessment is for prolonged amenorrhoea or abnormal bleeding, not routine.", "Lipids are checked at diagnosis and then according to risk, not necessarily every year."],
@@ -101,6 +111,7 @@ s: "PCOS عند التشخيص: افحص الاكتئاب والقلق للجم�
 },
 {
 q: "A 30-year-old with PCOS and a BMI of 29 kg/m² plans to start trying for pregnancy. Her HbA1c is 38 mmol/mol. According to the 2023 International PCOS Guideline, which test of glycaemic status should be offered before conception?",
+qa: "امرأة عمرها 30 عاماً مصابة بتكيس المبايض ومؤشر كتلة جسمها 29 كغ/م² تخطط للبدء بمحاولة الحمل. HbA1c لديها 38 mmol/mol. وفق الدليل الدولي لتكيس المبايض لعام 2023، أي اختبار لحالة سكر الدم يجب أن يُقدَّم قبل الحمل؟",
 o: ["No test, because her HbA1c is normal", "A 75 g OGTT", "Fasting insulin and HOMA-IR", "Repeat HbA1c in 3 months", "Random glucose"],
 a: 1,
 r: ["HbA1c misses many women with impaired glucose tolerance in PCOS.", "Right: because of the high risk of hyperglycaemia and its effects in pregnancy, the guideline recommends a 75 g oral glucose tolerance test for all women with PCOS planning pregnancy or seeking fertility treatment. If it is not done before conception, an OGTT should be offered before 20 weeks and all women should be tested at 24–28 weeks.", "Insulin resistance measures are not recommended in clinical practice.", "Repeating HbA1c does not improve its sensitivity.", "Random glucose is not an adequate screening test."],
@@ -111,6 +122,7 @@ s: "PCOS تخطط للحمل → OGTT 75 غ قبل الحمل (أو قبل 20 أ
 },
 {
 q: "A woman with PCOS asks whether she should take myo-inositol supplements, which she has read can restore ovulation. According to the 2023 International PCOS Guideline, what is the most accurate advice?",
+qa: "امرأة مصابة بتكيس المبايض تسأل هل تتناول مكملات الميو-إينوزيتول التي قرأت أنها تعيد الإباضة. وفق الدليل الدولي لتكيس المبايض لعام 2023، ما النصيحة الأدق؟",
 o: ["Inositol is first-line for ovulation induction, ahead of letrozole", "Inositol is experimental; evidence is limited", "Inositol is proven to improve live birth rates and should be offered to all", "Inositol is contraindicated in PCOS because it worsens insulin resistance", "Inositol can replace metformin for women with diabetes"],
 a: 1,
 r: ["Letrozole is the first-line drug for ovulation induction in PCOS.", "Right: the guideline states that inositol (in any form) should currently be considered an experimental therapy in PCOS, with limited evidence of benefit on metabolic and ovulatory outcomes. Women who wish to try it should be informed of the evidence, cost and possible side effects, using shared decision-making.", "There is no robust evidence of improved live births.", "It is not contraindicated; mild gastrointestinal side effects are reported.", "Inositol is not a treatment for diabetes."],
@@ -121,6 +133,7 @@ s: "الإينوسيتول في PCOS: علاج تجريبي بدليل محدو�
 },
 {
 q: "A 26-year-old has secondary amenorrhoea, galactorrhoea, weight gain and fatigue. Prolactin is 950 mU/L, TSH 58 mU/L and free T4 low. MRI shows diffuse pituitary enlargement. What is the most appropriate management?",
+qa: "امرأة عمرها 26 عاماً لديها انقطاع طمث ثانوي وثر حليب وزيادة وزن وتعب. البرولاكتين 950 mU/L، وTSH بقيمة 58 mU/L، وT4 الحر منخفض. يُظهر الرنين تضخماً منتشراً في النخامى. ما التدبير الأنسب؟",
 o: ["Cabergoline for a prolactinoma", "Levothyroxine, then recheck prolactin and MRI", "Trans-sphenoidal surgery for a pituitary macroadenoma", "Combined pill for the amenorrhoea", "Cabergoline and levothyroxine together"],
 a: 1,
 r: ["The pituitary enlargement and hyperprolactinaemia are secondary to hypothyroidism.", "Right: in primary hypothyroidism, raised TRH stimulates thyrotroph hyperplasia (diffuse pituitary enlargement) and prolactin secretion. Levothyroxine corrects TSH and prolactin, and the pituitary enlargement regresses; repeat imaging confirms this. Mistaking this for an adenoma can lead to unnecessary surgery.", "Surgery is inappropriate for reactive thyrotroph hyperplasia.", "The pill does not treat the cause.", "Cabergoline is unnecessary once hypothyroidism is treated."],
@@ -131,6 +144,7 @@ s: "فرط برولاكتين مع TSH مرتفع وتضخم نخامي منتش
 },
 {
 q: "A 40-year-old has a bitemporal visual field defect and a 2.4 cm macroprolactinoma compressing the optic chiasm. Prolactin is 42,000 mU/L. Her vision is stable. What is the most appropriate first-line treatment?",
+qa: "امرأة عمرها 40 عاماً لديها عيب صدغي مزدوج في الساحة البصرية وورم برولاكتيني كبير بقطر 2.4 سم يضغط على التصالب البصري. البرولاكتين 42,000 mU/L. بصرها مستقر. ما العلاج الأنسب كخط أول؟",
 o: ["Urgent trans-sphenoidal surgery to decompress the chiasm", "Cabergoline with close visual field monitoring", "Pituitary radiotherapy", "Bromocriptine for 2 weeks, then surgery", "High-dose dexamethasone"],
 a: 1,
 r: ["Surgery is reserved for apoplexy, intolerance or resistance to dopamine agonists, or deteriorating vision despite treatment.", "Right: dopamine agonists are first-line for macroprolactinomas, even with chiasmal compression; prolactin falls and the tumour shrinks within days to weeks, often with rapid visual improvement. Visual fields and prolactin are monitored, and MRI is repeated. Cerebrospinal fluid leak can occur if a tumour invading the skull base shrinks.", "Radiotherapy is used rarely, for resistant or aggressive tumours.", "Cabergoline is better tolerated and more effective than bromocriptine, and planned surgery is not needed.", "Steroids are used in pituitary apoplexy, not for a stable prolactinoma."],
@@ -141,6 +155,7 @@ s: "ورم برولاكتيني كبير يضغط التصالب مع بصر م�
 },
 {
 q: "A 62-year-old has had slowly progressive hirsutism and male-pattern balding over 3 years. Testosterone is 4.6 nmol/L, DHEAS is normal and there is no cortisol excess. Ultrasound shows bilaterally enlarged, solid-appearing ovaries without a discrete mass. What is the most likely diagnosis?",
+qa: "امرأة عمرها 62 عاماً لديها منذ 3 سنوات شعرانية متدرجة بطيئة وصلع بنمط ذكري. التستوستيرون 4.6 nmol/L، وDHEAS طبيعي، ولا يوجد فرط كورتيزول. يُظهر التصوير مبيضين متضخمين على الجانبين بمظهر صلب دون كتلة محددة. ما التشخيص الأرجح؟",
 o: ["Unilateral Sertoli–Leydig cell tumour", "Ovarian stromal hyperthecosis", "Adrenocortical carcinoma", "Non-classic congenital adrenal hyperplasia", "Late-onset PCOS"],
 a: 1,
 r: ["Androgen-secreting tumours are usually unilateral, cause rapid virilisation and often very high testosterone.", "Right: ovarian hyperthecosis (nests of luteinised theca cells in the stroma) typically affects postmenopausal women with insulin resistance and causes gradual hyperandrogenism with bilateral solid ovarian enlargement. GnRH analogue suppression of testosterone supports an ovarian source. Treatment is bilateral oophorectomy (or GnRH analogue if surgery is unsuitable).", "Adrenal carcinoma usually raises DHEAS and often cortisol.", "Non-classic CAH presents earlier in life, with raised 17-OHP.", "PCOS does not present for the first time after menopause."],

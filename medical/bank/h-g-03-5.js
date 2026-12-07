@@ -1,6 +1,7 @@
 MEDBANK.add("h-g-03", [
 {
 q: "A 51-year-old with heavy menstrual bleeding is listed for hysterectomy. Her pre-operative serum hCG is 9 IU/L on two samples a week apart; a urine pregnancy test is negative. Her periods are now irregular and FSH is 48 IU/L. Ultrasound shows only fibroids. What is the most appropriate next step?",
+qa: "امرأة عمرها 51 عاماً لديها نزف حيضي غزير مدرجة لاستئصال الرحم. hCG المصل قبل الجراحة 9 IU/L في عينتين بفاصل أسبوع؛ واختبار الحمل البولي سلبي. دوراتها الآن غير منتظمة وFSH بقيمة 48 IU/L. لا يُظهر التصوير سوى أورام ليفية. ما الخطوة التالية الأنسب؟",
 o: ["Cancel surgery and give methotrexate for presumed GTN", "Pituitary hCG; recheck after 2–3 weeks of combined hormones", "Diagnostic laparoscopy to exclude an ectopic pregnancy", "Ignore the result; any hCG under 25 IU/L is normal", "Whole-body PET-CT to look for an occult hCG-secreting tumour"],
 a: 1,
 r: ["There is no evidence of GTN. Low, stable hCG with a high FSH around the menopause is typical of pituitary hCG, and chemotherapy would be harmful.", "Right: around and after the menopause, high GnRH drive makes the pituitary release small amounts of hCG alongside LH and FSH, usually below about 14 IU/L. It is suppressed by oestrogen–progestogen. A 2–3-week course of a combined pill or HRT that brings the hCG down confirms a pituitary source, and surgery can go ahead.", "With a stable low hCG, an FSH in the menopausal range and normal adnexa, an ectopic pregnancy is very unlikely, and laparoscopy is unjustified.", "The 25 IU/L figure is a urine test threshold, not a definition of normal serum hCG. The source should be confirmed rather than ignored.", "Extensive imaging is premature. A simple suppression test answers the question first."],
@@ -11,6 +12,7 @@ s: "hCG منخفض ثابت + FSH مرتفع حول سن اليأس → hCG نخ
 },
 {
 q: "A 29-year-old finished EMA-CO for high-risk GTN with lung metastases 3 months ago, including consolidation cycles after her hCG became normal. Her hCG has stayed normal on regular checks. CT now shows two stable 6-mm residual lung nodules. What is the most appropriate management?",
+qa: "امرأة عمرها 29 عاماً أنهت قبل 3 أشهر علاج EMA-CO لورم أرومة غاذية حملي عالي الخطورة مع نقائل رئوية، بما فيه دورات التعزيز بعد عودة hCG إلى الطبيعي. بقي hCG طبيعياً في الفحوص المنتظمة. يُظهر التصوير المقطعي الآن عقيدتين رئويتين متبقيتين مستقرتين بقطر 6 مم. ما التدبير الأنسب؟",
 o: ["Thoracoscopic resection of both nodules before attempting pregnancy", "Continue hCG surveillance; no treatment for the nodules", "Two further cycles of EMA-CO", "PET-CT every 3 months", "Lung radiotherapy to the residual nodules to prevent relapse"],
 a: 1,
 r: ["Resection is reserved for an isolated, chemotherapy-resistant lesion with an hCG that is still raised. Residual nodules with a normal hCG need no surgery.", "Right: residual lung opacities are common after successful treatment of metastatic GTN. They are usually fibrosis or necrotic tumour and do not predict relapse. hCG is the marker of disease activity, so management is standard hCG surveillance without further imaging or treatment unless the hCG rises.", "More chemotherapy adds toxicity with no benefit while hCG is normal; consolidation has already been given.", "Routine repeated imaging is not needed. hCG is far more sensitive for relapse.", "Radiotherapy has no role for inactive residual lesions."],
@@ -21,6 +23,7 @@ s: "عقيدات رئوية متبقية + hCG طبيعي بعد العلاج �
 },
 {
 q: "A woman with low-risk post-molar GTN (FIGO score 3) is on methotrexate with folinic acid. After four cycles her hCG has plateaued at 180 IU/L on three consecutive samples. Imaging shows no new disease. According to UK trophoblastic centre practice, what is the next treatment?",
+qa: "امرأة لديها ورم أرومة غاذية حملي منخفض الخطورة بعد حمل عنقودي (نقاط FIGO = 3) تتلقى الميثوتريكسات مع حمض الفولينيك. بعد أربع دورات ثبت hCG عند 180 IU/L في ثلاث عينات متتالية. لا يُظهر التصوير مرضاً جديداً. وفق ممارسة المراكز البريطانية للأرومة الغاذية، ما العلاج التالي؟",
 o: ["Continue methotrexate for four more cycles", "Switch to single-agent actinomycin D", "Start multi-agent EMA-CO now", "Hysterectomy to remove resistant disease", "Stop treatment and watch the hCG"],
 a: 1,
 r: ["A plateau on methotrexate defines resistance; continuing the same drug delays effective treatment.", "Right: about a third of women with low-risk GTN develop methotrexate resistance. In UK practice, if the hCG is low (below about 300 IU/L; some centres now use 1,000 IU/L), single-agent actinomycin D cures most of them with less toxicity. If the hCG is higher, multi-agent EMA-CO is used. Overall survival in low-risk GTN is close to 100%.", "EMA-CO is used when resistance occurs at a higher hCG; at 180 IU/L, actinomycin D alone is usually enough and less toxic.", "Hysterectomy can be considered for resistant disease confined to the uterus in a woman whose family is complete, but it is not the standard next step.", "A plateaued hCG during treatment is persistent disease and must be treated."],
@@ -31,6 +34,7 @@ s: "مقاومة الميثوتريكسات مع hCG منخفض (<300 تقريب
 },
 {
 q: "A 36-year-old presents 3 years after a term birth with seizures. Her hCG is 1,200,000 IU/L, and imaging shows multiple brain and liver metastases. Her FIGO prognostic score is 16. What is the most appropriate initial chemotherapy?",
+qa: "امرأة عمرها 36 عاماً تراجع بعد 3 سنوات من ولادة في تمام الحمل بنوبات صرعية. hCG لديها 1,200,000 IU/L، ويُظهر التصوير نقائل متعددة في الدماغ والكبد. نقاط الإنذار حسب FIGO هي 16. ما العلاج الكيميائي الأولي الأنسب؟",
 o: ["Full-dose EMA-CO immediately, with intrathecal methotrexate added", "Low-dose etoposide–cisplatin induction, then multi-agent therapy", "Single-agent methotrexate", "Whole-brain radiotherapy first, chemotherapy once stable", "Single-agent actinomycin D"],
 a: 1,
 r: ["Starting full-dose therapy in a very heavy tumour burden can cause sudden tumour haemorrhage, metabolic collapse and early death.", "Right: a score of 13 or more is ultra-high-risk GTN. Starting with low-dose etoposide and cisplatin (for example weekly for 1–3 weeks) lets the tumour shrink gradually and cuts early deaths from haemorrhage and tumour lysis from about 7% to about 1%. Full multi-agent treatment (EMA-CO or EP-EMA) follows. Brain disease may also need higher-dose methotrexate in the regimen.", "Single-agent therapy is far too weak for high-risk disease and leads to resistance.", "Chemotherapy is the main treatment; brain metastases usually respond to systemic treatment. Radiotherapy or surgery is kept for specific complications.", "Single agents are only for low-risk disease."],
@@ -41,6 +45,7 @@ s: "درجة FIGO ≥13 → إيتوبوسيد-سيسبلاتين بجرعة م�
 },
 {
 q: "A woman with low-risk GTN on the 8-day methotrexate–folinic acid regimen has her first normal hCG after the fourth cycle. She feels well and asks if she can stop treatment now. What does UK practice recommend?",
+qa: "امرأة لديها ورم أرومة غاذية حملي منخفض الخطورة تتلقى نظام الميثوتريكسات-حمض الفولينيك لمدة 8 أيام، وكان أول hCG طبيعي لديها بعد الدورة الرابعة. تشعر بأنها بخير وتسأل هل يمكنها إيقاف العلاج الآن. بماذا توصي الممارسة البريطانية؟",
 o: ["Stop now, as a normal hCG means cure", "Three more cycles (6 weeks) after hCG normalises", "One more cycle, then stop", "Continue methotrexate until 6 months after the evacuation", "Switch to actinomycin D for two consolidation cycles"],
 a: 1,
 r: ["A normal hCG means disease is below the detection limit, not that it has gone; stopping now raises the relapse risk.", "Right: in UK practice, methotrexate is continued for 6 weeks (three 2-week cycles) after the hCG becomes normal, to treat microscopic disease below the assay's detection limit. This keeps relapse rates low (about 3–5%), and hCG follow-up then continues.", "A single cycle is less effective than the 6-week schedule used in UK practice.", "Treatment length is set by the hCG response, not a fixed time after evacuation.", "There is no reason to change drugs when methotrexate has worked."],
@@ -51,6 +56,7 @@ s: "بعد أول hCG طبيعي → 3 دورات تدعيم إضافية (6 أ�
 },
 {
 q: "A 30-year-old has been cured of high-risk GTN with eight cycles of EMA-CO. She asks about the long-term effects on her fertility and health. Which statement is most accurate?",
+qa: "امرأة عمرها 30 عاماً شُفيت من ورم أرومة غاذية حملي عالي الخطورة بثماني دورات من EMA-CO. تسأل عن التأثيرات طويلة الأمد في خصوبتها وصحتها. أي عبارة هي الأدق؟",
 o: ["Most women become permanently infertile after EMA-CO and need egg freezing", "Fertility is usually preserved, but menopause comes about 3 years earlier", "There is no long-term effect", "Pregnancy is contraindicated for 5 years because of relapse risk", "Her future babies have a high rate of congenital anomalies"],
 a: 1,
 r: ["Most women who want to conceive after EMA-CO succeed; permanent infertility is uncommon.", "Right: after EMA-CO, most women who try to conceive have a live birth, and babies are not at higher risk of anomalies. However, the alkylating agent and etoposide bring menopause forward by about 3 years on average. Combination chemotherapy given for longer than about 6 months also slightly raises the risk of second cancers. Pregnancy should be delayed for 1 year after chemotherapy ends.", "There are effects: earlier menopause and a small rise in second cancers.", "The recommended wait is 1 year after completing chemotherapy, not 5 years.", "Large series show no excess of congenital anomalies in later pregnancies."],
@@ -61,6 +67,7 @@ s: "EMA-CO → خصوبة محفوظة غالباً، سن يأس أبكر بن�
 },
 {
 q: "A 52-year-old was treated with methotrexate for low-risk GTN 2 years ago, and her hCG has been normal ever since. She now has troublesome hot flushes and night sweats and asks whether she can take HRT. What is the correct advice?",
+qa: "امرأة عمرها 52 عاماً عولجت بالميثوتريكسات لورم أرومة غاذية حملي منخفض الخطورة قبل سنتين، وhCG لديها طبيعي منذ ذلك. لديها الآن هبات حرارة وتعرق ليلي مزعجان وتسأل هل يمكنها تناول العلاج الهرموني البديل. ما النصيحة الصحيحة؟",
 o: ["HRT is contraindicated for life after GTN", "HRT can be used safely once hCG is normal", "Only non-hormonal treatments such as fezolinetant", "HRT only after 5 years of normal hCG", "Oestrogen alone is safe, but progestogens must be avoided"],
 a: 1,
 r: ["GTN is not a hormone-dependent tumour, and there is no lifelong contraindication.", "Right: GTN is not driven by oestrogen or progesterone. RCOG advises that HRT can be used safely once hCG is normal. Standard HRT choices apply: she still has a uterus, so oestrogen should be combined with a progestogen.", "Non-hormonal options are reasonable if she prefers them, but they are not required.", "No waiting period beyond hCG normalisation is needed.", "With a uterus, unopposed oestrogen risks endometrial hyperplasia; a progestogen is needed."],
@@ -71,6 +78,7 @@ s: "بعد ورم أرومي غاذي وhCG طبيعي → العلاج الهر
 },
 {
 q: "A 34-year-old has had 5 weeks of intermittent lower abdominal pain and spotting after a missed period. She is stable. Serum hCG has stayed at 35–45 IU/L for 2 weeks. Ultrasound shows an empty uterus and a 6-cm complex, solid-looking left adnexal mass with little free fluid. Her haemoglobin has fallen from 128 to 112 g/L. What is the most likely diagnosis and management?",
+qa: "امرأة عمرها 34 عاماً لديها منذ 5 أسابيع ألم متقطع أسفل البطن وتبقيع بعد تأخر الدورة. هي مستقرة. بقي hCG المصل عند 35–45 IU/L لمدة أسبوعين. يُظهر التصوير رحماً فارغاً وكتلة ملحقية يسرى معقدة صلبة المظهر بقطر 6 سم مع سائل حر قليل. انخفض خضابها من 128 إلى 112 g/L. ما التشخيص الأرجح والتدبير؟",
 o: ["Failing pregnancy of unknown location; urine test in 2 weeks", "Chronic ectopic pregnancy; laparoscopy and salpingectomy", "Ovarian cancer; refer urgently with CA-125", "Tubal ectopic; single-dose methotrexate", "Tubo-ovarian abscess; IV antibiotics"],
 a: 1,
 r: ["A large adnexal mass with a falling haemoglobin is not a resolving PUL.", "Right: a chronic ectopic pregnancy forms when repeated small bleeds from a tubal pregnancy organise into a haematoma around the tube. The hCG is low or even negative, and the mass can look solid, mimicking a tumour or an abscess. Methotrexate is ineffective because there is little active trophoblast. Laparoscopy with removal of the haematoma and salpingectomy is the treatment.", "The history and positive hCG point to pregnancy; imaging features of an organised haematoma can mimic a tumour.", "Methotrexate acts on active trophoblast; it does not treat an organised haematoma and leaves the risk of further bleeding.", "There is no fever or raised inflammatory picture, and hCG is positive."],
@@ -81,6 +89,7 @@ s: "hCG منخفض مستقر + كتلة ملحقية صلبة المظهر + أ
 },
 {
 q: "At 7 weeks, a scan shows a live embryo in a sac in the right lateral angle of the uterine cavity, medial to the uterotubal junction. The sac is in continuity with the endometrium and surrounded by at least 5 mm of myometrium, and the interstitial line sign is absent. What is the most appropriate advice?",
+qa: "في الأسبوع 7، يُظهر التصوير مضغة حية في كيس في الزاوية الجانبية اليمنى لجوف الرحم، إنسي الموصل الرحمي البوقي. الكيس متصل ببطانة الرحم ومحاط بما لا يقل عن 5 مم من عضلة الرحم، وعلامة الخط الخلالي غائبة. ما النصيحة الأنسب؟",
 o: ["Interstitial ectopic pregnancy; systemic methotrexate now", "Angular intrauterine pregnancy; continue with surveillance", "Cornual ectopic in a rudimentary horn; laparoscopic resection", "Terminate because rupture is inevitable", "Repeat scan in 48 hours before any advice"],
 a: 1,
 r: ["Interstitial pregnancy lies lateral to the uterotubal junction, has thin myometrium (under 5 mm) and shows the interstitial line sign.", "Right: an angular pregnancy is intrauterine, implanted in the lateral angle of the cavity, medial to the uterotubal junction (ESHRE terminology). Most continue to a live birth. There is a higher risk of miscarriage and, rarely, of placenta accreta spectrum or rupture at the angle. The pregnancy can continue with counselling and closer follow-up; it must not be treated as an ectopic.", "'Cornual' should be used only for a pregnancy in a rudimentary horn or one horn of a bicornuate uterus; this cavity is normal.", "Rupture is not inevitable; most angular pregnancies end well.", "The findings already make the diagnosis; delaying advice adds nothing."],
@@ -91,6 +100,7 @@ s: "كيس في زاوية الجوف أنسيّ الوصل + عضل ≥5 ملم
 },
 {
 q: "A 30-year-old with a positive pregnancy test at 7 weeks reports heavy bleeding with clots yesterday, now settling. She has never had a scan in this pregnancy. Transvaginal ultrasound shows an empty uterus with an endometrial thickness of 9 mm and normal adnexa. She is stable. What is the most appropriate management?",
+qa: "امرأة عمرها 30 عاماً لديها اختبار حمل إيجابي في الأسبوع 7 تذكر نزفاً غزيراً مع خثرات أمس، وهو يخف الآن. لم تجرِ أي تصوير في هذا الحمل. يُظهر التصوير المهبلي رحماً فارغاً بسماكة بطانة 9 مم وملحقات طبيعية. هي مستقرة. ما التدبير الأنسب؟",
 o: ["Diagnose a complete miscarriage and discharge with advice", "Manage as PUL: serum hCG now and in 48 hours", "Surgical evacuation of the uterus", "Single-dose methotrexate", "Repeat the scan in 2 weeks"],
 a: 1,
 r: ["A complete miscarriage can only be diagnosed when an intrauterine pregnancy was seen on an earlier scan.", "Right: without a previous scan showing an intrauterine pregnancy, an empty uterus after heavy bleeding is a pregnancy of unknown location. About 5–6% of women given a 'complete miscarriage' diagnosis in this way have an ectopic pregnancy. Serial serum hCG (now and in 48 hours) guides management, and she should be told about warning symptoms.", "There are no retained products on scan to evacuate.", "Treatment for ectopic pregnancy needs a diagnosis or a persistent PUL; it is premature.", "A 2-week wait without hCG monitoring could miss an ectopic pregnancy."],
@@ -101,6 +111,7 @@ s: "رحم فارغ بعد نزف دون فحص سابق يثبت الحمل د�
 },
 {
 q: "Four weeks after suction evacuation of a complete mole (pre-evacuation hCG 600,000 IU/L), a woman's hCG is 31,000 IU/L. It has fallen on each weekly sample. She is well, with minimal bleeding and a normal chest X-ray. What is the most appropriate management?",
+qa: "بعد أربعة أسابيع من التفريغ بالشفط لحمل عنقودي كامل (hCG قبل التفريغ 600,000 IU/L)، hCG لدى امرأة 31,000 IU/L. انخفض في كل عينة أسبوعية. هي بخير مع نزف قليل جداً وصورة صدر طبيعية. ما التدبير الأنسب؟",
 o: ["Continue weekly hCG; treat only if it plateaus or rises", "Start chemotherapy at the trophoblastic centre now", "A second suction evacuation to remove residual tissue", "Hysterectomy to remove the source", "Recheck hCG in 3 months"],
 a: 1,
 r: ["Although falling, an hCG of 20,000 IU/L or more more than 4 weeks after evacuation is itself an indication for treatment.", "Right: UK indications for chemotherapy after a mole include an hCG of 20,000 IU/L or more more than 4 weeks after evacuation, because of the risk of uterine perforation and haemorrhage. Other indications are a plateau or rise, heavy bleeding, metastases, histological choriocarcinoma, and a raised hCG 6 months after evacuation. Most such women have low-risk disease and are cured with methotrexate.", "A second evacuation rarely helps after the first and risks perforation; RCOG does not advise it routinely.", "Hysterectomy is not first-line for post-molar GTN.", "Waiting 3 months ignores a treatment indication."],
@@ -111,6 +122,7 @@ s: "hCG ≥20,000 بعد >4 أسابيع من التفريغ (حتى لو ينخ
 },
 {
 q: "A 41-year-old has hysteroscopic removal of a small endometrial lesion for intermenstrual bleeding. Histology shows an atypical placental site nodule. Her serum hCG is normal and her family is complete. What is the most appropriate management?",
+qa: "امرأة عمرها 41 عاماً أُجري لها استئصال آفة صغيرة في بطانة الرحم بالتنظير بسبب نزف بين الدورات. يُظهر التشريح المرضي عقيدة لا نمطية في موضع المشيمة. hCG المصل طبيعي وأكملت إنجاب أطفالها. ما التدبير الأنسب؟",
 o: ["No action; it is a benign remnant of an old pregnancy", "Refer to a trophoblastic centre; offer hysterectomy", "Single-agent methotrexate for presumed GTN", "Radiotherapy to the pelvis", "Endometrial ablation to destroy residual tissue"],
 a: 1,
 r: ["A typical placental site nodule is benign, but the atypical form carries a real risk of trophoblastic tumour.", "Right: an atypical placental site nodule is associated with, or progresses to, placental site trophoblastic tumour or epithelioid trophoblastic tumour in about 10–15% of cases. It should be reviewed at a trophoblastic centre, with imaging. If her family is complete, hysterectomy is usually advised; if not, surveillance with repeat sampling and imaging is an option.", "These tumours make little hCG and respond poorly to chemotherapy; there is no active disease to treat with methotrexate.", "Radiotherapy has no role.", "Ablation does not remove the risk and makes later surveillance of the cavity unreliable."],
@@ -121,6 +133,7 @@ s: "عقيدة موضع مشيمة لانمطية → إحالة لمركز ال
 },
 {
 q: "A woman with post-molar GTN is being staged for the FIGO prognostic score. Her chest X-ray is normal, but a CT scan shows four 3-mm lung nodules. How should these findings be used in her scoring?",
+qa: "تُصنّف امرأة لديها ورم أرومة غاذية حملي بعد حمل عنقودي لحساب نقاط الإنذار حسب FIGO. صورة الصدر طبيعية، لكن التصوير المقطعي يُظهر أربع عقيدات رئوية بقطر 3 مم. كيف تُستخدم هذه الموجودات في حساب نقاطها؟",
 o: ["Score four lung metastases from the CT and upstage her", "Count lung metastases on the X-ray, not the CT", "Biopsy a nodule before scoring", "Score her automatically as high risk", "Repeat the CT in 3 months before deciding on any treatment"],
 a: 1,
 r: ["Counting CT micronodules would inflate the score and lead to over-treatment; they do not change outcome with single-agent therapy.", "Right: the FIGO 2000 scoring system counts lung metastases on chest X-ray. Micronodules seen only on CT are present in many women with low-risk disease and do not reduce the success of single-agent methotrexate, so they are not used to upstage her.", "Biopsy of GTN lesions is avoided because they are very vascular, and it is not needed for scoring.", "Lung metastases are scored by number; they do not automatically make the disease high risk.", "Delaying treatment is unnecessary; the score can be calculated now."],
@@ -131,6 +144,7 @@ s: "نقائل الرئة في درجة FIGO تُعدّ على صورة الصد
 },
 {
 q: "A stable, pain-free woman who conceived naturally and wants the pregnancy has an empty uterus and no adnexal mass on transvaginal scan. Her serum hCG is 2,800 IU/L. A colleague suggests methotrexate because the hCG is above the 'discriminatory zone'. What is the most appropriate response?",
+qa: "امرأة مستقرة بلا ألم حملت طبيعياً وتريد الحمل، رحمها فارغ ولا كتلة ملحقية في التصوير المهبلي. hCG المصل 2,800 IU/L. يقترح زميل الميثوتريكسات لأن hCG فوق «المنطقة التمييزية». ما الاستجابة الأنسب؟",
 o: ["Agree; an empty uterus above 1,500 IU/L confirms an ectopic", "Repeat hCG and scan; a viable pregnancy is not excluded", "Give methotrexate only if progesterone is low", "Laparoscopy today", "Uterine aspiration to look for chorionic villi"],
 a: 1,
 r: ["The discriminatory zone is unreliable. A viable intrauterine pregnancy can still be present with an empty uterus at hCG levels near 3,000 IU/L.", "Right: in a stable woman with a wanted pregnancy, a single hCG above a 'discriminatory' level with an empty uterus does not exclude a viable intrauterine pregnancy, especially if it is early or multiple. Giving methotrexate risks ending a viable pregnancy and exposing an embryo to a teratogen. Repeat the hCG in 48 hours and rescan before any treatment.", "Progesterone does not locate the pregnancy and cannot justify methotrexate.", "She is stable and pain-free, with no mass; immediate surgery is not indicated.", "Aspiration would end a possible wanted pregnancy and is not appropriate here."],
@@ -141,6 +155,7 @@ s: "رحم فارغ + hCG 2800 + حمل مرغوب ومستقرة → لا مي�
 },
 {
 q: "After an uncomplicated term birth, routine placental histology shows an intraplacental choriocarcinoma. The mother is well. Besides measuring her own hCG and staging her disease, what else is most important?",
+qa: "بعد ولادة في تمام الحمل دون مضاعفات، يُظهر الفحص النسيجي الروتيني للمشيمة سرطانة مشيمائية داخل المشيمة. الأم بخير. إلى جانب قياس hCG لديها وتصنيف مرضها مرحلياً، ما الأهم أيضاً؟",
 o: ["Nothing further; intraplacental tumours are always confined", "Check the baby's hCG, as infantile spread can occur", "Stop breastfeeding immediately", "Start prophylactic methotrexate", "Repeat the placental histology"],
 a: 1,
 r: ["Spread to the mother or the baby can occur, so both need assessment.", "Right: intraplacental choriocarcinoma can metastasise to the mother and, through the fetal circulation, to the baby. Infantile choriocarcinoma usually presents in the first months with anaemia, liver enlargement, bleeding or failure to thrive, and is often fatal if missed but curable if found early. The baby's serum hCG should be measured and the baby examined, alongside maternal hCG and staging.", "Breastfeeding does not transmit the tumour; the risk to the baby comes from spread before birth.", "Treatment is guided by the mother's hCG and staging; prophylactic chemotherapy is not given.", "The diagnosis is established; repeating histology delays the important checks."],

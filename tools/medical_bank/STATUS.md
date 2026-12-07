@@ -1,6 +1,6 @@
 # Medical exam question bank: status and hand-over
 
-Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `claude/cool-mendel-3ck7pm`).
+Last updated: 2026-12-07. Work branch: `ccr-6215346b-w2ta9z` (earlier: `claude/epic-feynman-u1w4ek`, `claude/cool-mendel-3ck7pm`).
 
 ## What this is
 
@@ -14,9 +14,11 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Current state
 
-- **Hard bank: 1234 questions.** Validator: right answer longest in 12%, shortest in 8% (chance is about 20%).
+- **Hard bank: 1669 questions.** Validator: right answer longest in about 9%, shortest in about 6% (chance is about 20%).
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`). The 11 obstetric round-4 files were published with cache key `?v=hard7`.
-- **Round 4 so far.** All 11 obstetric files and gynaecology files h-g-01-4 to h-g-07-4 are done and **published to main with cache key `?v=hard8`** (2026-12-05). Bump the key to `?v=hard9` at the next publish.
+- **Round 4 is complete for all 22 chapters.** h-g-08-4 to h-g-11-4 were added on 2026-12-07.
+- **Round 5 is complete for all 22 chapters** (h-g-07-5 to h-g-11-5 added on 2026-12-07). Goal set by the user: about 2000 questions.
+- **Cache key is now `?v=hard9`** (PR of 2026-12-07). Bump it to `?v=hard10` at the next publish.
 
 | File | State |
 |---|---|
@@ -38,9 +40,41 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 | `h-g-05-4.js` (menstrual disorders, fibroids, endometriosis) | Done, 15 questions |
 | `h-g-06-4.js` (urogynaecology, prolapse, fistula) | Done, 15 questions |
 | `h-g-07-4.js` (genital infections, sexual health, vulval disease) | Done, 15 questions |
-| `h-g-08-4` to `h-g-11-4` | Not started |
+| `h-g-08-4.js` (cervical, vulval and vaginal cancer) | Done, 15 questions |
+| `h-g-09-4.js` (endometrial and ovarian cancer) | Done, 15 questions |
+| `h-g-10-4.js` (menopause, HRT, osteoporosis) | Done, 15 questions |
+| `h-g-11-4.js` (surgery, consent, paediatric gynaecology) | Done, 15 questions |
+| `h-o-01-5.js` (screening, genetics, fetal anomalies) | Done, 15 questions (round 5) |
+| `h-o-02-5.js` (growth, Doppler, alloimmunisation, twins) | Done, 15 questions (round 5) |
+| `h-o-03-5.js` (hypertension, HELLP, liver) | Done, 15 questions (round 5) |
+| `h-o-04-5.js` (diabetes, thyroid, endocrine) | Done, 15 questions (round 5) |
+| `h-o-05-5.js` (medical disorders) | Done, 15 questions (round 5) |
+| `h-o-06-5.js` (infections) | Done, 15 questions (round 5) |
+| `h-o-07-5.js` (preterm labour, PPROM, APH) | Done, 15 questions (round 5) |
+| `h-o-08-5.js` (labour, monitoring, operative birth) | Done, 15 questions (round 5) |
+| `h-o-09-5.js` (emergencies, maternal collapse) | Done, 15 questions (round 5) |
+| `h-o-10-5.js` (puerperium, mental health, newborn) | Done, 15 questions (round 5) |
+| `h-o-11-5.js` (physiology, pharmacology, statistics) | Done, 15 questions (round 5) |
+| `h-g-01-5.js` (reproductive endocrinology, PCOS, DSD) | Done, 15 questions (round 5) |
+| `h-g-02-5.js` (subfertility, ART) | Done, 15 questions (round 5) |
+| `h-g-03-5.js` (early pregnancy, ectopic, GTD) | Done, 15 questions (round 5) |
+| `h-g-04-5.js` (contraception, abortion care) | Done, 15 questions (round 5) |
+| `h-g-05-5.js` (menstrual disorders, fibroids, endometriosis) | Done, 15 questions (round 5) |
+| `h-g-06-5.js` (urogynaecology) | Done, 15 questions (round 5) |
+| `h-g-07-5.js` (infections, vulval disease, sexual health) | Done, 15 questions (round 5) |
+| `h-g-08-5.js` (cervical, vulval and vaginal cancer) | Done, 15 questions (round 5) |
+| `h-g-09-5.js` (endometrial and ovarian cancer) | Done, 15 questions (round 5) |
+| `h-g-10-5.js` (menopause, HRT, osteoporosis) | Done, 15 questions (round 5) |
+| `h-g-11-5.js` (surgery, consent, paediatric gynaecology) | Done, 15 questions (round 5) |
+| `h-o-01-6.js` (screening, genetics, fetal anomalies) | Done, 15 questions (round 6) |
+| `h-o-02-6.js` (growth, Doppler, alloimmunisation, twins) | Done, 15 questions (round 6) |
+| `h-o-03-6.js` (hypertension, HELLP, liver disease) | Done, 15 questions (round 6) |
+| `h-o-04-6` to `h-g-11-6` (round 6) | Not started |
 
-- **Next file: `h-g-08-4.js`** (cervical, vulval and vaginal cancer). Check existing stems first (workflow step 1).
+- **Next file: `h-o-04-6.js`** (diabetes, thyroid and endocrine disease; round 6). Register with `python3 tools/medical_bank/part.py h-o-04 6`. Each chapter now has 5 parts, so duplicate screening must cover all five files of the chapter (and related chapters).
+- **Duplicate check (lesson from round 5, 14 repeats caught).** Grepping stems for a diagnosis name is not enough: older stems often describe the picture without naming it (for example 'rapidly increasing abdominal distension' for Budd–Chiari). Before writing, score each candidate topic (symptoms + answer words) against every stem and correct option in `h-*.js`, and grep whole files (reasons too) for key drugs and terms. After writing, run a stem-similarity check of the new file against all `h-*.js` stems and read every pair above about 0.2.
+- **Exam settings (2026-12-07):** the start button now opens a settings screen: number of questions by slider (20–150, any number, default 50) and pass mark by dropdown (40/50/60/70/80%, default 60%). Time is 1.5 minutes a question. Settings are remembered; each exam stores its own pass mark (history shows it). `tools/medical_bank/test_exam.js` drives the settings screen (env `N`, `PASSMARK`).
+- Tip: dump all stems once per session to a scratch file (`grep -oh 'q: "[^"]*' medical/bank/h-o-*.js > stems.txt`) and grep it per topic; keywords found only in reasons or `x` fields are not duplicates.
 
 ## Daily sessions
 
@@ -51,7 +85,14 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
   3. Commit and push after every file.
   4. Report the running count ("N new this session; bank total M") after each file.
   5. **At the end of the session**, update this file, bump the cache key and **open a PR to main** (workflow step 7). The user merges it. Do not push to main directly.
-- **Earlier session totals.** Session of 2026-12-05: 225 questions added, from h-o-10-4 to h-g-07-4, taking the bank from 1009 to 1234.
+- **Earlier session totals.**
+  - Session of 2026-12-05: 225 questions added, from h-o-10-4 to h-g-07-4, taking the bank from 1009 to 1234.
+  - Session of 2026-12-06/07: 90 questions added, from h-g-08-4 to h-o-02-5, taking the bank from 1234 to 1324.
+  - Session of 2026-12-07 (continued): finished round 5 (to h-g-11-5) and started round 6 (h-o-01-6 to h-o-03-6), taking the bank to 1669. PR #57 merged at the end of the session (cache key `?v=hard9`).
+  - Session of 2026-12-07 (continued): h-o-03-5 to h-o-09-5 added, taking the bank from 1324 to 1429 (195 questions added since the start of the 2026-12-06/07 session).
+- Session of 2026-12-07 (later): 14 round-5 repeats replaced; h-o-10-5, h-o-11-5 and h-g-01-5 added (bank 1474).
+- Session of 2026-12-07 (continued): h-g-02-5 to h-g-06-5 added (bank 1549).
+- Session of 2026-12-07 (continued): h-g-07-5 to h-g-11-5 added; round 5 complete (bank 1624).
 
 ## Files
 
@@ -159,6 +200,7 @@ Last updated: 2026-12-05. Work branch: `claude/epic-feynman-u1w4ek` (earlier: `c
 
 ## Plan to reach about 2000
 
-- Finish round 4: 4 gynaecology files remain (h-g-08-4 to h-g-11-4, 60 questions), bringing the bank to about 1294.
-- Rounds 5–7 add about 330 questions each, bringing it to about 2000.
+- Round 4 is finished (1294 after round 4).
+- Round 5 is finished (1624 after round 5).
+- Round 6 (22 files, 330 questions) takes the bank to about 1954; a few round-7 files then reach about 2000.
 - Open a PR to main at the end of each session, with a short progress note to the user in Arabic.

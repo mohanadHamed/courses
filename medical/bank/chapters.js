@@ -103,7 +103,9 @@ window.MEDBANK = {
   questions: [],
   // Each bank file calls MEDBANK.add("<chapter id>", [ ...questions ]).
   // A question: q (the case and question), qa (the case and question in
-  // Arabic, shown only after the answer is checked), o (five options), a
+  // Arabic, shown only after the answer is checked), o (five options), oa
+  // (the five options in Arabic, in the same order, also shown only after
+  // the check), a
   // (index of the right option, 0-4), r (why each option is right or wrong, English),
   // ra (the same in Arabic), x (explanation, English), xa (explanation,
   // Arabic), s (summary, Arabic). The id is the chapter id and the number;

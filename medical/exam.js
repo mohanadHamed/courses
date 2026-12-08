@@ -5,9 +5,10 @@
 // student chooses the number of questions (20–150, default 50) and the pass
 // mark (40–80%, default 60%); the time is 1.5 minutes a question, as in the
 // real exam (120 questions in 180 minutes). Unlike the real exam it teaches:
-// each answer is checked once, then the Arabic translation of the question
-// and the explanation in English and Arabic are shown, and the student can
-// only go on to the next question.
+// each answer is checked once, then the Arabic translation of the question,
+// one card for each option (its Arabic translation and why it is right or
+// wrong, in English and Arabic) and the final result with the explanation
+// are shown, and the student can only go on to the next question.
 // The questions are in bank/*.js (bank/chapters.js lists the chapters).
 (() => {
   const N_MIN = 20, N_MAX = 150, N_DEFAULT = 50;
@@ -254,32 +255,71 @@
   };
   const stopTimer = () => { if (timerId) clearInterval(timerId); timerId = null; };
 
-  const optionsHtml = (q, it, checked) => it.order.map((oi, k) => {
-    let cls = "mx-opt";
-    if (it.chosen === oi) cls += " mx-chosen";
-    if (checked) cls += oi === q.a ? " mx-right" : it.chosen === oi ? " mx-wrong" : " mx-other";
-    const why = checked ? `<div class="mx-why"><div class="mx-why-en">${esc(q.r[oi])}</div><div class="mx-why-ar" dir="rtl" lang="ar">${esc(q.ra[oi])}</div></div>` : "";
-    return `<button class="${cls}" data-oi="${oi}"${checked ? " disabled" : ""}><span class="mx-letter">${LETTERS[k]}</span><span class="mx-otext">${esc(q.o[oi])}</span></button>${why}`;
-  }).join("");
+  // Before the check: the five options as buttons (English only, as in the
+  // real exam). After the check: one separate card for each option, with the
+  // option, its Arabic translation (oa) and a box that says why it is right
+  // or wrong (r in English, ra in Arabic). The frame of the right option is
+  // green with ✓, the frames of the wrong ones red with ✗.
+  const optionsHtml = (q, it, checked) => {
+    if (!checked) return it.order.map((oi, k) => {
+      const cls = "mx-opt" + (it.chosen === oi ? " mx-chosen" : "");
+      return `<button class="${cls}" data-oi="${oi}"><span class="mx-letter">${LETTERS[k]}</span><span class="mx-otext">${esc(q.o[oi])}</span></button>`;
+    }).join("");
+    return it.order.map((oi, k) => {
+      const ok = oi === q.a, mine = it.chosen === oi;
+      const ar = q.oa && q.oa[oi];
+      return `
+        <div class="mx-oc ${ok ? "mx-oc-right" : "mx-oc-wrong"}${mine ? " mx-oc-mine" : ""}">
+          <div class="mx-oc-top">
+            <span class="mx-letter">${LETTERS[k]}</span>
+            <span class="mx-badge">${ok ? "✓ Correct answer · الإجابة الصحيحة" : "✗ Incorrect · خيار خاطئ"}</span>
+            ${mine ? `<span class="mx-mine">Your answer · إجابتك</span>` : ""}
+          </div>
+          <p class="mx-oc-en">${esc(q.o[oi])}</p>
+          ${ar ? `<div class="mx-oc-ar" dir="rtl" lang="ar"><span class="mx-lab">ترجمة الخيار</span><p>${esc(ar)}</p></div>` : ""}
+          <div class="mx-oc-why">
+            <h5>${ok ? "Why this option is correct" : "Why this option is wrong"} · <span dir="rtl" lang="ar">${ok ? "لماذا هذا الخيار صحيح" : "لماذا هذا الخيار خاطئ"}</span></h5>
+            <p class="mx-why-en">${esc(q.r[oi])}</p>
+            <p class="mx-why-ar" dir="rtl" lang="ar">${esc(q.ra[oi])}</p>
+          </div>
+        </div>`;
+    }).join("");
+  };
 
   // The Arabic translation of the question is shown only after the answer is
   // checked: the real exam is in English only.
   const stemArHtml = (q) => q.qa ? `<div class="mx-stem-ar" dir="rtl" lang="ar"><h4>ترجمة السؤال</h4><p>${esc(q.qa)}</p></div>` : "";
 
+  // Under the option cards: the final result, that is the verdict, the right
+  // option and why it is right, then the explanation and the summary.
   const explanationHtml = (q, it) => {
     const c = chapter(q.ch);
     const right = it.chosen === q.a;
-    const k = it.order.indexOf(q.a);
+    const L = LETTERS[it.order.indexOf(q.a)];
+    const mineL = it.chosen === null ? "" : LETTERS[it.order.indexOf(it.chosen)];
     return `
-      <div class="mx-verdict ${right ? "mx-v-right" : "mx-v-wrong"}">
-        ${right ? `<div>✓ Correct</div><div dir="rtl" lang="ar">إجابة صحيحة</div>`
-          : it.chosen === null ? `<div>✗ Not answered. The right answer is ${LETTERS[k]}.</div><div dir="rtl" lang="ar">لم تُجب عن السؤال. الإجابة الصحيحة هي ${LETTERS[k]}.</div>`
-          : `<div>✗ Wrong. The right answer is ${LETTERS[k]}.</div><div dir="rtl" lang="ar">إجابة خاطئة. الإجابة الصحيحة هي ${LETTERS[k]}.</div>`}
-      </div>
-      <div class="mx-exp"><h4>Explanation</h4><p>${esc(q.x)}</p></div>
-      <div class="mx-exp mx-ar" dir="rtl" lang="ar"><h4>الشرح</h4><p>${esc(q.xa)}</p></div>
-      <div class="mx-sum" dir="rtl" lang="ar"><h4>الخلاصة</h4><p>${esc(q.s)}</p></div>
-      <p class="mx-src">${refOf(c)} · ${BOOK[c.book].en}: ${esc(c.en)}</p>`;
+      <section class="mx-final">
+        <h4 class="mx-final-h">Final result · <span dir="rtl" lang="ar">النتيجة النهائية</span></h4>
+        <div class="mx-verdict ${right ? "mx-v-right" : "mx-v-wrong"}">
+          ${right ? `<div>✓ Correct: you chose ${L}.</div><div dir="rtl" lang="ar">إجابة صحيحة: اخترت ${L}.</div>`
+            : it.chosen === null ? `<div>✗ Not answered. The right answer is ${L}.</div><div dir="rtl" lang="ar">لم تُجب عن السؤال. الإجابة الصحيحة هي ${L}.</div>`
+            : `<div>✗ Wrong: you chose ${mineL}. The right answer is ${L}.</div><div dir="rtl" lang="ar">إجابة خاطئة: اخترت ${mineL}، والإجابة الصحيحة هي ${L}.</div>`}
+        </div>
+        <div class="mx-answer">
+          <div class="mx-oc-top"><span class="mx-letter">${L}</span><span class="mx-badge">✓ The right answer · الإجابة الصحيحة</span></div>
+          <p class="mx-oc-en">${esc(q.o[q.a])}</p>
+          ${q.oa ? `<p class="mx-answer-ar" dir="rtl" lang="ar">${esc(q.oa[q.a])}</p>` : ""}
+          <div class="mx-oc-why">
+            <h5>Why it is right · <span dir="rtl" lang="ar">لماذا هي الإجابة الصحيحة</span></h5>
+            <p class="mx-why-en">${esc(q.r[q.a])}</p>
+            <p class="mx-why-ar" dir="rtl" lang="ar">${esc(q.ra[q.a])}</p>
+          </div>
+        </div>
+        <div class="mx-exp"><h4>Explanation</h4><p>${esc(q.x)}</p></div>
+        <div class="mx-exp mx-ar" dir="rtl" lang="ar"><h4>الشرح</h4><p>${esc(q.xa)}</p></div>
+        <div class="mx-sum" dir="rtl" lang="ar"><h4>الخلاصة</h4><p>${esc(q.s)}</p></div>
+        <p class="mx-src">${refOf(c)} · ${BOOK[c.book].en}: ${esc(c.en)}</p>
+      </section>`;
   };
 
   const questionScreen = () => {

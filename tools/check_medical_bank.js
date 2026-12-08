@@ -33,6 +33,7 @@ for (const q of B.questions) {
   if (q.ra && q.ra.some((x) => !AR.test(x))) bad("ra not Arabic");
   const isHard = (B.chapters.find((c) => c.id === q.ch) || {}).src === "HARD";
   if (isHard && (typeof q.qa !== "string" || !AR.test(q.qa))) bad("qa (the question in Arabic) missing");
+  if (isHard && (!Array.isArray(q.oa) || q.oa.length !== 5 || q.oa.some((x, k) => typeof x !== "string" || !x.trim() || (!AR.test(x) && x.toLowerCase() !== String(q.o[k]).toLowerCase())))) bad("oa (the 5 options in Arabic) missing; an option may stay in English only when it is the same text, such as a drug name or a number");
   if (!AR.test(q.xa || "") || !AR.test(q.s || "")) bad("xa or s not Arabic");
   const key = (q.q || "").toLowerCase().replace(/\W+/g, " ").trim();
   if (stems.has(key)) bad("same question as " + stems.get(key));

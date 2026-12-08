@@ -20,7 +20,8 @@ Last updated: 2026-12-07. Work branch: `ccr-cfd68d20-drv5hr` (earlier: `ccr-6215
 - **Round 5 is complete for all 22 chapters** (h-g-07-5 to h-g-11-5 added on 2026-12-07). Goal set by the user: about 2000 questions.
 - **Round 6 is complete for all 22 chapters** (h-o-04-6 to h-g-11-6 added on 2026-12-07).
 - **Round 7 started:** h-o-01-7 to h-o-04-7 done (15 questions each).
-- **Cache key is now `?v=hard11`** (the Arabic question, 2026-12-07). Bump it to `?v=hard12` at the next publish.
+- **Cache key is now `?v=hard12`** (the Arabic options and the simpler answer layout, 2026-12-08). Bump it to `?v=hard13` at the next publish.
+- **The options in Arabic (`oa`), 2026-12-08.** Every hard question has `oa`: the five options in formal medical Arabic, in the same order as `o`. After **Check**, each option is shown in its own card: the option, its Arabic translation under it, and a labelled box saying why it is right or wrong. The right option has a green frame and a "✓ Correct answer" badge; the wrong options have red frames. A "Final result" box at the bottom names the right option and why. Every new question needs its `oa`. An option may stay in English only when it is the same text as `o` (a drug name, a stage code, a number); the validator checks this.
 - **The question in Arabic (`qa`), 2026-12-07.** Every hard question has `qa`, the case and the question in formal medical Arabic (abbreviations, guideline, trial and drug names stay in English). The page shows it only after **Check** and in the review: the real exam is in English only, so before the answer everything is in English. Every new question needs its `qa` (the validator checks it for HARD chapters).
 
 | File | State |
@@ -189,13 +190,15 @@ Last updated: 2026-12-07. Work branch: `ccr-cfd68d20-drv5hr` (earlier: `ccr-6215
 | `setq.py <spec.json>` | Replaces fields of numbered questions |
 | `stems.sh <file-id>` | Prints the numbered English stems of a file, to translate them |
 | `setqa.py <file-id> <translations.txt>` | Writes `qa` after every `q` (line k of the text file is the Arabic of question k; replaces old `qa` lines) |
+| `opts.sh <file-id> ...` | Prints the numbered options of each file, separated by " \| ", to translate them |
+| `setoa.py <file-id> <translations.txt>` | Writes `oa` after every `o` (line k holds the 5 Arabic options of question k, separated by " \| "; replaces old `oa` lines) |
 | `test_exam.js` | Playwright run of one full exam (screenshots go to `$SHOTS` or the temp directory) |
 
 ## Content rules
 
 - **Original questions only.** Never copy questions from books, RCOG or past papers. Never commit book PDFs or text.
 - **Sources.** Base answers on current guidance (RCOG, NICE, FSRH, BASHH, BHIVA, ESHRE, BSGE, BAPM, BMS, WHO) and landmark trials.
-- **Bilingual.** Every question has English and Arabic explanations, a reason for every option, an Arabic summary and the question in Arabic (`qa`, shown only after Check).
+- **Bilingual.** Every question has English and Arabic explanations, a reason for every option, an Arabic summary, the question in Arabic (`qa`) and the five options in Arabic (`oa`), both shown only after Check.
 - **Jordan context:**
   - Termination is permitted only to protect the mother's life or health.
   - No donor gametes, embryo donation or surrogacy.

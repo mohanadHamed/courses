@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Lab 4 in three clicks: get, read, ask</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    /* The big picture of Lab 2, for the teacher on the smart screen: big
+       words, one click for each idea, the data and the questions ready. */
+    .bp-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 6px 0 12px; }
+    .sim button.bp-step { box-shadow: none; transform: none; } .sim button.bp-step:hover { background: #fff8f8; }
+    .sim button.bp-step { border: 2px solid #f1d3d3; border-radius: 14px; padding: 10px 12px; background: #fff; text-align: left; cursor: pointer; font: inherit; color: #2b1e1e; }
+    .bp-step b { display: block; font-size: 1.15rem; color: #c92a2a; }
+    .bp-step span { font-size: 0.88rem; color: #6f6262; }
+    .sim button.bp-step.on { border-color: #c92a2a; background: #fff0f0; box-shadow: 0 0 0 3px #ffa8a8; }
+    .bp-step.done b::after { content: " ✓"; color: #2f9e44; }
+    .sim button.bp-step:disabled { opacity: 0.45; cursor: default; }
+    @media (max-width: 640px) { .bp-flow { grid-template-columns: 1fr; } }
+    .bp-stage { border: 1px solid #dee2e6; border-radius: 12px; padding: 14px; background: #fffafa; min-height: 300px; }
+    .bp-say { font-size: 1.15rem; font-weight: 700; margin: 0 0 10px; }
+    .bp-say small { display: block; font-weight: 500; color: #6f6262; font-size: 0.92rem; margin-top: 3px; }
+    .bp-file { font-family: Consolas, Menlo, monospace; font-size: 0.86rem; background: #fff; border: 1px solid #ced4da; border-radius: 8px; padding: 8px 10px; overflow-x: auto; white-space: pre; line-height: 1.6; }
+    .bp-file .h { color: #c92a2a; font-weight: 800; }
+    .bp-file .c { color: #d9480f; font-weight: 800; }
+    .bp-scroll { overflow-x: auto; }
+    table.bp-t { border-collapse: collapse; font-size: 0.86rem; background: #fff; }
+    table.bp-t th, table.bp-t td { border: 1px solid #dee2e6; padding: 4px 8px; text-align: left; white-space: nowrap; }
+    table.bp-t th { background: #f1f3f5; }
+    table.bp-t th small { display: block; color: #1971c2; font-family: Consolas, Menlo, monospace; font-weight: 700; }
+    table.bp-t td.nul { color: #adb5bd; font-style: italic; }
+    .bp-count { font-size: 1.6rem; font-weight: 800; color: #2f9e44; margin: 8px 0 0; }
+    .bp-qs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .bp-qs button.on { background: #c92a2a; color: #fff; }
+    .bp-sql { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; align-items: baseline; background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 8px 12px; margin-bottom: 10px; }
+    .bp-sql code { font-family: Consolas, Menlo, monospace; font-size: 0.95rem; font-weight: 700; color: #3c4043; background: none; padding: 0; white-space: pre; }
+    .bp-sql span { color: #6f6262; font-size: 0.92rem; }
+    .bp-wait { color: #6f6262; font-style: italic; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Lab 4 in three clicks: get, read, ask</h1>
+  <p class="hint">The whole lab in one picture, in <b>R</b>. Click the three steps in order. The data is the real file of the online shop of Labs 2 and 3 (1 row in every 25).</p>
+  <div class="bp-flow">
+    <button class="bp-step" data-s="0" type="button"><b>1 · Get</b><span>Copy the file into the project folder</span></button>
+    <button class="bp-step" data-s="1" type="button" disabled><b>2 · Read</b><span>The file becomes a table in R</span></button>
+    <button class="bp-step" data-s="2" type="button" disabled><b>3 · Ask</b><span>One line of R, an answer at once</span></button>
+  </div>
+  <div class="bp-stage" id="stage"><p class="bp-say">Click <b>1 · Get</b>.<small>Every click shows one idea of today's lab.</small></p></div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <div class="row"><button id="reset" type="button" class="ghost">Start again</button></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script src="r-engine.js"></script>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const num = (n) => Number(n).toLocaleString("en-US");
+  const FILE = "online_retail_2010.csv";
+  const URL0 = "https://mohanadhamed.github.io/courses/courses/big-data/week-04/files/" + FILE;
+  // The questions, ready: each line of R with its meaning in plain words.
+  const QS = [
+    { id: "returns", label: "Which sales are returns?", name: "returns", lines: [["returns <- subset(sales, Quantity < 0)", "keep the rows with a negative quantity; call them returns"], ["nrow(returns)", "count them"]],
+      say: "A negative quantity is a <b>return</b>: the customer sent the item back. 514 rows: the same answer as BigQuery in Lab 2." },
+    { id: "germany", label: "What did customers in Germany buy?", name: "germany", lines: [["germany <- subset(sales, Country == \"Germany\")", "keep the rows of Germany (== compares; text in quotes)"], ["nrow(germany)", "count them"]],
+      say: "<b>==</b> (two equal signs) compares. 333 rows: the same rows as the filter of Lab 3." },
+    { id: "big", label: "Which orders are big (100 items or more)?", name: "big", lines: [["big <- subset(sales, Quantity >= 100)", "keep 100 items or more"], ["nrow(big)", "count them"]],
+      say: "Big orders often come from <b>wholesale</b> customers: a question that a manager asks." },
+  ];
+  let R, csv, st;
+  const reset = () => { st = { s: -1, seen: new Set(), q: null }; };
+  const MISSIONS = [["<b>Get</b>: copy the file of the shop", () => st.seen.has(0)], ["<b>Read</b>: make it a table in R", () => st.seen.has(1)],
+    ["<b>Ask</b>: run the three questions", () => ["returns", "germany", "big"].every((q) => st.seen.has(q))]];
+  function steps() {
+    const ol = $("#jobs"); ol.innerHTML = ""; let k = 0;
+    MISSIONS.forEach(([t, ok]) => { const li = document.createElement("li"); li.innerHTML = t; if (ok()) { li.className = "ok"; k++; } ol.appendChild(li); });
+    $("#progress").textContent = k + " of " + MISSIONS.length + " done";
+    document.querySelectorAll(".bp-step").forEach((b, i) => {
+      b.classList.toggle("on", i === st.s); b.classList.toggle("done", st.seen.has(i));
+      b.disabled = i > 0 && !st.seen.has(i - 1);
+    });
+    if (MISSIONS.every(([, ok]) => ok())) { $("#msg").className = "message good"; $("#msg").innerHTML = "<b>That is the whole lab: get, read, ask.</b> Now we do the same steps, one by one, in RStudio or on the R Lab."; }
+  }
+  function grid(df, n) {
+    const rows = Math.min(n, df.nrow);
+    return '<div class="bp-scroll"><table class="bp-t"><tr><th></th>' + df.names.map((h, j) => "<th>" + esc(h) + "<small>" + (df.cols[j].t === "chr" ? "chr" : df.cols[j].int ? "int" : "num") + "</small></th>").join("") + "</tr>" +
+      Array.from({ length: rows }, (_, i) => "<tr><td>" + esc(df.rn[i]) + "</td>" + df.cols.map((c) => { const v = c.v[i]; return '<td class="' + (v === null ? "nul" : "") + '">' + esc(v === null ? "NA" : v) + "</td>"; }).join("") + "</tr>").join("") + "</table></div>";
+  }
+  const code = (lines) => '<div class="bp-sql">' + lines.map(([c, m]) => "<code>" + esc(c) + "</code><span>" + esc(m) + "</span>").join("") + "</div>";
+  function show(s) {
+    st.s = s; st.seen.add(s);
+    const stage = $("#stage");
+    if (s === 0) {
+      const lines = csv.split("\n").slice(0, 7);
+      stage.innerHTML = '<p class="bp-say">Copy the <b>CSV file</b> of the shop from the course site into your <b>project folder</b>.' +
+        "<small>One line of R. Inside the brackets: the address of the file, then its name in your folder. The file has " + num(csv.trim().split("\n").length - 1) + " lines of sales.</small></p>" +
+        code([["download.file(\"https://…/online_retail_2010.csv\", \"online_retail_2010.csv\")", "copy the file from the Internet into the project"]]) +
+        '<div class="bp-file">' + lines.map((l, i) => i === 0 ? '<span class="h">' + esc(l) + "</span>" : esc(l).replace(/,/g, '<span class="c">,</span>')).join("\n") + "\n…</div>";
+      say("<b>Get:</b> the data comes into your project folder. Next: <b>2 · Read</b>.");
+    }
+    if (s === 1) {
+      const df = R.get("sales");
+      stage.innerHTML = '<p class="bp-say"><b>read.csv</b> reads the file and makes a <b>data frame</b>: a table in R. The arrow <b>&lt;-</b> keeps it under a name: <b>sales</b>.' +
+        "<small>chr = text · int = a whole number · num = a number with a point · NA = no value</small></p>" +
+        code([["sales <- read.csv(\"online_retail_2010.csv\")", "read the file; keep the table as sales"], ["head(sales)", "show its first 6 rows"]]) +
+        grid(df, 6) + '<div class="bp-count" id="count">0 rows</div>';
+      let n = 0; const total = df.nrow, t0 = performance.now();
+      (function tick() { n = Math.min(total, Math.round(total * (performance.now() - t0) / 900)); const c = $("#count"); if (c) c.textContent = "nrow(sales): " + num(n) + " rows, 8 columns"; if (n < total) requestAnimationFrame(tick); })();
+      setTimeout(() => { const c = $("#count"); if (c) c.textContent = "nrow(sales): " + num(total) + " rows, 8 columns"; }, 1000);
+      say("<b>Read:</b> the file is now a table in R, ready for questions. Next: <b>3 · Ask</b>.");
+    }
+    if (s === 2) ask(st.q || "returns");
+    steps();
+  }
+  function ask(id) {
+    st.q = id; st.seen.add(id);
+    const q = QS.find((x) => x.id === id);
+    R.run(q.lines[0][0]);
+    const df = R.get(q.name);
+    $("#stage").innerHTML = '<p class="bp-say">Ask the table a question with <b>subset</b>: keep only the rows where the condition is true.<small>Click a question. The R is ready; read each line with its meaning.</small></p>' +
+      '<div class="bp-qs">' + QS.map((x) => '<button type="button" class="ghost' + (x.id === id ? " on" : "") + '" data-q="' + x.id + '">' + esc(x.label) + "</button>").join("") + "</div>" +
+      code(q.lines) + grid(df, 6) + '<div class="bp-count">nrow(' + q.name + "): " + num(df.nrow) + " rows</div>";
+    say(q.say);
+    steps();
+  }
+  function say(t) { const m = $("#msg"); m.className = "message"; m.innerHTML = t; }
+  document.querySelector(".bp-flow").addEventListener("click", (e) => { const b = e.target.closest(".bp-step"); if (b && !b.disabled && R) show(Number(b.dataset.s)); });
+  $("#stage").addEventListener("click", (e) => { const b = e.target.closest("[data-q]"); if (b) ask(b.dataset.q); });
+  $("#reset").addEventListener("click", () => { reset(); $("#stage").innerHTML = '<p class="bp-say">Click <b>1 · Get</b>.</p>'; say("Start: click <b>1 · Get</b>."); steps(); });
+  reset(); steps(); say("Opening the data…");
+  (async () => {
+    csv = await (await fetch("../files/" + FILE)).text();
+    R = window.RLab.create({ csv, fileName: FILE, url: URL0, home: "~" });
+    R.run('download.file("' + URL0 + '", "' + FILE + '")'); R.run('sales <- read.csv("' + FILE + '")');
+    say("Start: click <b>1 · Get</b>.");
+    // ?demo: the poster (the third step, the first question).
+    if (/demo/.test(location.search)) { show(0); show(1); setTimeout(() => show(2), 1200); }
+  })().catch((e) => say("The simulator could not start: " + esc(e.message) + ". Reload the page."));
+})();
+</script>
+</body>
+</html>

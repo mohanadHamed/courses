@@ -1,0 +1,141 @@
+---
+title: "R and RStudio: Reading a Big File"
+description: "Worksheet · Make a project in RStudio, get the file of the online shop, read it into a table, and find the returns with subset."
+lesson: 4
+ilos: [C3]
+# The lab model for business students (courses/big-data/NOTES.md): the
+# same steps that the class does together, in the real RStudio of the lab
+# computers (Windows). Without RStudio, the R Lab of the page of Lab 4
+# (sims/r-lab.html) takes the same code, with the same answers; every
+# picture is that simulator (tools/bq_sim_shots.sh, the orange numbers).
+# No questions, no results to record, no marks, no package.
+lab: true
+lab-app: "RStudio on the lab computer, or the R Lab (a simulator, on the page of Lab 4)"
+format: lesson-typst
+---
+
+```{=typst}
+// Straight quotes: code copied from the PDF must run ("Germany", not curly quotes).
+#set smartquote(enabled: false)
+#let mk(n) = box(baseline: 22%, circle(radius: 5.8pt, fill: rgb("#d9480f"), stroke: none, inset: 0pt)[#set align(center + horizon); #text(fill: white, weight: "bold", size: 8pt)[#n]])
+#let tick = box(baseline: 12%, width: 10pt, height: 10pt, stroke: 0.9pt + luma(70), radius: 2pt)
+#let shot(path, w: 100%) = block(breakable: false, stroke: 0.8pt + luma(150), radius: 6pt, clip: true, image(path, width: w))
+#let typebox(body) = block(width: 100%, breakable: false, fill: rgb("#f1f3f4"), stroke: 0.8pt + rgb("#1a73e8"), radius: 5pt, inset: (x: 12pt, y: 9pt), body)
+// R code as plain strings (no markup inside: // and _ are code, not a comment or emphasis), one string a line.
+#let rcode(..lines) = typebox[#set text(font: "DejaVu Sans Mono", size: 9.5pt); #set par(justify: false, leading: 0.55em); #raw(lines.pos().join("\n"), block: true)]
+#let key(k) = box(inset: (x: 3pt, y: 1pt), stroke: 0.6pt + luma(120), radius: 2pt, text(size: 8.5pt, k))
+// What each line of the code does: (code, meaning) pairs, under the code box.
+#let explain(..pairs) = block(width: 100%, breakable: false, above: 6pt, table(columns: (auto, 1fr), inset: (x: 7pt, y: 4.5pt), stroke: 0.5pt + luma(190),
+  fill: (x, y) => if y == 0 { luma(240) },
+  [*Line*], [*What it does*],
+  ..pairs.pos().map(((c, m)) => (text(font: "DejaVu Sans Mono", size: 8.5pt, c), text(size: 9.5pt, m))).flatten()))
+#let tip(body) = block(width: 100%, breakable: false, fill: rgb("#fff4e6"), stroke: (left: 3pt + rgb("#d9480f")), inset: (x: 10pt, y: 7pt), radius: 3pt, body)
+// One step: the box to tick, its number and what to do on the left; its screen on the right.
+#let step(n, body, img: none, w: 100%, left: 40%, after: none) = block(breakable: false, above: 9pt, below: 9pt, width: 100%)[
+  #set par(justify: false, leading: 0.62em)
+  #let words = grid(columns: (auto, 1fr), column-gutter: 6pt, [#tick #h(1pt) *#n.*], body)
+  #if img == none { words } else {
+    grid(columns: (left, 1fr), column-gutter: 12pt, align: (top, top), words, align(center, shot(img, w: w)))
+  }
+  #if after != none { v(4pt); after }
+]
+```
+
+
+::: {.lead}
+**Today's activity:** your first work in **R**. Make a project in
+**RStudio**, get the file of the online shop, read it into a table, and
+find the returns, as in Lab 2. Do the three tasks in order, with your
+teacher. The **orange numbers** show where to click. Tick the box
+`#tick`{=typst} after each step. Stuck? Raise your hand.
+:::
+
+- **You need:** **RStudio** on the lab computer, and Chrome with the
+  course site (the page of **Lab 4**). No account, no package.
+- **No RStudio on your computer?** Do the same steps on the **R Lab**: the
+  page of Lab 4, section **4.5 Do it**. The same code, the same answers;
+  it saves your work in the browser.
+- **Run a line:** put the cursor on it, then click **Run** (or press
+  `#key[Ctrl] + #key[Enter]`{=typst}). R answers in the **Console**, under the line.
+
+## Task 1 · A project and a script
+
+```{=typst}
+#step(1, [Open *RStudio* (the *Start* menu, type *RStudio*). Click *File* #mk(1), then *New Project…* #mk(2).], img: "images/r4-file-menu.png", w: 100%, left: 46%)
+#step(2, [Click *New Directory* #mk(1).], img: "images/r4-wizard-1.png", w: 100%, left: 46%)
+#step(3, [Click *New Project* #mk(1).], img: "images/r4-wizard-2.png", w: 100%, left: 46%)
+#step(4, [In *Directory name* #mk(1), type *shop*. Click *Create Project* #mk(2). RStudio opens the folder *shop*.], img: "images/r4-wizard-3.png", w: 100%, left: 46%)
+#step(5, [Click *File* #mk(1), *New File* #mk(2), then *R Script* #mk(3). An empty script opens at the top left.], img: "images/r4-new-script.png", w: 100%, left: 46%)
+#step(6, [Look at the four panes: the *Script* #mk(1) (your lines), the *Console* #mk(2) (R answers), the *Environment* #mk(3) (your tables), the *Files* #mk(4) (the folder *shop*).], img: "images/r4-panes.png", w: 100%, left: 46%)
+```
+
+#pagebreak(weak: true)
+
+## Task 2 · Get the file and read it
+
+Type these four lines in the script. **The first line is long: copy it from
+the page of Lab 4, section 4.3** (the copy button of the code), then paste
+it in the script.
+
+```{=typst}
+#rcode(
+  "download.file(\"https://mohanadhamed.github.io/courses/courses/big-data/week-04/files/online_retail_2010.csv\", \"online_retail_2010.csv\")",
+  "sales <- read.csv(\"online_retail_2010.csv\")",
+  "nrow(sales)",
+  "head(sales)",
+)
+#explain(
+  ("download.file(\"https://…\", \"online_retail_2010.csv\")", [Copy the file from this address into the project, with this name. Text goes in quotes.]),
+  ("sales <- read.csv(\"online_retail_2010.csv\")", [Read the CSV file into a table; the arrow #raw("<-") keeps it as *sales*.]),
+  ("nrow(sales)", [Count the rows. #raw("[1]") marks the first value of the answer.]),
+  ("head(sales)", [Show the first 6 rows of the table.]),
+)
+#step(1, [Cursor on the line *download.file*. Click *Run* #mk(2). The Console says *downloaded 1.8 MB*; the file is in *Files* #mk(3).], img: "images/r4-download.png", w: 100%, left: 46%)
+#step(2, [Cursor on the line #raw("sales <- read.csv") #mk(1). *Run* #mk(2). The Environment shows *sales: 21019 obs. of 8 variables* #mk(3): 21,019 rows, 8 columns.], img: "images/r4-read.png", w: 100%, left: 46%)
+#step(3, [*Run* the lines *nrow(sales)* and *head(sales)*. The Console #mk(1): *[1] 21019*, then the first 6 rows.], img: "images/r4-look.png", w: 100%, left: 46%)
+```
+
+#pagebreak(weak: true)
+
+## Task 3 · The returns, then save
+
+A negative **Quantity** is a **return**. Type two more lines under the
+others.
+
+```{=typst}
+#rcode(
+  "returns <- subset(sales, Quantity < 0)",
+  "nrow(returns)",
+)
+#explain(
+  ("returns <- subset(sales, Quantity < 0)", [From *sales*, keep the rows with a quantity below 0; keep them as *returns*.]),
+  ("nrow(returns)", [Count the returns.]),
+)
+#step(1, [*Run* the two lines #mk(1). The Environment: *returns: 514 obs.* #mk(2). The Console: *[1] 514* #mk(3), the same answer as BigQuery in Lab 2.], img: "images/r4-subset.png", w: 100%, left: 46%)
+#step(2, [Click *File*, then *Save*. In *File name* #mk(1), type *lab4*. Click *Save* #mk(2).], img: "images/r4-save.png", w: 100%, left: 46%)
+#step(3, [The tab of the script #mk(1) and *Files* #mk(2) show *lab4.R*: your script, ready to run again.], img: "images/r4-saved.png", w: 100%, left: 46%)
+```
+
+## Show your teacher
+
+```{=typst}
+#block(breakable: false)[
+  #set par(spacing: 0.9em, justify: false)
+  #tick #h(4pt) The project *shop*, with *lab4.R* in Files. \
+  #tick #h(4pt) *sales* (21019 obs.) and *returns* (514 obs.) in the Environment. \
+  #tick #h(4pt) Your score at the bottom of the page of Lab 4 (the R Lab). \
+  #v(4pt)
+  *Raise your hand:* your teacher looks at your screen.
+]
+#v(8pt)
+#tip[*Finished early?* The sales of one country. Type and run:
+  #rcode(
+  "germany <- subset(sales, Country == \"Germany\")",
+  "View(germany)",
+)
+  #explain(
+    ("subset(sales, Country == \"Germany\")", [Two equal signs #raw("==") compare: keep the rows of Germany. Text in quotes, with a capital G.]),
+    ("View(germany)", [Open the table in a tab, like a spreadsheet: *333* rows.]),
+  )
+]
+```

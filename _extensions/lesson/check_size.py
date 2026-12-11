@@ -1049,7 +1049,7 @@ def code_explain_warnings(page_body, sheet_body, rel):
                            % (rel, len(rows), len(lines)))
     if has_code and not re.search(r"^::: *\{\.code-explain\}", page_body, re.M):
         out.append("%s: the page shows code but explains none of it ({.code-explain} outside the app box)" % rel)
-    if sheet_body is not None and re.search(r"\b(sql|rcode)\[", sheet_body) and "explain(" not in sheet_body:
+    if sheet_body is not None and re.search(r"\b(sql|rcode)[\[(]", sheet_body) and "explain(" not in sheet_body:
         out.append("%s: the worksheet has code to type without an explain(...) table under it" % (rel[:-4] + "-sheet.qmd"))
     return out
 

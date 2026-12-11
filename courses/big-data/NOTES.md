@@ -219,6 +219,38 @@ the drop-down filter shows the same rows without typing. The real numbers
 of the sample: revenue £403,621; Germany 333 rows, £8,537; November the
 best month; the United Kingdom most of the revenue.
 
+## The R Lab (Lab 4, 2026-12-11)
+
+The first lab of C3 is in R. RStudio was asked for on the lab computers,
+but it is not sure, so every R lab works in both cases (the teacher's
+plan of 2026-12-11):
+
+- **The worksheet is for the real RStudio** (Windows): the steps, the
+  menus and the code of RStudio Desktop, with no package in Lab 4 (base R:
+  `download.file`, `read.csv`, `nrow`, `head`, `subset`; dplyr from Lab 5).
+- **The R Lab** (`week-04/sims/r-lab.html`, `rlab.js`, `rlab.css`) is a
+  simulator drawn after RStudio Desktop on Windows: the four panes, File ›
+  New Project (the wizard), File › New File › R Script, Run and Ctrl +
+  Enter, File › Save (lab4.R), the Environment, Files and View. It takes
+  **the same code as RStudio**, in the same order, and remembers the work
+  in the browser. Without RStudio, the class does the worksheet on it.
+- **A small R engine** (`week-04/sims/r-engine.js`) runs the R of the lab
+  with the answers and the messages of R 4.6 (checked against real R): the
+  arrow, `$`, comparisons, `&`, `|`, `subset` (with its warning for one
+  `=`), `head`, `tail`, `summary`, `View` and a few more; a function of a
+  later lab or a package says so in a grey note. Labs 6–7 (charts, a
+  model) need more: test **webR** (R in the browser) before them.
+- **The data:** the same sample as Labs 2–3 (1 row in every 25, 21,019
+  rows), downloaded with `download.file` from
+  `week-04/files/online_retail_2010.csv` on the course site, so RStudio
+  and the R Lab give the same answers (514 returns, 333 rows of Germany).
+- **The screens of the worksheet** are the R Lab (`?shot=<name>`,
+  `tools/bq_sim_shots.sh`, `r4-*`). The teacher checks them against the
+  real RStudio once it is installed.
+- **The prep video** is made as in Labs 1–3: the Arabic script, the
+  teacher's voice, and pictures of the R Lab (not a live recording on a
+  Mac: its keys and menus differ from Windows).
+
 ## The prep video (since 2026-11-21)
 
 The course is blended: the coordinator's lectures, this lab, and offline

@@ -1,0 +1,211 @@
+---
+title: "R and RStudio: Reading a Big File"
+description: "The first lab in R: make a project in RStudio, get the file of the online shop, read it into a table, and ask it a question with subset. The big picture first, then step by step together, in RStudio or on the R Lab of this page."
+lesson: 4
+ilos: [C3]
+# The lab model for business students (courses/big-data/NOTES.md): the big
+# picture first (the teacher, 5–10 minutes, a one-click simulator), then the
+# steps screen by screen, then "Do it". The worksheet is done in the real
+# RStudio of the lab computers; without RStudio, the R Lab of this page (a
+# simulator of RStudio with a small R engine) takes the same code, in the
+# same order, with the same answers. No package in Lab 4: base R only.
+lab: true
+lab-app: "RStudio on the lab computer, or the R Lab (a simulator, on this page)"
+format: lesson-html
+---
+
+## Before the lab: the video
+
+::: {.prep-video}
+Watch it **before the lab**: the ideas of today, then what you do in the
+lab. In Arabic, with the words of the lab in English.
+
+{{< watch file="videos/lab4-intro.mp4" captions="videos/lab4-intro.vtt" poster="videos/lab4-intro.png" script="videos/lab4-intro-script.txt" title="Lab 4 before the lab: R and RStudio" length="8:19" lang="ar" >}}
+:::
+
+## Today in the lab
+
+::: {.lab-plan}
+1. **The big picture**: three clicks.
+2. **Step by step:** RStudio and the worksheet, or the **R Lab** (4.5).
+3. **Your score** at the bottom.
+:::
+
+![Today: RStudio, your table and your first answer.](images/r4-subset.png){width=60%}
+
+## Key terms
+
+{{< glossary r-language rstudio rstudio-project r-script data-frame assign-arrow >}}
+
+## 4.1 The big picture: get, read, ask
+
+### On the simulator
+
+- **Get** the file.
+- **Read** it into a table, a **data frame**.
+- **Ask** it a question.
+
+::: {.sim-part}
+{{< sim file="sims/big-picture.html" poster="sims/big-picture.png" title="Lab 4 in three clicks: get, read, ask" height="900" >}}
+:::
+
+## 4.2 RStudio: a project and a script
+
+### The idea
+
+- **RStudio** has four panes: **Script**, **Console**, **Environment**,
+  **Files**.
+- A **project** is the folder of the work. **Run** (**Ctrl + Enter**) runs
+  a line.
+
+### Task 1, screen by screen
+
+:::: {.word-part data-app="RStudio (or the R Lab, 4.5)"}
+::: {.screens}
+![[1]{.step-n} **File** [2]{.step-n} **New Project…**](images/r4-file-menu.png)
+
+![[1]{.step-n} **New Directory**.](images/r4-wizard-1.png)
+
+![[1]{.step-n} **New Project**.](images/r4-wizard-2.png)
+
+![[1]{.step-n} **Directory name**: **shop**. [2]{.step-n} **Create Project**.](images/r4-wizard-3.png)
+
+![[1]{.step-n} **File** [2]{.step-n} **New File** [3]{.step-n} **R Script**.](images/r4-new-script.png)
+
+![The four panes: [1]{.step-n} Script, [2]{.step-n} Console, [3]{.step-n} Environment, [4]{.step-n} Files.](images/r4-panes.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 1 · The panes"}
+Choose the right answer.
+
+::: {.match extra="In the Files pane|In the script, under the line"}
+You run a line of your script. Where does R write the answer?
+:   In the Console, under the line
+
+    Why: the script keeps your lines; the Console runs them and shows each answer under its line.
+:::
+:::
+
+## 4.3 Get the file and read it
+
+### The idea
+
+- **download.file** gets the file; **read.csv** makes a **data frame**.
+- The arrow **<-** keeps it as **sales**: 21,019 rows, 8 columns.
+
+### The code, line by line
+
+```r
+download.file("https://mohanadhamed.github.io/courses/courses/big-data/week-04/files/online_retail_2010.csv", "online_retail_2010.csv")
+sales <- read.csv("online_retail_2010.csv")
+nrow(sales)
+head(sales)
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `download.file("https://…", "online_retail_2010.csv")` | Copy the file (address, then name) into the project. |
+| `sales <- read.csv("online_retail_2010.csv")` | Read it into a table, kept as **sales**. |
+| `nrow(sales)` | Count the rows: `[1] 21019`. |
+| `head(sales)` | Show the first 6 rows. |
+:::
+
+::: {.sim-part}
+{{< sim file="sims/read-steps.html" poster="sims/read-steps.png" title="Code Steps: download.file, read.csv, nrow, head" height="640" >}}
+:::
+
+### Task 2, screen by screen
+
+:::: {.word-part data-app="RStudio (or the R Lab, 4.5)"}
+::: {.screens}
+![[1]{.step-n} The cursor on line 2. [2]{.step-n} **Run**. [3]{.step-n} The file in **Files**.](images/r4-download.png)
+
+![[1]{.step-n} Line 3. [2]{.step-n} **Run**. [3]{.step-n} **sales** in the Environment: 21019 obs. of 8 variables.](images/r4-read.png)
+
+![[1]{.step-n} **nrow** and **head**: the answers in the Console.](images/r4-look.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 2 · The arrow"}
+Choose the right answer.
+
+::: {.match extra="R prints 21,019 rows|R saves the CSV file again"}
+You run sales <- read.csv("online_retail_2010.csv"). Nothing appears in the Console. What happened?
+:   R keeps the table as sales, in the Environment
+
+    Why: with the arrow, R keeps the answer under a name and prints nothing; nrow(sales) or head(sales) shows it.
+:::
+:::
+
+## 4.4 Ask a question: subset
+
+### The idea
+
+- A negative **Quantity** is a **return**.
+- **subset** keeps the rows where the condition is TRUE, like **WHERE**.
+
+### The code, line by line
+
+```r
+returns <- subset(sales, Quantity < 0)
+nrow(returns)
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `returns <- subset(sales, Quantity < 0)` | Keep the rows below 0, as **returns**. |
+| `nrow(returns)` | Count them: `[1] 514`. |
+:::
+
+::: {.sim-part}
+{{< sim file="sims/subset-steps.html" poster="sims/subset-steps.png" title="Code Steps: subset and nrow" height="640" >}}
+:::
+
+### Task 3, screen by screen
+
+:::: {.word-part data-app="RStudio (or the R Lab, 4.5)"}
+::: {.screens}
+![[1]{.step-n} The two lines; **Run** each. [2]{.step-n} **returns**: 514 obs. [3]{.step-n} `[1] 514`.](images/r4-subset.png)
+
+![[1]{.step-n} **File, Save**: the name **lab4**. [2]{.step-n} **Save**.](images/r4-save.png)
+
+![[1]{.step-n} The tab: **lab4.R**. [2]{.step-n} **lab4.R** in Files.](images/r4-saved.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 3 · Capital letters"}
+Choose the right answer.
+
+::: {.match extra="514|A number with a decimal point"}
+A student types nrow(Returns), with a capital R. What does R answer?
+:   Error: object 'Returns' not found
+
+    Why: R sees Returns and returns as two different names; the table is returns, with a small r.
+:::
+:::
+
+## 4.5 Do it: RStudio or the R Lab
+
+The worksheet in RStudio, or here: the same code.
+
+**The R Lab** ([full page](sims/r-lab.html){target="_blank" rel="noopener"})
+
+::: {.sim-part}
+{{< sim file="sims/r-lab.html" poster="sims/r-lab.png" title="R Lab 4: a project, a file, a question" height="1150" >}}
+:::
+
+## Summary {.summary}
+
+- RStudio has four panes: the script, the Console, the Environment and the Files.
+- A project is the folder of the work, so R finds its files by their names.
+- read.csv reads a CSV file into a data frame, and the arrow <- keeps it under a name.
+- nrow counts the rows, and head shows the first six.
+- subset keeps the rows where a condition is true: 514 returns, as in Lab 2.
+- R sees capital and small letters as different, so a red message often means a name written another way.
+
+::: {.lab-score}
+Your score in this lab appears here: open the page in a browser.
+:::

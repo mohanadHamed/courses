@@ -1,8 +1,10 @@
 #!/bin/sh
-# The screens of the Big Data worksheets (Labs 2 and 3): each one is a
+# The screens of the Big Data worksheets (Labs 2-4): each one is a
 # simulator of the page itself (<sim>.html?shot=<name>), with its orange
-# numbers, taken with headless Chrome. The worksheet is done on these
-# simulators (no Google account), so its pictures match them exactly.
+# numbers, taken with headless Chrome. Labs 2-3 are done on these
+# simulators (no Google account), so their pictures match them exactly.
+# Lab 4 is done in RStudio or, without it, on the R Lab, a simulator drawn
+# after RStudio Desktop on Windows: its screens show both.
 #
 #   python3 -m http.server 8765 --bind 127.0.0.1 &     # from the project root (or BASE=<url of _site>)
 #   sh tools/bq_sim_shots.sh                           # every screen
@@ -20,6 +22,10 @@ bq3-open:week-03/bq-lab3:open:470 bq3-where:week-03/bq-lab3:where:600
 dash-add:week-03/dash-lab:add:470 dash-menu:week-03/dash-lab:menu:380 dash-score:week-03/dash-lab:score:470
 dash-series:week-03/dash-lab:series:600 dash-bar:week-03/dash-lab:bar:760 dash-control:week-03/dash-lab:control:520
 dash-filter:week-03/dash-lab:filter:760 dash-view:week-03/dash-lab:view:760
+r4-file-menu:week-04/r-lab:file-menu:430 r4-wizard-1:week-04/r-lab:wizard-1:700 r4-wizard-2:week-04/r-lab:wizard-2:700
+r4-wizard-3:week-04/r-lab:wizard-3:700 r4-new-script:week-04/r-lab:new-script:430 r4-panes:week-04/r-lab:panes:700
+r4-download:week-04/r-lab:download:700 r4-read:week-04/r-lab:read:700 r4-look:week-04/r-lab:look:700
+r4-subset:week-04/r-lab:subset:700 r4-save:week-04/r-lab:save:700 r4-saved:week-04/r-lab:saved:700 r4-view:week-04/r-lab:view:700
 "
 PROFILE=$(mktemp -d)
 for s in $SHOTS; do

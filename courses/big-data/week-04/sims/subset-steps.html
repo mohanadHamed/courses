@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Code Steps: subset and nrow</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    .cs-wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+    .cs-wrap > div { min-width: 0; }
+    .cs-wrap > div:last-child { overflow-x: auto; }
+    @media (max-width: 700px) { .cs-wrap { grid-template-columns: 1fr; } }
+    .cs-code { background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 6px 0; font-size: 0.86rem; overflow-x: auto; }
+    .cs-line { display: flex; gap: 10px; padding: 3px 10px; cursor: pointer; white-space: pre; }
+    .cs-line:hover { background: #eef2f6; }
+    .cs-line.on { background: #ffe8cc; box-shadow: inset 4px 0 0 #d9480f; font-weight: 700; }
+    .cs-n { color: #9aa0a6; min-width: 1.2em; text-align: right; }
+    .cs-line code { font-family: Consolas, Menlo, monospace; background: none; color: #3c4043; padding: 0; }
+    .cs-title { font-weight: 800; color: var(--sim-accent); margin: 10px 0 4px; font-size: 1.02rem; }
+    .cs-text { font-size: 0.95rem; line-height: 1.5; }
+    .cs-text code { background: #fff3e6; color: #a3360b; padding: 0 4px; border-radius: 4px; }
+    .cs-table { border-collapse: collapse; font-size: 0.84rem; margin-top: 4px; }
+    .cs-table th, .cs-table td { border: 1px solid #dee2e6; padding: 3px 9px; text-align: left; white-space: nowrap; }
+    .cs-table th { background: #f1f3f5; }
+    .cs-table .mk { outline: 2px solid #d9480f; outline-offset: -2px; font-weight: 700; }
+    .cs-rows { font-size: 0.8rem; color: #666; margin-top: 3px; }
+    .cs-nav { display: flex; gap: 8px; margin: 10px 0 0; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Code Steps: subset and nrow</h1>
+  <p class="hint">The code of Task 3, on <b>7 rows</b> of the shop file. Inside a line, R works from the inside out: the condition, then subset, then the arrow.</p>
+  <div class="cs-wrap">
+    <div>
+      <div class="cs-code" id="code"></div>
+      <div class="cs-title" id="title"></div>
+      <div class="cs-text" id="text"></div>
+      <div class="cs-nav"><button id="back" type="button" class="ghost">◀ Back</button><button id="next" type="button">Next step ▶</button></div>
+    </div>
+    <div>
+      <b>What R has after this step</b>
+      <table class="cs-table" id="table"></table>
+      <div class="cs-rows" id="rows"></div>
+    </div>
+  </div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script>
+(() => {
+  // 7 real rows of online_retail_2010.csv (row names: the number of the row in this small table).
+  const H = ["", "Invoice", "Description", "Quantity", "Price", "Country"];
+  const R = [["1", "489434", "CHRISTMAS GLASS BALL", "12", "6.95", "United Kingdom"], ["2", "C489459", "BLUE SWEETHEART BRACELET", "-3", "4.25", "United Kingdom"],
+    ["3", "489548", "RED SPOTTY PAPER CUPS", "25", "0.65", "United Kingdom"], ["4", "C489518", "CHRISTMAS GLASS BALL", "-1", "7.95", "United Kingdom"],
+    ["5", "489437", "FELTCRAFT DOLL EMILY", "6", "2.95", "United Kingdom"], ["6", "C491166", "EIGHT PIECE DINOSAUR SET", "-4", "1.25", "France"],
+    ["7", "489436", "METAL SIGN", "12", "2.10", "United Kingdom"]];
+  const T = (r) => (Number(r[3]) < 0 ? "TRUE" : "FALSE");
+  const neg = R.filter((r) => Number(r[3]) < 0);
+  window.CODE_STEPS = {
+    lines: ["returns <- subset(sales, Quantity < 0)", "nrow(returns)"],
+    steps: [
+      { lines: [0], title: "sales: the table to start from",
+        text: "Inside the brackets of <code>subset</code>, first the table: <b>sales</b>. Here: 7 rows of it.",
+        head: H, rows: R },
+      { lines: [0], title: "Quantity < 0: TRUE or FALSE",
+        text: "Then a comma and the <b>condition</b>: <code>Quantity &lt; 0</code>, the quantity is less than zero. R tests it on every row: <b>TRUE</b> (yes) or <b>FALSE</b> (no). A negative quantity is a <b>return</b>.",
+        head: H.concat(["Quantity < 0"]), rows: R.map((r) => r.concat([T(r)])), mark: 6 },
+      { lines: [0], title: "subset: keep the TRUE rows",
+        text: "<code>subset</code> keeps only the rows where the condition is <b>TRUE</b>: 3 rows. Look at the row names on the left: 2, 4, 6. R keeps the numbers of the rows of sales.",
+        head: H, rows: neg },
+      { lines: [0], title: "<-: keep them as returns",
+        text: "The arrow keeps the answer under a new name: <b>returns</b>. The Environment shows it: returns, 3 obs. The table <b>sales</b> does not change.",
+        head: H, rows: neg, mark: 0 },
+      { lines: [1], title: "nrow(returns): count them",
+        text: "<code>nrow(returns)</code>: <code>[1] 3</code> here. In the lab: <code>[1] 514</code>, the same answer as the WHERE of BigQuery in Lab 2.",
+        head: ["The Console"], rows: [["> nrow(returns)"], ["[1] 3"]] },
+    ],
+    done: "All the lines are explained: subset keeps the rows where the condition is TRUE, the arrow keeps them as returns, nrow counts them. In the lab: 514 returns.",
+  };
+})();
+</script>
+<script src="../../../../shared/sims/code-steps.js"></script>
+</body>
+</html>

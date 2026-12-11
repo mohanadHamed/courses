@@ -1,0 +1,168 @@
+/* R Lab: the look of RStudio Desktop on Windows (the "Modern" light theme): a title bar,
+   the menus, the toolbar and the four panes (Source, Console, Environment, Files), for
+   Big Data Lab 4. The orange numbers of the worksheet screens (?shot=…) are at the end. */
+.sim { max-width: 1040px; }
+.rs { position: relative; border: 1px solid #a7b1bb; border-radius: 8px; overflow: hidden; background: #e1e6ea; color: #1f2328;
+  font-family: "Segoe UI", "Lucida Grande", Arial, sans-serif; font-size: 13px; line-height: 1.35; }
+.rs button { font: inherit; box-shadow: none; transform: none; color: inherit; }
+.rs .rs-win { display: flex; align-items: center; background: #fff; padding: 4px 0 4px 10px; font-size: 12px; color: #444; }
+.rs .rs-win .ic { width: 14px; height: 14px; border-radius: 50%; background: #75aadb; color: #fff; font: 700 9px/14px Arial, sans-serif; text-align: center; margin-right: 8px; }
+.rs .rs-win .t { flex: 1; }
+.rs .rs-win .b { width: 40px; text-align: center; color: #333; }
+.rs .rs-menu { display: flex; flex-wrap: wrap; background: #fff; border-bottom: 1px solid #d6dbe0; padding: 0 4px; }
+.rs .rs-menu button { background: none; border: 0; padding: 3px 8px; cursor: pointer; border-radius: 3px; }
+.rs .rs-menu button:hover, .rs .rs-menu button.on { background: #dfe6ee; }
+.rs .rs-tool { display: flex; align-items: center; gap: 6px; background: #f6f8fa; border-bottom: 1px solid #d6dbe0; padding: 4px 8px; }
+.rs .rs-tool .i { display: inline-grid; place-items: center; width: 22px; height: 20px; border-radius: 3px; cursor: pointer; background: none; border: 0; color: #555; font-weight: 700; }
+.rs .rs-tool .i:hover { background: #e3e8ee; }
+.rs .rs-tool .plus { display: inline-flex; align-items: center; gap: 2px; width: auto; padding: 0 3px; color: #555; font-size: 9px; white-space: nowrap; }
+.rs .rs-tool .sep { width: 1px; height: 16px; background: #c9d0d7; margin: 0 2px; }
+.rs .rs-tool .go { border: 1px solid #c9d0d7; border-radius: 3px; background: #fff; color: #8a939c; padding: 1px 8px; font-size: 12px; }
+.rs .rs-tool .grow { flex: 1; }
+.rs .rs-tool .proj { display: flex; align-items: center; gap: 5px; font-size: 12px; color: #333; white-space: nowrap; }
+.rs .rs-tool .proj i { display: inline-block; width: 13px; height: 13px; border-radius: 3px; background: #75aadb; color: #fff; font: 700 8px/13px Arial, sans-serif; text-align: center; font-style: normal; }
+.rs .rs-grid { display: grid; grid-template-columns: minmax(0, 56fr) minmax(0, 44fr); gap: 6px; padding: 6px; height: 600px; }
+.rs .rs-col { display: grid; gap: 6px; min-height: 0; }
+.rs .rs-col.l2 { grid-template-rows: minmax(0, 52fr) minmax(0, 48fr); }
+.rs .rs-col.l1 { grid-template-rows: minmax(0, 1fr); }
+.rs .rs-col.r { grid-template-rows: minmax(0, 42fr) minmax(0, 58fr); }
+.rs .rs-pane { position: relative; display: flex; flex-direction: column; background: #fff; border: 1px solid #c4ccd4; border-radius: 4px; min-height: 0; overflow: hidden; }
+.rs .rs-tabs { display: flex; align-items: flex-end; gap: 1px; background: #e8edf1; border-bottom: 1px solid #c4ccd4; padding: 3px 4px 0; min-height: 27px; overflow: hidden; }
+.rs .rs-tab { border: 1px solid transparent; border-bottom: 0; border-radius: 4px 4px 0 0; padding: 3px 10px; background: none; color: #555; white-space: nowrap; cursor: pointer; font-size: 12.5px; }
+.rs .rs-tab.on { background: #fff; border-color: #c4ccd4; color: #111; margin-bottom: -1px; }
+.rs .rs-tab .x { color: #888; margin-left: 6px; font-size: 11px; }
+.rs .rs-tab .dot { color: #c0392b; }
+.rs .rs-tab .fi { display: inline-block; width: 11px; height: 13px; margin-right: 5px; vertical-align: -2px; border-radius: 2px; background: #75aadb; color: #fff; font: 700 7px/13px Arial, sans-serif; text-align: center; }
+.rs .rs-tab .fi.grid { background: #fff; border: 1px solid #7a8a99; background-image: linear-gradient(#7a8a99 1px, transparent 1px), linear-gradient(90deg, #7a8a99 1px, transparent 1px); background-size: 5px 4px; }
+.rs .rs-bar { display: flex; align-items: center; gap: 8px; background: #fff; border-bottom: 1px solid #e1e6ea; padding: 3px 6px; font-size: 12px; color: #444; min-height: 26px; flex-wrap: wrap; }
+.rs .rs-bar .grow { flex: 1; }
+.rs .rs-bar .lnk { background: none; border: 0; padding: 1px 6px; border-radius: 3px; cursor: pointer; color: #333; white-space: nowrap; }
+.rs .rs-bar .lnk:hover { background: #e9eef3; }
+.rs .rs-bar .muted { color: #8a939c; white-space: nowrap; }
+.rs .rs-run { background: none; border: 1px solid transparent; padding: 1px 7px; border-radius: 3px; cursor: pointer; font-weight: 600; white-space: nowrap; }
+.rs .rs-run:hover { background: #e9eef3; border-color: #c9d0d7; }
+.rs .rs-run b { color: #2e8b3e; }
+.rs .rs-sv { display: inline-block; width: 13px; height: 13px; border: 2px solid #5b6b7b; border-radius: 2px; vertical-align: -2px; position: relative; }
+.rs .rs-sv::after { content: ""; position: absolute; left: 2px; right: 2px; top: 0; height: 4px; background: #5b6b7b; }
+/* The editor: line numbers, coloured code under a clear textarea. */
+.rs .rs-ed { position: relative; flex: 1; display: flex; min-height: 0; background: #fff; }
+.rs .rs-gut { width: 34px; flex: none; background: #f5f7f9; border-right: 1px solid #e6eaee; color: #9aa3ab; text-align: right; padding: 4px 6px 0 0; font: 13px/19px Consolas, "Lucida Console", Menlo, monospace; overflow: hidden; white-space: pre; }
+.rs .rs-code { position: relative; flex: 1; min-width: 0; }
+.rs .rs-hl, .rs .rs-ta { position: absolute; inset: 0; margin: 0; padding: 4px 6px; font: 13px/19px Consolas, "Lucida Console", Menlo, monospace; white-space: pre; overflow: auto; tab-size: 2; border: 0; }
+.rs .rs-hl { color: #000; pointer-events: none; overflow: hidden; }
+.rs .rs-ta { background: transparent; color: transparent; caret-color: #000; resize: none; outline: none; }
+.rs .rs-ta::selection { background: rgba(120, 170, 220, 0.35); color: transparent; }
+.rs .rs-hl .s { color: #036a07; } .rs .rs-hl .n { color: #0000cd; } .rs .rs-hl .c { color: #4c886b; font-style: italic; } .rs .rs-hl .o { color: #687687; } .rs .rs-hl .k { color: #0000ff; }
+.rs .rs-hl .cur { background: #f3f7fb; display: inline-block; min-width: 100%; }
+.rs .rs-empty { color: #8a939c; padding: 16px; }
+/* Console */
+.rs .rs-cbar { font-size: 12px; color: #555; padding: 2px 8px; border-bottom: 1px solid #eef1f4; display: flex; gap: 6px; align-items: center; }
+.rs .rs-cbar .rv { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: #75aadb; color: #fff; font: 700 8px/12px Arial, sans-serif; text-align: center; }
+.rs .rs-out { flex: 1; overflow: auto; padding: 4px 8px; font: 13px/17px Consolas, "Lucida Console", Menlo, monospace; white-space: pre; color: #000; }
+.rs .rs-out .in { color: #0000ff; }
+.rs .rs-out .err { color: #c5060b; }
+.rs .rs-out .warn { color: #c5060b; }
+.rs .rs-out .note { color: #6b6b6b; font-family: "Segoe UI", Arial, sans-serif; font-style: italic; white-space: pre-wrap; display: block; margin: 2px 0; padding-left: 6px; border-left: 3px solid #d9480f; }
+.rs .rs-out .bn { color: #333; }
+.rs .rs-prompt { display: flex; align-items: baseline; font: 13px/17px Consolas, "Lucida Console", Menlo, monospace; padding: 0 8px 4px; color: #0000ff; }
+.rs .rs-prompt input { flex: 1; border: 0; outline: none; font: inherit; color: #0000ff; padding: 0 0 0 6px; background: transparent; min-width: 0; }
+/* Environment and Files */
+.rs .rs-list { flex: 1; overflow: auto; }
+.rs .rs-sec { background: #f1f4f7; color: #333; font-weight: 700; padding: 2px 8px; font-size: 12px; border-bottom: 1px solid #e3e8ed; }
+.rs .rs-row { display: grid; grid-template-columns: 18px minmax(70px, auto) 1fr 18px; align-items: center; gap: 6px; padding: 3px 8px; border-bottom: 1px solid #f0f2f4; font-size: 12.5px; cursor: default; }
+.rs .rs-row.df { cursor: pointer; } .rs .rs-row.df:hover { background: #eef4fb; }
+.rs .rs-row .bl { width: 11px; height: 11px; border-radius: 50%; background: #3c7cc4; }
+.rs .rs-row .val { color: #555; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rs .rs-row .gi { width: 14px; height: 12px; border: 1px solid #7a8a99; background-image: linear-gradient(#7a8a99 1px, transparent 1px), linear-gradient(90deg, #7a8a99 1px, transparent 1px); background-size: 7px 4px; }
+.rs .rs-nothing { color: #8a939c; text-align: center; padding: 26px 8px; }
+.rs .rs-crumb { font-size: 12px; padding: 3px 8px; border-bottom: 1px solid #eef1f4; color: #2a6db0; }
+.rs .rs-crumb span { color: #555; }
+table.rs-ft { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+table.rs-ft th { text-align: left; font-weight: 600; color: #555; border-bottom: 1px solid #dfe4e9; padding: 3px 8px; background: #fafbfc; }
+table.rs-ft td { padding: 3px 8px; border-bottom: 1px solid #f0f2f4; white-space: nowrap; }
+table.rs-ft td.nm { color: #2a6db0; }
+.rs .ficon { display: inline-block; width: 10px; height: 12px; border: 1px solid #8796a5; border-radius: 1px; margin-right: 6px; vertical-align: -2px; background: #fff; }
+.rs .ficon.r { background: #75aadb; border-color: #4f86bd; }
+.rs .ficon.p { background: #a9c7e6; border-color: #4f86bd; }
+.rs .ficon.d { width: 13px; height: 10px; background: #f0c75e; border-color: #c99a1d; border-radius: 2px; }
+/* The data viewer: View(sales) */
+.rs .rs-dv { flex: 1; overflow: auto; }
+table.rs-dt { border-collapse: collapse; font-size: 12px; }
+table.rs-dt th { position: sticky; top: 0; background: #f1f4f7; border: 1px solid #dfe4e9; padding: 2px 8px; text-align: left; font-weight: 600; white-space: nowrap; }
+table.rs-dt td { border: 1px solid #eef1f4; padding: 2px 8px; white-space: nowrap; }
+table.rs-dt td.num { text-align: right; } table.rs-dt td.rn { color: #8a939c; text-align: right; }
+table.rs-dt td.na { color: #9aa3ab; font-style: italic; }
+.rs .rs-dfoot { font-size: 12px; color: #555; padding: 3px 8px; border-top: 1px solid #e1e6ea; }
+/* Menus and dialogs */
+.rs .rs-dd { position: absolute; z-index: 6; background: #fff; border: 1px solid #b9c2cb; box-shadow: 0 4px 14px rgba(0,0,0,.22); padding: 4px 0; min-width: 230px; }
+.rs .rs-dd button { display: flex; width: 100%; justify-content: space-between; gap: 22px; background: none; border: 0; text-align: left; padding: 4px 18px 4px 24px; cursor: pointer; white-space: nowrap; }
+.rs .rs-dd button:hover, .rs .rs-dd button.on { background: #dce8f6; }
+.rs .rs-dd button kbd { font: inherit; color: #777; }
+.rs .rs-dd hr { border: 0; border-top: 1px solid #e1e6ea; margin: 4px 0; }
+.rs .rs-dim { position: absolute; inset: 0; z-index: 8; background: rgba(40, 48, 56, 0.35); display: grid; place-items: center; padding: 10px; }
+.rs .rs-dlg { background: #fff; border: 1px solid #9aa5b0; border-radius: 6px; width: min(560px, 100%); box-shadow: 0 10px 30px rgba(0,0,0,.3); overflow: hidden; }
+.rs .rs-dlg h4 { margin: 0; padding: 7px 12px; font-size: 13px; font-weight: 600; background: #f3f5f7; border-bottom: 1px solid #dfe4e9; display: flex; justify-content: space-between; }
+.rs .rs-dlg .bd { padding: 12px 16px; }
+.rs .rs-dlg .big { font-size: 18px; color: #333; margin: 0 0 10px; }
+.rs .rs-opt { display: grid; grid-template-columns: 38px 1fr 14px; align-items: center; gap: 10px; width: 100%; text-align: left; background: #fff; border: 1px solid #dfe4e9; border-radius: 4px; padding: 8px 10px; margin: 6px 0; cursor: pointer; position: relative; }
+.rs .rs-opt:hover { background: #eef4fb; border-color: #9fc0e3; }
+.rs .rs-opt b { display: block; font-size: 14px; color: #1f2328; }
+.rs .rs-opt small { color: #666; }
+.rs .rs-opt .pic { width: 34px; height: 30px; border-radius: 4px; background: #a9c7e6; position: relative; }
+.rs .rs-opt .pic::after { content: "R"; position: absolute; right: 3px; bottom: 2px; width: 14px; height: 14px; border-radius: 50%; background: #2a6db0; color: #fff; font: 700 9px/14px Arial; text-align: center; }
+.rs .rs-opt .pic.dir { background: #f0c75e; } .rs .rs-opt .pic.git { background: #f08c4a; }
+.rs .rs-opt .ar { color: #7a8a99; font-size: 16px; }
+.rs .rs-fld { display: block; margin: 8px 0; }
+.rs .rs-fld > span { display: block; font-size: 12.5px; color: #333; margin-bottom: 3px; }
+.rs .rs-fld input { width: 100%; font: inherit; padding: 4px 7px; border: 1px solid #9aa5b0; border-radius: 3px; }
+.rs .rs-fld input:disabled { background: #f3f5f7; color: #555; }
+.rs .rs-fld .row2 { display: flex; gap: 6px; }
+.rs .rs-chk { display: flex; gap: 6px; align-items: center; margin: 6px 0; color: #444; }
+.rs .ft { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 16px; border-top: 1px solid #e6eaee; background: #fafbfc; }
+.rs .ft .r { display: flex; gap: 8px; }
+.rs .btn { background: #fff; border: 1px solid #9aa5b0; border-radius: 3px; padding: 4px 14px; cursor: pointer; }
+.rs .btn:hover { background: #eef4fb; }
+.rs .btn.pr { background: #2a6db0; border-color: #2a6db0; color: #fff; font-weight: 600; }
+.rs .btn.pr:hover { background: #245e98; }
+.rs .rs-err { color: #c5060b; font-size: 12.5px; margin-top: 6px; }
+.rs .win-dlg { width: min(600px, 100%); }
+.rs .win-dlg .path { font-size: 12.5px; color: #333; background: #f3f5f7; border: 1px solid #dfe4e9; border-radius: 3px; padding: 4px 8px; margin-bottom: 8px; }
+.rs .win-dlg .grid2 { display: grid; grid-template-columns: 110px 1fr; gap: 6px 8px; align-items: center; margin-top: 10px; }
+.rs .win-dlg .grid2 span { font-size: 12.5px; color: #333; }
+.rs .win-dlg .grid2 input, .rs .win-dlg .grid2 select { font: inherit; padding: 4px 7px; border: 1px solid #9aa5b0; border-radius: 3px; width: 100%; }
+/* The R Lab helps (not in RStudio): Type for me, Try a change. */
+.rs .rs-help { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 4px 6px; background: #fff8f3; border-bottom: 1px dashed #d9480f; font-size: 12px; }
+.rs .rs-help > span { color: #a3360b; font-weight: 700; }
+.rs .rs-help button, .r-try button { border: 1px solid #d9480f; color: #a3360b; background: #fff; border-radius: 12px; padding: 1px 9px; cursor: pointer; font-size: 12px; }
+.rs .rs-help button:hover, .r-try button:hover { background: #ffe8cc; }
+.r-try { margin: 8px 0 4px; border: 1px dashed #d9480f; border-radius: 6px; padding: 4px 10px; background: #fff8f3; }
+.r-try summary { cursor: pointer; font-weight: 700; color: #a3360b; padding: 3px 0; }
+.r-try .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 6px; }
+.r-try button.tried { background: #ffe8cc; }
+/* Small screens: one pane under the other. */
+@media (max-width: 700px) {
+  .rs .rs-grid { grid-template-columns: 1fr; height: auto; }
+  .rs .rs-col.l2, .rs .rs-col.l1, .rs .rs-col.r { grid-template-rows: none; }
+  .rs .rs-pane { height: 300px; }
+  .rs .rs-menu button:nth-child(n+5) { display: none; }
+  .rs .rs-tool .go, .rs .rs-tool .opt { display: none; }
+}
+/* The orange numbers of the worksheet screens. */
+.rs .rs-mkhost { position: relative; outline: 3px solid #d9480f; outline-offset: 1px; border-radius: 3px; }
+.rs .rs-mk { position: absolute; top: -11px; right: -11px; width: 24px; height: 24px; border-radius: 50%; background: #d9480f; color: #fff; font: 700 14px/24px Arial, sans-serif; text-align: center; z-index: 9; box-shadow: 0 0 0 2px #fff; font-style: normal; }
+body.shot .sim > h1, body.shot .sim > .hint, body.shot .jobs, body.shot .row, body.shot .message, body.shot .r-try, body.shot .rs-help { display: none; }
+body.shot { background: #fff; }
+/* The steps under the simulator: a short title, then its details (as in the BigQuery Lab). */
+.jobs .b-task { display: inline-block; font-size: 0.72rem; font-weight: 800; color: #fff; background: #c92a2a; border-radius: 10px; padding: 0 7px; margin-right: 3px; vertical-align: 1px; }
+.jobs .b-detail { display: block; color: #495057; font-size: 0.86rem; line-height: 1.45; margin: 2px 0 6px; }
+.jobs .b-detail code { font-size: 0.82rem; background: #f1f3f5; padding: 0 3px; border-radius: 3px; }
+.jobs li.ok .b-detail { color: #868e96; }
+.jobs .b-show { margin: 0 0 8px; }
+.jobs .b-show summary { cursor: pointer; color: #1a73e8; font-weight: 700; font-size: 0.85rem; display: inline-block; }
+.jobs .b-show summary::before { content: "📷 "; }
+.jobs .b-show img { display: block; max-width: 100%; border: 1px solid #ced4da; border-radius: 6px; margin: 6px 0; }
+.rs .rs-pane[hidden] { display: none; }
+.rs .rs-mkwide { outline-offset: -3px; }
+.rs .rs-mkwide > .rs-mk { top: 4px; right: 8px; }
+.rs .rs-hl .cur.rs-mkhost { outline-offset: -2px; }
+.rs .rs-run.rs-mkhost { margin-right: 10px; }

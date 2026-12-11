@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Code Steps: download.file, read.csv, nrow, head</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    .cs-wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+    .cs-wrap > div { min-width: 0; }
+    .cs-wrap > div:last-child { overflow-x: auto; }
+    @media (max-width: 700px) { .cs-wrap { grid-template-columns: 1fr; } }
+    .cs-code { background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 6px 0; font-size: 0.86rem; overflow-x: auto; }
+    .cs-line { display: flex; gap: 10px; padding: 3px 10px; cursor: pointer; white-space: pre; }
+    .cs-line:hover { background: #eef2f6; }
+    .cs-line.on { background: #ffe8cc; box-shadow: inset 4px 0 0 #d9480f; font-weight: 700; }
+    .cs-n { color: #9aa0a6; min-width: 1.2em; text-align: right; }
+    .cs-line code { font-family: Consolas, Menlo, monospace; background: none; color: #3c4043; padding: 0; }
+    .cs-title { font-weight: 800; color: var(--sim-accent); margin: 10px 0 4px; font-size: 1.02rem; }
+    .cs-text { font-size: 0.95rem; line-height: 1.5; }
+    .cs-text code { background: #fff3e6; color: #a3360b; padding: 0 4px; border-radius: 4px; }
+    .cs-table { border-collapse: collapse; font-size: 0.84rem; margin-top: 4px; }
+    .cs-table th, .cs-table td { border: 1px solid #dee2e6; padding: 3px 9px; text-align: left; white-space: nowrap; }
+    .cs-table th { background: #f1f3f5; }
+    .cs-table .mk { outline: 2px solid #d9480f; outline-offset: -2px; font-weight: 700; }
+    .cs-rows { font-size: 0.8rem; color: #666; margin-top: 3px; }
+    .cs-nav { display: flex; gap: 8px; margin: 10px 0 0; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Code Steps: download.file, read.csv, nrow, head</h1>
+  <p class="hint">The code of Task 2, on <b>7 rows</b> of the shop file. R runs one line after the other; in a line with <b>&lt;-</b>, the right side first.</p>
+  <div class="cs-wrap">
+    <div>
+      <div class="cs-code" id="code"></div>
+      <div class="cs-title" id="title"></div>
+      <div class="cs-text" id="text"></div>
+      <div class="cs-nav"><button id="back" type="button" class="ghost">◀ Back</button><button id="next" type="button">Next step ▶</button></div>
+    </div>
+    <div>
+      <b>What R has after this step</b>
+      <table class="cs-table" id="table"></table>
+      <div class="cs-rows" id="rows"></div>
+    </div>
+  </div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script>
+(() => {
+  // 7 real rows of online_retail_2010.csv (row names: the number of the row in this small table).
+  const H = ["", "Invoice", "Description", "Quantity", "Price", "Country"];
+  const R = [["1", "489434", "CHRISTMAS GLASS BALL", "12", "6.95", "United Kingdom"], ["2", "C489459", "BLUE SWEETHEART BRACELET", "-3", "4.25", "United Kingdom"],
+    ["3", "489548", "RED SPOTTY PAPER CUPS", "25", "0.65", "United Kingdom"], ["4", "C489518", "CHRISTMAS GLASS BALL", "-1", "7.95", "United Kingdom"],
+    ["5", "489437", "FELTCRAFT DOLL EMILY", "6", "2.95", "United Kingdom"], ["6", "C491166", "EIGHT PIECE DINOSAUR SET", "-4", "1.25", "France"],
+    ["7", "489436", "METAL SIGN", "12", "2.10", "United Kingdom"]];
+  window.CODE_STEPS = {
+    lines: ["download.file(\"https://…/online_retail_2010.csv\", \"online_retail_2010.csv\")", "sales <- read.csv(\"online_retail_2010.csv\")", "nrow(sales)", "head(sales)"],
+    steps: [
+      { lines: [0], title: "download.file: get the file",
+        text: "<code>download.file</code> copies a file from the Internet into your project folder. Inside the brackets: the <b>address</b> of the file, a comma, then its <b>name</b> in your folder. Both are text, so both go between quotes <code>\"…\"</code>. Look at <b>Files</b>: the file is there.",
+        head: ["Files in the folder shop", "Size"], rows: [["online_retail_2010.csv", "1.8 MB"], ["shop.Rproj", "205 B"]] },
+      { lines: [1], title: "read.csv: read the file",
+        text: "R runs the right side first. <code>read.csv</code> reads the CSV file and makes a <b>data frame</b>: a table in R. The first line of the file (the header) gives the names of the columns. Here: 7 rows; in the lab: 21,019.",
+        head: H, rows: R },
+      { lines: [1], title: "<-: keep it as sales",
+        text: "The arrow <code>&lt;-</code> (a less-than sign and a minus) keeps the table under a name: <b>sales</b>. Now it is in the <b>Environment</b>: sales, 7 obs. of 5 variables (rows and columns). Nothing is printed in the Console.",
+        head: H, rows: R, mark: 0 },
+      { lines: [2], title: "nrow: count the rows",
+        text: "<code>nrow(sales)</code>: the number of rows. The Console writes <code>[1] 7</code>: <b>[1]</b> means the first value of the answer. In the lab: <code>[1] 21019</code>.",
+        head: ["The Console"], rows: [["> nrow(sales)"], ["[1] 7"]] },
+      { lines: [3], title: "head: the first 6 rows",
+        text: "<code>head(sales)</code> shows the first 6 rows: a quick look, not 21,019 rows. <code>head(sales, 10)</code> shows 10.",
+        head: H, rows: R.slice(0, 6) },
+    ],
+    done: "All the lines are explained: download.file (get), read.csv and <- (read and keep), nrow and head (look). In the lab the same lines read 21,019 rows.",
+  };
+})();
+</script>
+<script src="../../../../shared/sims/code-steps.js"></script>
+</body>
+</html>

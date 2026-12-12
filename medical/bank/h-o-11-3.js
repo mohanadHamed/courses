@@ -110,8 +110,8 @@ s: "معرفة التوزيع التالي = تحيز اختيار ← إخفا�
 {
 q: "A trial of a treatment for early-onset FGR reports a hazard ratio for perinatal death of 0.70 (95% CI 0.55–0.89). How is this best interpreted?",
 qa: "تذكر تجربة لعلاج تقييد النمو الجنيني باكر البدء نسبة خطورة (hazard ratio) للوفاة حول الولادة 0.70 (95% CI 0.55–0.89). كيف يُفسَّر ذلك أفضل تفسير؟",
-o: ["Treatment reduces perinatal death by 70%", "About a 30% lower event rate at any time", "The result is not significant because the CI is wide", "30% of treated babies died", "Treatment delays death by 30% of the follow-up time"],
-oa: ["العلاج يخفض الوفيات حول الولادة بنسبة 70%", "معدل أحداث أقل بنحو 30% في أي وقت", "النتيجة غير مهمة لأن فاصل الثقة واسع", "30% من الأطفال المعالجين ماتوا", "العلاج يؤخر الوفاة بنسبة 30% من مدة المتابعة"],
+o: ["Treatment reduces perinatal death by 70%", "About a 30% lower event rate at any time", "The result is not significant", "30% of treated babies died", "Treatment delays death by 30% of the follow-up time"],
+oa: ["العلاج يخفض الوفيات حول الولادة بنسبة 70%", "معدل أحداث أقل بنحو 30% في أي وقت", "النتيجة غير مهمة", "30% من الأطفال المعالجين ماتوا", "العلاج يؤخر الوفاة بنسبة 30% من مدة المتابعة"],
 a: 1,
 r: ["A hazard ratio of 0.70 means a 30% reduction, not 70%.", "Right: a hazard ratio compares the instantaneous event rate over time between groups (from survival analysis). 0.70 means about a 30% lower rate in the treated group at any point. The CI excludes 1, so it is statistically significant.", "The interval does not cross 1, so it is significant.", "The hazard ratio is a relative measure, not an absolute proportion.", "A hazard ratio does not describe the time gained."],
 ra: ["نسبة الخطورة 0.70 تعني خفضاً بنسبة 30% لا 70%.", "صحيح: نسبة الخطورة تقارن معدل الحدث اللحظي عبر الزمن بين المجموعتين (من تحليل البقاء)، و0.70 تعني معدلاً أقل بنحو 30% في المجموعة المعالجة في أي وقت. والفترة لا تشمل 1 فهي دالة إحصائياً.", "الفترة لا تعبر 1 فالنتيجة دالة.", "نسبة الخطورة مقياس نسبي لا نسبة مطلقة.", "نسبة الخطورة لا تصف الوقت المكتسب."],

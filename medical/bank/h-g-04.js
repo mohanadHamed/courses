@@ -2,8 +2,8 @@ MEDBANK.add("h-g-04", [
 {
 q: "A woman takes ulipristal acetate (UPA) 30 mg 60 hours after unprotected sex. She wants to start the combined pill. According to FSRH guidance, when should she start it?",
 qa: "تتناول امرأة يوليبريستال أسيتات (UPA) 30 ملغ بعد 60 ساعة من جماع دون وقاية. تريد البدء بحبوب منع الحمل المركبة. وفق إرشادات FSRH، متى يجب أن تبدأها؟",
-o: ["Immediately, on the same day as the UPA", "5 days after UPA, with condoms or abstinence until it is effective", "At her next period only", "After a negative pregnancy test 3 days later", "Only after a further 3 weeks of abstinence, because UPA permanently reduces the efficacy of hormonal contraception"],
-oa: ["فوراً، في يوم UPA نفسه", "بعد 5 أيام من UPA، مع الواقي أو الامتناع حتى يصبح فعالاً", "في دورتها القادمة فقط", "بعد اختبار حمل سلبي بعد 3 أيام", "فقط بعد 3 أسابيع إضافية من الامتناع لأن UPA يقلل فعالية موانع الحمل الهرمونية بشكل دائم"],
+o: ["Immediately, on the same day as the UPA", "5 days after UPA, with condoms or abstinence until it is effective", "At her next period only", "After a negative pregnancy test 3 days later", "Only after a further 3 weeks of abstinence"],
+oa: ["فوراً، في يوم UPA نفسه", "بعد 5 أيام من UPA، مع الواقي أو الامتناع حتى يصبح فعالاً", "في دورتها القادمة فقط", "بعد اختبار حمل سلبي بعد 3 أيام", "فقط بعد 3 أسابيع إضافية من الامتناع"],
 a: 1,
 r: ["Progestogen taken within 5 days of UPA can reduce its ability to delay ovulation.", "Right: wait 5 days after UPA before starting hormonal contraception, then use condoms or abstain for 7 days for a CHC (9 days for Qlaira, 2 days for POP). Take a pregnancy test 21 days after the last UPSI.", "Unnecessary delay; quick-starting after 5 days is recommended.", "A test at 3 days is too early to detect pregnancy from this episode.", "Not true."],
 ra: ["البروجستوجين خلال 5 أيام من UPA قد يقلل قدرته على تأخير الإباضة.", "صحيح: تنتظر 5 أيام بعد UPA قبل بدء وسيلة هرمونية، ثم تستخدم الواقي أو تمتنع 7 أيام للحبوب المركبة (9 لـQlaira، ويومان لحبوب البروجستيرون). ويُجرى اختبار حمل بعد 21 يوماً من آخر جماع غير محمي.", "تأخير غير ضروري؛ يوصى بالبدء السريع بعد 5 أيام.", "اختبار بعد 3 أيام مبكر جداً لكشف حمل من هذه المرة.", "غير صحيح."],
@@ -134,8 +134,8 @@ s: "الأردن: الإنهاء مسموح فقط لحماية حياة الأ�
 {
 q: "A woman starts a desogestrel progestogen-only pill on day 10 of her cycle (quick start). She has had no unprotected sex since her last period. What advice is correct?",
 qa: "تبدأ امرأة حبوب البروجستوجين وحده (ديسوجيستريل) في اليوم 10 من دورتها (البدء السريع). لم يكن لديها جماع دون وقاية منذ آخر دورة. أي نصيحة صحيحة؟",
-o: ["She is protected immediately", "Use condoms or abstain for 2 days", "Use condoms for 7 days", "Use condoms for 9 days", "Start only on day 1 of her next period, because quick starting a POP is not permitted"],
-oa: ["هي محمية فوراً", "الواقي أو الامتناع لمدة يومين", "الواقي لمدة 7 أيام", "الواقي لمدة 9 أيام", "البدء فقط في اليوم 1 من دورتها القادمة لأن البدء السريع لحبة البروجستوجين غير مسموح"],
+o: ["She is protected immediately", "Use condoms or abstain for 2 days", "Use condoms for 7 days", "Use condoms for 9 days", "Start only on day 1 of her next period"],
+oa: ["هي محمية فوراً", "الواقي أو الامتناع لمدة يومين", "الواقي لمدة 7 أيام", "الواقي لمدة 9 أيام", "البدء فقط في اليوم 1 من دورتها القادمة"],
 a: 1,
 r: ["Only if started on days 1–5 of the cycle.", "Right: the POP needs 2 days (48 hours) to thicken cervical mucus; extra precautions for 2 days after a quick start.", "Applies to the combined pill, implant and injection.", "Applies to Qlaira (estradiol valerate/dienogest).", "Quick starting is recommended when pregnancy can be reasonably excluded."],
 ra: ["فقط إذا بدأت في الأيام 1–5 من الدورة.", "صحيح: تحتاج حبوب البروجستيرون يومين (48 ساعة) لتكثيف مخاط العنق، فالاحتياطات الإضافية يومان بعد البدء السريع.", "ينطبق على الحبوب المركبة والغرسة والحقنة.", "ينطبق على Qlaira.", "يوصى بالبدء السريع عند استبعاد الحمل بشكل معقول."],

@@ -74,8 +74,8 @@ s: "سرطان ثدي سابق + ضمور مهبلي معند → ناقشي ا�
 {
 q: "A 42-year-old has a total hysterectomy and bilateral salpingo-oophorectomy for severe endometriosis with residual deep disease on the rectovaginal septum. Which HRT is most appropriate?",
 qa: "امرأة عمرها 42 عاماً أُجري لها استئصال رحم كامل مع استئصال البوقين والمبيضين في الجانبين لانتباذ بطاني رحمي شديد مع مرض عميق متبقٍ على الحاجز المستقيمي المهبلي. أي علاج هرموني بديل هو الأنسب؟",
-o: ["No HRT until age 51, because any oestrogen will reactivate residual endometriosis", "Combined HRT or tibolone rather than oestrogen alone", "Oestrogen-only HRT, as she has no uterus", "Testosterone alone", "Vaginal oestrogen only"],
-oa: ["لا HRT حتى 51 لأن أي إستروجين سينشط الانتباذ المتبقي", "HRT مركب أو tibolone بدلاً من الإستروجين وحده", "HRT بالإستروجين وحده لأنه لا رحم لديها", "التستوستيرون وحده", "الإستروجين المهبلي فقط"],
+o: ["No HRT until age 51", "Combined HRT or tibolone rather than oestrogen alone", "Oestrogen-only HRT", "Testosterone alone", "Vaginal oestrogen only"],
+oa: ["لا HRT حتى 51", "HRT مركب أو tibolone بدلاً من الإستروجين وحده", "HRT بالإستروجين وحده", "التستوستيرون وحده", "الإستروجين المهبلي فقط"],
 a: 1,
 r: ["Untreated surgical menopause at 42 risks osteoporosis and cardiovascular disease and severe symptoms.", "Right: after BSO for endometriosis, HRT is recommended until the average age of menopause; continuous combined HRT or tibolone is preferred over oestrogen alone (especially with residual disease) to reduce the risk of reactivation and malignant transformation of endometriotic deposits.", "Oestrogen alone may stimulate residual endometriosis.", "Not sufficient to treat oestrogen deficiency.", "Does not address systemic deficiency."],
 ra: ["سن اليأس الجراحي غير المعالج في 42 يعرض لهشاشة العظام وأمراض القلب وأعراض شديدة.", "صحيح: بعد استئصال المبيضين للبطانة المهاجرة يوصى بـHRT حتى متوسط عمر اليأس، ويُفضل المركب المستمر أو التيبولون على الإستروجين وحده (خاصة مع مرض متبقٍ) لتقليل خطر إعادة تنشيط البؤر وتحولها الخبيث.", "قد يحفز الإستروجين وحده البطانة المتبقية.", "غير كافٍ لعلاج نقص الإستروجين.", "لا يعالج النقص الجهازي."],

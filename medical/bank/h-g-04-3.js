@@ -26,8 +26,8 @@ s: "حبوب الدروسبيرينون وحده: نافذة 24 ساعة؛ بع�
 {
 q: "A 23-year-old with an etonogestrel implant fitted 5 months ago has frequent, prolonged bleeding. STI tests and cervical screening are normal, and she is not pregnant. She has no contraindication to oestrogen. What does FSRH suggest?",
 qa: "امرأة عمرها 23 عاماً لديها غرسة إيتونوجيستريل أُدخلت قبل 5 أشهر تعاني من نزف متكرر ومطوّل. فحوص الأمراض المنقولة جنسياً ومسحة عنق الرحم طبيعية، وهي غير حامل. لا موانع لديها للإستروجين. ماذا تقترح FSRH؟",
-o: ["Remove the implant, as the bleeding pattern will not change", "A combined pill for up to 3 months, alongside it", "Tranexamic acid for 6 months", "A second implant in the other arm", "Norethisterone 5 mg three times daily for 6 months"],
-oa: ["انزعي الغرسة لأن نمط النزف لن يتغير", "حبة مركبة حتى 3 أشهر إلى جانبها", "tranexamic acid لمدة 6 أشهر", "غرسة ثانية في الذراع الأخرى", "norethisterone 5 ملغ ثلاث مرات يومياً لمدة 6 أشهر"],
+o: ["Remove the implant", "A combined pill for up to 3 months, alongside it", "Tranexamic acid for 6 months", "A second implant in the other arm", "Norethisterone 5 mg three times daily for 6 months"],
+oa: ["انزعي الغرسة", "حبة مركبة حتى 3 أشهر إلى جانبها", "tranexamic acid لمدة 6 أشهر", "غرسة ثانية في الذراع الأخرى", "norethisterone 5 ملغ ثلاث مرات يومياً لمدة 6 أشهر"],
 a: 1,
 r: ["The pattern can change, and treatment may help her keep the method.", "Right: FSRH suggests that a combined oral contraceptive (continuous or cyclical, off-label) for up to 3 months can be used alongside the implant for problematic bleeding, if there are no contraindications. Mefenamic acid for 5 days is another short-term option.", "Tranexamic acid is not first line for implant bleeding.", "A second implant is not recommended.", "High-dose norethisterone for 6 months is not recommended."],
 ra: ["قد يتغير النمط، والعلاج قد يساعدها على الاحتفاظ بالوسيلة.", "صحيح: تقترح FSRH حبوباً مركبة (مستمرة أو دورية، خارج الترخيص) حتى 3 أشهر مع الغرسة للنزف المزعج إن لم توجد موانع، وحمض الميفيناميك 5 أيام خيار قصير آخر.", "حمض الترانيكساميك ليس خطاً أول لنزف الغرسة.", "غرسة ثانية غير موصى بها.", "النوريثيستيرون بجرعة عالية 6 أشهر غير موصى به."],

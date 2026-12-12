@@ -62,8 +62,8 @@ s: "التهاب مهبل جرثومي ناكس → ميترونيدازول 7 �
 {
 q: "A woman has a frothy yellow-green discharge and vulval itching. NAAT confirms Trichomonas vaginalis. Which regimen does BASHH (2021) recommend?",
 qa: "امرأة لديها إفرازات رغوية صفراء مخضرة وحكة فرجية. يؤكد NAAT المشعرة المهبلية. أي نظام توصي به BASHH (2021)؟",
-o: ["Metronidazole 2 g single dose, which is now the preferred first-line regimen for women", "Metronidazole 400–500 mg twice daily for 7 days; treat partners", "Clotrimazole pessary for 6 nights", "Doxycycline 100 mg twice daily for 7 days", "Tinidazole cream"],
-oa: ["metronidazole 2 غ جرعة واحدة، وهو الآن النظام الأول المفضل للنساء", "metronidazole 400–500 ملغ مرتين يومياً لمدة 7 أيام؛ وعلاج الشركاء", "تحميلة clotrimazole لست ليالٍ", "doxycycline 100 ملغ مرتين يومياً لمدة 7 أيام", "كريم tinidazole"],
+o: ["Metronidazole 2 g single dose", "Metronidazole 400–500 mg twice daily for 7 days; treat partners", "Clotrimazole pessary for 6 nights", "Doxycycline 100 mg twice daily for 7 days", "Tinidazole cream"],
+oa: ["metronidazole 2 غ جرعة واحدة", "metronidazole 400–500 ملغ مرتين يومياً لمدة 7 أيام؛ وعلاج الشركاء", "تحميلة clotrimazole لست ليالٍ", "doxycycline 100 ملغ مرتين يومياً لمدة 7 أيام", "كريم tinidazole"],
 a: 1,
 r: ["The 7-day regimen is now preferred (higher cure rates in women).", "Right: BASHH 2021: metronidazole 400–500 mg twice daily for 7 days; current partners should be treated simultaneously and screened for STIs; test of cure is recommended if symptoms persist (or in pregnancy is considered).", "Antifungal; ineffective.", "Ineffective against trichomonas.", "Not a recommended regimen."],
 ra: ["يُفضل الآن نظام 7 أيام (شفاء أعلى لدى النساء).", "صحيح: حسب BASHH 2021 ميترونيدازول 400–500 ملغ مرتين يومياً 7 أيام، ويُعالج الشركاء الحاليون في الوقت نفسه ويُفحصون، ويوصى باختبار الشفاء إذا استمرت الأعراض.", "مضاد فطري غير فعال.", "غير فعال ضد المشعرات.", "ليس نظاماً موصى به."],
@@ -146,8 +146,8 @@ s: "ختان من النوع الثالث في الحمل → فك التخيي�
 {
 q: "A 19-year-old has her first episode of painful genital ulcers. HSV-2 PCR is positive. She is not pregnant. Which statement is most accurate?",
 qa: "فتاة عمرها 19 عاماً لديها أول نوبة من تقرحات تناسلية مؤلمة. اختبار PCR لـ HSV-2 إيجابي. هي غير حامل. أي عبارة هي الأدق؟",
-o: ["Treatment is not needed, as the episode will resolve within days", "Oral aciclovir for 5 days, started within 5 days of onset", "Topical aciclovir is more effective than oral", "Partners should all receive aciclovir prophylaxis", "Suppressive therapy must be started immediately after the first episode, whatever its severity"],
-oa: ["لا حاجة للعلاج لأن النوبة ستزول خلال أيام", "aciclovir فموي لمدة 5 أيام يبدأ خلال 5 أيام من البدء", "aciclovir الموضعي أكثر فعالية من الفموي", "يجب أن يتلقى كل الشركاء وقاية بـ aciclovir", "يجب بدء العلاج الكابت فوراً بعد النوبة الأولى أياً كانت شدتها"],
+o: ["Treatment is not needed", "Oral aciclovir for 5 days, started within 5 days of onset", "Topical aciclovir is more effective than oral", "Partners should all receive aciclovir prophylaxis", "Suppressive therapy must be started immediately after the first episode, whatever its severity"],
+oa: ["لا حاجة للعلاج", "aciclovir فموي لمدة 5 أيام يبدأ خلال 5 أيام من البدء", "aciclovir الموضعي أكثر فعالية من الفموي", "يجب أن يتلقى كل الشركاء وقاية بـ aciclovir", "يجب بدء العلاج الكابت فوراً بعد النوبة الأولى أياً كانت شدتها"],
 a: 1,
 r: ["Antivirals reduce severity and duration of first episodes.", "Right: BASHH: oral antivirals (aciclovir, valaciclovir or famciclovir) for 5 days, started within 5 days of onset or while new lesions are forming; give analgesia, saline bathing, and consider catheterisation for urinary retention. Counsel about recurrence and transmission.", "Topical treatment is of limited benefit.", "Partner prophylaxis is not recommended.", "Suppression is considered with frequent recurrences (e.g. ≥6 a year)."],
 ra: ["تقلل مضادات الفيروسات شدة النوبة الأولى ومدتها.", "صحيح: حسب BASHH مضادات فيروسية فموية (أسيكلوفير، فالاسيكلوفير، فامسيكلوفير) 5 أيام تبدأ خلال 5 أيام من البدء أو أثناء تشكل آفات جديدة، مع التسكين والاستحمام الملحي، والقثطرة عند احتباس البول. وتُستشار حول النكس والانتقال.", "العلاج الموضعي محدود الفائدة.", "لا يوصى بوقاية الشريك.", "يُدرس الكبت مع النكس المتكرر (مثل ≥6 مرات سنوياً)."],

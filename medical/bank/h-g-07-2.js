@@ -134,8 +134,8 @@ s: "إفراز قيحي + pH مرتفع + عدلات وخلايا جانب قا�
 {
 q: "An asymptomatic woman has a positive chlamydia NAAT on a routine screen. According to BASHH, how far back should partner notification extend?",
 qa: "امرأة بلا أعراض لديها اختبار NAAT إيجابي للكلاميديا في فحص روتيني. وفق BASHH، إلى أي مدى زمني للخلف يجب أن يمتد إبلاغ الشركاء؟",
-o: ["4 weeks before the test", "6 months before the test (or the last partner if longer ago)", "2 weeks before the positive test", "12 months before the test", "Her current partner only"],
-oa: ["4 أسابيع قبل الاختبار", "6 أشهر قبل الاختبار (أو آخر شريك إن كان قبل ذلك)", "أسبوعان قبل الاختبار الإيجابي", "12 شهراً قبل الاختبار", "شريكها الحالي فقط"],
+o: ["4 weeks before the test", "6 months before the test (or the last partner if longer ago)", "2 weeks before the positive test", "12 months before the test", "Partners in the last 3 months"],
+oa: ["4 أسابيع قبل الاختبار", "6 أشهر قبل الاختبار (أو آخر شريك إن كان قبل ذلك)", "أسبوعان قبل الاختبار الإيجابي", "12 شهراً قبل الاختبار", "الشركاء في آخر 3 أشهر"],
 a: 1,
 r: ["A 4-week look-back applies to men with urethral symptoms, counted from symptom onset.", "Right: for asymptomatic index patients and all women, BASHH recommends notifying all sexual partners in the 6 months before the positive test, or the most recent partner if the last contact was earlier. For men with symptomatic urethral infection, the look-back period is 4 weeks before symptom onset.", "Two weeks is too short.", "Twelve months is not the recommended period.", "Notifying only the current partner would miss earlier contacts."],
 ra: ["فترة الرجوع 4 أسابيع للرجال ذوي الأعراض الإحليلية، محسوبة من بدء الأعراض.", "صحيح: للمريضات الحاملات دون أعراض ولكل النساء توصي BASHH بإبلاغ كل الشركاء في الأشهر الستة قبل الاختبار الإيجابي، أو آخر شريك إن كان الاتصال الأخير أقدم. وللرجال ذوي العدوى الإحليلية العرضية فترة الرجوع 4 أسابيع قبل بدء الأعراض.", "أسبوعان قصيران جداً.", "اثنا عشر شهراً ليست الفترة الموصى بها.", "إبلاغ الشريك الحالي فقط يغفل الاتصالات الأقدم."],

@@ -38,8 +38,8 @@ s: "تلوين p16 الكتلي → E7 يعطل Rb فيتراكم p16."
 {
 q: "A parent asks which HPV types the 9-valent vaccine used in the UK programme protects against. Which answer is correct?",
 qa: "يسأل أحد الوالدين عن أنماط HPV التي يحمي منها اللقاح التساعي المستخدم في البرنامج البريطاني. أي إجابة صحيحة؟",
-o: ["Types 16 and 18 only", "Types 6, 11, 16, 18, 31, 33, 45, 52 and 58", "Types 16, 18, 31 and 33", "Types 6 and 11 only", "Hepatitis B and HPV 16"],
-oa: ["النمطان 16 و18 فقط", "الأنماط 6 و11 و16 و18 و31 و33 و45 و52 و58", "الأنماط 16 و18 و31 و33", "النمطان 6 و11 فقط", "التهاب الكبد B وHPV 16"],
+o: ["Types 16, 18, 31 and 45", "Types 6, 11, 16, 18, 31, 33, 45, 52 and 58", "Types 16, 18, 31 and 33", "Types 6, 11, 16 and 18", "Hepatitis B and HPV 16"],
+oa: ["الأنماط 16 و18 و31 و45", "الأنماط 6 و11 و16 و18 و31 و33 و45 و52 و58", "الأنماط 16 و18 و31 و33", "الأنماط 6 و11 و16 و18", "التهاب الكبد B وHPV 16"],
 a: 1,
 r: ["Types 16 and 18 cause about 70% of cervical cancers, not all; the 9-valent vaccine covers more types.", "Right: the 9-valent vaccine covers HPV 6 and 11 (about 90% of genital warts) and the high-risk types 16, 18, 31, 33, 45, 52 and 58, which together cause about 90% of cervical cancers. Because it does not cover every oncogenic type, vaccinated women still need cervical screening.", "It does not cover every type, and screening is still needed.", "It covers wart types and seven high-risk types.", "Hepatitis B is a different virus with a separate vaccine."],
 ra: ["النوعان 16 و18 يسببان نحو 70% من سرطانات العنق لا كلها، واللقاح التساعي يغطي أنواعاً أكثر.", "صحيح: يغطي اللقاح التساعي النوعين 6 و11 (نحو 90% من الثآليل التناسلية) والأنواع عالية الخطورة 16 و18 و31 و33 و45 و52 و58 التي تسبب معاً نحو 90% من سرطانات العنق. ولأنه لا يغطي كل الأنواع المسرطنة، تحتاج الملقحات إلى مسحة العنق.", "لا يغطي كل الأنواع، والمسحة ما زالت لازمة.", "يغطي أنواع الثآليل وسبعة أنواع عالية الخطورة.", "التهاب الكبد B فيروس مختلف بلقاح منفصل."],

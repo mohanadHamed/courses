@@ -110,8 +110,8 @@ s: "سرطان ثدي وحفظ الخصوبة → تحريض بدء عشوائي
 {
 q: "A 30-year-old is having her first IVF cycle and has three good-quality blastocysts. According to HFEA and NICE guidance, how many embryos should be transferred?",
 qa: "امرأة عمرها 30 عاماً في أول دورة أطفال أنابيب لديها ثلاث كيسات أريمية (blastocysts) جيدة النوعية. وفق إرشادات HFEA وNICE، كم جنيناً يجب نقله؟",
-o: ["Two, to maximise the live birth rate", "One (elective single embryo transfer), freezing the others", "Three, as she is under 35", "Two, if she accepts the risk of twins", "Freeze all embryos and transfer later"],
-oa: ["اثنان، لتعظيم معدل الولادة الحية", "واحد (نقل جنين واحد اختياري)، وتجميد الباقي", "ثلاثة، لأنها دون 35", "اثنان، إن قبلت خطر التوائم", "تجميد كل الأجنة والنقل لاحقاً"],
+o: ["Two, to maximise the live birth rate", "One (elective single embryo transfer), freezing the others", "Three, as she is under 35", "Two, if she accepts the risk of twins", "Freeze the embryos; transfer in a later cycle"],
+oa: ["اثنان، لتعظيم معدل الولادة الحية", "واحد (نقل جنين واحد اختياري)، وتجميد الباقي", "ثلاثة، لأنها دون 35", "اثنان، إن قبلت خطر التوائم", "تجميد الأجنة؛ والنقل في دورة لاحقة"],
 a: 1,
 r: ["Double transfer increases twins with little gain in cumulative live birth.", "Right: NICE: women under 37 in their first full cycle should have single embryo transfer; multiple pregnancy is the main ART-related risk to mothers and babies. Cumulative live birth with frozen transfers is similar.", "Never more than two in women under 40 (and three is not allowed in this age group).", "Patient preference does not override the recommendation in the first cycle.", "Freeze-all is used selectively (e.g. OHSS risk), not routinely."],
 ra: ["نقل جنينين يزيد التوائم مع مكسب ضئيل في الولادة الحية التراكمية.", "صحيح: حسب NICE تنقل النساء دون 37 سنة في الدورة الكاملة الأولى جنيناً واحداً، فالحمل المتعدد أكبر خطر للمساعدة الإنجابية على الأم والأطفال، والولادة الحية التراكمية مع النقل المجمد متقاربة.", "لا يزيد عن اثنين دون 40 سنة (ولا يُسمح بثلاثة لهذا العمر).", "تفضيل المريضة لا يغير التوصية في الدورة الأولى.", "يُستخدم تجميد الكل انتقائياً (كخطر فرط التنبيه) لا روتينياً."],

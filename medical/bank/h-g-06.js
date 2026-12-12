@@ -2,8 +2,8 @@ MEDBANK.add("h-g-06", [
 {
 q: "A 46-year-old has stress urinary incontinence confirmed clinically. She has not had any treatment. According to NICE NG123, what should be offered first?",
 qa: "امرأة عمرها 46 عاماً لديها سلس بول جهدي مؤكد سريرياً. لم تتلقَّ أي علاج. وفق NICE NG123، بماذا يجب البدء؟",
-o: ["Duloxetine 40 mg twice daily as first-line drug treatment for stress incontinence", "Supervised pelvic floor muscle training for at least 3 months", "Retropubic mid-urethral mesh sling", "Urodynamic studies before any treatment", "Bladder training for 6 weeks"],
-oa: ["duloxetine 40 ملغ مرتين يومياً علاجاً دوائياً أولاً لسلس الجهد", "تدريب عضلات قاع الحوض تحت الإشراف 3 أشهر على الأقل", "شريط شبكي خلف العانة منتصف الإحليل", "دراسات ديناميكية بولية قبل أي علاج", "تدريب المثانة لمدة 6 أسابيع"],
+o: ["Duloxetine 40 mg twice daily as first-line drug treatment for stress incontinence", "Supervised pelvic floor muscle training for at least 3 months", "Retropubic mid-urethral mesh sling", "Urodynamic studies before treatment", "Bladder training for 6 weeks"],
+oa: ["duloxetine 40 ملغ مرتين يومياً علاجاً دوائياً أولاً لسلس الجهد", "تدريب عضلات قاع الحوض تحت الإشراف 3 أشهر على الأقل", "شريط شبكي خلف العانة منتصف الإحليل", "دراسات ديناميكية بولية قبل العلاج", "تدريب المثانة لمدة 6 أسابيع"],
 a: 1,
 r: ["Not first-line; may be offered as second-line if surgery is not wanted.", "Right: supervised PFMT for at least 3 months is first-line for stress or mixed UI; continue if beneficial. Lifestyle advice (weight loss if BMI >30, caffeine reduction, fluid modification) is also offered.", "Surgery is considered only after conservative treatment has failed.", "Not needed before conservative treatment.", "Bladder training is for urgency or mixed UI, not first-line for stress UI."],
 ra: ["ليس خطاً أول، وقد يُعرض كخط ثانٍ لمن لا تريد الجراحة.", "صحيح: تدريب عضلات قاع الحوض تحت الإشراف 3 أشهر على الأقل خط أول للسلس الجهدي أو المختلط، ويستمر إن أفاد. ويُعرض أيضاً نصح نمط الحياة (خسارة الوزن مع مؤشر >30، تقليل الكافيين، تعديل السوائل).", "تُدرس الجراحة فقط بعد فشل العلاج المحافظ.", "غير لازمة قبل العلاج المحافظ.", "تدريب المثانة للإلحاح أو المختلط، لا خط أول للجهدي."],
@@ -26,8 +26,8 @@ s: "فرط نشاط المثانة لدى مسنة مع ضعف إدراكي → 
 {
 q: "A 60-year-old has refractory overactive bladder despite two anticholinergics and mirabegron. Urodynamics confirm detrusor overactivity. She is considering intravesical botulinum toxin A. What is the most important pre-treatment requirement?",
 qa: "امرأة عمرها 60 عاماً لديها فرط نشاط مثانة معند رغم دواءين مضادين للكولين والميرابيغرون. أكدت دراسة ديناميكية البول فرط نشاط العضلة الدافعة. تفكر في حقن ذيفان البوتولينوم A داخل المثانة. ما أهم شرط قبل العلاج؟",
-o: ["She must be under 65 years old", "She must be willing and able to perform clean intermittent self-catheterisation", "She must have had a hysterectomy", "She must stop all oral medication 6 months beforehand", "A negative urine cytology first"],
-oa: ["يجب أن تكون دون 65 عاماً", "يجب أن تكون راغبة وقادرة على القثطرة الذاتية النظيفة المتقطعة", "يجب أن تكون قد خضعت لاستئصال الرحم", "يجب أن توقف كل الأدوية الفموية قبل 6 أشهر", "خلويات بول سلبية أولاً"],
+o: ["She should be under 65 years old", "She must be willing and able to perform clean intermittent self-catheterisation", "She must have had a hysterectomy", "She must stop all oral medication 6 months beforehand", "A negative urine cytology first"],
+oa: ["ينبغي أن تكون دون 65 عاماً", "يجب أن تكون راغبة وقادرة على القثطرة الذاتية النظيفة المتقطعة", "يجب أن تكون قد خضعت لاستئصال الرحم", "يجب أن توقف كل الأدوية الفموية قبل 6 أشهر", "خلويات بول سلبية أولاً"],
 a: 1,
 r: ["No such age limit.", "Right: NICE: botulinum toxin A (100 units) can cause urinary retention requiring self-catheterisation, so women must be willing and able to do this and have access to support. Urinary tract infection is also common after treatment.", "Not relevant.", "Not required.", "Cytology is needed only if haematuria or suspicion of malignancy."],
 ra: ["لا حد عمري كهذا.", "صحيح: حسب NICE قد يسبب ذيفان البوتولينوم A (100 وحدة) احتباس البول الذي يحتاج القثطرة الذاتية، فيجب أن تكون المرأة راغبة وقادرة على ذلك مع توفر الدعم. والتهاب المسالك شائع أيضاً بعد العلاج.", "غير ذي صلة.", "غير لازم.", "يلزم فحص الخلايا فقط مع البيلة الدموية أو الشك بالخباثة."],

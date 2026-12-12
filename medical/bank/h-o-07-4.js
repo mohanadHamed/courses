@@ -1,7 +1,7 @@
 MEDBANK.add("h-o-07", [
 {
-q: "A woman at 29 weeks is in threatened preterm labour with intact membranes. She is apyrexial, with normal inflammatory markers and no signs of infection. A colleague proposes a 10-day course of erythromycin and co-amoxiclav 'to prolong the pregnancy'. What does the evidence show?",
-qa: "امرأة في الأسبوع 29 في مخاض باكر مهدد مع أغشية سليمة. هي بلا حرارة، ومؤشرات الالتهاب طبيعية، ولا علامات عدوى. يقترح زميل شوطاً لمدة 10 أيام من الإريثرومايسين والكو-أموكسيكلاف \"لإطالة الحمل\". ماذا يُظهر الدليل؟",
+q: "A woman at 29 weeks is in threatened preterm labour with intact membranes. She is apyrexial, with normal inflammatory markers and no signs of infection. What does the evidence show for a 10-day course of erythromycin and co-amoxiclav in this situation?",
+qa: "امرأة في الأسبوع 29 في مخاض باكر مهدد مع أغشية سليمة. هي بلا حرارة، ومؤشرات الالتهاب طبيعية، ولا علامات عدوى. ماذا يُظهر الدليل عن شوط لمدة 10 أيام من الإريثرومايسين والكو-أموكسيكلاف في هذه الحالة؟",
 o: ["It prolongs pregnancy by about a week and improves neonatal survival", "No benefit, and more cerebral palsy at 7 years", "It reduces necrotising enterocolitis", "It is recommended only if fetal fibronectin is positive, which marks subclinical infection", "Benefit only if given for longer"],
 oa: ["يطيل الحمل نحو أسبوع ويحسن بقيا الوليد", "لا فائدة، وشلل دماغي أكثر في عمر 7 سنوات", "يخفض التهاب الأمعاء والقولون الناخر", "يوصى به فقط إن كان الفيبرونكتين الجنيني إيجابياً لأنه يدل على عدوى تحت سريرية", "الفائدة فقط إن أُعطي لمدة أطول"],
 a: 1,
@@ -156,8 +156,8 @@ xa: "تنصح الكلية الملكية بعدم إعطاء المضادات �
 s: "تجربة C-STICH: لا فرق في خسارة الحمل بين الخيط وحيد الشعيرة والمجدول في الطوق العنقي."
 },
 {
-q: "At 31 weeks, a woman has threatened preterm labour with intact membranes. She has had corticosteroids and her contractions continue. A registrar suggests atosiban 'because it improves neonatal outcome at this gestation'. What did the APOSTEL 8 trial (atosiban vs placebo at 30–34 weeks) show?",
-qa: "في الأسبوع 31، لدى امرأة مخاض باكر مهدد مع أغشية سليمة. تلقت الكورتيكوستيرويدات والتقلصات مستمرة. يقترح طبيب مقيم الأتوسيبان \"لأنه يحسن نتائج المولود بهذا العمر الحملي\". ماذا أظهرت تجربة APOSTEL 8 (الأتوسيبان مقابل الدواء الوهمي في الأسابيع 30–34)؟",
+q: "At 31 weeks, a woman has threatened preterm labour with intact membranes. She has had corticosteroids and her contractions continue. What did the APOSTEL 8 trial (atosiban vs placebo at 30–34 weeks) show?",
+qa: "في الأسبوع 31، لدى امرأة مخاض باكر مهدد مع أغشية سليمة. تلقت الكورتيكوستيرويدات والتقلصات مستمرة. ماذا أظهرت تجربة APOSTEL 8 (الأتوسيبان مقابل الدواء الوهمي في الأسابيع 30–34)؟",
 o: ["Atosiban halved adverse perinatal outcomes", "No improvement in perinatal outcome", "Atosiban increased perinatal death", "Atosiban reduced neonatal sepsis only", "It showed benefit only with nifedipine"],
 oa: ["atosiban خفّض النتائج الضارة حول الولادة للنصف", "لا تحسن في النتائج حول الولادة", "atosiban زاد الوفيات حول الولادة", "atosiban خفّض إنتان الوليد فقط", "أظهر فائدة فقط مع nifedipine"],
 a: 1,

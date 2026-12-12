@@ -1,7 +1,7 @@
 MEDBANK.add("h-o-01", [
 {
-q: "At 24 weeks, a scan shows a large echogenic (microcystic) left lung lesion with mediastinal shift. The CPAM volume ratio (CVR) is 2.1 and there is early fetal ascites. What is the most appropriate treatment?",
-qa: "في الأسبوع 24، يُظهر التصوير آفة رئوية يسرى صدوية كبيرة (كيسات دقيقة) مع انزياح المنصف. نسبة حجم CPAM (CVR) هي 2.1 ويوجد حبن جنيني مبكر. ما العلاج الأنسب؟",
+q: "At 24 weeks, a scan shows a large echogenic left lung lesion with mediastinal shift. The CPAM volume ratio (CVR) is 2.1 and there is early fetal ascites. What is the most appropriate treatment?",
+qa: "في الأسبوع 24، يُظهر التصوير آفة رئوية يسرى صدوية كبيرة مع انزياح المنصف. نسبة حجم CPAM (CVR) هي 2.1 ويوجد حبن جنيني مبكر. ما العلاج الأنسب؟",
 o: ["Thoracoamniotic shunt", "Maternal betamethasone", "Expectant management, as most lesions regress", "Delivery at 28 weeks for postnatal resection", "Open fetal surgery as first-line treatment"],
 oa: ["تحويلة صدرية سلوية", "betamethasone للأم", "التدبير الانتظاري لأن معظم الآفات تتراجع", "الولادة عند 28 أسبوعاً للاستئصال بعد الولادة", "الجراحة الجنينية المفتوحة علاجاً أولاً"],
 a: 1,
@@ -36,8 +36,8 @@ xa: "الضربات الأذينية الهاجرة المعزولة شائعة 
 s: "تسرع فوق بطيني جنيني مع استسقاء → فليكاينيد أو سوتالول أمومي؛ الديجوكسين ضعيف العبور مع الاستسقاء."
 },
 {
-q: "At 22 weeks, the scan suggests complete agenesis of the corpus callosum ('teardrop' ventricles, absent cavum septi pellucidi) with no other anomaly. What is the most appropriate counselling and next step?",
-qa: "في الأسبوع 22، يشير التصوير إلى غياب تام للجسم الثفني (بطينات «بشكل الدمعة»، وغياب تجويف الحاجز الشفاف) دون أي تشوه آخر. ما المشورة والخطوة التالية الأنسب؟",
+q: "At 22 weeks, the scan shows 'teardrop'-shaped lateral ventricles and no visible cavum septi pellucidi, with no other anomaly. What is the most appropriate counselling and next step?",
+qa: "في الأسبوع 22، يُظهر التصوير بطينين جانبيين «بشكل الدمعة» وعدم رؤية تجويف الحاجز الشفاف، دون أي تشوه آخر. ما المشورة والخطوة التالية الأنسب؟",
 o: ["Prognosis is uniformly poor; no further tests are needed", "Fetal MRI and microarray; if isolated, most develop normally", "Karyotype only; MRI adds nothing to ultrasound", "Repeat ultrasound at 32 weeks before any counselling", "Isolated ACC always causes severe epilepsy"],
 oa: ["المآل سيئ دائماً؛ لا حاجة لفحوص أخرى", "رنين مغناطيسي جنيني ومصفوفة دقيقة؛ إن كان معزولاً ينمو معظمهم طبيعياً", "نمط نووي فقط؛ الرنين لا يضيف شيئاً للأمواج فوق الصوتية", "إعادة الأمواج فوق الصوتية عند 32 أسبوعاً قبل أي إرشاد", "غياب الجسم الثفني المعزول يسبب دائماً صرعاً شديداً"],
 a: 1,

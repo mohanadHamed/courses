@@ -108,8 +108,8 @@ xa: "الحويصلات في الأذن مع الشلل الوجهي توحي ب
 s: "شلل بل في الحمل: بريدنيزولون خلال 72 ساعة وحماية العين، وافحص الضغط والبول لارتباطه بما قبل الارتعاج."
 },
 {
-q: "A 25-year-old Jordanian woman with familial Mediterranean fever (homozygous MEFV M694V) has been attack-free for 3 years on colchicine 1.5 mg daily. She is now 6 weeks pregnant and has read that colchicine damages chromosomes. What is the most appropriate advice?",
-qa: "امرأة أردنية عمرها 25 عاماً لديها حمى البحر المتوسط العائلية (متماثلة الزيجوت لـ MEFV M694V) بلا نوبات منذ 3 سنوات على الكولشيسين 1.5 ملغ يومياً. هي الآن حامل في الأسبوع 6 وقرأت أن الكولشيسين يضر الصبغيات. ما النصيحة الأنسب؟",
+q: "A 25-year-old Jordanian woman with familial Mediterranean fever (homozygous MEFV M694V) has been attack-free for 3 years on colchicine 1.5 mg daily. She is now 6 weeks pregnant. What is the most appropriate advice?",
+qa: "امرأة أردنية عمرها 25 عاماً لديها حمى البحر المتوسط العائلية (متماثلة الزيجوت لـ MEFV M694V) بلا نوبات منذ 3 سنوات على الكولشيسين 1.5 ملغ يومياً. هي الآن حامل في الأسبوع 6. ما النصيحة الأنسب؟",
 o: ["Stop colchicine and restart after birth", "Continue colchicine throughout pregnancy", "Continue it, but she will need amniocentesis for karyotype", "Switch to anakinra now, since it is safer than colchicine", "Stop it, as fever attacks are harmless to the fetus"],
 oa: ["إيقاف colchicine وإعادته بعد الولادة", "الاستمرار بـ colchicine طوال الحمل", "الاستمرار به لكنها ستحتاج بزل السلى للنمط النووي", "التحويل إلى anakinra الآن لأنه أكثر أماناً من colchicine", "إيقافه لأن نوبات الحمى غير ضارة بالجنين"],
 a: 1,
@@ -168,8 +168,8 @@ xa: "يرتفع الكوليسترول طبيعياً بنسبة 25–50% في �
 s: "فرط كوليسترول عائلي متغاير الزيجوت: أوقفي الستاتين قبل الحمل بـ3 أشهر وحتى نهاية الإرضاع؛ التعرض ليس سبباً للإجهاض."
 },
 {
-q: "A woman with focal epilepsy controlled on carbamazepine 800 mg/day is 36 weeks pregnant. A friend on the same drug was told to take oral vitamin K tablets from 36 weeks to stop her baby bleeding. What does RCOG Green-top 68 advise?",
-qa: "امرأة لديها صرع بؤري مضبوط على الكاربامازيبين 800 ملغ/يوم حامل في الأسبوع 36. قيل لصديقة على الدواء نفسه أن تتناول أقراص فيتامين K الفموية من الأسبوع 36 لمنع النزف لدى طفلها. بماذا تنصح RCOG Green-top 68؟",
+q: "A woman with focal epilepsy controlled on carbamazepine 800 mg/day is 36 weeks pregnant. What does RCOG Green-top 68 advise about vitamin K?",
+qa: "امرأة لديها صرع بؤري مضبوط على الكاربامازيبين 800 ملغ/يوم حامل في الأسبوع 36. بماذا تنصح RCOG Green-top 68 بشأن فيتامين K؟",
 o: ["Oral vitamin K 10–20 mg daily from 36 weeks for every woman on enzyme inducers", "No routine maternal vitamin K; the baby gets 1 mg IM", "Switch carbamazepine to valproate at 36 weeks, as valproate does not induce liver enzymes", "Give the baby fresh frozen plasma at birth", "Withhold vitamin K from the baby, since carbamazepine protects against bleeding"],
 oa: ["فيتامين K فموي 10–20 مغ يومياً من 36 أسبوعاً لكل من تتناول محرضات إنزيمية", "لا فيتامين K روتيني للأم؛ يأخذ الطفل 1 مغ عضلياً", "تحويل carbamazepine إلى valproate عند 36 أسبوعاً لأن valproate لا يحرض إنزيمات الكبد", "إعطاء الطفل بلازما طازجة مجمدة عند الولادة", "حجب فيتامين K عن الطفل لأن carbamazepine يحمي من النزف"],
 a: 1,

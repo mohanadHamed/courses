@@ -12,8 +12,8 @@ xa: "يرتفع خطر النتيجة السيئة بازدياد سماكة ا�
 s: "شفافية قفوية ≥3.5 ملم = إحالة لطب الجنين وفحص غازي مع مصفوفة صبغية وتخطيط قلب جنيني، مهما كان الخطر المركب منخفضاً."
 },
 {
-q: "A 38-year-old woman has cell-free DNA screening at 11 weeks: 'high chance of trisomy 13'. The 12-week scan shows normal early anatomy with a normal nuchal translucency. She wants a definitive answer. Which confirmatory test is most appropriate?",
-qa: "امرأة عمرها 38 عاماً أجرت مسح DNA الجنيني الحر في الأسبوع 11: «احتمال مرتفع للتثلث الصبغي 13». يُظهر تصوير الأسبوع 12 تشريحاً مبكراً طبيعياً مع شفافية قفوية طبيعية. تريد جواباً قاطعاً. أي فحص تأكيدي هو الأنسب؟",
+q: "A 38-year-old woman has cell-free DNA screening at 11 weeks: 'high chance of trisomy 13'. The 12-week scan shows normal early anatomy with a normal nuchal translucency. Which confirmatory test is most appropriate?",
+qa: "امرأة عمرها 38 عاماً أجرت مسح DNA الجنيني الحر في الأسبوع 11: «احتمال مرتفع للتثلث الصبغي 13». يُظهر تصوير الأسبوع 12 تشريحاً مبكراً طبيعياً مع شفافية قفوية طبيعية. أي فحص تأكيدي هو الأنسب؟",
 o: ["CVS at 12 weeks with direct (short-term culture) preparation only", "Repeat cfDNA screening with a different laboratory", "Amniocentesis from 15 weeks", "Fetal blood sampling", "Detailed ultrasound at 20 weeks; no invasive test if it is normal"],
 oa: ["خزعة الزغابات المشيمية عند 12 أسبوعاً بالتحضير المباشر (الزرع قصير الأمد) فقط", "إعادة فحص cfDNA في مختبر آخر", "بزل السلى من الأسبوع 15", "أخذ عينة من دم الجنين", "أمواج فوق صوتية مفصلة عند 20 أسبوعاً، ولا فحص باضع إن كانت طبيعية"],
 a: 2,

@@ -144,8 +144,8 @@ xa: "الحماض الكيتوني الإرضاعي: الإرضاع مع قلة 
 s: "مرضعة بحمية قليلة الكربوهيدرات وحماض كيتوني مع سكر طبيعي → دكستروز وريدي."
 },
 {
-q: "A woman with Graves' disease is now euthyroid at 24 weeks on carbimazole 5 mg daily. She has been taking propranolol 40 mg three times daily since diagnosis at 10 weeks 'to be safe'. What is the most appropriate advice about the propranolol?",
-qa: "امرأة لديها داء غريفز أصبحت سوية الدرق في الأسبوع 24 على الكاربيمازول 5 ملغ يومياً. تتناول البروبرانولول 40 ملغ ثلاث مرات يومياً منذ التشخيص في الأسبوع 10 «للاحتياط». ما النصيحة الأنسب بشأن البروبرانولول؟",
+q: "A woman with Graves' disease is now euthyroid at 24 weeks on carbimazole 5 mg daily. She has been taking propranolol 40 mg three times daily since diagnosis at 10 weeks. What is the most appropriate advice about the propranolol?",
+qa: "امرأة لديها داء غريفز أصبحت سوية الدرق في الأسبوع 24 على الكاربيمازول 5 ملغ يومياً. تتناول البروبرانولول 40 ملغ ثلاث مرات يومياً منذ التشخيص في الأسبوع 10. ما النصيحة الأنسب بشأن البروبرانولول؟",
 o: ["Continue it at the same dose until birth to prevent thyroid storm", "Taper and stop it: she is euthyroid, and long use is linked to FGR", "Increase it, as beta-blockers protect against fetal hyperthyroidism", "Switch it to atenolol, which is safest for long-term use in pregnancy", "Keep it for breastfeeding"],
 oa: ["الاستمرار به بالجرعة نفسها حتى الولادة لمنع العاصفة الدرقية", "تخفيفه تدريجياً وإيقافه: فهي سوية الدرق، والاستخدام الطويل مرتبط بتقييد النمو", "زيادته لأن حاصرات بيتا تحمي من فرط درق الجنين", "التحويل إلى atenolol الأكثر أماناً للاستخدام الطويل في الحمل", "إبقاؤه من أجل الإرضاع"],
 a: 1,
@@ -168,8 +168,8 @@ xa: "عوز الأروماتاز المشيمي (الجنيني) (CYP19A1، جس
 s: "تذكير الأم وابنتها مع إستريول منخفض ومبيضين طبيعيين → عوز الأروماتاز المشيمي."
 },
 {
-q: "A woman with hypothyroidism on levothyroxine 125 µg has hyperemesis at 9 weeks and has vomited her tablet on 3 consecutive days. Her TSH last week was 1.8 mU/L. She is worried that missing doses will harm the baby. What is the most appropriate advice?",
-qa: "امرأة لديها قصور درق على الليفوثيروكسين 125 µg لديها تقيؤ مفرط في الأسبوع 9 وتقيأت حبتها 3 أيام متتالية. كان TSH لديها الأسبوع الماضي 1.8 mU/L. هي قلقة من أن تفويت الجرعات سيؤذي الطفل. ما النصيحة الأنسب؟",
+q: "A woman with hypothyroidism on levothyroxine 125 µg has hyperemesis at 9 weeks and has vomited her tablet on 3 consecutive days. Her TSH last week was 1.8 mU/L. What is the most appropriate advice?",
+qa: "امرأة لديها قصور درق على الليفوثيروكسين 125 µg لديها تقيؤ مفرط في الأسبوع 9 وتقيأت حبتها 3 أيام متتالية. كان TSH لديها الأسبوع الماضي 1.8 mU/L. ما النصيحة الأنسب؟",
 o: ["Admit her for IV levothyroxine at once, because even one missed dose causes fetal hypothyroidism", "Its half-life is about 7 days; take it when vomiting is least, recheck TSH", "Stop levothyroxine until the vomiting resolves completely", "Switch to liothyronine, which is absorbed better when vomiting", "Double tomorrow's dose only"],
 oa: ["قبولها لـ levothyroxine وريدي فوراً لأن تفويت جرعة واحدة يسبب قصور درق الجنين", "عمر نصفه نحو 7 أيام؛ تتناوله حين يكون القيء أقل، وإعادة فحص TSH", "إيقاف levothyroxine حتى يزول القيء تماماً", "التحويل إلى liothyronine الذي يُمتص أفضل مع القيء", "مضاعفة جرعة الغد فقط"],
 a: 1,

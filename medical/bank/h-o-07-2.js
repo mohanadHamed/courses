@@ -96,8 +96,8 @@ xa: "يُحافظ على دفء الخديج في كيس بلاستيكي تحت
 s: "خديج نشيط → انتظر 60 ثانية على الأقل قبل قطع الحبل، والوليد أسفل المشيمة."
 },
 {
-q: "A woman in spontaneous labour at 32 weeks has a CTG with an intermittently lost signal because of maternal movement. The midwife suggests a fetal scalp electrode. What does NICE advise?",
-qa: "امرأة في مخاض عفوي في الأسبوع 32 لديها CTG يفقد الإشارة بشكل متقطع بسبب حركة الأم. تقترح القابلة قطباً على فروة رأس الجنين. بماذا تنصح NICE؟",
+q: "A woman in spontaneous labour at 32 weeks has a CTG with an intermittently lost signal because of maternal movement. What does NICE advise about invasive fetal monitoring?",
+qa: "امرأة في مخاض عفوي في الأسبوع 32 لديها CTG يفقد الإشارة بشكل متقطع بسبب حركة الأم. بماذا تنصح NICE بشأن المراقبة الجنينية الغازية؟",
 o: ["Apply an FSE, which is safe from 28 weeks", "Do not use an FSE or fetal blood sampling before 34 weeks", "Use FSE but avoid fetal blood sampling before 34 weeks", "Perform fetal blood sampling if the CTG becomes pathological", "Use FSE only if membranes have already ruptured"],
 oa: ["وضع مسرى فروة الرأس لأنه آمن من 28 أسبوعاً", "عدم استخدام مسرى فروة الرأس أو أخذ عينة دم الجنين قبل 34 أسبوعاً", "استخدام المسرى مع تجنب عينة دم الجنين قبل 34 أسبوعاً", "أخذ عينة دم الجنين إن أصبح CTG مرضياً", "استخدام المسرى فقط إن كانت الأغشية متمزقة مسبقاً"],
 a: 1,

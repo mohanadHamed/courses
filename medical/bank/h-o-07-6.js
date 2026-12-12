@@ -1,7 +1,7 @@
 MEDBANK.add("h-o-07", [
 {
-q: "At 30 weeks, a woman reports a gush of clear fluid. A sterile speculum shows a pool of liquor in the posterior fornix. She has no contractions, the CTG is normal and she is apyrexial. The registrar wants to do a digital examination to check the cervix. What does RCOG Green-top Guideline 73 advise?",
-qa: "في الأسبوع 30، تذكر امرأة تدفقاً مفاجئاً لسائل صافٍ. يُظهر المنظار المعقم تجمعاً للسائل الأمنيوسي في القبو الخلفي. لا تقلصات لديها، وCTG طبيعي وهي بلا حرارة. يريد الطبيب المقيم إجراء فحص إصبعي لتقييم العنق. بماذا تنصح RCOG Green-top Guideline 73؟",
+q: "At 30 weeks, a woman reports a gush of clear fluid. A sterile speculum shows a pool of liquor in the posterior fornix. She has no contractions, the CTG is normal and she is apyrexial. What does RCOG Green-top Guideline 73 advise about assessing her cervix?",
+qa: "في الأسبوع 30، تذكر امرأة تدفقاً مفاجئاً لسائل صافٍ. يُظهر المنظار المعقم تجمعاً للسائل الأمنيوسي في القبو الخلفي. لا تقلصات لديها، وCTG طبيعي وهي بلا حرارة. بماذا تنصح RCOG Green-top Guideline 73 بشأن تقييم عنق الرحم؟",
 o: ["Digital examination is needed to plan steroids and tocolysis", "Avoid digital examination unless she is in labour", "Digital examination once, with sterile gloves, is safe and expected", "A digital examination is better than ultrasound for checking cervical change", "Amniocentesis instead"],
 oa: ["الفحص الإصبعي ضروري للتخطيط للستيرويدات وتثبيط المخاض", "تجنب الفحص الإصبعي ما لم تكن في المخاض", "فحص إصبعي واحد بقفازات معقمة آمن ومتوقع", "الفحص الإصبعي أفضل من الأمواج فوق الصوتية لتقييم تغير العنق", "بزل السلى بدلاً من ذلك"],
 a: 1,
@@ -24,8 +24,8 @@ xa: "يجمع QUiPP عوامل الخطر وطول العنق والفيبرون
 s: "QUiPP منخفض (1.5% خلال 7 أيام) → لا ستيرويدات ولا نقل."
 },
 {
-q: "A woman with a singleton pregnancy and no previous preterm birth has a cervical length of 16 mm at 20 weeks. She asks about an Arabin cervical pessary, which she read about online. What did the TOPS randomised trial (2023) show?",
-qa: "امرأة بحمل مفرد بلا ولادة باكرة سابقة طول عنقها 16 مم في الأسبوع 20. تسأل عن الفرزجة العنقية Arabin التي قرأت عنها على الإنترنت. ماذا أظهرت تجربة TOPS العشوائية (2023)؟",
+q: "A woman with a singleton pregnancy and no previous preterm birth has a cervical length of 16 mm at 20 weeks. She asks about an Arabin cervical pessary. What did the TOPS randomised trial (2023) show?",
+qa: "امرأة بحمل مفرد بلا ولادة باكرة سابقة طول عنقها 16 مم في الأسبوع 20. تسأل عن الفرزجة العنقية Arabin. ماذا أظهرت تجربة TOPS العشوائية (2023)؟",
 o: ["The pessary halved preterm birth before 34 weeks and is now the first-line choice", "No reduction in preterm birth, and possibly more fetal or neonatal deaths", "The pessary worked only when combined with cerclage", "Benefit in nulliparous women only, so it is offered to her", "Benefit in twins"],
 oa: ["الفرزجة خفضت الولادة قبل 34 أسبوعاً للنصف وهي الآن الخيار الأول", "لا انخفاض في الولادة المبكرة، وربما وفيات جنينية أو وليدية أكثر", "عملت الفرزجة فقط مع التطويق", "فائدة لدى من لم تلد سابقاً فقط فتُعرض عليها", "فائدة في التوائم"],
 a: 1,
@@ -36,8 +36,8 @@ xa: "دراسة TOPS (2023): الحلقة العنقية لم تقلل الول�
 s: "عنق قصير ومفرد → لا حلقة عنقية (TOPS)، بروجسترون مهبلي."
 },
 {
-q: "A baby is about to be born at 26 weeks. The neonatal team plans to give placental transfusion before cord clamping. The registrar suggests cord milking, as it is quicker than waiting. Which statement is best supported by trial evidence?",
-qa: "طفل على وشك الولادة في الأسبوع 26. يخطط فريق حديثي الولادة لنقل دم مشيمي قبل قطع الحبل. يقترح الطبيب المقيم حلب الحبل السري لأنه أسرع من الانتظار. أي عبارة يدعمها دليل التجارب أكثر؟",
+q: "A baby is about to be born at 26 weeks. The neonatal team plans to give placental transfusion before cord clamping. Which statement about the method is best supported by trial evidence?",
+qa: "طفل على وشك الولادة في الأسبوع 26. يخطط فريق حديثي الولادة لنقل دم مشيمي قبل قطع الحبل. أي عبارة عن الطريقة يدعمها دليل التجارب أكثر؟",
 o: ["Cord milking is preferred at all gestations because it gives more blood faster", "Avoid cord milking before 28 weeks; it raises severe IVH risk", "Clamp the cord at once, as any delay causes hypothermia in extremely preterm babies", "Cord milking and delayed clamping are equivalent at all gestations", "Clamp at 10 seconds"],
 oa: ["حلب الحبل مفضل في كل الأعمار الحملية لأنه يعطي دماً أكثر بسرعة", "تجنب حلب الحبل قبل 28 أسبوعاً؛ يرفع خطر النزف الشديد داخل البطينات", "قطع الحبل فوراً لأن أي تأخير يسبب انخفاض الحرارة لدى الخدج جداً", "حلب الحبل وتأخير القطع متكافئان في كل الأعمار", "القطع عند 10 ثوانٍ"],
 a: 1,
@@ -48,8 +48,8 @@ xa: "قبل 28 أسبوعاً يُتجنب حلب الحبل السري (PREMOD2
 s: "ولادة قبل 28 أسبوعاً → لا حلب للحبل السري، تأخير القطع."
 },
 {
-q: "At 34 weeks, an RhD-positive woman has abdominal pain, a small dark bleed and a slightly tender uterus with frequent small contractions. The registrar sends a Kleihauer test 'to confirm or exclude abruption'. Which statement about this test is correct?",
-qa: "في الأسبوع 34، لدى امرأة إيجابية RhD ألم بطني، ونزف داكن قليل، ورحم مؤلم قليلاً مع تقلصات صغيرة متكررة. يطلب الطبيب المقيم اختبار Kleihauer \"لتأكيد الانفصال أو نفيه\". أي عبارة عن هذا الاختبار صحيحة؟",
+q: "At 34 weeks, an RhD-positive woman has abdominal pain, a small dark bleed and a slightly tender uterus with frequent small contractions. A Kleihauer test is sent. Which statement about this test is correct?",
+qa: "في الأسبوع 34، لدى امرأة إيجابية RhD ألم بطني، ونزف داكن قليل، ورحم مؤلم قليلاً مع تقلصات صغيرة متكررة. يُرسل اختبار Kleihauer. أي عبارة عن هذا الاختبار صحيحة؟",
 o: ["A positive Kleihauer confirms abruption, and a negative one excludes it", "It cannot diagnose or exclude abruption; it is for anti-D dosing", "It is the most sensitive test for abruption, better than ultrasound", "It should be repeated every 6 hours to monitor the size of the abruption", "It predicts fetal death"],
 oa: ["Kleihauer الإيجابي يؤكد الانفصال والسلبي ينفيه", "لا يشخص الانفصال ولا ينفيه؛ هو لتحديد جرعة anti-D", "أكثر الفحوص حساسية للانفصال، أفضل من الأمواج فوق الصوتية", "يُكرر كل 6 ساعات لمراقبة حجم الانفصال", "يتنبأ بموت الجنين"],
 a: 1,

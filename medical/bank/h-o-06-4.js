@@ -24,8 +24,8 @@ xa: "تسبب الملاريا في الحمل نقص السكر (ويزيده �
 s: "ملاريا منجلية غير مختلطة في الثلث الأول: أرتيميثر–لوميفانترين (منظمة الصحة 2022)؛ الشديدة: أرتيسونات وريدي."
 },
 {
-q: "A woman with HIV on tenofovir, emtricitabine and dolutegravir, with a viral load below 50 copies/mL for 3 years, has a positive pregnancy test at 6 weeks. She read about neural tube defects with dolutegravir and wants to stop it. What is the most appropriate advice?",
-qa: "امرأة لديها HIV على التينوفوفير والإمتريسيتابين والدولوتيغرافير، مع حمل فيروسي أقل من 50 نسخة/مل منذ 3 سنوات، لديها اختبار حمل إيجابي في الأسبوع 6. قرأت عن عيوب الأنبوب العصبي مع الدولوتيغرافير وتريد إيقافه. ما النصيحة الأنسب؟",
+q: "A woman with HIV on tenofovir, emtricitabine and dolutegravir, with a viral load below 50 copies/mL for 3 years, has a positive pregnancy test at 6 weeks. What is the most appropriate advice?",
+qa: "امرأة لديها HIV على التينوفوفير والإمتريسيتابين والدولوتيغرافير، مع حمل فيروسي أقل من 50 نسخة/مل منذ 3 سنوات، لديها اختبار حمل إيجابي في الأسبوع 6. ما النصيحة الأنسب؟",
 o: ["Stop all ART until 12 weeks to protect the embryo", "Continue her current regimen, including dolutegravir", "Switch to efavirenz at once, as it has no NTD signal", "Switch dolutegravir to raltegravir, as dolutegravir is contraindicated until 12 weeks", "Stop dolutegravir"],
 oa: ["إيقاف كل العلاج المضاد للفيروسات حتى 12 أسبوعاً لحماية المضغة", "الاستمرار بنظامها الحالي بما فيه dolutegravir", "التحويل إلى efavirenz فوراً لأنه بلا إشارة لعيوب الأنبوب العصبي", "تحويل dolutegravir إلى raltegravir لأن dolutegravir مضاد استطباب حتى 12 أسبوعاً", "إيقاف dolutegravir"],
 a: 1,
@@ -132,8 +132,8 @@ xa: "الشراهة مفيدة فقط في بداية الحمل: والشراه
 s: "مقوسات IgG وIgM إيجابيان مع شراهة عالية في الثلث الأول: عدوى قبل الحمل؛ لا علاج ولا بزل."
 },
 {
-q: "A 30-year-old received MMR vaccine at a pre-pregnancy visit and was advised to avoid pregnancy for 1 month. Her last period was 8 days before vaccination, and she is now 6 weeks pregnant. She is very anxious. What is the most appropriate advice?",
-qa: "امرأة عمرها 30 عاماً تلقت لقاح MMR في زيارة ما قبل الحمل ونُصحت بتجنب الحمل لمدة شهر. كانت آخر دورة قبل 8 أيام من التلقيح، وهي الآن حامل في الأسبوع 6. هي قلقة جداً. ما النصيحة الأنسب؟",
+q: "A 30-year-old received MMR vaccine at a pre-pregnancy visit and was advised to avoid pregnancy for 1 month. Her last period was 8 days before vaccination, and she is now 6 weeks pregnant. What is the most appropriate advice?",
+qa: "امرأة عمرها 30 عاماً تلقت لقاح MMR في زيارة ما قبل الحمل ونُصحت بتجنب الحمل لمدة شهر. كانت آخر دورة قبل 8 أيام من التلقيح، وهي الآن حامل في الأسبوع 6. ما النصيحة الأنسب؟",
 o: ["Termination is recommended because of the rubella vaccine strain", "Reassure: no congenital rubella from the vaccine has been reported", "Give human normal immunoglobulin now to neutralise the vaccine virus", "Arrange amniocentesis at 16 weeks for rubella PCR", "Check rubella IgM monthly"],
 oa: ["يوصى بالإنهاء بسبب سلالة لقاح الحصبة الألمانية", "الطمأنة: لم تُسجل حصبة ألمانية خلقية من اللقاح", "إعطاء الغلوبولين المناعي البشري الطبيعي الآن لتعطيل فيروس اللقاح", "ترتيب بزل السلى عند 16 أسبوعاً لـ PCR الحصبة الألمانية", "فحص IgM الحصبة الألمانية شهرياً"],
 a: 1,

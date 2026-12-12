@@ -72,8 +72,8 @@ xa: "لم تُظهر التجارب أن البالونات الوقائية ف�
 s: "PAS مع غزو المثانة: مركز متخصص + مسالك بولية، تنظير مثانة ودعامات حالب قبل الجراحة."
 },
 {
-q: "A woman whose last baby was born at 30 weeks after spontaneous preterm labour is now 17 weeks. Transvaginal cervical length is 36 mm. She asks for weekly hydroxyprogesterone caproate injections, which she heard about online. What is the most appropriate advice?",
-qa: "امرأة وُلد طفلها الأخير في الأسبوع 30 بعد مخاض باكر عفوي، وهي الآن في الأسبوع 17. طول العنق بالتصوير المهبلي 36 مم. تطلب حقن hydroxyprogesterone caproate أسبوعية سمعت عنها على الإنترنت. ما النصيحة الأنسب؟",
+q: "A woman whose last baby was born at 30 weeks after spontaneous preterm labour is now 17 weeks. Transvaginal cervical length is 36 mm. She asks about weekly hydroxyprogesterone caproate injections. What is the most appropriate advice?",
+qa: "امرأة وُلد طفلها الأخير في الأسبوع 30 بعد مخاض باكر عفوي، وهي الآن في الأسبوع 17. طول العنق بالتصوير المهبلي 36 مم. تسأل عن حقن hydroxyprogesterone caproate الأسبوعية. ما النصيحة الأنسب؟",
 o: ["Start 17-OHPC injections weekly from 16 to 36 weeks", "Serial cervical scans until 24 weeks", "History-indicated cerclage now, as one preterm birth is enough", "Vaginal progesterone from now, whatever the cervical length", "No further scans"],
 oa: ["بدء حقن 17-OHPC أسبوعياً من 16 إلى 36 أسبوعاً", "قياسات متتابعة لطول العنق حتى 24 أسبوعاً", "تطويق مستطب بالقصة الآن لأن ولادة مبكرة واحدة كافية", "بروجسترون مهبلي من الآن مهما كان طول العنق", "لا فحوص إضافية"],
 a: 1,

@@ -12,8 +12,8 @@ xa: "لا تدعم RCOG استخدام الأدوات المتتالي إلا ل
 s: "ولادة آلية بفرصة فشل أعلى (BMI فوق 30، وزن فوق 4 كغ، وضعية خلفية، منتصف الحوض): المحاولة في غرفة العمليات."
 },
 {
-q: "In the second stage of labour, a senior colleague suggests that a midwife push firmly on the uterine fundus during contractions to speed the birth, because the woman is tired. The CTG is normal. What does WHO advise about this practice?",
-qa: "في المرحلة الثانية من المخاض، يقترح زميل كبير أن تضغط القابلة بقوة على قاع الرحم أثناء التقلصات لتسريع الولادة، لأن المرأة متعبة. CTG طبيعي. بماذا تنصح WHO بشأن هذه الممارسة؟",
+q: "In the second stage of labour, the woman is tired, and firm fundal pressure during contractions is considered to speed the birth. The CTG is normal. What does WHO advise about this practice?",
+qa: "في المرحلة الثانية من المخاض، المرأة متعبة، ويُنظر في الضغط بقوة على قاع الرحم أثناء التقلصات لتسريع الولادة. CTG طبيعي. بماذا تنصح WHO بشأن هذه الممارسة؟",
 o: ["It is recommended for all women after 1 hour of active pushing", "Not recommended: no proven benefit and possible harm", "It is safe if done only with contractions", "Use with an epidural", "It is preferred to instrumental birth because it avoids perineal trauma"],
 oa: ["يوصى به لكل النساء بعد ساعة من الدفع الفعال", "غير موصى به: لا فائدة مثبتة وضرر محتمل", "آمن إن أُجري مع التقلصات فقط", "استخدامه مع فوق الجافية", "مفضل على الولادة بالأدوات لأنه يتجنب رضح العجان"],
 a: 1,
@@ -84,8 +84,8 @@ xa: "أضاف الأزيثرومايسين إلى الوقاية المعيار�
 s: "قيصرية أثناء المخاض أو بعد تمزق الأغشية: تحضير المهبل بمطهر (بوفيدون أو كلورهيكسيدين) يقلل التهاب البطانة."
 },
 {
-q: "At full dilatation, a nulliparous woman's baby is found to be in an occipito-posterior position. The CTG is normal. A colleague suggests a prophylactic manual rotation to occipito-anterior before she starts pushing, to reduce the chance of operative birth. What have randomised trials, including TURN-OP, shown?",
-qa: "عند التوسع الكامل، وُجد أن طفل امرأة لم تلد من قبل بوضعية قذالية خلفية. CTG طبيعي. يقترح زميل تدويراً يدوياً وقائياً إلى القذالية الأمامية قبل أن تبدأ الدفع، لتقليل فرصة الولادة الجراحية. ماذا أظهرت التجارب العشوائية، ومنها TURN-OP؟",
+q: "At full dilatation, a nulliparous woman's baby is found to be in an occipito-posterior position. The CTG is normal. What have randomised trials, including TURN-OP, shown about prophylactic manual rotation to occipito-anterior before pushing?",
+qa: "عند التوسع الكامل، وُجد أن طفل امرأة لم تلد من قبل بوضعية قذالية خلفية. CTG طبيعي. ماذا أظهرت التجارب العشوائية، ومنها TURN-OP، عن التدوير اليدوي الوقائي إلى القذالية الأمامية قبل الدفع؟",
 o: ["Manual rotation halved the rate of operative birth", "Operative birth rates were not reduced", "Manual rotation increased caesarean section rates", "It reduced OASI", "Rotation worked only when an epidural was in place"],
 oa: ["التدوير اليدوي خفّض معدل الولادة الجراحية للنصف", "لم تنخفض معدلات الولادة الجراحية", "التدوير اليدوي زاد معدلات القيصرية", "خفّض أذية المصرة", "نجح التدوير فقط مع وجود فوق الجافية"],
 a: 1,

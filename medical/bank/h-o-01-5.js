@@ -24,8 +24,8 @@ xa: "قد يكشف تسلسل الإكسوم أيضاً نتائج عرضية أ
 s: "تشوهات متعددة تشير لسبب جيني مفرد مع مصفوف طبيعي: تسلسل إكسوم ثلاثي سريع (R21)؛ مهم مع القرابة."
 },
 {
-q: "At 12 weeks, a fetus has a longitudinal bladder diameter of 10 mm (megacystis). Anatomy is otherwise normal so far. What is the most appropriate counselling and management?",
-qa: "في الأسبوع 12، قطر مثانة الجنين الطولي 10 مم (مثانة ضخمة). التشريح طبيعي حتى الآن عدا ذلك. ما المشورة والتدبير الأنسب؟",
+q: "At 12 weeks, a fetus has a longitudinal bladder diameter of 10 mm. Anatomy is otherwise normal so far. What is the most appropriate counselling and management?",
+qa: "في الأسبوع 12، قطر مثانة الجنين الطولي 10 مم. التشريح طبيعي حتى الآن عدا ذلك. ما المشورة والتدبير الأنسب؟",
 o: ["Insert a vesicoamniotic shunt now, because obstruction is certain", "Offer CVS; if euploid, rescan, as many resolve", "Reassure; megacystis under 15 mm never matters", "Terminate", "Repeat the scan at 20 weeks only, as testing before then is unreliable"],
 oa: ["وضع تحويلة مثانية سلوية الآن لأن الانسداد مؤكد", "عرض خزعة الزغابات؛ إن كان سوي الصيغة الصبغية يُعاد الفحص لأن كثيراً منها يزول", "الطمأنة؛ ضخامة المثانة دون 15 مم لا أهمية لها أبداً", "الإنهاء", "إعادة الفحص عند 20 أسبوعاً فقط لأن الفحص قبله غير موثوق"],
 a: 1,

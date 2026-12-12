@@ -84,8 +84,8 @@ xa: "NICE TA156: يمكن بعد النقاش إسقاط Anti-D الروتيني
 s: "إسقاط Anti-D الروتيني → تعقيم مخطط، أو أب سلبي RhD يقيناً، أو لا حمل لاحقاً."
 },
 {
-q: "At 12 weeks, in a monochorionic diamniotic twin pregnancy, the nuchal translucency is 1.8 mm in twin A and 3.1 mm in twin B (a discordance of more than 20%). Combined screening gives a low chance of trisomy 21. What is the main clinical significance?",
-qa: "في الأسبوع 12، في حمل توأم أحادي المشيماء ثنائي السلى، الشفافية القفوية 1.8 مم لدى التوأم A و3.1 مم لدى التوأم B (تفاوت أكثر من 20%). يعطي المسح المركب احتمالاً منخفضاً للتثلث الصبغي 21. ما الأهمية السريرية الرئيسية؟",
+q: "At 12 weeks, in a monochorionic diamniotic twin pregnancy, the nuchal translucency is 1.8 mm in twin A and 3.1 mm in twin B. Combined screening gives a low chance of trisomy 21. What is the main clinical significance?",
+qa: "في الأسبوع 12، في حمل توأم أحادي المشيماء ثنائي السلى، الشفافية القفوية 1.8 مم لدى التوأم A و3.1 مم لدى التوأم B. يعطي المسح المركب احتمالاً منخفضاً للتثلث الصبغي 21. ما الأهمية السريرية الرئيسية؟",
 o: ["Trisomy 21 in twin B; recommend CVS", "Higher risk of TTTS and fetal loss; close surveillance", "No significance in monochorionic twins", "Dichorionic twins have been misclassified", "Twin B has a cardiac defect, so terminate the pregnancy"],
 oa: ["تثلث الصبغي 21 في التوأم B؛ التوصية بخزعة الزغابات", "خطر أعلى لمتلازمة نقل الدم وفقد الجنين؛ مراقبة لصيقة", "لا أهمية في التوائم أحادية المشيماء", "صُنّف التوأمان ثنائيا المشيماء خطأً", "لدى التوأم B عيب قلبي فيُنهى الحمل"],
 a: 1,
@@ -96,8 +96,8 @@ xa: "تفاوت الشفافية القفوية 20% أو أكثر لدى الت�
 s: "توأمان أحاديا المشيماء + تفاوت الشفافية القفوية >20% → خطر TTTS؛ مراقبة دقيقة."
 },
 {
-q: "At 22 weeks, in a monochorionic diamniotic twin pregnancy, the smaller twin has an estimated weight below the 3rd centile with persistently absent end-diastolic flow in the umbilical artery (selective FGR type II). Amniotic fluid is normal in both sacs. What is the most appropriate approach?",
-qa: "في الأسبوع 22، في حمل توأم أحادي المشيماء ثنائي السلى، وزن التوأم الأصغر المقدر تحت المئين الثالث مع غياب مستمر للجريان في نهاية الانبساط في الشريان السري (تحدد نمو انتقائي من النمط II). السائل الأمنيوسي طبيعي في الكيسين. ما النهج الأنسب؟",
+q: "At 22 weeks, in a monochorionic diamniotic twin pregnancy, the smaller twin has an estimated weight below the 3rd centile with persistently absent end-diastolic flow in the umbilical artery. Amniotic fluid is normal in both sacs. What is the most appropriate approach?",
+qa: "في الأسبوع 22، في حمل توأم أحادي المشيماء ثنائي السلى، وزن التوأم الأصغر المقدر تحت المئين الثالث مع غياب مستمر للجريان في نهاية الانبساط في الشريان السري. السائل الأمنيوسي طبيعي في الكيسين. ما النهج الأنسب؟",
 o: ["Routine fortnightly scans, as for uncomplicated monochorionic twins, with delivery at 36 weeks", "Fetal medicine: weekly Doppler, delivery by 30–32 weeks, or reduction", "Immediate delivery of both twins", "Treat as TTTS with laser in all cases", "Aspirin and repeat growth scan in 4 weeks"],
 oa: ["فحوص روتينية كل أسبوعين كما في أحادية المشيماء غير المختلطة، والولادة عند 36 أسبوعاً", "طب الجنين: دوبلر أسبوعي، والولادة بحلول 30–32 أسبوعاً، أو الإنقاص", "توليد التوأمين فوراً", "معاملتها كمتلازمة نقل دم مع الليزر في كل الحالات", "أسبرين وإعادة فحص النمو بعد 4 أسابيع"],
 a: 1,
@@ -156,8 +156,8 @@ xa: "Anti-D مشتق مجزأ من البلازما يقبله كثير من ش�
 s: "شاهدة يهوه سلبية RhD → Anti-D مشتق مجزأ يقبله كثيرون؛ ناقش ووثّق قرارها."
 },
 {
-q: "A woman with a monochorionic diamniotic twin pregnancy presents at 28+2 weeks with a tense, rapidly enlarging abdomen and breathlessness. Scan shows a deepest pool of 12 cm around twin A and 1.5 cm around twin B, with a visible bladder in twin B and normal Dopplers (TTTS stage I–II). What is the most appropriate management?",
-qa: "تراجع امرأة لديها حمل توأم أحادي المشيماء ثنائي السلى في الأسبوع 28+2 ببطن متوتر يتضخم بسرعة وضيق نفس. يُظهر التصوير أعمق جيب 12 سم حول التوأم A و1.5 سم حول التوأم B، مع مثانة مرئية لدى التوأم B ودوبلر طبيعي (متلازمة نقل الدم بين التوأمين من المرحلة I–II). ما التدبير الأنسب؟",
+q: "A woman with a monochorionic diamniotic twin pregnancy presents at 28+2 weeks with a tense, rapidly enlarging abdomen and breathlessness. Scan shows a deepest pool of 12 cm around twin A and 1.5 cm around twin B, with a visible bladder in twin B and normal Dopplers. What is the most appropriate management?",
+qa: "تراجع امرأة لديها حمل توأم أحادي المشيماء ثنائي السلى في الأسبوع 28+2 ببطن متوتر يتضخم بسرعة وضيق نفس. يُظهر التصوير أعمق جيب 12 سم حول التوأم A و1.5 سم حول التوأم B، مع مثانة مرئية لدى التوأم B ودوبلر طبيعي. ما التدبير الأنسب؟",
 o: ["Fetoscopic laser ablation is the standard treatment at this gestation", "Amnioreduction, steroids and close surveillance", "Immediate delivery without steroids", "Selective reduction of twin B", "Reassure and rescan in 2 weeks"],
 oa: ["الليزر بالتنظير الجنيني هو العلاج المعياري في هذا العمر الحملي", "تقليل السائل السلوي، والستيرويدات، ومراقبة لصيقة", "ولادة فورية دون ستيرويدات", "الإنقاص الانتقائي للتوأم B", "الطمأنة وإعادة الفحص بعد أسبوعين"],
 a: 1,

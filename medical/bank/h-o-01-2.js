@@ -36,8 +36,8 @@ xa: "قد تكشف المصفوفة متغيرات غير مؤكدة الأهم�
 s: "تشوه بنيوي مع QF-PCR طبيعي → مصفوفة صبغية (ثم إكسوم سريع عند الاستطباب)."
 },
 {
-q: "At 21 weeks, a scan shows a lateral ventricle atrium of 11 mm (isolated mild ventriculomegaly), with otherwise normal anatomy. Which investigations are most appropriate?",
-qa: "في الأسبوع 21، يُظهر التصوير أذين البطين الجانبي بقطر 11 مم (توسع بطيني خفيف معزول)، مع تشريح طبيعي عدا ذلك. أي استقصاءات هي الأنسب؟",
+q: "At 21 weeks, a scan shows a lateral ventricle atrium of 11 mm, with otherwise normal anatomy. Which investigations are most appropriate?",
+qa: "في الأسبوع 21، يُظهر التصوير أذين البطين الجانبي بقطر 11 مم، مع تشريح طبيعي عدا ذلك. أي استقصاءات هي الأنسب؟",
 o: ["Reassure; isolated ventriculomegaly under 15 mm needs no further tests", "Neurosonography, microarray, CMV/toxoplasma serology and MRI", "Plan delivery at a neurosurgical centre for early ventriculoperitoneal shunting", "Repeat scan only at 36 weeks", "Maternal thrombophilia screening"],
 oa: ["الطمأنة؛ توسع البطينات المعزول دون 15 مم لا يحتاج فحوصاً أخرى", "تصوير عصبي بالأمواج فوق الصوتية، ومصفوفة دقيقة، ومصليات CMV/المقوسات، ورنين مغناطيسي", "التخطيط للولادة في مركز جراحة أعصاب لوضع تحويلة بطينية بريتونية مبكرة", "إعادة الفحص عند 36 أسبوعاً فقط", "فحص أهبة التخثر للأم"],
 a: 1,

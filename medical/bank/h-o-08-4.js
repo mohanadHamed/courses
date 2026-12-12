@@ -36,8 +36,8 @@ xa: "المجيء الجبهي أشيع مع تعدد الولادات والط�
 s: "مجيء جبهي مستمر في المرحلة الثانية: القطر الذقني القمي 13.5 سم؛ قيصرية، ولا ولادة بالأدوات."
 },
 {
-q: "A 24-year-old at 18 weeks has type 3 female genital mutilation (infibulation). The introitus is so narrow that vaginal examination and catheterisation are impossible. She is anxious about birth. According to RCOG Green-top 53, what is the most appropriate plan?",
-qa: "امرأة عمرها 24 عاماً في الأسبوع 18 لديها ختان إناث من النوع 3 (تخييط). المدخل المهبلي ضيق جداً بحيث يستحيل الفحص المهبلي والقثطرة. هي قلقة من الولادة. حسب RCOG Green-top 53، ما الخطة الأنسب؟",
+q: "A 24-year-old at 18 weeks has type 3 female genital mutilation (infibulation). The introitus is so narrow that vaginal examination and catheterisation are impossible. According to RCOG Green-top 53, what is the most appropriate plan?",
+qa: "امرأة عمرها 24 عاماً في الأسبوع 18 لديها ختان إناث من النوع 3 (تخييط). المدخل المهبلي ضيق جداً بحيث يستحيل الفحص المهبلي والقثطرة. حسب RCOG Green-top 53، ما الخطة الأنسب؟",
 o: ["Planned caesarean section, as FGM type 3 is an indication", "Offer antenatal deinfibulation, ideally around 20 weeks", "Deinfibulation is contraindicated in pregnancy", "Agree to reinfibulate after birth if she asks, as it is her choice", "Report her to the police, as FGM is a crime"],
 oa: ["قيصرية مخططة لأن تشويه الأعضاء التناسلية النمط 3 استطباب", "عرض فك الختان قبل الولادة، والأفضل نحو 20 أسبوعاً", "فك الختان مضاد استطباب في الحمل", "الموافقة على إعادة الختان بعد الولادة إن طلبت لأنه خيارها", "إبلاغ الشرطة عنها لأن تشويه الأعضاء جريمة"],
 a: 1,
@@ -144,8 +144,8 @@ xa: "لا يُنصح بالولادة المقعدية المهبلية المخ
 s: "تجربة المقعدي في التمام: فائدة قصيرة المدى للقيصرية، لكن لا فرق في الوفاة أو التأخر النمائي عند سنتين."
 },
 {
-q: "At an elective caesarean section, after the baby is delivered and oxytocin is given, the trainee prepares to remove the placenta manually 'to save time'. What does NICE (NG192) recommend?",
-qa: "في قيصرية اختيارية، بعد إخراج الطفل وإعطاء الأوكسيتوسين، يستعد المتدرب لإزالة المشيمة يدوياً \"لتوفير الوقت\". بماذا توصي NICE (NG192)؟",
+q: "At an elective caesarean section, after the baby is delivered and oxytocin is given, the placenta is to be delivered. What does NICE (NG192) recommend about the method?",
+qa: "في قيصرية اختيارية، بعد إخراج الطفل وإعطاء الأوكسيتوسين، يجب إخراج المشيمة. بماذا توصي NICE (NG192) بشأن الطريقة؟",
 o: ["Manual removal, as it shortens surgery and reduces blood loss", "Controlled cord traction rather than manual removal", "Wait 30 minutes for spontaneous separation", "Manual removal plus routine uterine curettage", "Manual removal after exteriorising the uterus"],
 oa: ["الإزالة اليدوية لأنها تقصّر الجراحة وتقلل فقد الدم", "سحب الحبل المضبوط بدلاً من الإزالة اليدوية", "الانتظار 30 دقيقة للانفصال العفوي", "الإزالة اليدوية مع تجريف رحمي روتيني", "الإزالة اليدوية بعد إخراج الرحم"],
 a: 1,

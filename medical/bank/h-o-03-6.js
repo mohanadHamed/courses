@@ -72,8 +72,8 @@ xa: "فرط التنسج العقيدي البؤري النموذجي حميد �
 s: "فرط تنسج عقيدي بؤري نموذجي → لا مراقبة ولا قيود على الحمل."
 },
 {
-q: "A woman at 33 weeks has generalised itching without a rash, worse on her palms and soles. The day unit has booked her for a fasting bile acid test the next morning, so she is told to fast overnight. What does the RCOG guideline (2022) on intrahepatic cholestasis of pregnancy advise?",
-qa: "امرأة في الأسبوع 33 لديها حكة معممة بلا طفح، أسوأ في الراحتين والأخمصين. حجزت لها الوحدة النهارية فحص الأحماض الصفراوية صائمة صباح الغد، فقيل لها أن تصوم ليلاً. بماذا تنصح إرشادات RCOG (2022) حول الركودة الصفراوية داخل الكبد في الحمل؟",
+q: "A woman at 33 weeks has generalised itching without a rash, worse on her palms and soles. Bile acids are to be measured. What does the RCOG guideline (2022) on intrahepatic cholestasis of pregnancy advise about the sample?",
+qa: "امرأة في الأسبوع 33 لديها حكة معممة بلا طفح، أسوأ في الراحتين والأخمصين. سيُقاس مستوى الأحماض الصفراوية. بماذا تنصح إرشادات RCOG (2022) حول الركودة الصفراوية داخل الكبد في الحمل بشأن العينة؟",
 o: ["Fasting samples are needed, as food falsely raises bile acids", "A non-fasting sample is appropriate and can be taken now", "Only liver transaminases are needed, without bile acids", "Bile acids should be taken 2 hours after a standard meal", "Testing should wait until 34 weeks, when ICP is commoner"],
 oa: ["تلزم عينات صائمة لأن الطعام يرفع الأحماض الصفراوية كاذباً", "العينة غير الصائمة مناسبة ويمكن أخذها الآن", "تلزم ناقلات الأمين الكبدية فقط دون الأحماض الصفراوية", "تؤخذ الأحماض الصفراوية بعد ساعتين من وجبة معيارية", "يُنتظر بالفحص حتى 34 أسبوعاً حين يكون ركود الصفراء أشيع"],
 a: 1,

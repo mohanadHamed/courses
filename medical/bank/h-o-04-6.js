@@ -12,8 +12,8 @@ xa: "في قصور النخامى يُعوَّض الكورتيزول دائما
 s: "متلازمة شيهان → هيدروكورتيزون قبل الليفوثيروكسين."
 },
 {
-q: "A woman with hypoparathyroidism after thyroidectomy is 24 weeks pregnant. She has stopped her calcitriol because she was worried about the baby, and her adjusted calcium is now 1.85 mmol/L with mild tingling. Apart from maternal tetany and seizures, what is the main fetal risk of untreated maternal hypocalcaemia?",
-qa: "امرأة لديها قصور دريقات بعد استئصال الدرق حامل في الأسبوع 24. أوقفت الكالسيتريول لأنها قلقة على الطفل، والكالسيوم المصحح لديها الآن 1.85 mmol/L مع نمل خفيف. عدا التكزز والاختلاج لدى الأم، ما الخطر الجنيني الرئيسي لنقص كالسيوم الأم غير المعالج؟",
+q: "A woman with hypoparathyroidism after thyroidectomy is 24 weeks pregnant. She stopped her calcitriol at 8 weeks, and her adjusted calcium is now 1.85 mmol/L with mild tingling. Apart from maternal tetany and seizures, what is the main fetal risk of untreated maternal hypocalcaemia?",
+qa: "امرأة لديها قصور دريقات بعد استئصال الدرق حامل في الأسبوع 24. أوقفت الكالسيتريول في الأسبوع 8، والكالسيوم المصحح لديها الآن 1.85 mmol/L مع نمل خفيف. عدا التكزز والاختلاج لدى الأم، ما الخطر الجنيني الرئيسي لنقص كالسيوم الأم غير المعالج؟",
 o: ["Fetal hypercalcaemia with nephrocalcinosis, because the placenta pumps calcium against the gradient", "Fetal hyperparathyroidism with bone demineralisation", "Neonatal hypoparathyroidism that is usually permanent", "Fetal hypothyroidism from the loss of calcitonin", "No fetal effect"],
 oa: ["فرط كالسيوم جنيني مع تكلس كلوي لأن المشيمة تضخ الكالسيوم عكس الممال", "فرط دريقات جنيني مع نقص تمعدن العظم", "قصور دريقات وليدي دائم عادة", "قصور درق جنيني بسبب فقد الكالسيتونين", "لا تأثير على الجنين"],
 a: 1,

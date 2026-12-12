@@ -120,8 +120,8 @@ xa: "متلازمة الأضداد التوليدية (دون خثار): ≥3 إ
 s: "APS مع خثار سابق على الوارفارين وحامل → هيبارين بجرعة علاجية قبل 6 أسابيع + أسبرين."
 },
 {
-q: "A woman with SLE in remission on hydroxychloroquine 200 mg twice daily is 7 weeks pregnant. She is anti-Ro positive and asks whether to stop hydroxychloroquine 'to protect the baby'. What is the correct advice?",
-qa: "امرأة لديها ذئبة حمامية جهازية في هدأة على الهيدروكسي كلوروكين 200 ملغ مرتين يومياً حامل في الأسبوع 7. هي إيجابية لـ anti-Ro وتسأل هل توقف الهيدروكسي كلوروكين «لحماية الطفل». ما النصيحة الصحيحة؟",
+q: "A woman with SLE in remission on hydroxychloroquine 200 mg twice daily is 7 weeks pregnant. She is anti-Ro positive and asks whether to continue hydroxychloroquine. What is the correct advice?",
+qa: "امرأة لديها ذئبة حمامية جهازية في هدأة على الهيدروكسي كلوروكين 200 ملغ مرتين يومياً حامل في الأسبوع 7. هي إيجابية لـ anti-Ro وتسأل هل تتابع الهيدروكسي كلوروكين. ما النصيحة الصحيحة؟",
 o: ["Stop it, as it is retinotoxic", "Continue it throughout pregnancy", "Switch to methotrexate, which is safer in pregnancy", "Switch to mycophenolate", "Stop it in the third trimester only, before birth"],
 oa: ["إيقافه لأنه سام للشبكية", "الاستمرار به طوال الحمل", "التحويل إلى methotrexate الأكثر أماناً في الحمل", "التحويل إلى mycophenolate", "إيقافه في الثلث الثالث فقط قبل الولادة"],
 a: 1,

@@ -36,8 +36,8 @@ xa: "تظهر حالات كثيرة فسيفسائية أبوية/ثنائية �
 s: "مشيمة متضخمة كيسية مع جنين ثنائي الصيغة طبيعي: خلل تنسج متوسطي؛ فحوص نمو ومراقبة سمات Beckwith–Wiedemann."
 },
 {
-q: "At 32 weeks, a woman has an amniotic fluid index of 30 cm (polyhydramnios). A detailed scan shows normal fetal anatomy and growth, and the stomach is seen. Which plan is most appropriate?",
-qa: "في الأسبوع 32، مؤشر السائل الأمنيوسي لدى امرأة 30 سم (استسقاء السلى). يُظهر التصوير المفصل تشريحاً ونمواً جنينياً طبيعيين، وتُرى المعدة. أي خطة هي الأنسب؟",
+q: "At 32 weeks, a woman has an amniotic fluid index of 30 cm. A detailed scan shows normal fetal anatomy and growth, and the stomach is seen. Which plan is most appropriate?",
+qa: "في الأسبوع 32، مؤشر السائل الأمنيوسي لدى امرأة 30 سم. يُظهر التصوير المفصل تشريحاً ونمواً جنينياً طبيعيين، وتُرى المعدة. أي خطة هي الأنسب؟",
 o: ["Amniocentesis for karyotype in every case", "OGTT and antibody screen; examine baby, pass NG tube", "Induction of labour at 34 weeks", "Indometacin", "Reassure; idiopathic polyhydramnios has no effect on outcome"],
 oa: ["بزل السلى للنمط النووي في كل حالة", "اختبار تحمل الغلوكوز الفموي وتحري الأضداد؛ فحص الطفل وتمرير أنبوب أنفي معدي", "تحريض المخاض عند 34 أسبوعاً", "indometacin", "الطمأنة؛ زيادة السائل مجهولة السبب لا تؤثر على النتيجة"],
 a: 1,

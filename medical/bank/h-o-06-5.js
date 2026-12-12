@@ -72,8 +72,8 @@ xa: "تُعطى وقاية القيصرية المعتادة قبل شق الج�
 s: "حاملة GBS بقيصرية مخططة دون مخاض وأغشية سليمة: لا حاجة لوقاية GBS؛ الوقاية الجراحية المعتادة فقط."
 },
 {
-q: "A 23-year-old had a catch-up dose of HPV vaccine and then finds she was 5 weeks pregnant at the time. She is very anxious. What is the correct advice?",
-qa: "امرأة عمرها 23 عاماً تلقت جرعة استدراكية من لقاح HPV ثم وجدت أنها كانت حاملاً في الأسبوع 5 حينها. هي قلقة جداً. ما النصيحة الصحيحة؟",
+q: "A 23-year-old had a catch-up dose of HPV vaccine and then finds she was 5 weeks pregnant at the time. What is the correct advice?",
+qa: "امرأة عمرها 23 عاماً تلقت جرعة استدراكية من لقاح HPV ثم وجدت أنها كانت حاملاً في الأسبوع 5 حينها. ما النصيحة الصحيحة؟",
 o: ["Termination should be offered, as the vaccine is live and teratogenic", "Reassure: no harm shown; delay any further dose until after birth", "Give the remaining doses now to complete protection", "Detailed scan", "Check HPV antibody levels in the baby after birth"],
 oa: ["يجب عرض الإنهاء لأن اللقاح حي ومشوه", "الطمأنة: لم يثبت ضرر؛ تأجيل أي جرعة إضافية حتى بعد الولادة", "إعطاء الجرعات المتبقية الآن لإكمال الحماية", "فحص مفصل", "فحص أضداد HPV لدى الطفل بعد الولادة"],
 a: 1,

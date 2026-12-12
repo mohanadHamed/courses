@@ -120,10 +120,10 @@ xa: "القلق من رفع مضادات الالتهاب غير الستيرو�
 s: "تسكين بعد ما قبل الارتعاج: مضادات الالتهاب غير الستيرويدية مقبولة إلا عند الأذية الكلوية الحادة."
 },
 {
-q: "At 36 weeks, a woman with pre-eclampsia has BP readings of 166/96 and 168/98 mmHg 15 minutes apart. She is asymptomatic. A colleague suggests waiting, because her diastolic BP is below 110 mmHg. What is the most appropriate response?",
-qa: "في الأسبوع 36، لدى امرأة لديها ما قبل الإرجاج قراءتا ضغط 166/96 و168/98 mmHg بفاصل 15 دقيقة. هي بلا أعراض. يقترح زميل الانتظار لأن ضغطها الانبساطي أقل من 110 mmHg. ما الاستجابة الأنسب؟",
-o: ["Agree: urgent treatment is needed only if the diastolic reaches 110", "Treat now: systolic ≥160 alone is severe", "Give magnesium sulfate alone, which will lower BP enough", "Recheck in 4 hours", "Treat now and aim for a BP below 110/70 within the hour to protect the brain"],
-oa: ["الموافقة: العلاج العاجل مطلوب فقط إن بلغ الانبساطي 110", "العلاج الآن: الانقباضي 160 أو أكثر وحده شديد", "إعطاء كبريتات المغنيسيوم وحدها لأنها ستخفض الضغط كفاية", "إعادة القياس بعد 4 ساعات", "العلاج الآن واستهداف ضغط أقل من 110/70 خلال ساعة لحماية الدماغ"],
+q: "At 36 weeks, a woman with pre-eclampsia has BP readings of 166/96 and 168/98 mmHg 15 minutes apart. She is asymptomatic. What is the most appropriate management?",
+qa: "في الأسبوع 36، لدى امرأة لديها ما قبل الإرجاج قراءتا ضغط 166/96 و168/98 mmHg بفاصل 15 دقيقة. هي بلا أعراض. ما التدبير الأنسب؟",
+o: ["Wait: urgent treatment is needed only if the diastolic reaches 110", "Treat now: systolic ≥160 alone is severe", "Give magnesium sulfate alone, which will lower BP enough", "Recheck in 4 hours", "Treat now and aim for a BP below 110/70 within the hour to protect the brain"],
+oa: ["الانتظار: العلاج العاجل مطلوب فقط إن بلغ الانبساطي 110", "العلاج الآن: الانقباضي 160 أو أكثر وحده شديد", "إعطاء كبريتات المغنيسيوم وحدها لأنها ستخفض الضغط كفاية", "إعادة القياس بعد 4 ساعات", "العلاج الآن واستهداف ضغط أقل من 110/70 خلال ساعة لحماية الدماغ"],
 a: 1,
 r: ["Stroke in pre-eclampsia often occurs with a diastolic below 110 mmHg; systolic pressure is the key risk.", "Right: a systolic BP of 160 mmHg or more is severe hypertension on its own and needs treatment within the hour (oral labetalol or nifedipine, or IV labetalol or hydralazine). Intracranial haemorrhage is a leading cause of death from pre-eclampsia, and most strokes occur at systolic pressures of 160 or more, often with a diastolic below 110. NICE aims for 135/85 or below once controlled.", "Magnesium prevents seizures but is not an antihypertensive.", "Delaying treatment of severe hypertension risks stroke.", "Too rapid a fall can reduce placental perfusion and cause fetal compromise; the aim is a controlled reduction."],
 ra: ["كثيراً ما تحدث السكتة في ما قبل الارتعاج مع انبساطي أقل من 110؛ فالضغط الانقباضي هو الخطر الأساسي.", "صحيح: الضغط الانقباضي 160 ملم زئبق فأكثر ارتفاع شديد بحد ذاته ويحتاج علاجاً خلال ساعة (لابيتالول أو نيفيديبين فموي، أو لابيتالول أو هيدرالازين وريدي). والنزف داخل القحف من أبرز أسباب الوفاة في ما قبل الارتعاج، ومعظم السكتات تحدث بضغط انقباضي 160 فأكثر، وكثيراً مع انبساطي أقل من 110. وتهدف NICE إلى 135/85 أو أقل بعد الضبط.", "يمنع المغنيسيوم النوبات لكنه ليس خافضاً للضغط.", "تأخير علاج الضغط الشديد يعرض للسكتة.", "الهبوط السريع جداً قد يقلل تروية المشيمة ويسبب ضائقة الجنين؛ والهدف خفض مضبوط."],
@@ -168,8 +168,8 @@ xa: "يرتبط الميثيل دوبا أيضاً بالاكتئاب، لذا �
 s: "التهاب كبد مع انحلال إيجابي كومبس وصفائح طبيعية لدى مستخدمة الميثيل دوبا: سمية دوائية؛ أوقفه وبدّل الدواء."
 },
 {
-q: "A woman with HELLP syndrome at 36 weeks has been delivered by caesarean section. Six hours later her platelets are 48 × 10⁹/L and ALT is 410 U/L; she is stable. A colleague suggests high-dose dexamethasone 10 mg IV 12-hourly to speed her recovery. What does the evidence show?",
-qa: "وُلّدت امرأة لديها متلازمة HELLP في الأسبوع 36 بقيصرية. بعد ست ساعات صفائحها 48 × 10⁹/L وALT بقيمة 410 U/L؛ وهي مستقرة. يقترح زميل الديكساميثازون بجرعة عالية 10 ملغ وريدياً كل 12 ساعة لتسريع تعافيها. ماذا تُظهر الأدلة؟",
+q: "A woman with HELLP syndrome at 36 weeks has been delivered by caesarean section. Six hours later her platelets are 48 × 10⁹/L and ALT is 410 U/L; she is stable. What does the evidence show about high-dose dexamethasone, 10 mg IV 12-hourly, to speed her recovery?",
+qa: "وُلّدت امرأة لديها متلازمة HELLP في الأسبوع 36 بقيصرية. بعد ست ساعات صفائحها 48 × 10⁹/L وALT بقيمة 410 U/L؛ وهي مستقرة. ماذا تُظهر الأدلة عن الديكساميثازون بجرعة عالية، 10 ملغ وريدياً كل 12 ساعة، لتسريع تعافيها؟",
 o: ["It halves maternal mortality and is standard care for all women with HELLP", "Platelets rise faster, but outcomes do not improve", "It prevents liver haematoma and rupture", "It is indicated whenever platelets are below 100 × 10⁹/L, so that regional anaesthesia stays possible", "It is harmful"],
 oa: ["يخفض وفيات الأمهات للنصف وهو رعاية معيارية لكل مصابات HELLP", "ترتفع الصفيحات أسرع لكن النتائج لا تتحسن", "يمنع الورم الدموي الكبدي وتمزقه", "مستطب كلما كانت الصفيحات أقل من 100 × 10⁹/ل ليبقى التخدير الناحي ممكناً", "ضار"],
 a: 1,

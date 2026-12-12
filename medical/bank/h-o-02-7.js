@@ -144,8 +144,8 @@ xa: "ارتفاع سرعة الشريان الدماغي الأوسط بعد ن�
 s: "MCA مرتفع بعمر 36 أسبوعاً مع أضداد → الولادة لا النقل داخل الرحم."
 },
 {
-q: "A scan at 32 weeks for reduced fetal movements shows normal growth and liquor. The cord is seen to form a loop around itself (a 'hanging noose' sign on colour Doppler), suggesting a true knot. Umbilical artery Doppler and CTG are normal. Which statement is most accurate?",
-qa: "يُظهر تصوير في الأسبوع 32 لنقص حركات الجنين نمواً وسائلاً طبيعيين. يُرى الحبل يشكل عروة حول نفسه (علامة «حبل المشنقة» بالدوبلر الملون)، مما يشير إلى عقدة حقيقية. دوبلر الشريان السري وCTG طبيعيان. أي عبارة هي الأدق؟",
+q: "A scan at 32 weeks for reduced fetal movements shows normal growth and liquor. The cord is seen to form a loop around itself (a 'hanging noose' sign on colour Doppler). Umbilical artery Doppler and CTG are normal. Which statement is most accurate?",
+qa: "يُظهر تصوير في الأسبوع 32 لنقص حركات الجنين نمواً وسائلاً طبيعيين. يُرى الحبل يشكل عروة حول نفسه (علامة «حبل المشنقة» بالدوبلر الملون). دوبلر الشريان السري وCTG طبيعيان. أي عبارة هي الأدق؟",
 o: ["A true knot requires immediate caesarean section at diagnosis", "A true knot raises stillbirth risk; plan monitoring and timely birth", "True knots are always seen easily on ultrasound, so absence on a scan excludes one", "True knots occur only in monoamniotic twins", "No significance"],
 oa: ["العقدة الحقيقية تستلزم قيصرية فورية عند التشخيص", "العقدة الحقيقية ترفع خطر موت الجنين؛ تُخطط المراقبة والولادة في الوقت المناسب", "العقد الحقيقية تُرى دائماً بسهولة بالأمواج فوق الصوتية، فغيابها في الفحص ينفيها", "العقد الحقيقية تحدث فقط في التوائم أحادية السلى", "لا أهمية"],
 a: 1,

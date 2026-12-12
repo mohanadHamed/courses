@@ -110,8 +110,8 @@ s: "تفاوت سرعة الدماغي الأوسط (1.6 مقابل 0.8) دون 
 {
 q: "A woman has a monochorionic monoamniotic twin pregnancy with normal growth. According to NICE NG137, when and how should birth be planned?",
 qa: "امرأة لديها حمل توأم أحادي المشيماء أحادي السلى مع نمو طبيعي. حسب NICE NG137، متى وكيف يجب التخطيط للولادة؟",
-o: ["Vaginal birth at 37 weeks", "Caesarean section at 32+0 to 33+6 weeks after steroids", "Caesarean section at 36 weeks", "Induction at 34 weeks", "Expectant management until 38 weeks"],
-oa: ["ولادة مهبلية عند 37 أسبوعاً", "قيصرية عند 32+0 إلى 33+6 أسبوعاً بعد الستيرويدات", "قيصرية عند 36 أسبوعاً", "تحريض عند 34 أسبوعاً", "تدبير انتظاري حتى 38 أسبوعاً"],
+o: ["Vaginal birth at 37 weeks", "Caesarean section at 32+0 to 33+6 weeks after steroids", "Caesarean section at 36 weeks", "Induction of labour at 34 weeks after steroids", "Expectant management until 38 weeks"],
+oa: ["ولادة مهبلية عند 37 أسبوعاً", "قيصرية عند 32+0 إلى 33+6 أسبوعاً بعد الستيرويدات", "قيصرية عند 36 أسبوعاً", "تحريض المخاض عند 34 أسبوعاً بعد الستيرويدات", "تدبير انتظاري حتى 38 أسبوعاً"],
 a: 1,
 r: ["Cord entanglement makes vaginal birth and late delivery hazardous.", "Right: NICE: offer planned caesarean birth for MCMA twins between 32+0 and 33+6 weeks, with antenatal corticosteroids, because of the risk of cord entanglement and unexplained fetal death.", "Too late.", "Vaginal birth is not recommended.", "Unsafe."],
 ra: ["تشابك الحبلين يجعل الولادة المهبلية والمتأخرة خطرة.", "صحيح: توصي NICE بقيصرية مخططة للتوأم وحيد السلى بين 32+0 و33+6 أسبوعاً مع الستيرويدات، لخطر تشابك الحبلين ووفاة الجنين غير المفسرة.", "متأخر جداً.", "لا يوصى بالولادة المهبلية.", "غير آمن."],

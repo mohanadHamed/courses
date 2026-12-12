@@ -98,8 +98,8 @@ s: "مضاد Jk(a): انحلال جنيني خفيف عادة؛ خطر تفاع�
 {
 q: "At 12 weeks, a scan shows a normal NT (2.0 mm) but reversed a-wave flow in the ductus venosus. Combined screening gives a low chance of trisomy. What is the most appropriate next step?",
 qa: "في الأسبوع 12، يُظهر التصوير شفافية قفوية طبيعية (2.0 مم) لكن جرياناً معكوساً لموجة a في القناة الوريدية. يعطي المسح المركب احتمالاً منخفضاً للتثلث الصبغي. ما الخطوة التالية الأنسب؟",
-o: ["No further action", "Early fetal echo and detailed scan", "Immediate CVS for karyotype", "Repeat the DV Doppler in the third trimester", "Start aspirin"],
-oa: ["لا إجراء آخر", "تخطيط صدى قلب جنيني مبكر وفحص مفصل", "خزعة زغابات فورية للنمط النووي", "إعادة دوبلر القناة الوريدية في الثلث الثالث", "بدء الأسبرين"],
+o: ["No further action", "Early fetal echo and detailed scan", "Immediate CVS for karyotype", "Repeat the DV Doppler in the third trimester", "Start aspirin and repeat the scan at 16 weeks"],
+oa: ["لا إجراء آخر", "تخطيط صدى قلب جنيني مبكر وفحص مفصل", "خزعة زغابات فورية للنمط النووي", "إعادة دوبلر القناة الوريدية في الثلث الثالث", "بدء الأسبرين وإعادة الصدى عند 16 أسبوعاً"],
 a: 1,
 r: ["Reversed a-wave is associated with cardiac defects independent of trisomy risk.", "Right: reversed a-wave in the ductus venosus at 11–14 weeks increases the risk of aneuploidy, congenital heart disease and adverse outcome, even with a normal NT. With a low trisomy risk, arrange early fetal echocardiography (around 13–16 weeks and repeated at 18–22 weeks) and a detailed anomaly scan; invasive testing can be discussed.", "CVS is not mandatory with low risk, though it can be offered.", "Waiting to the third trimester misses the purpose.", "Aspirin is not indicated for this finding."],
 ra: ["الموجة a المعكوسة ترتبط بعيوب القلب بغض النظر عن خطر التثلث.", "صحيح: الموجة a المعكوسة في القناة الوريدية في 11–14 أسبوعاً تزيد خطر اختلال الصبغيات وأمراض القلب الخلقية والنتيجة السيئة حتى مع NT طبيعي. ومع خطر تثلث منخفض، رتب صدى قلب جنيني مبكراً (نحو 13–16 أسبوعاً ويُكرر في 18–22) وفحص تشوهات مفصلاً، ويمكن مناقشة الفحص الباضع.", "الخزعة ليست إلزامية مع خطر منخفض وإن أمكن عرضها.", "الانتظار للثلث الثالث يفوت الغرض.", "الأسبرين غير مستطب لهذه الموجودة."],
@@ -134,8 +134,8 @@ s: "بعد ليزر متلازمة نقل الدم: مسح متكرر مع MCA �
 {
 q: "In a monochorionic diamniotic twin pregnancy at 20 weeks, twin B has a velamentous cord insertion and twin A a central insertion. Placental territory appears unequal. Which complication is twin B most at risk of?",
 qa: "في حمل توأم أحادي المشيماء ثنائي السلى في الأسبوع 20، لدى التوأم B مغرز حبل غشائي ولدى التوأم A مغرز مركزي. تبدو حصة المشيمة غير متساوية. لأي مضاعفة يتعرض التوأم B أكثر؟",
-o: ["Macrosomia", "Selective fetal growth restriction", "Hydrops secondary to anaemia transferred from twin A", "Twin reversed arterial perfusion", "Monoamniotic cord entanglement"],
-oa: ["العملقة الجنينية", "تقييد النمو الجنيني الانتقائي", "وذمة ثانوية لفقر دم منتقل من التوأم A", "التروية الشريانية المعكوسة في التوأمين", "تشابك الحبلين في التوأمين أحاديي السلى"],
+o: ["Macrosomia of twin B", "Selective fetal growth restriction", "Hydrops secondary to anaemia transferred from twin A", "Twin reversed arterial perfusion", "Monoamniotic cord entanglement"],
+oa: ["العملقة الجنينية للتوأم B", "تقييد النمو الجنيني الانتقائي", "وذمة ثانوية لفقر دم منتقل من التوأم A", "التروية الشريانية المعكوسة في التوأمين", "تشابك الحبلين في التوأمين أحاديي السلى"],
 a: 1,
 r: ["Velamentous insertion is linked to smaller, not larger, fetuses.", "Right: in monochorionic twins, unequal placental sharing and velamentous (or marginal) cord insertion of one twin are major risk factors for selective FGR in that twin; velamentous insertion is also associated with TTTS and vasa praevia. Closer growth and Doppler surveillance is needed.", "Anaemia in one twin is not caused by cord insertion site.", "TRAP requires an acardiac twin.", "The twins are diamniotic."],
 ra: ["الانغراس الغشائي يرتبط بأجنة أصغر لا أكبر.", "صحيح: في التوائم أحادية المشيماء، تقاسم المشيمة غير المتساوي والانغراس الغشائي (أو الحافي) لحبل أحدهما عاملا خطر رئيسيان لتقييد النمو الانتقائي لديه، ويرتبط الانغراس الغشائي أيضاً بمتلازمة نقل الدم والأوعية المتقدمة، فتلزم مراقبة أدق للنمو والدوبلر.", "فقر دم أحد التوأمين لا يسببه موضع انغراس الحبل.", "تسلسل الإرواء الشرياني المعكوس يتطلب توأماً عديم القلب.", "التوأمان ثنائيا السلى."],

@@ -1,6 +1,9 @@
 // Past exam questions, December 2026 (recall), gynaecology.
-// Added as recalled by a candidate: the stem, the options and their order
-// and the answer key are kept (keep: true). Q1-20 of the paper were MRCOG
+// Added as recalled by a candidate: the stem, the answer key and the order
+// of the remaining options are kept (keep: true). Every question has five
+// options, like the real exam: questions recalled with more had the least
+// plausible wrong options removed, and those recalled with fewer had close
+// wrong options added. Q1-20 of the paper were MRCOG
 // recalls. Spelling was corrected; where the recall gave only the answer,
 // or a key is doubtful, the explanation says so.
 MEDBANK.add("h-g-12", [
@@ -8,11 +11,11 @@ MEDBANK.add("h-g-12", [
 q: "Endometrial cancer: high-grade serous, 3 cm, confined to endometrium, no myometrial invasion. FIGO stage?",
 qa: "سرطان بطانة الرحم: مصلي عالي الدرجة، 3 سم، محصور في بطانة الرحم، دون غزو للعضلة الرحمية. ما مرحلة FIGO؟",
 keep: true, tag: "December 2026 exam (MRCOG recall)",
-o: ["IA", "IB", "IC", "II", "IIIA", "IIIC1", "IVA", "IVB"],
-oa: ["IA", "IB", "IC", "II", "IIIA", "IIIC1", "IVA", "IVB"],
+o: ["IA", "IB", "IC", "II", "IIIA"],
+oa: ["IA", "IB", "IC", "II", "IIIA"],
 a: 2,
-r: ["IA (FIGO 2023) is for non-aggressive histology limited to the endometrium or with less than half myometrial invasion.", "IB is non-aggressive histology with half or more myometrial invasion.", "Right: FIGO 2023 stage IC is aggressive histology (serous, clear cell, high-grade endometrioid, carcinosarcoma, undifferentiated, mixed) limited to a polyp or confined to the endometrium.", "Stage II involves the cervical stroma (or aggressive histology with myometrial invasion, IIC).", "IIIA involves the serosa or adnexa.", "IIIC1 is pelvic node metastasis.", "IVA invades bladder or bowel mucosa.", "IVB is distant or abdominal peritoneal spread."],
-ra: ["IA (FIGO 2023) للنسيج غير العدواني المحصور في البطانة أو مع غزو أقل من نصف العضلة.", "IB للنسيج غير العدواني مع غزو نصف العضلة أو أكثر.", "صحيح: المرحلة IC في FIGO 2023 هي النسيج العدواني (مصلي، رائق الخلايا، بطاني عالي الدرجة، ساركومي سرطاني، غير متمايز، مختلط) المحصور في سليلة أو في البطانة.", "المرحلة II تشمل سدى عنق الرحم (أو النسيج العدواني مع غزو العضلة، IIC).", "IIIA تشمل المصلية أو الملحقات.", "IIIC1 نقائل للعقد الحوضية.", "IVA غزو مخاطية المثانة أو الأمعاء.", "IVB انتشار بعيد أو بريتواني بطني."],
+r: ["IA (FIGO 2023) is for non-aggressive histology limited to the endometrium or with less than half myometrial invasion.", "IB is non-aggressive histology with half or more myometrial invasion.", "Right: FIGO 2023 stage IC is aggressive histology (serous, clear cell, high-grade endometrioid, carcinosarcoma, undifferentiated, mixed) limited to a polyp or confined to the endometrium.", "Stage II involves the cervical stroma (or aggressive histology with myometrial invasion, IIC).", "IIIA involves the serosa or adnexa."],
+ra: ["IA (FIGO 2023) للنسيج غير العدواني المحصور في البطانة أو مع غزو أقل من نصف العضلة.", "IB للنسيج غير العدواني مع غزو نصف العضلة أو أكثر.", "صحيح: المرحلة IC في FIGO 2023 هي النسيج العدواني (مصلي، رائق الخلايا، بطاني عالي الدرجة، ساركومي سرطاني، غير متمايز، مختلط) المحصور في سليلة أو في البطانة.", "المرحلة II تشمل سدى عنق الرحم (أو النسيج العدواني مع غزو العضلة، IIC).", "IIIA تشمل المصلية أو الملحقات."],
 x: "FIGO 2023 adds histological type and molecular class: POLE-mutated stage I–II tumours are downstaged to IAmPOLE; p53-abnormal tumours with myometrial invasion become IICmp53abn.",
 xa: "يضيف FIGO 2023 النوع النسيجي والتصنيف الجزيئي: أورام المرحلة I–II الحاملة لطفرة POLE تُخفض إلى IAmPOLE، وأورام p53 الشاذة مع غزو العضلة تصبح IICmp53abn.",
 s: "FIGO 2023: نسيج عدواني (مصلي) محصور في البطانة دون غزو = IC."
@@ -21,11 +24,11 @@ s: "FIGO 2023: نسيج عدواني (مصلي) محصور في البطانة �
 q: "Ovarian cancer: 7 cm mass with intact capsule, positive peritoneal washings, no other disease. FIGO stage?",
 qa: "سرطان المبيض: كتلة 7 سم بمحفظة سليمة، غسالة بريتوانية إيجابية، دون مرض آخر. ما مرحلة FIGO؟",
 keep: true, tag: "December 2026 exam (MRCOG recall)",
-o: ["IA", "IB", "IC1", "IC2", "IC3", "II", "IIIA", "IIIC"],
-oa: ["IA", "IB", "IC1", "IC2", "IC3", "II", "IIIA", "IIIC"],
-a: 4,
-r: ["IA is one ovary with intact capsule, no surface tumour and negative washings.", "IB is both ovaries, otherwise like IA.", "IC1 is surgical spill.", "IC2 is capsule rupture before surgery or tumour on the ovarian surface.", "Right: FIGO 2014: malignant cells in ascites or peritoneal washings = IC3.", "Stage II is pelvic extension below the brim.", "IIIA is retroperitoneal nodes and/or microscopic extrapelvic peritoneal disease.", "IIIC is macroscopic peritoneal metastasis over 2 cm beyond the pelvis."],
-ra: ["IA مبيض واحد بمحفظة سليمة دون ورم على السطح وغسالة سلبية.", "IB المبيضان، وإلا فكـ IA.", "IC1 انسكاب جراحي.", "IC2 تمزق المحفظة قبل الجراحة أو ورم على سطح المبيض.", "صحيح: FIGO 2014: خلايا خبيثة في الحبن أو الغسالة البريتوانية = IC3.", "المرحلة II امتداد حوضي تحت الحافة.", "IIIA عقد خلف البريتوان و/أو مرض بريتواني مجهري خارج الحوض.", "IIIC نقائل بريتوانية عيانية أكبر من 2 سم خارج الحوض."],
+o: ["IA", "IC1", "IC2", "IC3", "II"],
+oa: ["IA", "IC1", "IC2", "IC3", "II"],
+a: 3,
+r: ["IA is one ovary with intact capsule, no surface tumour and negative washings.", "IC1 is surgical spill.", "IC2 is capsule rupture before surgery or tumour on the ovarian surface.", "Right: FIGO 2014: malignant cells in ascites or peritoneal washings = IC3.", "Stage II is pelvic extension below the brim."],
+ra: ["IA مبيض واحد بمحفظة سليمة دون ورم على السطح وغسالة سلبية.", "IC1 انسكاب جراحي.", "IC2 تمزق المحفظة قبل الجراحة أو ورم على سطح المبيض.", "صحيح: FIGO 2014: خلايا خبيثة في الحبن أو الغسالة البريتوانية = IC3.", "المرحلة II امتداد حوضي تحت الحافة."],
 x: "Stage I: IC1 surgical spill; IC2 capsule ruptured before surgery or surface tumour; IC3 malignant cells in ascites or washings.",
 xa: "المرحلة I: IC1 انسكاب جراحي؛ IC2 تمزق المحفظة قبل الجراحة أو ورم سطحي؛ IC3 خلايا خبيثة في الحبن أو الغسالة.",
 s: "سرطان مبيض بمحفظة سليمة وغسالة إيجابية = IC3."
@@ -34,11 +37,11 @@ s: "سرطان مبيض بمحفظة سليمة وغسالة إيجابية = IC
 q: "Recurrent vaginal candidiasis (≥4 episodes/year). Maintenance regimen?",
 qa: "داء المبيضات المهبلي المتكرر (4 نوبات أو أكثر في السنة). ما نظام العلاج الوقائي؟",
 keep: true, tag: "December 2026 exam (MRCOG recall)",
-o: ["Fluconazole 150 mg orally every 72 hours x 3 doses, then weekly for 6 months", "Fluconazole 150 mg single dose", "Clotrimazole pessary monthly"],
-oa: ["fluconazole 150 ملغ فموياً كل 72 ساعة لثلاث جرعات، ثم أسبوعياً لمدة 6 أشهر", "fluconazole 150 ملغ جرعة واحدة", "تحاميل clotrimazole شهرياً"],
+o: ["Fluconazole 150 mg orally every 72 hours x 3 doses, then weekly for 6 months", "Fluconazole 150 mg single dose", "Clotrimazole pessary monthly", "Fluconazole 150 mg orally every 72 hours x 3 doses, then monthly for 6 months", "Itraconazole 200 mg orally daily for 6 months"],
+oa: ["fluconazole 150 ملغ فموياً كل 72 ساعة لثلاث جرعات، ثم أسبوعياً لمدة 6 أشهر", "fluconazole 150 ملغ جرعة واحدة", "تحاميل clotrimazole شهرياً", "fluconazole 150 ملغ فموياً كل 72 ساعة لثلاث جرعات، ثم شهرياً لمدة 6 أشهر", "itraconazole 200 ملغ فموياً يومياً لمدة 6 أشهر"],
 a: 0,
-r: ["Right: BASHH: induction with fluconazole 150 mg every 72 hours for 3 doses, then maintenance 150 mg once weekly for 6 months.", "A single dose treats an acute episode, not recurrent disease.", "Clotrimazole 500 mg weekly is an alternative maintenance; monthly is too infrequent."],
-ra: ["صحيح: BASHH: بدء بـ fluconazole 150 ملغ كل 72 ساعة لثلاث جرعات، ثم وقاية 150 ملغ مرة أسبوعياً لمدة 6 أشهر.", "الجرعة الواحدة تعالج النوبة الحادة لا المرض المتكرر.", "clotrimazole 500 ملغ أسبوعياً بديل للوقاية؛ والشهري متباعد جداً."],
+r: ["Right: BASHH: induction with fluconazole 150 mg every 72 hours for 3 doses, then maintenance 150 mg once weekly for 6 months.", "A single dose treats an acute episode, not recurrent disease.", "Clotrimazole 500 mg weekly is an alternative maintenance; monthly is too infrequent.", "The induction is right, but maintenance is weekly; monthly dosing is too infrequent.", "Daily itraconazole is not the recommended maintenance regimen and adds liver toxicity and interactions."],
+ra: ["صحيح: BASHH: بدء بـ fluconazole 150 ملغ كل 72 ساعة لثلاث جرعات، ثم وقاية 150 ملغ مرة أسبوعياً لمدة 6 أشهر.", "الجرعة الواحدة تعالج النوبة الحادة لا المرض المتكرر.", "clotrimazole 500 ملغ أسبوعياً بديل للوقاية؛ والشهري متباعد جداً.", "جرعات البدء صحيحة لكن جرعة الصيانة أسبوعية؛ والجرعة الشهرية متباعدة جداً.", "itraconazole اليومي ليس نظام الصيانة الموصى به ويضيف سمية كبدية وتداخلات دوائية."],
 x: "Confirm the diagnosis with culture and species (non-albicans species may be fluconazole resistant); check for diabetes. Oral azoles are avoided in pregnancy.",
 xa: "يُؤكد التشخيص بالزرع وتحديد النوع (الأنواع غير albicans قد تقاوم fluconazole)، ويُتحرى السكري. وتُتجنب الآزولات الفموية في الحمل.",
 s: "مبيضات متكررة: fluconazole 150 ملغ كل 72 ساعة ×3 ثم أسبوعياً 6 أشهر."
@@ -60,11 +63,11 @@ s: "كيس بسيط 3 سم عرضي أثناء جراحة: اتركه ووثّق
 q: "32-year-old woman with a Body Mass Index (BMI) of 42 kg/m² undergoes an uncomplicated surgical termination of pregnancy at 9 weeks of gestation in an ambulatory day-case unit. Which of the following represents the most appropriate post-operative protocol and discharge plan for this patient?",
 qa: "امرأة عمرها 32 سنة ومؤشر كتلة جسمها 42 كغ/م² أُجري لها إنهاء حمل جراحي دون مضاعفات في الأسبوع 9 في وحدة الرعاية النهارية. أي مما يلي يمثل الخطة الأنسب بعد العملية وعند الخروج؟",
 keep: true, tag: "December 2026 exam (MRCOG recall)",
-o: ["Urinary pregnancy test (UPT) in 2 weeks without enoxaparin", "UPT in 2 weeks with a 7-day course of prophylactic enoxaparin", "UPT in 2 weeks with a 10-day course of prophylactic enoxaparin", "UPT in 3 weeks without enoxaparin", "UPT in 3 weeks with a 7-day course of prophylactic enoxaparin", "UPT in 3 weeks with a 10-day course of prophylactic enoxaparin"],
-oa: ["اختبار حمل بولي بعد أسبوعين دون enoxaparin", "اختبار حمل بولي بعد أسبوعين مع enoxaparin وقائي 7 أيام", "اختبار حمل بولي بعد أسبوعين مع enoxaparin وقائي 10 أيام", "اختبار حمل بولي بعد 3 أسابيع دون enoxaparin", "اختبار حمل بولي بعد 3 أسابيع مع enoxaparin وقائي 7 أيام", "اختبار حمل بولي بعد 3 أسابيع مع enoxaparin وقائي 10 أيام"],
-a: 5,
-r: ["Too early: hCG may still be detected at 2 weeks; and BMI 42 needs thromboprophylaxis.", "Too early, and 7 days is not the recommended duration.", "Too early for the pregnancy test.", "BMI over 40 needs thromboprophylaxis.", "7 days is not the recommended duration.", "Right (keyed answer): a urine pregnancy test at about 3 weeks (hCG takes that long to clear), and BMI 42 is a VTE risk factor warranting a 10-day course of prophylactic LMWH after the procedure."],
-ra: ["مبكر جداً: قد يبقى hCG قابلاً للكشف بعد أسبوعين؛ ومؤشر 42 يحتاج وقاية من الخثار.", "مبكر جداً، و7 أيام ليست المدة الموصى بها.", "مبكر جداً لاختبار الحمل.", "مؤشر كتلة فوق 40 يحتاج وقاية من الخثار.", "7 أيام ليست المدة الموصى بها.", "صحيح (الإجابة المعتمدة): اختبار حمل بولي بعد نحو 3 أسابيع (يحتاج hCG هذه المدة ليزول)، ومؤشر 42 عامل خطر للخثار يستدعي LMWH وقائياً 10 أيام بعد الإجراء."],
+o: ["UPT in 2 weeks with a 7-day course of prophylactic enoxaparin", "UPT in 2 weeks with a 10-day course of prophylactic enoxaparin", "UPT in 3 weeks without enoxaparin", "UPT in 3 weeks with a 7-day course of prophylactic enoxaparin", "UPT in 3 weeks with a 10-day course of prophylactic enoxaparin"],
+oa: ["اختبار حمل بولي بعد أسبوعين مع enoxaparin وقائي 7 أيام", "اختبار حمل بولي بعد أسبوعين مع enoxaparin وقائي 10 أيام", "اختبار حمل بولي بعد 3 أسابيع دون enoxaparin", "اختبار حمل بولي بعد 3 أسابيع مع enoxaparin وقائي 7 أيام", "اختبار حمل بولي بعد 3 أسابيع مع enoxaparin وقائي 10 أيام"],
+a: 4,
+r: ["Too early, and 7 days is not the recommended duration.", "Too early for the pregnancy test.", "BMI over 40 needs thromboprophylaxis.", "7 days is not the recommended duration.", "Right (keyed answer): a urine pregnancy test at about 3 weeks (hCG takes that long to clear), and BMI 42 is a VTE risk factor warranting a 10-day course of prophylactic LMWH after the procedure."],
+ra: ["مبكر جداً، و7 أيام ليست المدة الموصى بها.", "مبكر جداً لاختبار الحمل.", "مؤشر كتلة فوق 40 يحتاج وقاية من الخثار.", "7 أيام ليست المدة الموصى بها.", "صحيح (الإجابة المعتمدة): اختبار حمل بولي بعد نحو 3 أسابيع (يحتاج hCG هذه المدة ليزول)، ومؤشر 42 عامل خطر للخثار يستدعي LMWH وقائياً 10 أيام بعد الإجراء."],
 x: "In Jordan, termination is permitted only to protect the woman's life or health; the post-procedure principles (follow-up test, VTE assessment, contraception) are the same after miscarriage surgery.",
 xa: "في الأردن يُسمح بإنهاء الحمل فقط لحماية حياة المرأة أو صحتها؛ ومبادئ ما بعد الإجراء (اختبار المتابعة، تقييم الخثار، منع الحمل) هي نفسها بعد جراحة الإجهاض.",
 s: "بعد إنهاء حمل جراحي ومؤشر 42: اختبار حمل بعد 3 أسابيع + LMWH وقائي 10 أيام."

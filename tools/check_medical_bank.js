@@ -25,10 +25,9 @@ const stems = new Map();
 for (const q of B.questions) {
   const bad = (m) => errors.push(`${q.id}: ${m}`);
   if (typeof q.q !== "string" || q.q.length < 20) bad("question text");
-  // Five options, except past-exam questions (keep: true), which keep the
-  // exam's own options and order (3 to 15 options).
+  // Five options in every question, past-exam questions included.
   const nO = Array.isArray(q.o) ? q.o.length : 0;
-  if (q.keep ? nO < 3 || nO > 15 : nO !== 5) bad(q.keep ? "needs 3 to 15 options" : "needs 5 options");
+  if (nO !== 5) bad("needs 5 options");
   else if (new Set(q.o.map((x) => x.trim().toLowerCase())).size !== nO) bad("two options are the same");
   if (!Number.isInteger(q.a) || q.a < 0 || q.a >= nO) bad("answer index");
   for (const k of ["r", "ra"]) if (!Array.isArray(q[k]) || q[k].length !== nO || q[k].some((x) => !x || typeof x !== "string")) bad(k + " needs one reason per option");

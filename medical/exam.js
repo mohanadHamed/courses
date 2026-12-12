@@ -3,8 +3,9 @@
 // Medical Council comprehensive exam, at MRCOG Part 2 level or above:
 // single-best-answer questions with five options. Before each exam the
 // student chooses the number of questions (20–150, default 50) and the pass
-// mark (40–80%, default 60%); the time is 1.5 minutes a question, as in the
-// real exam (120 questions in 180 minutes). Unlike the real exam it teaches:
+// mark (40–80%, default 60%) and the time (30–300 minutes in steps of 10,
+// default 120 for 50 questions; until the student moves the time slider it
+// follows the number of questions at that rate). Unlike the real exam it teaches:
 // each answer is checked once, then the Arabic translation of the question,
 // one card for each option (its Arabic translation and why it is right or
 // wrong, in English and Arabic) and the final result with the explanation
@@ -13,8 +14,11 @@
 (() => {
   const N_MIN = 20, N_MAX = 150, N_DEFAULT = 50;
   const PASS_CHOICES = [40, 50, 60, 70, 80], PASS_DEFAULT = 60;
-  const MIN_PER_Q = 1.5;
-  const minutesFor = (n) => Math.ceil(n * MIN_PER_Q);
+  const T_MIN = 30, T_MAX = 300, T_STEP = 10, T_DEFAULT = 120;
+  // The suggested time for n questions: 120 minutes for the default 50,
+  // rounded to the slider's step and kept within its ends.
+  const minutesFor = (n) => Math.min(T_MAX, Math.max(T_MIN, Math.round(n * T_DEFAULT / N_DEFAULT / T_STEP) * T_STEP));
+  const validMinutes = (m) => Number.isFinite(m) && m >= T_MIN && m <= T_MAX && m % T_STEP === 0;
   const SHARE = { O: 30, G: 20 };
   const BOOK = {
     O: { en: "Obstetrics", ar: "التوليد", ref: "Obstetrics by Ten Teachers, 20th ed." },
@@ -28,7 +32,7 @@
   const refOf = () => REF;
   const nameOf = (c) => BOOK[c.book].en;
   const KEY = "medexam.obgyn.v1.";
-  const LETTERS = "ABCDE";
+  const LETTERS = "ABCDEFGHIJKLMNO";
 
   const app = document.getElementById("mx-app");
   const B = window.MEDBANK;
@@ -108,7 +112,12 @@
       rest.sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0));
       picked.push(...rest.slice(0, N_QUESTIONS - picked.length));
     }
-    return shuffle(picked).map((q) => ({ id: q.id, order: shuffle([0, 1, 2, 3, 4]), chosen: null }));
+    // Past-exam questions (keep: true) show their options in the exam's own
+    // order; all others are shuffled. Questions may have 3 to 15 options.
+    return shuffle(picked).map((q) => {
+      const idx = q.o.map((_, i) => i);
+      return { id: q.id, order: q.keep ? idx : shuffle(idx), chosen: null };
+    });
   };
 
   // Rounded-down counts for the home page ("2000+", "100+", "20+"), so exact
@@ -143,7 +152,7 @@
         <h2>Practice exam</h2>
         <ul class="mx-facts">
           <li>You choose the number of questions: <b>${N_MIN}–${N_MAX}</b> (default ${N_DEFAULT}), at MRCOG Part 2 level or above (long cases, close options, guideline detail, numbers), a new random set each time</li>
-          <li>Time: <b>${MIN_PER_Q}</b> minutes a question, as in the real exam (120 questions in 180 minutes)</li>
+          <li>You choose the time: <b>${T_MIN}–${T_MAX}</b> minutes (default ${T_DEFAULT} minutes for ${N_DEFAULT} questions)</li>
           <li><b>5</b> options, one best answer</li>
           <li>You choose the pass mark: <b>${PASS_CHOICES[0]}–${PASS_CHOICES[PASS_CHOICES.length - 1]}%</b> (default ${PASS_DEFAULT}%)</li>
           <li>One try per question: choose, press <b>Check answer</b>, read the Arabic translation of the question and the explanation, go on. You cannot go back.</li>
@@ -151,7 +160,7 @@
         <div class="mx-ar" dir="rtl" lang="ar">
           <ul class="mx-facts">
             <li>تختار عدد الأسئلة: من <b>${N_MIN}</b> إلى <b>${N_MAX}</b> (الافتراضي ${N_DEFAULT})، بمستوى MRCOG Part 2 أو أعلى (حالات طويلة، خيارات متقاربة، تفاصيل الإرشادات والأرقام)، مجموعة عشوائية جديدة في كل مرة</li>
-            <li>الوقت: <b>${MIN_PER_Q}</b> دقيقة لكل سؤال، كما في الامتحان الحقيقي (120 سؤالاً في 180 دقيقة)</li>
+            <li>تختار الوقت: من <b>${T_MIN}</b> إلى <b>${T_MAX}</b> دقيقة (الافتراضي ${T_DEFAULT} دقيقة لـ ${N_DEFAULT} سؤالاً)</li>
             <li><b>5</b> خيارات، إجابة واحدة هي الأفضل</li>
             <li>تختار علامة النجاح: من <b>${PASS_CHOICES[0]}%</b> إلى <b>${PASS_CHOICES[PASS_CHOICES.length - 1]}%</b> (الافتراضي ${PASS_DEFAULT}%)</li>
             <li>محاولة واحدة لكل سؤال: اختر الإجابة، ثم اضغط <b>Check answer</b>، فتظهر ترجمة السؤال بالعربية والشرح بالإنجليزية والعربية، ثم انتقل إلى السؤال التالي. لا يمكن الرجوع إلى سؤال سابق.</li>
@@ -184,13 +193,16 @@
     if (r) r.onclick = () => questionScreen();
   };
 
-  // ---- Choosing the number of questions and the pass mark ----
+  // ---- Choosing the number of questions, the time and the pass mark ----
   const setupScreen = () => {
     stopTimer();
     const max = Math.max(N_MIN, Math.min(N_MAX, B.questions.length));
     const saved = store.get("settings", {});
     const n0 = Math.min(max, Math.max(N_MIN, saved.n || N_DEFAULT));
     const p0 = PASS_CHOICES.includes(saved.pass) ? saved.pass : PASS_DEFAULT;
+    // The time follows the number of questions until the student sets it.
+    let timeSet = !!saved.timeSet && validMinutes(saved.minutes);
+    const t0 = timeSet ? saved.minutes : minutesFor(n0);
     app.innerHTML = `
       <section class="mx-card mx-setup">
         <h2>Exam settings · إعدادات الامتحان</h2>
@@ -198,6 +210,11 @@
           <span>Number of questions · عدد الأسئلة: <b id="mx-n-val">${n0}</b></span>
           <input type="range" id="mx-n" min="${N_MIN}" max="${max}" step="1" value="${n0}">
           <span class="mx-range-ends"><span>${N_MIN}</span><span>${max}</span></span>
+        </label>
+        <label class="mx-field" for="mx-t">
+          <span>Time in minutes · الوقت بالدقائق: <b id="mx-t-val">${t0}</b></span>
+          <input type="range" id="mx-t" min="${T_MIN}" max="${T_MAX}" step="${T_STEP}" value="${t0}">
+          <span class="mx-range-ends"><span>${T_MIN}</span><span>${T_MAX}</span></span>
         </label>
         <label class="mx-field" for="mx-pass">
           <span>Pass mark · علامة النجاح</span>
@@ -209,17 +226,22 @@
           <button class="mx-btn" data-act="back">Back · رجوع</button>
         </div>
       </section>`;
-    const nEl = document.getElementById("mx-n"), pEl = document.getElementById("mx-pass");
+    const nEl = document.getElementById("mx-n"), tEl = document.getElementById("mx-t"), pEl = document.getElementById("mx-pass");
     const upd = () => {
-      const n = +nEl.value, p = +pEl.value, need = Math.ceil(n * p / 100), m = minutesFor(n);
+      const n = +nEl.value, p = +pEl.value, need = Math.ceil(n * p / 100);
+      if (!timeSet) tEl.value = minutesFor(n);
+      const m = +tEl.value;
       document.getElementById("mx-n-val").textContent = n;
+      document.getElementById("mx-t-val").textContent = m;
       document.getElementById("mx-setup-sum").innerHTML =
         `<b>${n}</b> questions in <b>${m}</b> minutes; to pass you need <b>${need}</b> of ${n} (${p}%).` +
         `<span class="mx-ar-line" dir="rtl" lang="ar"><b>${n}</b> سؤالاً في <b>${m}</b> دقيقة؛ للنجاح تحتاج <b>${need}</b> من ${n} (${p}%).</span>`;
     };
-    nEl.oninput = upd; pEl.onchange = upd; upd();
+    nEl.oninput = upd; pEl.onchange = upd;
+    tEl.oninput = () => { timeSet = true; upd(); };
+    upd();
     app.querySelector('[data-act="go"]').onclick = () => {
-      const settings = { n: +nEl.value, pass: +pEl.value };
+      const settings = { n: +nEl.value, minutes: +tEl.value, timeSet, pass: +pEl.value };
       store.set("settings", settings);
       newExam(settings);
     };
@@ -231,7 +253,7 @@
     const now = Date.now();
     const n = Math.min(B.questions.length, settings.n);
     const items = pickExam(n);
-    store.set("current", { items, idx: 0, startAt: now, endAt: now + minutesFor(items.length) * 60000, done: false, pass: settings.pass / 100 });
+    store.set("current", { items, idx: 0, startAt: now, endAt: now + (validMinutes(settings.minutes) ? settings.minutes : minutesFor(items.length)) * 60000, done: false, pass: settings.pass / 100 });
     const seen = store.get("seen", {});
     items.forEach((it) => { seen[it.id] = (seen[it.id] || 0) + 1; });
     store.set("seen", seen);
@@ -255,7 +277,7 @@
   };
   const stopTimer = () => { if (timerId) clearInterval(timerId); timerId = null; };
 
-  // Before the check: the five options as buttons (English only, as in the
+  // Before the check: the options as buttons (English only, as in the
   // real exam). After the check: one separate card for each option, with the
   // option, its Arabic translation (oa) and a box that says why it is right
   // or wrong (r in English, ra in Arabic). The frame of the right option is
@@ -318,7 +340,7 @@
         <div class="mx-exp"><h4>Explanation</h4><p>${esc(q.x)}</p></div>
         <div class="mx-exp mx-ar" dir="rtl" lang="ar"><h4>الشرح</h4><p>${esc(q.xa)}</p></div>
         <div class="mx-sum" dir="rtl" lang="ar"><h4>الخلاصة</h4><p>${esc(q.s)}</p></div>
-        <p class="mx-src">${refOf(c)} · ${BOOK[c.book].en}: ${esc(c.en)}</p>
+        <p class="mx-src">${q.tag ? `<b>${esc(q.tag)}</b> · ` : ""}${refOf(c)} · ${BOOK[c.book].en}: ${esc(c.en)}</p>
       </section>`;
   };
 
@@ -457,12 +479,12 @@
     window.scrollTo(0, 0);
   };
 
-  // Keys: A-E or 1-5 choose, Enter checks or goes on.
+  // Keys: a letter or 1-9 chooses, Enter checks or goes on.
   document.addEventListener("keydown", (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const btns = [...app.querySelectorAll(".mx-q .mx-opt:not([disabled])")];
     const k = e.key.toUpperCase();
-    const n = "12345".indexOf(k) >= 0 ? "12345".indexOf(k) : LETTERS.indexOf(k);
+    const n = "123456789".indexOf(k) >= 0 ? "123456789".indexOf(k) : LETTERS.indexOf(k);
     if (btns.length && n >= 0 && k.length === 1) { btns[n] && btns[n].click(); return; }
     if (e.key === "Enter") {
       const b = app.querySelector('.mx-q [data-act="check"]:not([disabled]), .mx-q [data-act="next"]');

@@ -96,8 +96,8 @@ xa: "قد يسبب البطان الرحمي الصدري أيضاً نفث دم
 s: "استرواح صدري أيمن متكرر مع الطمث → بطان رحمي صدري؛ VATS مع إيثاق، ثم تثبيط هرموني."
 },
 {
-q: "A 28-year-old has chronic pelvic pain. Diagnostic laparoscopy showed no visible pathology. She asks about gabapentin, which she has read can help. What did the GaPP2 randomised trial show?",
-qa: "امرأة عمرها 28 عاماً لديها ألم حوضي مزمن. لم يُظهر تنظير البطن التشخيصي أي آفة مرئية. تسأل عن الغابابنتين الذي قرأت أنه قد يساعد. ماذا أظهرت التجربة العشوائية GaPP2؟",
+q: "A 28-year-old has chronic pelvic pain. Diagnostic laparoscopy showed no visible pathology. What did the GaPP2 randomised trial show about gabapentin?",
+qa: "امرأة عمرها 28 عاماً لديها ألم حوضي مزمن. لم يُظهر تنظير البطن التشخيصي أي آفة مرئية. ماذا أظهرت التجربة العشوائية GaPP2 عن الغابابنتين؟",
 o: ["Gabapentin halved pain scores compared with placebo", "No pain benefit over placebo at 16 weeks, with more side effects", "Gabapentin was effective only for women with endometriosis", "Gabapentin was as effective as a GnRH agonist", "Gabapentin was effective, but only at doses above 3,600 mg daily"],
 oa: ["gabapentin نصّف درجات الألم مقارنة بالغفل", "لا فائدة على الألم مقارنة بالغفل عند 16 أسبوعاً، مع آثار جانبية أكثر", "كان gabapentin فعالاً فقط لمصابات الانتباذ البطاني", "كان gabapentin فعالاً كناهض GnRH", "كان gabapentin فعالاً لكن فقط بجرعات فوق 3,600 ملغ يومياً"],
 a: 1,

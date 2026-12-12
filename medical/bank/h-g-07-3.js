@@ -1,7 +1,7 @@
 MEDBANK.add("h-g-07", [
 {
-q: "A 27-year-old cisgender woman has had gonorrhoea twice in the past year. She asks for doxycycline to take after sex to prevent bacterial STIs, as a friend was given it. What does current BASHH guidance advise?",
-qa: "امرأة عمرها 27 عاماً أُصيبت بالسيلان مرتين خلال السنة الماضية. تطلب الدوكسيسيكلين لتتناوله بعد الجماع للوقاية من الأمراض المنقولة جنسياً الجرثومية، لأن صديقتها أُعطيت إياه. بماذا تنصح إرشادات BASHH الحالية؟",
+q: "A 27-year-old cisgender woman has had gonorrhoea twice in the past year. She asks for doxycycline to take after sex to prevent bacterial STIs. What does current BASHH guidance advise?",
+qa: "امرأة عمرها 27 عاماً أُصيبت بالسيلان مرتين خلال السنة الماضية. تطلب الدوكسيسيكلين لتتناوله بعد الجماع للوقاية من الأمراض المنقولة جنسياً الجرثومية. بماذا تنصح إرشادات BASHH الحالية؟",
 o: ["Offer doxycycline 200 mg within 72 hours of condomless sex", "Do not offer it; trials in cis women showed no benefit", "Offer daily azithromycin instead", "Offer it only if she is also on HIV PrEP", "Offer it with ceftriaxone"],
 oa: ["اعرضي doxycycline 200 ملغ خلال 72 ساعة من جماع دون واقٍ", "لا تعرضيه؛ التجارب على النساء أظهرت عدم الفائدة", "اعرضي azithromycin يومياً بدلاً منه", "اعرضيه فقط إن كانت تتناول PrEP لـ HIV أيضاً", "اعرضيه مع ceftriaxone"],
 a: 1,

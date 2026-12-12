@@ -12,8 +12,8 @@ xa: "يرتبط الانتباذ البطاني أيضاً بالمشيمة ال
 s: "النزف الصفاقي العفوي في الحمل: مضاعفة نادرة خطيرة للانتباذ البطاني؛ ألم حاد وانخفاض الخضاب وسائل حر؛ إنعاش وجراحة عاجلة."
 },
 {
-q: "A 30-year-old with chronic central pelvic pain and dysmenorrhoea is having laparoscopy. The surgeon suggests laparoscopic uterosacral nerve ablation (LUNA) to reduce her pain. What does the evidence show?",
-qa: "امرأة عمرها 30 عاماً لديها ألم حوضي مركزي مزمن وعسر طمث تخضع لتنظير البطن. يقترح الجراح قطع العصب الرحمي العجزي بالمنظار (LUNA) لتخفيف ألمها. ماذا يُظهر الدليل؟",
+q: "A 30-year-old with chronic central pelvic pain and dysmenorrhoea is having laparoscopy. What does the evidence show about laparoscopic uterosacral nerve ablation (LUNA) for her pain?",
+qa: "امرأة عمرها 30 عاماً لديها ألم حوضي مركزي مزمن وعسر طمث تخضع لتنظير البطن. ماذا يُظهر الدليل عن قطع العصب الرحمي العجزي بالمنظار (LUNA) لألمها؟",
 o: ["LUNA halves pain at 5 years and is recommended for all women with dysmenorrhoea", "No benefit over laparoscopy alone (LUNA trial)", "LUNA cures endometriosis-associated infertility", "Recommended", "LUNA is effective only when combined with presacral neurectomy in every woman"],
 oa: ["LUNA ينصّف الألم بعد 5 سنوات ويوصى به لكل النساء المصابات بعسر الطمث", "لا فائدة مقارنة بالتنظير وحده (تجربة LUNA)", "LUNA يشفي العقم المرتبط بالانتباذ البطاني", "موصى به", "LUNA فعال فقط مع قطع العصب أمام العجز لدى كل امرأة"],
 a: 1,

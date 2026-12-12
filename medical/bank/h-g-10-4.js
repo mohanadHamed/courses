@@ -60,8 +60,8 @@ xa: "قبل فحص 5-HIAA البولي تُتجنب الأطعمة الغنية 
 s: "تبيغ لا يستجيب لـ HRT مع إسهال وأزيز وآفات كبدية: افحص 5-HIAA البولي لمتلازمة السرطاوي."
 },
 {
-q: "A 54-year-old had oestrogen receptor-positive breast cancer 3 years ago and has finished tamoxifen. She has severe hot flushes and asks for tibolone, as she has read that it 'is not oestrogen'. What does the evidence show?",
-qa: "امرأة عمرها 54 عاماً أصيبت بسرطان ثدي إيجابي لمستقبلات الإستروجين قبل 3 سنوات وأنهت التاموكسيفين. لديها هبات حرارة شديدة وتطلب التيبولون لأنها قرأت أنه «ليس إستروجيناً». ماذا تُظهر الأدلة؟",
+q: "A 54-year-old had oestrogen receptor-positive breast cancer 3 years ago and has finished tamoxifen. She has severe hot flushes and asks about tibolone. What does the evidence show?",
+qa: "امرأة عمرها 54 عاماً أصيبت بسرطان ثدي إيجابي لمستقبلات الإستروجين قبل 3 سنوات وأنهت التاموكسيفين. لديها هبات حرارة شديدة وتسأل عن التيبولون. ماذا تُظهر الأدلة؟",
 o: ["Tibolone is safe after breast cancer because it is a synthetic steroid", "Tibolone increased breast cancer recurrence", "Tibolone is preferred, as it protects the breast", "No data", "Tibolone is safe if combined with an aromatase inhibitor, which blocks its effect on the breast"],
 oa: ["tibolone آمن بعد سرطان الثدي لأنه ستيرويد صنعي", "زاد tibolone نكس سرطان الثدي", "tibolone مفضل لأنه يحمي الثدي", "لا بيانات", "tibolone آمن إن رافقه مثبط أروماتاز يحصر تأثيره على الثدي"],
 a: 1,
@@ -72,8 +72,8 @@ xa: "في دراسة LIFT ضاعف التيبولون تقريباً خطر ال
 s: "التيبولون بعد سرطان الثدي ممنوع: زاد النكس في LIBERATE؛ ويزيد السكتة لدى الأكبر سناً (LIFT)."
 },
 {
-q: "A 66-year-old has taken oral alendronic acid for 4 years for osteoporosis. She needs a molar tooth extraction and is worried about osteonecrosis of the jaw. What is the most appropriate advice?",
-qa: "امرأة عمرها 66 عاماً تتناول حمض الألندرونيك الفموي منذ 4 سنوات لهشاشة العظام. تحتاج إلى قلع ضرس وهي قلقة من نخر عظم الفك. ما النصيحة الأنسب؟",
+q: "A 66-year-old has taken oral alendronic acid for 4 years for osteoporosis. She needs a molar tooth extraction. What is the most appropriate advice about her alendronic acid?",
+qa: "امرأة عمرها 66 عاماً تتناول حمض الألندرونيك الفموي منذ 4 سنوات لهشاشة العظام. تحتاج إلى قلع ضرس. ما النصيحة الأنسب بشأن حمض الألندرونيك؟",
 o: ["Stop alendronic acid for 3 months before and after the extraction", "Proceed; no need to stop alendronic acid", "Avoid extraction; root canal treatment only", "Antibiotics for 6 weeks", "Switch to denosumab, which carries no risk of osteonecrosis of the jaw"],
 oa: ["إيقاف alendronic acid 3 أشهر قبل القلع وبعده", "المتابعة؛ لا حاجة لإيقاف alendronic acid", "تجنب القلع؛ علاج القناة الجذرية فقط", "صادات لمدة 6 أسابيع", "التحويل إلى denosumab الذي لا يحمل خطر نخر عظم الفك"],
 a: 1,
@@ -96,8 +96,8 @@ xa: "الهيبارين والهيبارين منخفض الوزن الجزيئ�
 s: "كسور فقرية بعد الولادة أثناء الرضاعة: استبعد الأسباب الثانوية، أوقف الرضاعة، كالسيوم وفيتامين D؛ تيريباراتيد للحالات الشديدة."
 },
 {
-q: "A 66-year-old has used combined transdermal HRT since age 51. She is well, has normal BP and BMI, and her vasomotor symptoms return whenever she tries to stop. Her GP says HRT must stop at 65. What do NICE and BMS advise?",
-qa: "امرأة عمرها 66 عاماً تستخدم العلاج الهرموني البديل المركب الجلدي منذ سن 51. هي بحالة جيدة، وضغطها وBMI طبيعيان، وتعود أعراضها الوعائية الحركية كلما حاولت التوقف. يقول طبيبها العام إن العلاج يجب أن يتوقف عند 65. بماذا تنصح NICE وBMS؟",
+q: "A 66-year-old has used combined transdermal HRT since age 51. She is well, has normal BP and BMI, and her vasomotor symptoms return whenever she tries to stop. What do NICE and BMS advise?",
+qa: "امرأة عمرها 66 عاماً تستخدم العلاج الهرموني البديل المركب الجلدي منذ سن 51. هي بحالة جيدة، وضغطها وBMI طبيعيان، وتعود أعراضها الوعائية الحركية كلما حاولت التوقف. بماذا تنصح NICE وBMS؟",
 o: ["Stop at 65, as the licence ends at that age", "No fixed age limit; review risks and benefits yearly", "Continue only if she also has osteoporosis", "Switch to vaginal oestrogen alone", "Stop for 6 months to see whether symptoms have resolved before any restart"],
 oa: ["التوقف في 65 لأن الترخيص ينتهي في هذا العمر", "لا حد عمر ثابت؛ ومراجعة المخاطر والفوائد سنوياً", "المتابعة فقط إن كان لديها تخلخل عظم أيضاً", "التحويل للإستروجين المهبلي وحده", "التوقف 6 أشهر لرؤية إن زالت الأعراض قبل أي إعادة بدء"],
 a: 1,

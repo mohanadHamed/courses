@@ -132,8 +132,8 @@ xa: "تُشجع النساء دون فوق جافية على اتخاذ الوض
 s: "تجربة BUMPES: مع فوق الجافية، الاستلقاء الجانبي في المرحلة الثانية أعطى ولادات مهبلية عفوية أكثر من الوضع المنتصب."
 },
 {
-q: "A woman with a term breech baby has read that the Term Breech Trial showed planned caesarean section is safer. She asks what the 2-year follow-up of the children showed. What is the correct answer?",
-qa: "امرأة طفلها بمجيء مقعدي في تمام الحمل قرأت أن تجربة Term Breech Trial أظهرت أن القيصرية المخططة أكثر أماناً. تسأل ماذا أظهرت متابعة الأطفال بعد سنتين. ما الإجابة الصحيحة؟",
+q: "A woman with a term breech baby asks what the 2-year follow-up of the children in the Term Breech Trial showed. What is the correct answer?",
+qa: "امرأة طفلها بمجيء مقعدي في تمام الحمل تسأل ماذا أظهرت متابعة الأطفال بعد سنتين في تجربة Term Breech Trial. ما الإجابة الصحيحة؟",
 o: ["Planned caesarean halved death or neurodevelopmental delay at 2 years", "No difference in death or neurodevelopmental delay", "Planned vaginal birth caused more cerebral palsy at 2 years", "The children were not followed up", "Planned caesarean increased childhood asthma, so vaginal breech is now advised for all"],
 oa: ["القيصرية المخططة خفضت الوفاة أو تأخر النمو العصبي بعمر سنتين للنصف", "لا فرق في الوفاة أو تأخر النمو العصبي", "الولادة المهبلية المخططة سببت شللاً دماغياً أكثر بعمر سنتين", "لم يُتابع الأطفال", "القيصرية المخططة زادت الربو في الطفولة فيُنصح الآن بالمقعدية المهبلية للجميع"],
 a: 1,

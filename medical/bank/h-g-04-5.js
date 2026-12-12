@@ -84,8 +84,8 @@ xa: "التستوستيرون ليس مانعاً للحمل وهو مشوه ل�
 s: "رجل عابر على تستوستيرون → ليس مانعاً للحمل؛ لولب/غرسة/DMPA/حبوب بروجستيرونية."
 },
 {
-q: "A 33-year-old with chronic kidney disease (eGFR 22 mL/min/1.73 m²) takes ramipril. She wants a progestogen-only pill and asks for the drospirenone pill she has read about. What is the most appropriate advice?",
-qa: "امرأة عمرها 33 عاماً لديها مرض كلوي مزمن (eGFR 22 mL/min/1.73 m²) وتتناول الراميبريل. تريد حبوباً بالبروجستيرون فقط وتطلب حبوب الدروسبيرينون التي قرأت عنها. ما النصيحة الأنسب؟",
+q: "A 33-year-old with chronic kidney disease (eGFR 22 mL/min/1.73 m²) takes ramipril. She wants a progestogen-only pill and asks about the drospirenone pill. What is the most appropriate advice?",
+qa: "امرأة عمرها 33 عاماً لديها مرض كلوي مزمن (eGFR 22 mL/min/1.73 m²) وتتناول الراميبريل. تريد حبوباً بالبروجستيرون فقط وتسأل عن حبوب الدروسبيرينون. ما النصيحة الأنسب؟",
 o: ["Drospirenone is ideal because it lowers blood pressure", "Avoid drospirenone in severe CKD; use desogestrel", "Use drospirenone, checking potassium once a year", "Any progestogen-only pill is unsuitable in CKD", "She needs combined hormonal contraception instead"],
 oa: ["drospirenone مثالي لأنه يخفض الضغط", "تجنبي drospirenone في الداء الكلوي المزمن الشديد؛ استخدمي desogestrel", "استخدمي drospirenone مع فحص البوتاسيوم مرة سنوياً", "أي حبة بروجستوجين فقط غير مناسبة في الداء الكلوي المزمن", "تحتاج موانع حمل هرمونية مركبة بدلاً منها"],
 a: 1,
@@ -132,8 +132,8 @@ xa: "لا يُنصح بالوقاية من التهاب الشغاف عند تر
 s: "صمام/سوابق التهاب شغاف + تركيب لولب → لا وقاية بالمضادات روتينياً."
 },
 {
-q: "A 22-year-old at high risk of HIV wants injectable DMPA but has read that it increases the chance of acquiring HIV. What is the most accurate advice?",
-qa: "امرأة عمرها 22 عاماً معرّضة بشدة لخطر HIV تريد حقن DMPA لكنها قرأت أنها تزيد احتمال الإصابة بـ HIV. ما النصيحة الأدق؟",
+q: "A 22-year-old at high risk of HIV wants injectable DMPA. What is the most accurate advice about DMPA and HIV acquisition?",
+qa: "امرأة عمرها 22 عاماً معرّضة بشدة لخطر HIV تريد حقن DMPA. ما النصيحة الأدق بشأن DMPA واكتساب HIV؟",
 o: ["DMPA is UKMEC 4 for women at high risk of HIV", "No clear rise in HIV risk in a large trial; she can use it", "DMPA triples HIV acquisition, so only the copper IUD is allowed for her", "Use DMPA only if she also takes the combined pill", "Any hormonal contraception doubles HIV risk"],
 oa: ["DMPA هو UKMEC 4 للنساء عاليات الخطورة لـ HIV", "لا ارتفاع واضح في خطر HIV في تجربة كبيرة؛ يمكنها استخدامه", "DMPA يضاعف اكتساب HIV ثلاث مرات فيُسمح لها باللولب النحاسي فقط", "استخدمي DMPA فقط إن تناولت أيضاً الحبة المركبة", "أي مانع حمل هرموني يضاعف خطر HIV"],
 a: 1,

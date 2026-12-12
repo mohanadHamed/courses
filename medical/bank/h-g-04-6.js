@@ -144,8 +144,8 @@ xa: "الأوليبريستال الطارئ: يُتجنب مع الأدوية �
 s: "منع حمل طارئ مع أوميبرازول → ليفونورجستريل لا أوليبريستال."
 },
 {
-q: "A 19-year-old with moderate depression, well controlled on sertraline, wants to start the combined pill. Her mother has read that hormonal contraception causes depression. What is the most accurate advice?",
-qa: "شابة عمرها 19 عاماً لديها اكتئاب متوسط مضبوط جيداً بالسيرترالين تريد بدء الحبوب المركبة. قرأت أمها أن موانع الحمل الهرمونية تسبب الاكتئاب. ما النصيحة الأدق؟",
+q: "A 19-year-old with moderate depression, well controlled on sertraline, wants to start the combined pill. What is the most accurate advice about her depression?",
+qa: "شابة عمرها 19 عاماً لديها اكتئاب متوسط مضبوط جيداً بالسيرترالين تريد بدء الحبوب المركبة. ما النصيحة الأدق بشأن اكتئابها؟",
 o: ["Hormonal contraception is UKMEC 4 in depression and must be avoided", "UKMEC 1; a causal link is unproven, so review her mood", "She must stop sertraline before starting the pill because of a dangerous interaction", "Only the copper IUD is permitted in women with any history of mental illness", "Avoid"],
 oa: ["موانع الحمل الهرمونية UKMEC 4 في الاكتئاب ويجب تجنبها", "UKMEC 1؛ الصلة السببية غير مثبتة، فراجعي مزاجها", "يجب إيقاف sertraline قبل بدء الحبة بسبب تداخل خطير", "فقط اللولب النحاسي مسموح للنساء ذوات أي قصة مرض نفسي", "التجنب"],
 a: 1,

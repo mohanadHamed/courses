@@ -72,8 +72,8 @@ xa: "بعد علاج الزهري المبكر يُتوقع انخفاض RPR أ�
 s: "RPR انخفض ضعفين فقط بعد 12 شهراً من علاج زهري مبكر → استجابة غير كافية؛ HIV، تقييم عصبي، وإعادة العلاج."
 },
 {
-q: "A 23-year-old has her first episode of genital herpes, and typing shows HSV-1. Her symptoms have resolved with aciclovir. She is distressed and asks about the outlook. Which counselling is most accurate?",
-qa: "امرأة عمرها 23 عاماً لديها النوبة الأولى من الهربس التناسلي، والتنميط يُظهر HSV-1. زالت أعراضها بالأسيكلوفير. هي قلقة وتسأل عن المآل. أي مشورة هي الأدق؟",
+q: "A 23-year-old has her first episode of genital herpes, and typing shows HSV-1. Her symptoms have resolved with aciclovir. She asks about the outlook. Which counselling is most accurate?",
+qa: "امرأة عمرها 23 عاماً لديها النوبة الأولى من الهربس التناسلي، والتنميط يُظهر HSV-1. زالت أعراضها بالأسيكلوفير. تسأل عن المآل. أي مشورة هي الأدق؟",
 o: ["She will have monthly recurrences and needs lifelong suppression", "Genital HSV-1 recurs much less often than HSV-2", "Genital HSV-1 cannot pass to a partner", "She has a higher risk than with HSV-2 of passing it to a baby in all future pregnancies", "Recurrences can be prevented by a single dose of valaciclovir each year"],
 oa: ["ستصاب بنكس شهري وتحتاج كبتاً مدى الحياة", "HSV-1 التناسلي ينكس أقل بكثير من HSV-2", "HSV-1 التناسلي لا ينتقل للشريك", "خطر نقله لطفل في كل الحمول المستقبلية أعلى منه مع HSV-2", "يمكن منع النكس بجرعة واحدة من valaciclovir كل سنة"],
 a: 1,

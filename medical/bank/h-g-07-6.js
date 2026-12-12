@@ -12,8 +12,8 @@ xa: "الهربس المقاوم للأسيكلوفير (طفرة كيناز ا�
 s: "قرحات هربس لا تشفى بالأسيكلوفير مع CD4 منخفض → مقاومة؛ فوسكارنيت وريدي."
 },
 {
-q: "A 29-year-old has only ever had sexual partners who are women. She has been told by a friend that she does not need cervical screening because she has never had sex with a man. What is the most accurate advice?",
-qa: "امرأة عمرها 29 عاماً كان جميع شركائها الجنسيين من النساء. أخبرتها صديقة أنها لا تحتاج إلى مسح عنق الرحم لأنها لم تمارس الجنس مع رجل قط. ما النصيحة الأدق؟",
+q: "A 29-year-old has only ever had sexual partners who are women. She has never had sex with a man. What is the most accurate advice about cervical screening?",
+qa: "امرأة عمرها 29 عاماً كان جميع شركائها الجنسيين من النساء. لم تمارس الجنس مع رجل قط. ما النصيحة الأدق بشأن مسح عنق الرحم؟",
 o: ["She is correct: HPV is transmitted only by penile–vaginal intercourse, so she can decline screening", "She should have routine screening; HPV spreads between women", "She needs screening only if she has had more than 10 female partners", "She should have yearly screening because women who have sex with women have the highest cervical cancer risk", "Only HPV vaccine"],
 oa: ["هي محقة: HPV ينتقل فقط بالجماع القضيبي المهبلي فيمكنها رفض التحري", "يجب أن تخضع للتحري الروتيني؛ HPV ينتشر بين النساء", "تحتاج التحري فقط إن كان لها أكثر من 10 شريكات", "يجب أن تخضع لتحرٍّ سنوي لأن النساء اللواتي يمارسن الجنس مع النساء الأعلى خطراً لسرطان عنق الرحم", "لقاح HPV فقط"],
 a: 1,

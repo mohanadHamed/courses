@@ -12,8 +12,8 @@ xa: "قد يحرض الإرغومترين والبروموكريبتين وال�
 s: "صداع رعدي متكرر بعد الولادة مع تضيق قطعي في الشرايين الدماغية: متلازمة التضيق العكوس؛ أوقف المقبضات وأعط النيموديبين واضبط الضغط وتجنب الستيرويدات."
 },
 {
-q: "A 26-year-old with Wilson disease, stable for 6 years on D-penicillamine, is 7 weeks pregnant. Her liver tests and 24-hour urinary copper are within her usual range. She has read that penicillamine can cause cutis laxa in the baby and wants to stop it. What is the most appropriate advice?",
-qa: "امرأة عمرها 26 عاماً لديها داء ويلسون، مستقرة منذ 6 سنوات على D-penicillamine، حامل في الأسبوع 7. فحوص الكبد والنحاس في بول 24 ساعة ضمن معدلها المعتاد. قرأت أن البنسيلامين قد يسبب ارتخاء الجلد (cutis laxa) لدى الطفل وتريد إيقافه. ما النصيحة الأنسب؟",
+q: "A 26-year-old with Wilson disease, stable for 6 years on D-penicillamine, is 7 weeks pregnant. Her liver tests and 24-hour urinary copper are within her usual range. What is the most appropriate advice about her penicillamine?",
+qa: "امرأة عمرها 26 عاماً لديها داء ويلسون، مستقرة منذ 6 سنوات على D-penicillamine، حامل في الأسبوع 7. فحوص الكبد والنحاس في بول 24 ساعة ضمن معدلها المعتاد. ما النصيحة الأنسب بشأن البنسيلامين؟",
 o: ["Stop penicillamine until birth, because copper stores are enough for 9 months", "Continue chelation; reduce the dose late in pregnancy", "Increase the dose, because pregnancy raises free copper", "Stop treatment and monitor serum caeruloplasmin, which reliably shows control in pregnancy", "Stop"],
 oa: ["إيقاف penicillamine حتى الولادة لأن مخزون النحاس يكفي 9 أشهر", "الاستمرار بالاستخلاب؛ خفض الجرعة في أواخر الحمل", "زيادة الجرعة لأن الحمل يرفع النحاس الحر", "إيقاف العلاج ومراقبة السيرولوبلازمين الذي يُظهر الضبط بموثوقية في الحمل", "الإيقاف"],
 a: 1,

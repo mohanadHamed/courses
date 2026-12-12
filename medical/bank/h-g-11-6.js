@@ -144,8 +144,8 @@ xa: "الحيض الكاذب عند الوليدة: نزف انسحابي مهب
 s: "وليدة بعمر 6 أيام بتبقيع مهبلي وتورم ثديين → حيض كاذب، طمأنة."
 },
 {
-q: "A 44-year-old who smokes 20 cigarettes a day is listed for an elective open myomectomy in 8 weeks. She asks whether stopping smoking now is worth it 'so close to surgery'. What is the most accurate advice?",
-qa: "امرأة عمرها 44 عاماً تدخن 20 سيجارة يومياً مدرجة لاستئصال ورم ليفي مفتوح اختياري بعد 8 أسابيع. تسأل هل يستحق الإقلاع عن التدخين الآن العناء «وقد اقتربت الجراحة». ما النصيحة الأدق؟",
+q: "A 44-year-old who smokes 20 cigarettes a day is listed for an elective open myomectomy in 8 weeks. She asks whether stopping smoking now is worthwhile. What is the most accurate advice?",
+qa: "امرأة عمرها 44 عاماً تدخن 20 سيجارة يومياً مدرجة لاستئصال ورم ليفي مفتوح اختياري بعد 8 أسابيع. تسأل هل يفيد الإقلاع عن التدخين الآن. ما النصيحة الأدق؟",
 o: ["Stopping less than 6 months before surgery increases complications and should be avoided", "Stopping now and staying stopped reduces wound and lung complications", "Smoking affects only anaesthetic risk, so she can stop the day before", "Nicotine replacement must be avoided around surgery because it impairs healing", "It has no effect"],
 oa: ["الإقلاع قبل أقل من 6 أشهر من الجراحة يزيد الاختلاطات ويجب تجنبه", "الإقلاع الآن والاستمرار يقللان اختلاطات الجرح والرئة", "التدخين يؤثر فقط في خطر التخدير فيمكنها الإقلاع في اليوم السابق", "يجب تجنب بدائل النيكوتين حول الجراحة لأنها تضعف الالتئام", "لا تأثير له"],
 a: 1,

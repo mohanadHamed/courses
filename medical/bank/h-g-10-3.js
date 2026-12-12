@@ -72,8 +72,8 @@ xa: "يمكن استخدام العلاج للأعراض لدى من لها قص
 s: "HRT والخرف: لا يُعرض للوقاية (NICE 2024)."
 },
 {
-q: "A 58-year-old with genitourinary syndrome of menopause asks about fractional CO2 laser treatment advertised as a 'natural' alternative to vaginal oestrogen. What does RCT evidence show?",
-qa: "امرأة عمرها 58 عاماً لديها المتلازمة البولية التناسلية لسن اليأس تسأل عن العلاج بليزر CO2 الجزئي المعلن عنه كبديل «طبيعي» للإستروجين المهبلي. ماذا يُظهر دليل التجارب العشوائية؟",
+q: "A 58-year-old with genitourinary syndrome of menopause asks about fractional CO2 laser treatment. What does RCT evidence show?",
+qa: "امرأة عمرها 58 عاماً لديها المتلازمة البولية التناسلية لسن اليأس تسأل عن العلاج بليزر CO2 الجزئي. ماذا يُظهر دليل التجارب العشوائية؟",
 o: ["Laser is superior to vaginal oestrogen", "Laser was no better than sham treatment", "Laser cures GSM permanently after one session", "Laser is recommended first line by NICE", "Laser is effective only with systemic HRT"],
 oa: ["الليزر أفضل من الإستروجين المهبلي", "لم يكن الليزر أفضل من العلاج الزائف", "الليزر يشفي متلازمة سن اليأس البولية التناسلية نهائياً بعد جلسة واحدة", "يوصي NICE بالليزر خطاً أول", "الليزر فعال فقط مع HRT جهازي"],
 a: 1,

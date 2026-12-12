@@ -84,8 +84,8 @@ xa: "الفرزجة الحلقية: الجماع ممكن عادة وهي في �
 s: "فرزجة حلقية وتريد الجماع → يمكن أن تبقى أو تُزال ذاتياً."
 },
 {
-q: "A 58-year-old with mixed urinary incontinence asks to be prescribed incontinence pads instead of having any assessment, because she is embarrassed. According to NICE NG123, how should absorbent containment products be used?",
-qa: "امرأة عمرها 58 عاماً لديها سلس بولي مختلط تطلب وصف فوط سلس بدلاً من أي تقييم لأنها محرجة. حسب NICE NG123، كيف يجب استخدام منتجات الاحتواء الماصة؟",
+q: "A 58-year-old with mixed urinary incontinence asks to be prescribed incontinence pads instead of having any assessment. According to NICE NG123, how should absorbent containment products be used?",
+qa: "امرأة عمرها 58 عاماً لديها سلس بولي مختلط تطلب وصف فوط سلس بدلاً من أي تقييم. حسب NICE NG123، كيف يجب استخدام منتجات الاحتواء الماصة؟",
 o: ["As first-line treatment for all women with incontinence, because they are cheap and effective", "As a temporary coping aid or adjunct, not as treatment", "Only after surgery has failed, and never before treatment has been tried", "They should not be used at all, because they cause recurrent UTIs", "Free supply for life"],
 oa: ["علاجاً أول لكل النساء المصابات بالسلس لأنها رخيصة وفعالة", "وسيلة تكيف مؤقتة أو مساعدة، لا علاجاً", "فقط بعد فشل الجراحة، وأبداً قبل تجربة العلاج", "يجب ألا تُستخدم إطلاقاً لأنها تسبب عدوى بولية ناكسة", "توفيرها مجاناً مدى الحياة"],
 a: 1,
@@ -168,8 +168,8 @@ xa: "النظرية المتكاملة وفرضية الأرجوحة: يُضغط
 s: "مبدأ الشريط تحت منتصف الإحليل → دعم منتصف الإحليل (النظرية المتكاملة/الأرجوحة)."
 },
 {
-q: "A 67-year-old taking apixaban for atrial fibrillation has one episode of painless visible haematuria. Urine culture is negative. Her GP thinks the bleeding is caused by the anticoagulant. What is the most appropriate management?",
-qa: "امرأة عمرها 67 عاماً تتناول الأبيكسابان للرجفان الأذيني لديها نوبة واحدة من بيلة دموية مرئية غير مؤلمة. مزرعة البول سلبية. يظن طبيبها العام أن النزف سببه مضاد التخثر. ما التدبير الأنسب؟",
+q: "A 67-year-old taking apixaban for atrial fibrillation has one episode of painless visible haematuria. Urine culture is negative. What is the most appropriate management?",
+qa: "امرأة عمرها 67 عاماً تتناول الأبيكسابان للرجفان الأذيني لديها نوبة واحدة من بيلة دموية مرئية غير مؤلمة. مزرعة البول سلبية. ما التدبير الأنسب؟",
 o: ["Stop apixaban permanently and investigate only if the bleeding recurs", "Urgent haematuria referral; apixaban does not explain it", "Reduce the apixaban dose and repeat a urine dipstick in 3 months", "Switch to warfarin, which causes less haematuria, and reassure her", "Observe"],
 oa: ["أوقفي apixaban نهائياً واستقصي فقط إن تكرر النزف", "تحويل عاجل للبيلة الدموية؛ apixaban لا يفسرها", "خفضي جرعة apixaban وأعيدي شريط البول بعد 3 أشهر", "حوّليها إلى warfarin الذي يسبب بيلة دموية أقل وطمئنيها", "المراقبة"],
 a: 1,

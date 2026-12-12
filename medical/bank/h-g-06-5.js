@@ -96,8 +96,8 @@ xa: "قصور المصرة الذاتي (ضغط تسرب أو إغلاق إحل�
 s: "سلس جهد مع قصور مصرة ذاتي → حمالة خلف العانة لا عبر الثقبة السدادية."
 },
 {
-q: "A 48-year-old with stress urinary incontinence asks about a single-incision mini-sling, which a private clinic told her is 'less invasive and just as good'. What does the UK SIMS randomised trial show?",
-qa: "امرأة عمرها 48 عاماً لديها سلس بولي جهدي تسأل عن الشريط المصغر بشق واحد، الذي قالت لها عيادة خاصة إنه «أقل تدخلاً ومماثل في الجودة». ماذا تُظهر التجربة العشوائية البريطانية SIMS؟",
+q: "A 48-year-old with stress urinary incontinence asks about a single-incision mini-sling. What does the UK SIMS randomised trial show?",
+qa: "امرأة عمرها 48 عاماً لديها سلس بولي جهدي تسأل عن الشريط المصغر بشق واحد. ماذا تُظهر التجربة العشوائية البريطانية SIMS؟",
 o: ["Mini-slings cure fewer than half as many women as standard slings", "Similar 3-year success to standard slings in the trial", "No mesh risks, as there is less mesh", "Mini-slings are superior to colposuspension in all women", "They are only suitable for women with intrinsic sphincter deficiency"],
 oa: ["الأشرطة المصغرة تشفي أقل من نصف ما تشفيه الأشرطة المعيارية", "نجاح مماثل بعد 3 سنوات للأشرطة المعيارية في التجربة", "لا مخاطر شبكة لأن الشبكة أقل", "الأشرطة المصغرة أفضل من تعليق المثانة لدى كل النساء", "مناسبة فقط للنساء ذوات قصور المصرة الذاتي"],
 a: 1,

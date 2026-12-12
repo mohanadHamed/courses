@@ -120,8 +120,8 @@ xa: "الأبالوباراتيد نظير PTHrP يُعطى حقناً يومي�
 s: "أبالوباراتيد: نظير PTHrP، حقن يومي حتى 18 شهراً، ثم مضاد ارتشاف."
 },
 {
-q: "A 63-year-old, 12 years after menopause, has persistent hot flushes and low libido. She asks to start tibolone, which a friend recommended. She has no history of cancer. What is the most important risk to discuss?",
-qa: "امرأة عمرها 63 عاماً، بعد 12 سنة من سن اليأس، لديها هبات حرارة مستمرة ورغبة جنسية منخفضة. تطلب بدء التيبولون الذي نصحتها به صديقة. لا سوابق سرطان لديها. ما أهم خطر يجب مناقشته؟",
+q: "A 63-year-old, 12 years after menopause, has persistent hot flushes and low libido. She asks to start tibolone. She has no history of cancer. What is the most important risk to discuss?",
+qa: "امرأة عمرها 63 عاماً، بعد 12 سنة من سن اليأس، لديها هبات حرارة مستمرة ورغبة جنسية منخفضة. تطلب بدء التيبولون. لا سوابق سرطان لديها. ما أهم خطر يجب مناقشته؟",
 o: ["Tibolone increases hip fracture risk", "Tibolone roughly doubles stroke risk in women over 60 (LIFT trial)", "Tibolone has no known risks", "Tibolone causes endometrial hyperplasia, so a progestogen must be added", "Tibolone is contraindicated only with fibroids"],
 oa: ["tibolone يزيد خطر كسر الورك", "tibolone يضاعف تقريباً خطر السكتة لدى النساء فوق 60 (تجربة LIFT)", "tibolone بلا مخاطر معروفة", "tibolone يسبب فرط تنسج بطانة الرحم فيجب إضافة بروجستوجين", "tibolone مضاد استطباب فقط مع الأورام الليفية"],
 a: 1,

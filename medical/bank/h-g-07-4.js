@@ -84,8 +84,8 @@ xa: "تشمل الخيارات العلاجية الدابسون والمايك�
 s: "تآكلات فرجية مع تندب ملتحمي والتصاق الجفن بالمقلة: الفقاعانية الغشائية المخاطية؛ تألق مناعي مباشر وتقييم عيني عاجل."
 },
 {
-q: "A 35-year-old was found to have chronic hepatitis C at a screening visit. She has been in a monogamous marriage for 10 years. She is worried that she has infected her husband and asks whether they must use condoms from now on. What is the best advice?",
-qa: "وُجد لدى امرأة عمرها 35 عاماً التهاب كبد C مزمن في زيارة مسح. هي في زواج أحادي منذ 10 سنوات. تخشى أن تكون نقلت العدوى لزوجها وتسأل هل يجب أن يستخدما الواقي من الآن. ما أفضل نصيحة؟",
+q: "A 35-year-old was found to have chronic hepatitis C at a screening visit. She has been in a monogamous marriage for 10 years. She asks whether they must use condoms from now on. What is the best advice?",
+qa: "وُجد لدى امرأة عمرها 35 عاماً التهاب كبد C مزمن في زيارة مسح. هي في زواج أحادي منذ 10 سنوات. تسأل هل يجب أن يستخدما الواقي من الآن. ما أفضل نصيحة؟",
 o: ["Sexual transmission is common, so condoms are essential for life", "Risk is very low; test her husband and treat her", "They must avoid all sexual contact until she is cured", "Vaccinate him", "Her husband should start antiviral prophylaxis today"],
 oa: ["الانتقال الجنسي شائع فالواقي ضروري مدى الحياة", "الخطر منخفض جداً؛ افحصي زوجها وعالجيها", "يجب تجنب كل اتصال جنسي حتى تشفى", "لقّحيه", "يجب أن يبدأ زوجها وقاية مضادة للفيروس اليوم"],
 a: 1,

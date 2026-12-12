@@ -74,11 +74,11 @@ s: "سرطانة ثؤلولية فرجية: استئصال موضعي واسع؛
 {
 q: "A 75-year-old has a 1-cm pearly, ulcerated lesion on the right labium majus. Biopsy shows basal cell carcinoma. What is the appropriate management?",
 qa: "امرأة عمرها 75 عاماً لديها آفة لؤلؤية متقرحة بقطر 1 سم على الشفر الكبير الأيمن. تُظهر الخزعة سرطانة الخلايا القاعدية. ما التدبير المناسب؟",
-o: ["Wide local excision and ipsilateral groin sentinel node biopsy", "Local excision with clear margins only", "Radical vulvectomy", "Chemoradiation", "Observation"],
-oa: ["استئصال موضعي واسع وخزعة العقدة الحارسة الأربية في الجانب نفسه", "استئصال موضعي بحواف سليمة فقط", "استئصال الفرج الجذري", "علاج كيميائي شعاعي", "المراقبة"],
+o: ["Wide local excision and ipsilateral groin sentinel node biopsy", "Local excision with clear margins only", "Radical vulvectomy", "Chemoradiation", "Topical imiquimod for 6 weeks"],
+oa: ["استئصال موضعي واسع وخزعة العقدة الحارسة الأربية في الجانب نفسه", "استئصال موضعي بحواف سليمة فقط", "استئصال الفرج الجذري", "علاج كيميائي شعاعي", "إيميكويمود موضعي لمدة 6 أسابيع"],
 a: 1,
-r: ["BCC very rarely spreads to nodes; node assessment is not needed.", "Right: vulval BCC is locally invasive but very rarely metastasises. Local excision with clear margins is sufficient, with no groin node assessment. Recurrence can occur if margins are involved.", "Radical surgery is excessive.", "Chemoradiation is not indicated.", "BCC grows slowly but invades locally, so it should be treated."],
-ra: ["سرطانة الخلايا القاعدية نادراً جداً ما تنتشر للعقد، ولا يلزم تقييم العقد.", "صحيح: سرطانة الخلايا القاعدية الفرجية غازية موضعياً لكنها نادراً جداً ما تنتقل، ويكفي الاستئصال الموضعي بهوامش سليمة دون تقييم عقد الأربية، وقد تنكس إن تورطت الهوامش.", "الجراحة الجذرية مفرطة.", "العلاج الكيميائي الإشعاعي غير مستطب.", "تنمو ببطء لكنها تغزو موضعياً فيجب علاجها."],
+r: ["BCC very rarely spreads to nodes; node assessment is not needed.", "Right: vulval BCC is locally invasive but very rarely metastasises. Local excision with clear margins is sufficient, with no groin node assessment. Recurrence can occur if margins are involved.", "Radical surgery is excessive.", "Chemoradiation is not indicated.", "Topical therapy is for superficial skin BCC elsewhere; a 1-cm ulcerated vulval BCC is best excised with clear margins."],
+ra: ["سرطانة الخلايا القاعدية نادراً جداً ما تنتشر للعقد، ولا يلزم تقييم العقد.", "صحيح: سرطانة الخلايا القاعدية الفرجية غازية موضعياً لكنها نادراً جداً ما تنتقل، ويكفي الاستئصال الموضعي بهوامش سليمة دون تقييم عقد الأربية، وقد تنكس إن تورطت الهوامش.", "الجراحة الجذرية مفرطة.", "العلاج الكيميائي الإشعاعي غير مستطب.", "العلاج الموضعي للسرطانة القاعدية السطحية في أماكن أخرى؛ أما الآفة الفرجية المتقرحة بقطر 1 سم فتُستأصل بحواف سليمة."],
 x: "Exclude basosquamous carcinoma, which behaves more aggressively.",
 xa: "استبعد السرطانة القاعدية الشائكة الأشد عدوانية.",
 s: "سرطانة خلايا قاعدية فرجية: استئصال موضعي بهوامش سليمة دون تقييم الأربية."

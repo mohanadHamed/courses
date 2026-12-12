@@ -62,8 +62,8 @@ s: "يوريابلازما ومايكوبلازما هومينيس لدى غير
 {
 q: "A 70-year-old on long-term immunosuppression after a renal transplant has thick, crusted, hyperkeratotic plaques on the hands, buttocks and vulva, with mild itch. Several nursing staff now have itchy papules. What is the most appropriate treatment?",
 qa: "امرأة عمرها 70 عاماً تتناول مثبطات المناعة لفترة طويلة بعد زرع كلية لديها لويحات سميكة متقشرة مفرطة التقرن على اليدين والإليتين والفرج مع حكة خفيفة. لدى عدد من الممرضات الآن حطاطات حاكة. ما العلاج الأنسب؟",
-o: ["Single application of permethrin cream", "Ivermectin plus permethrin", "Potent topical steroids for psoriasis", "Oral antifungals", "Emollients"],
-oa: ["تطبيق واحد لكريم permethrin", "ivermectin مع permethrin", "ستيرويدات موضعية قوية للصدفية", "مضادات فطور فموية", "مطريات"],
+o: ["Single application of permethrin cream", "Ivermectin plus permethrin", "Potent topical steroids for psoriasis", "Oral antifungals", "Emollients and a mild steroid"],
+oa: ["تطبيق واحد لكريم permethrin", "ivermectin مع permethrin", "ستيرويدات موضعية قوية للصدفية", "مضادات فطور فموية", "مطريات وستيرويد خفيف"],
 a: 1,
 r: ["A single topical application is inadequate for crusted scabies.", "Right: this is crusted (Norwegian) scabies, with huge mite numbers, in an immunosuppressed host. Treatment combines repeated oral ivermectin with topical permethrin (and a keratolytic), with isolation, environmental decontamination and treatment of all contacts, including staff.", "Steroids would worsen the infestation.", "This is not a fungal infection.", "Emollients do not kill mites."],
 ra: ["الدهن الموضعي مرة واحدة غير كافٍ للجرب المتقشر.", "صحيح: هذا جرب متقشر (نرويجي) بأعداد هائلة من العث لدى مثبطة المناعة، والعلاج يجمع الإيفرمكتين الفموي المتكرر مع البيرمثرين الموضعي (ومذيب للتقرن)، مع العزل وتطهير البيئة وعلاج جميع المخالطين ومنهم الطاقم.", "الستيرويدات تزيد الإصابة.", "هذه ليست عدوى فطرية.", "المرطبات لا تقتل العث."],
@@ -98,8 +98,8 @@ s: "مليساء واسعة/وجهية + حزام متكرر لدى بالغة: 
 {
 q: "A 6-year-old girl has painful, bright red, well-demarcated vulvitis and perianal erythema with a little discharge. Her brother had tonsillitis last week. What is the most appropriate management?",
 qa: "طفلة عمرها 6 سنوات لديها التهاب فرج مؤلم أحمر لامع محدد جيداً وحمامى حول الشرج مع إفرازات قليلة. أُصيب أخوها بالتهاب لوزتين الأسبوع الماضي. ما التدبير الأنسب؟",
-o: ["Topical clotrimazole", "Swab, then oral penicillin or amoxicillin", "Topical steroids", "Report sexual abuse immediately as the most likely cause", "Barrier cream"],
-oa: ["clotrimazole موضعي", "مسحة، ثم penicillin أو amoxicillin فموياً", "ستيرويدات موضعية", "الإبلاغ فوراً عن إساءة جنسية كسبب مرجح", "كريم حاجز"],
+o: ["Topical clotrimazole", "Swab, then oral penicillin or amoxicillin", "Topical steroids for 2 weeks", "Report sexual abuse immediately as the most likely cause", "Barrier cream and loose clothing"],
+oa: ["clotrimazole موضعي", "مسحة، ثم penicillin أو amoxicillin فموياً", "ستيرويدات موضعية لمدة أسبوعين", "الإبلاغ فوراً عن إساءة جنسية كسبب مرجح", "كريم حاجز وملابس فضفاضة"],
 a: 1,
 r: ["This is not a yeast infection; candida is uncommon in prepubertal girls out of nappies.", "Right: group A streptococcus is a common cause of vulvovaginitis and perianal dermatitis in prepubertal girls, often after throat infection in the family. Take a swab and treat with oral penicillin V (or amoxicillin) for 10 days.", "Steroids would worsen an infection.", "GAS is a non-sexual cause; assess for safeguarding, but an STI organism is not suggested here.", "Barrier cream alone does not treat GAS."],
 ra: ["هذه ليست عدوى خمائر، والمبيضات غير شائعة لدى البنات قبل البلوغ بعد ترك الحفاضات.", "صحيح: العقديات من الزمرة A سبب شائع لالتهاب الفرج والمهبل والتهاب الجلد حول الشرج لدى البنات قبل البلوغ، غالباً بعد التهاب حلق في الأسرة. خذ مسحة وعالج بالبنسلين V الفموي (أو الأموكسيسيلين) 10 أيام.", "الستيرويدات تزيد العدوى سوءاً.", "العقديات سبب غير جنسي؛ قيّم الحماية، لكن لا يوحي المشهد بكائن منقول جنسياً.", "الكريم العازل وحده لا يعالج العقديات."],
@@ -134,8 +134,8 @@ s: "زوجان متباينا الهربس: فالاسيكلوفير يومي ل
 {
 q: "A 46-year-old has intense vulval itch, worse at night, for 2 years. The labia majora show thickened, leathery skin with exaggerated skin markings and excoriations. Biopsy shows acanthosis and hyperkeratosis without atypia or lichenoid change. What is the best treatment?",
 qa: "امرأة عمرها 46 عاماً لديها منذ سنتين حكة فرجية شديدة تسوء ليلاً. يُظهر الشفران الكبيران جلداً سميكاً جلدياً القوام مع خطوط جلدية مبالغ فيها وسحجات. تُظهر الخزعة شواكاً وفرط تقرن دون لا نمطية أو تغير حزازي. ما أفضل علاج؟",
-o: ["Surgical excision of the thickened, lichenified skin", "Potent steroid and a sedating antihistamine", "Topical imiquimod", "Topical oestrogen alone", "Long-term oral antifungals"],
-oa: ["استئصال جراحي للجلد المتثخن المتحزز", "ستيرويد قوي ومضاد هيستامين مركّن", "imiquimod موضعي", "إستروجين موضعي وحده", "مضادات فطور فموية طويلة الأمد"],
+o: ["Surgical excision of the thickened, lichenified skin", "Potent steroid and a sedating antihistamine", "Topical imiquimod three times weekly", "Topical oestrogen alone", "Long-term oral antifungals"],
+oa: ["استئصال جراحي للجلد المتثخن المتحزز", "ستيرويد قوي ومضاد هيستامين مركّن", "imiquimod موضعي ثلاث مرات أسبوعياً", "إستروجين موضعي وحده", "مضادات فطور فموية طويلة الأمد"],
 a: 1,
 r: ["Surgery is not appropriate for lichen simplex.", "Right: lichen simplex chronicus results from an itch–scratch cycle. Break the cycle with a potent topical steroid, a sedating antihistamine at night, emollients and soap substitutes, and identify triggers such as candida, irritants or contact allergy.", "Imiquimod is for warts or VIN.", "Oestrogen does not stop the itch–scratch cycle.", "There is no fungal cause shown."],
 ra: ["الجراحة غير مناسبة للحزاز البسيط.", "صحيح: الحزاز البسيط المزمن ينتج عن حلقة الحكة والهرش. تُكسر الحلقة بستيرويد موضعي قوي ومضاد هيستامين مركن ليلاً ومرطبات وبدائل الصابون، مع تحديد المحرضات مثل المبيضات والمهيجات والتحسس التماسي.", "الإيميكويمود للثآليل أو VIN.", "الإستروجين لا يوقف حلقة الحكة.", "لم يظهر سبب فطري."],

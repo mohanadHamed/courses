@@ -62,8 +62,8 @@ s: "انقلاب الرحم الحاد → إرجاع يدوي فوري مع ت�
 {
 q: "During a vaginal birth, a woman suddenly becomes breathless, cyanosed and hypotensive, and then has a seizure. Soon after, there is profuse bleeding from the uterus and venepuncture sites with non-clotting blood. What is the most likely diagnosis?",
 qa: "أثناء ولادة مهبلية، تصبح امرأة فجأة ضيقة النفس، مزرقة ومنخفضة الضغط، ثم تصيبها نوبة اختلاج. بعد قليل، يحدث نزف غزير من الرحم ومواضع سحب الدم بدم لا يتخثر. ما التشخيص الأرجح؟",
-o: ["Eclampsia", "Amniotic fluid embolism", "Massive pulmonary embolism", "Local anaesthetic toxicity", "Anaphylaxis to oxytocin"],
-oa: ["الإرجاج", "الصمة السلوية", "صمة رئوية كثيفة", "سمية المخدر الموضعي", "تأق لـ oxytocin"],
+o: ["Eclampsia with HELLP", "Amniotic fluid embolism", "Massive pulmonary embolism", "Local anaesthetic toxicity", "Anaphylaxis to oxytocin"],
+oa: ["الإرجاج مع HELLP", "الصمة السلوية", "صمة رئوية كثيفة", "سمية المخدر الموضعي", "تأق لـ oxytocin"],
 a: 1,
 r: ["Eclampsia does not cause sudden cardiorespiratory collapse with immediate DIC.", "Right: AFE presents with acute hypoxia, hypotension or cardiac arrest, altered consciousness/seizures and DIC, during labour, caesarean or soon after birth. Management is supportive (resuscitation, perimortem caesarean if arrest, aggressive correction of coagulopathy). UKOSS data show maternal mortality of about 20%.", "PE rarely causes early DIC.", "Would not cause DIC.", "Anaphylaxis to oxytocin is extremely rare and causes urticaria/bronchospasm rather than DIC."],
 ra: ["لا يسبب الارتعاج انهياراً قلبياً تنفسياً مفاجئاً مع تخثر منتشر فوري.", "صحيح: يظهر الانصمام السلوي بنقص أكسجة حاد وهبوط ضغط أو سكتة قلبية وتغير الوعي/نوبات وتخثر منتشر، أثناء المخاض أو القيصرية أو بعد الولادة بقليل. والعلاج داعم (إنعاش، قيصرية عند الاحتضار إذا توقف القلب، تصحيح التخثر بقوة). وتُظهر بيانات UKOSS وفيات أمومية نحو 20%.", "نادراً ما يسبب الانصمام الرئوي تخثراً منتشراً مبكراً.", "لا يسبب تخثراً منتشراً.", "التأق للأوكسيتوسين نادر جداً ويسبب الشرى والتشنج القصبي لا التخثر المنتشر."],

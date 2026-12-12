@@ -86,8 +86,8 @@ s: "hCG منخفض ثابت دون مرض ودون hCG مفرط الغلكزة =
 {
 q: "Three days after an unsafe termination arranged elsewhere at 10 weeks, a woman has fever 39 °C, offensive discharge, uterine tenderness and tachycardia. Ultrasound shows retained products. What is the most appropriate management?",
 qa: "بعد ثلاثة أيام من إنهاء حمل غير آمن أُجري في مكان آخر في الأسبوع 10، لدى امرأة حرارة 39 °م وإفرازات كريهة الرائحة وإيلام رحمي وتسرع قلب. يُظهر التصوير بقايا حمل. ما التدبير الأنسب؟",
-o: ["Oral antibiotics and review in 1 week", "IV antibiotics and prompt evacuation", "Misoprostol and outpatient review", "IV antibiotics for 7 days before considering evacuation", "Hysterectomy"],
-oa: ["صادات حيوية فموية والمراجعة بعد أسبوع", "صادات حيوية وريدية وتفريغ سريع", "misoprostol ومراجعة في العيادة الخارجية", "صادات حيوية وريدية 7 أيام قبل التفكير بالتفريغ", "استئصال الرحم"],
+o: ["Oral antibiotics and review in 1 week", "IV antibiotics and prompt evacuation", "Misoprostol and outpatient review", "IV antibiotics for 7 days before considering evacuation", "Hysterectomy for uterine sepsis"],
+oa: ["صادات حيوية فموية والمراجعة بعد أسبوع", "صادات حيوية وريدية وتفريغ سريع", "misoprostol ومراجعة في العيادة الخارجية", "صادات حيوية وريدية 7 أيام قبل التفكير بالتفريغ", "استئصال الرحم لإنتان الرحم"],
 a: 1,
 r: ["Oral antibiotics alone are inadequate in sepsis with retained products.", "Right: septic miscarriage requires sepsis care (cultures, IV broad-spectrum antibiotics, fluids) and prompt evacuation of retained products, usually within hours of starting antibiotics, as the infected tissue is the source. Delay risks septic shock. Look for uterine perforation and bowel injury after unsafe procedures.", "Medical management is less reliable for source control in sepsis.", "Delaying evacuation leaves the source of infection.", "Hysterectomy is for necrotising infection or failure of other measures."],
 ra: ["المضادات الفموية وحدها غير كافية مع الإنتان وبقايا الحمل.", "صحيح: الإجهاض الإنتاني يتطلب رعاية الإنتان (زروع، مضادات وريدية واسعة، سوائل) وتفريغاً سريعاً للبقايا عادة خلال ساعات من بدء المضادات لأن النسيج المصاب هو المصدر، والتأخير يعرض للصدمة الإنتانية. وابحث عن انثقاب الرحم وأذى الأمعاء بعد الإجراءات غير الآمنة.", "التدبير الدوائي أقل موثوقية في ضبط المصدر مع الإنتان.", "تأخير التفريغ يُبقي مصدر العدوى.", "استئصال الرحم للعدوى الناخرة أو فشل الإجراءات الأخرى."],
@@ -134,8 +134,8 @@ s: "تفريغ الرحى: شفط؛ تجنب البروستاغلاندين وا
 {
 q: "A woman had a complete mole that was followed up until hCG normalised. She asks about the chance of another molar pregnancy. What is the most accurate answer?",
 qa: "امرأة لديها حمل عنقودي كامل تمت متابعته حتى عاد hCG إلى الطبيعي. تسأل عن احتمال حمل عنقودي آخر. ما الإجابة الأدق؟",
-o: ["About 1 in 1,000", "About 1 in 80; early scan next time", "About 1 in 4", "About 1 in 10", "She cannot have another molar pregnancy"],
-oa: ["نحو 1 من 1,000", "نحو 1 من 80؛ وصدى باكر في المرة القادمة", "نحو 1 من 4", "نحو 1 من 10", "لا يمكن أن يحدث لها حمل رحوي آخر"],
+o: ["About 1 in 1,000", "About 1 in 80; early scan next time", "About 1 in 4, as for genetic conditions", "About 1 in 10; early scan next time", "She cannot have another molar pregnancy"],
+oa: ["نحو 1 من 1,000", "نحو 1 من 80؛ وصدى باكر في المرة القادمة", "نحو 1 من 4، كالأمراض الوراثية", "نحو 1 من 10؛ صدى باكر في المرة القادمة", "لا يمكن أن يحدث لها حمل رحوي آخر"],
 a: 1,
 r: ["The risk is higher than background after one mole.", "Right: after one molar pregnancy, the risk of another is about 1 in 80 (around 1–2%). After two, it is much higher (about 15–20%). An early scan in the next pregnancy is advised. Recurrent moles may be due to NLRP7 or KHDC3L mutations, which cause biparental moles.", "1 in 4 is far too high after one mole.", "1 in 10 is too high after one mole.", "Recurrence is possible."],
 ra: ["الخطر أعلى من الخلفية بعد رحى واحدة.", "صحيح: بعد حمل عنقودي واحد يكون خطر تكراره نحو 1 من 80 (نحو 1–2%)، وبعد حملين أعلى بكثير (نحو 15–20%). يُنصح بفحص مبكر في الحمل التالي. وقد تنتج الرحى المتكررة عن طفرات NLRP7 أو KHDC3L المسببة للرحى ثنائية الأبوين.", "1 من 4 مرتفع جداً بعد رحى واحدة.", "1 من 10 مرتفع جداً بعد رحى واحدة.", "التكرار ممكن."],

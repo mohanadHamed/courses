@@ -26,8 +26,8 @@ s: "حبوب الدروسبيرينون وحده: نافذة 24 ساعة؛ بع�
 {
 q: "A 23-year-old with an etonogestrel implant fitted 5 months ago has frequent, prolonged bleeding. STI tests and cervical screening are normal, and she is not pregnant. She has no contraindication to oestrogen. What does FSRH suggest?",
 qa: "امرأة عمرها 23 عاماً لديها غرسة إيتونوجيستريل أُدخلت قبل 5 أشهر تعاني من نزف متكرر ومطوّل. فحوص الأمراض المنقولة جنسياً ومسحة عنق الرحم طبيعية، وهي غير حامل. لا موانع لديها للإستروجين. ماذا تقترح FSRH؟",
-o: ["Remove the implant", "A combined pill for up to 3 months, alongside it", "Tranexamic acid for 6 months", "A second implant in the other arm", "Norethisterone 5 mg three times daily for 6 months"],
-oa: ["انزعي الغرسة", "حبة مركبة حتى 3 أشهر إلى جانبها", "tranexamic acid لمدة 6 أشهر", "غرسة ثانية في الذراع الأخرى", "norethisterone 5 ملغ ثلاث مرات يومياً لمدة 6 أشهر"],
+o: ["Remove the implant and fit an IUS", "A combined pill for up to 3 months, alongside it", "Tranexamic acid for 6 months", "A second implant in the other arm", "Norethisterone 5 mg three times daily for 6 months"],
+oa: ["إزالة الغرسة وتركيب لولب هرموني", "حبة مركبة حتى 3 أشهر إلى جانبها", "tranexamic acid لمدة 6 أشهر", "غرسة ثانية في الذراع الأخرى", "norethisterone 5 ملغ ثلاث مرات يومياً لمدة 6 أشهر"],
 a: 1,
 r: ["The pattern can change, and treatment may help her keep the method.", "Right: FSRH suggests that a combined oral contraceptive (continuous or cyclical, off-label) for up to 3 months can be used alongside the implant for problematic bleeding, if there are no contraindications. Mefenamic acid for 5 days is another short-term option.", "Tranexamic acid is not first line for implant bleeding.", "A second implant is not recommended.", "High-dose norethisterone for 6 months is not recommended."],
 ra: ["قد يتغير النمط، والعلاج قد يساعدها على الاحتفاظ بالوسيلة.", "صحيح: تقترح FSRH حبوباً مركبة (مستمرة أو دورية، خارج الترخيص) حتى 3 أشهر مع الغرسة للنزف المزعج إن لم توجد موانع، وحمض الميفيناميك 5 أيام خيار قصير آخر.", "حمض الترانيكساميك ليس خطاً أول لنزف الغرسة.", "غرسة ثانية غير موصى بها.", "النوريثيستيرون بجرعة عالية 6 أشهر غير موصى به."],
@@ -110,8 +110,8 @@ s: "إنهاء بعد 21+6: قتل الجنين قبل الإجراء (كلور�
 {
 q: "A 24-year-old with juvenile myoclonic epilepsy controlled only on sodium valproate needs contraception. Under the MHRA Pregnancy Prevention Programme, what is required?",
 qa: "امرأة عمرها 24 عاماً مصابة بالصرع الرمعي العضلي الشبابي المضبوط بفالبروات الصوديوم فقط تحتاج إلى مانع حمل. وفق برنامج منع الحمل التابع لـ MHRA، ما المطلوب؟",
-o: ["Condoms", "A user-independent LARC (IUD, IUS or implant)", "Combined pill", "No contraception if she is not sexually active now", "Lifelong sterilisation"],
-oa: ["الواقي", "وسيلة طويلة الأمد مستقلة عن المستخدمة (لولب نحاسي، أو هرموني، أو غرسة)", "الحبة المركبة", "لا منع حمل إن لم تكن نشطة جنسياً الآن", "تعقيم دائم"],
+o: ["Condoms used every time", "A user-independent LARC (IUD, IUS or implant)", "Combined pill taken continuously", "No contraception if she is not sexually active now", "Lifelong sterilisation"],
+oa: ["الواقي في كل مرة", "وسيلة طويلة الأمد مستقلة عن المستخدمة (لولب نحاسي، أو هرموني، أو غرسة)", "الحبة المركبة باستمرار", "لا منع حمل إن لم تكن نشطة جنسياً الآن", "تعقيم دائم"],
 a: 1,
 r: ["Condoms alone are not adequately effective for valproate.", "Right: the valproate Pregnancy Prevention Programme requires highly effective contraception, preferably user-independent (IUD, LNG-IUS or implant), or two complementary methods including a barrier. Valproate is not an enzyme inducer, so the implant is effective.", "The combined pill is user-dependent and not preferred alone.", "The programme requires discussion and documentation even if she is not currently sexually active, with regular review.", "Sterilisation is not required."],
 ra: ["الواقي وحده غير كافٍ مع الفالبروات.", "صحيح: يتطلب برنامج منع الحمل مع الفالبروات وسيلة عالية الفعالية يُفضل ألا تعتمد على المستخدمة (لولب نحاسي أو هرموني أو غرسة)، أو وسيلتين متكاملتين إحداهما حاجزة. والفالبروات ليس محرضاً إنزيمياً فالغرسة فعالة.", "الحبوب المركبة تعتمد على المستخدمة ولا تُفضل وحدها.", "يتطلب البرنامج المناقشة والتوثيق حتى إن لم تكن نشطة جنسياً الآن مع مراجعة منتظمة.", "التعقيم غير مطلوب."],

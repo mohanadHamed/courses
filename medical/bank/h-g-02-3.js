@@ -38,8 +38,8 @@ s: "سرطان ثدي هرموني: إيقاف مؤقت للعلاج الهرم�
 {
 q: "A couple want to conceive. The man has HIV with a viral load below 50 copies/mL for 2 years on ART, with good adherence. The woman is HIV negative. What is the most appropriate advice?",
 qa: "زوجان يريدان الإنجاب. الرجل مصاب بفيروس HIV وحمله الفيروسي أقل من 50 نسخة/مل منذ سنتين على العلاج المضاد للفيروسات القهقرية مع التزام جيد. المرأة سلبية لـ HIV. ما النصيحة الأنسب؟",
-o: ["IVF with sperm washing is required", "Natural conception is safe (U=U)", "PrEP for the woman, then timed intercourse", "Donor sperm", "Timed intercourse with condoms"],
-oa: ["يلزم التلقيح الاصطناعي مع غسل النطاف", "الحمل الطبيعي آمن (U=U: غير قابل للكشف = غير قابل للنقل)", "PrEP للمرأة ثم جماع موقوت", "نطاف متبرع بها", "جماع موقوت مع الواقي الذكري"],
+o: ["IVF with sperm washing is required", "Natural conception is safe (U=U)", "PrEP for the woman, then timed intercourse", "Donor sperm with IUI", "Timed intercourse with condoms"],
+oa: ["يلزم التلقيح الاصطناعي مع غسل النطاف", "الحمل الطبيعي آمن (U=U: غير قابل للكشف = غير قابل للنقل)", "PrEP للمرأة ثم جماع موقوت", "نطاف متبرع مع التلقيح داخل الرحم", "جماع موقوت مع الواقي الذكري"],
 a: 1,
 r: ["Sperm washing is not needed when viral load is suppressed.", "Right: with a sustained undetectable viral load, there is effectively no risk of sexual transmission (U=U). BHIVA advises that natural conception is appropriate. Sperm washing and PrEP are not needed but PrEP can be offered if the woman wishes.", "PrEP is optional, not required.", "Donor sperm is unnecessary and not permitted in Jordan.", "Condoms would prevent conception."],
 ra: ["غسل النطاف غير لازم مع الحمل الفيروسي المكبوت.", "صحيح: مع حمل فيروسي غير مكتشف مستمر لا يوجد عملياً خطر انتقال جنسي (U=U)، وتنصح BHIVA بأن الحمل الطبيعي مناسب. ولا يلزم غسل النطاف أو PrEP وإن أمكن عرضه إن رغبت المرأة.", "PrEP اختياري لا إلزامي.", "النطاف المتبرع بها غير ضرورية وغير مسموحة في الأردن.", "الواقي يمنع الحمل."],

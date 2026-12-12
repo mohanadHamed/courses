@@ -20,7 +20,7 @@ Last updated: 2026-12-07. Work branch: `ccr-cfd68d20-drv5hr` (earlier: `ccr-6215
 - **Round 5 is complete for all 22 chapters** (h-g-07-5 to h-g-11-5 added on 2026-12-07). Goal set by the user: about 2000 questions.
 - **Round 6 is complete for all 22 chapters** (h-o-04-6 to h-g-11-6 added on 2026-12-07).
 - **Round 7 started:** h-o-01-7 to h-o-04-7 done (15 questions each).
-- **Cache key is now `?v=hard12`** (the Arabic options and the simpler answer layout, 2026-12-08). Bump it to `?v=hard13` at the next publish.
+- **Cache key is now `?v=hard13`** (the time slider on the settings page, 2026-12-12). Bump it to `?v=hard14` at the next publish.
 - **The options in Arabic (`oa`), 2026-12-08.** Every hard question has `oa`: the five options in formal medical Arabic, in the same order as `o`. After **Check**, each option is shown in its own card: the option, its Arabic translation under it, and a labelled box saying why it is right or wrong. The right option has a green frame and a "✓ Correct answer" badge; the wrong options have red frames. A "Final result" box at the bottom names the right option and why. Every new question needs its `oa`. An option may stay in English only when it is the same text as `o` (a drug name, a stage code, a number); the validator checks this.
 - **The question in Arabic (`qa`), 2026-12-07.** Every hard question has `qa`, the case and the question in formal medical Arabic (abbreviations, guideline, trial and drug names stay in English). The page shows it only after **Check** and in the review: the real exam is in English only, so before the answer everything is in English. Every new question needs its `qa` (the validator checks it for HARD chapters).
 

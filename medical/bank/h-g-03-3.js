@@ -26,8 +26,8 @@ s: "كيس لا مركزي مع غلاف <5 ملم وعلامة الخط الخ�
 {
 q: "A woman at 20 weeks is found to have an advanced abdominal pregnancy with a live fetus. The placenta is attached to the bowel mesentery. At laparotomy, how should the placenta be managed?",
 qa: "وُجد لدى امرأة في الأسبوع 20 حمل بطني متقدم مع جنين حي. المشيمة ملتصقة بمساريقا الأمعاء. عند فتح البطن، كيف يجب التعامل مع المشيمة؟",
-o: ["Remove the placenta completely to prevent infection", "Ligate the cord; leave the placenta", "Remove the placenta piecemeal", "Remove it with a bowel resection", "Inject methotrexate into the placenta before removal"],
-oa: ["إزالة المشيمة تماماً لمنع العدوى", "ربط الحبل السري؛ وترك المشيمة", "إزالة المشيمة قطعة قطعة", "إزالتها مع استئصال الأمعاء", "حقن methotrexate في المشيمة قبل الإزالة"],
+o: ["Remove the placenta to prevent infection", "Ligate the cord; leave the placenta", "Remove the placenta piecemeal", "Remove it with a bowel resection", "Inject methotrexate into the placenta before removal"],
+oa: ["إزالة المشيمة لمنع العدوى", "ربط الحبل السري؛ وترك المشيمة", "إزالة المشيمة قطعة قطعة", "إزالتها مع استئصال الأمعاء", "حقن methotrexate في المشيمة قبل الإزالة"],
 a: 1,
 r: ["Attempting removal from the bowel or mesentery can cause uncontrollable haemorrhage.", "Right: in abdominal pregnancy the placenta is usually left in situ when attached to vital structures, with the cord ligated close to its insertion. It regresses over months, monitored by hCG and imaging. Complications include infection, abscess and bowel obstruction.", "Piecemeal removal causes heavy bleeding.", "Bowel resection to remove the placenta adds major morbidity.", "Methotrexate is no longer advised for retained placenta because rapid necrosis increases infection risk."],
 ra: ["محاولة نزعها عن الأمعاء أو المساريقا قد تسبب نزفاً لا يمكن ضبطه.", "صحيح: في الحمل البطني تُترك المشيمة عادة في مكانها إذا التصقت بأعضاء حيوية مع ربط الحبل قرب مغرزه، فتتراجع خلال أشهر بمتابعة hCG والتصوير. ومن المضاعفات العدوى والخراج وانسداد الأمعاء.", "النزع على أجزاء يسبب نزفاً غزيراً.", "استئصال الأمعاء لإزالة المشيمة يزيد المراضة كثيراً.", "لم يعد يُنصح بالميثوتريكسات للمشيمة المتروكة لأن التنخر السريع يزيد العدوى."],
@@ -62,8 +62,8 @@ s: "ميثوتريكسات للحمل الهاجر: تجنب التريميثو�
 {
 q: "At laparoscopy for a suspected ectopic pregnancy, the tubes are intact and normal, and a haemorrhagic mass is attached to the right ovary, linked to the uterus by the utero-ovarian ligament. Histology shows ovarian tissue in the sac wall. Which criteria confirm the diagnosis?",
 qa: "عند تنظير البطن لحمل خارج الرحم مشتبه، كان البوقان سليمين وطبيعيين، ووُجدت كتلة نزفية ملتصقة بالمبيض الأيمن ومتصلة بالرحم عبر الرباط الرحمي المبيضي. يُظهر التشريح المرضي نسيجاً مبيضياً في جدار الكيس. أي معايير تؤكد التشخيص؟",
-o: ["Rotterdam criteria", "Spiegelberg criteria", "Studdiford criteria", "Amsel criteria", "Arias-Stella criteria, which describe the endometrial reaction to any ectopic pregnancy"],
-oa: ["معايير Rotterdam", "معايير Spiegelberg", "معايير Studdiford", "معايير Amsel", "معايير Arias-Stella، التي تصف تفاعل بطانة الرحم مع أي حمل خارج الرحم"],
+o: ["Rotterdam criteria", "Spiegelberg criteria", "Studdiford criteria", "Amsel criteria", "Arias-Stella criteria"],
+oa: ["معايير Rotterdam", "معايير Spiegelberg", "معايير Studdiford", "معايير Amsel", "معايير Arias-Stella"],
 a: 1,
 r: ["Rotterdam criteria define polycystic ovary syndrome.", "Right: the Spiegelberg criteria diagnose ovarian pregnancy: an intact ipsilateral tube, the sac in the position of the ovary, the sac connected to the uterus by the utero-ovarian ligament, and ovarian tissue in the sac wall. Treatment is usually laparoscopic wedge resection or cystectomy, conserving the ovary.", "Studdiford criteria define primary abdominal pregnancy.", "Amsel criteria diagnose bacterial vaginosis.", "Arias-Stella reaction is an endometrial change, not a diagnostic criterion for site."],
 ra: ["معايير روتردام تعرّف متلازمة المبيض متعدد الكيسات.", "صحيح: معايير شبيغلبرغ تشخص الحمل المبيضي: بوق سليم في الجهة نفسها، والكيس في موضع المبيض، ويتصل بالرحم عبر الرباط الرحمي المبيضي، ونسيج مبيضي في جدار الكيس. والعلاج عادة استئصال إسفيني أو استئصال كيسة بالمنظار مع حفظ المبيض.", "معايير ستوديفورد تعرّف الحمل البطني الأولي.", "معايير أمسل تشخص التهاب المهبل الجرثومي.", "تفاعل أرياس-ستيلا تغير في بطانة الرحم لا معيار لتحديد الموقع."],
@@ -134,8 +134,8 @@ s: "تفريغ الرحى: شفط؛ تجنب البروستاغلاندين وا
 {
 q: "A woman had a complete mole that was followed up until hCG normalised. She asks about the chance of another molar pregnancy. What is the most accurate answer?",
 qa: "امرأة لديها حمل عنقودي كامل تمت متابعته حتى عاد hCG إلى الطبيعي. تسأل عن احتمال حمل عنقودي آخر. ما الإجابة الأدق؟",
-o: ["The same as any woman, about 1 in 1,000", "About 1 in 80; early scan next time", "About 1 in 4", "About 1 in 10", "She cannot have another molar pregnancy"],
-oa: ["مثل أي امرأة، نحو 1 من 1,000", "نحو 1 من 80؛ وصدى باكر في المرة القادمة", "نحو 1 من 4", "نحو 1 من 10", "لا يمكن أن يحدث لها حمل رحوي آخر"],
+o: ["About 1 in 1,000", "About 1 in 80; early scan next time", "About 1 in 4", "About 1 in 10", "She cannot have another molar pregnancy"],
+oa: ["نحو 1 من 1,000", "نحو 1 من 80؛ وصدى باكر في المرة القادمة", "نحو 1 من 4", "نحو 1 من 10", "لا يمكن أن يحدث لها حمل رحوي آخر"],
 a: 1,
 r: ["The risk is higher than background after one mole.", "Right: after one molar pregnancy, the risk of another is about 1 in 80 (around 1–2%). After two, it is much higher (about 15–20%). An early scan in the next pregnancy is advised. Recurrent moles may be due to NLRP7 or KHDC3L mutations, which cause biparental moles.", "1 in 4 is far too high after one mole.", "1 in 10 is too high after one mole.", "Recurrence is possible."],
 ra: ["الخطر أعلى من الخلفية بعد رحى واحدة.", "صحيح: بعد حمل عنقودي واحد يكون خطر تكراره نحو 1 من 80 (نحو 1–2%)، وبعد حملين أعلى بكثير (نحو 15–20%). يُنصح بفحص مبكر في الحمل التالي. وقد تنتج الرحى المتكررة عن طفرات NLRP7 أو KHDC3L المسببة للرحى ثنائية الأبوين.", "1 من 4 مرتفع جداً بعد رحى واحدة.", "1 من 10 مرتفع جداً بعد رحى واحدة.", "التكرار ممكن."],
@@ -158,8 +158,8 @@ s: "انتقال متوازن مع إجهاض متكرر: الحمل الطبي�
 {
 q: "Six weeks after evacuation for a miscarriage, a woman has sudden heavy vaginal bleeding. hCG is negative. Colour Doppler shows a tangle of vessels in the myometrium with high-velocity, low-resistance flow. What is the most appropriate management?",
 qa: "بعد ستة أسابيع من التفريغ لإجهاض، لدى امرأة نزف مهبلي غزير مفاجئ. hCG سلبي. يُظهر الدوبلر الملون تشابكاً وعائياً في عضلة الرحم مع جريان عالي السرعة منخفض المقاومة. ما التدبير الأنسب؟",
-o: ["Repeat suction curettage", "Uterine artery embolisation", "Methotrexate", "Hysteroscopic resection of retained products", "Oral norethisterone only, as bleeding will settle"],
-oa: ["إعادة التجريف بالشفط", "إصمام الشريان الرحمي", "methotrexate", "استئصال البقايا بتنظير الرحم", "norethisterone فموي فقط لأن النزف سيتوقف"],
+o: ["Repeat suction curettage", "Uterine artery embolisation", "Methotrexate", "Hysteroscopic resection of retained products", "Oral norethisterone"],
+oa: ["إعادة التجريف بالشفط", "إصمام الشريان الرحمي", "methotrexate", "استئصال البقايا بتنظير الرحم", "norethisterone فموي"],
 a: 1,
 r: ["Curettage of a uterine arteriovenous malformation can cause catastrophic bleeding.", "Right: an acquired uterine AVM (or enhanced myometrial vascularity) after pregnancy can cause heavy bleeding. With heavy bleeding, uterine artery embolisation is the treatment of choice. Stable women with small lesions may be managed conservatively, as many resolve.", "Methotrexate is for trophoblastic tissue; hCG is negative.", "Resection risks severe haemorrhage.", "Hormones alone are not adequate for heavy bleeding from an AVM."],
 ra: ["تجريف تشوه شرياني وريدي رحمي قد يسبب نزفاً كارثياً.", "صحيح: التشوه الشرياني الوريدي الرحمي المكتسب (أو فرط وعائية العضلة الرحمية) بعد الحمل قد يسبب نزفاً غزيراً، ومع النزف الغزير يكون إصمام الشريان الرحمي العلاج المفضل. وقد تُدار المستقرات ذوات الآفات الصغيرة محافظة لأن كثيراً منها يزول.", "الميثوتريكسات للنسيج الأرومي الغاذي و hCG سلبي.", "الاستئصال يعرض لنزف شديد.", "الهرمونات وحدها غير كافية للنزف الغزير من التشوه."],

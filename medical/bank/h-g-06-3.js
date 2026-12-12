@@ -26,8 +26,8 @@ s: "OPUS: الشريط الوقائي مع جراحة الهبوط يقلل ال
 {
 q: "A 42-year-old with multiple sclerosis has urgency, frequency and urge incontinence. Her post-void residual is 280 mL on two occasions. Upper tracts are normal. What is the most appropriate management?",
 qa: "امرأة عمرها 42 عاماً مصابة بالتصلب المتعدد لديها إلحاح وتعدد بيلات وسلس إلحاحي. البول المتبقي بعد التبول 280 مل في مناسبتين. المسالك العلوية طبيعية. ما التدبير الأنسب؟",
-o: ["Antimuscarinic alone at full dose", "Self-catheterisation plus an antimuscarinic", "Long-term indwelling urethral catheter to keep the bladder empty", "Tamsulosin alone", "Fluid restriction"],
-oa: ["مضاد مسكاريني وحده بجرعة كاملة", "القثطرة الذاتية مع مضاد مسكاريني", "قثطرة إحليلية دائمة طويلة الأمد لإبقاء المثانة فارغة", "tamsulosin وحده", "تقييد السوائل"],
+o: ["Antimuscarinic alone at full dose", "Self-catheterisation plus an antimuscarinic", "Long-term indwelling urethral catheter to keep the bladder empty", "Tamsulosin alone to empty the bladder", "Fluid restriction to 1 litre a day"],
+oa: ["مضاد مسكاريني وحده بجرعة كاملة", "القثطرة الذاتية مع مضاد مسكاريني", "قثطرة إحليلية دائمة طويلة الأمد لإبقاء المثانة فارغة", "tamsulosin وحده لإفراغ المثانة", "تقييد السوائل إلى لتر يومياً"],
 a: 1,
 r: ["An antimuscarinic alone may worsen retention with this residual.", "Right: in neurogenic lower urinary tract dysfunction with incomplete emptying, NICE advises intermittent self-catheterisation to empty the bladder, combined with an antimuscarinic for detrusor overactivity. Botulinum toxin is an option if drugs fail, as she can already self-catheterise.", "Indwelling catheters are a last resort because of infection, stones and urethral damage.", "Alpha-blockers have limited evidence in women.", "Fluid restriction does not address retention."],
 ra: ["مضاد المسكارين وحده قد يزيد الاحتباس مع هذا الثمالة.", "صحيح: في خلل السبيل البولي السفلي العصبي مع إفراغ غير كامل تنصح NICE بالقثطرة الذاتية المتقطعة لإفراغ المثانة مع مضاد مسكارين لفرط نشاط العضلة. والبوتولينوم خيار إن فشلت الأدوية لأنها تستطيع القثطرة أصلاً.", "القثطرة الدائمة خيار أخير لخطر العدوى والحصى وأذى الإحليل.", "حاصرات ألفا محدودة الدليل لدى النساء.", "تقييد السوائل لا يعالج الاحتباس."],
@@ -98,8 +98,8 @@ s: "سلس عند النشوة: فرط نشاط العضلة؛ عند الإيل
 {
 q: "During vaginal hysterectomy with high uterosacral ligament suspension, cystoscopy after giving IV indigo carmine shows a good jet from the left ureteric orifice but none from the right after 10 minutes. What should be done first?",
 qa: "أثناء استئصال الرحم المهبلي مع تعليق مرتفع للرباط الرحمي العجزي، يُظهر تنظير المثانة بعد إعطاء الإنديغو كارمين وريدياً دفقة جيدة من فوهة الحالب الأيسر ولا شيء من الأيمن بعد 10 دقائق. ماذا يجب أن يُفعل أولاً؟",
-o: ["Finish the operation and arrange a renal ultrasound tomorrow", "Remove the right suspension sutures and recheck", "Immediate open ureteric reimplantation", "Give IV furosemide and wait another hour", "Nephrostomy"],
-oa: ["إنهاء العملية وترتيب صدى كلوي غداً", "إزالة خيوط التعليق اليمنى والفحص مجدداً", "إعادة زرع الحالب المفتوحة فوراً", "إعطاء furosemide وريدي والانتظار ساعة أخرى", "فغر الكلية"],
+o: ["Finish the operation and arrange a renal ultrasound tomorrow", "Remove the right suspension sutures and recheck", "Immediate open ureteric reimplantation", "Give IV furosemide and wait another hour", "Right nephrostomy after surgery"],
+oa: ["إنهاء العملية وترتيب صدى كلوي غداً", "إزالة خيوط التعليق اليمنى والفحص مجدداً", "إعادة زرع الحالب المفتوحة فوراً", "إعطاء furosemide وريدي والانتظار ساعة أخرى", "فغر الكلية الأيمن بعد الجراحة"],
 a: 1,
 r: ["Delaying recognition increases the risk of kidney damage and a second operation.", "Right: uterosacral ligament suspension carries a recognised risk of ureteric kinking or ligation, because the ureter lies close. If a jet is absent, remove the ipsilateral sutures and repeat cystoscopy. If the jet is still absent, attempt retrograde stenting and involve a urologist.", "Reimplantation is premature before releasing the sutures.", "Diuretics do not relieve an obstruction.", "Nephrostomy is not the first step intraoperatively."],
 ra: ["تأخير الكشف يزيد خطر أذى الكلية وجراحة ثانية.", "صحيح: يحمل تعليق الأربطة الرحمية العجزية خطراً معروفاً لثني الحالب أو ربطه لقربه منها. إن غاب الدفق تُزال الغرز في الجهة نفسها ويُعاد التنظير، وإن بقي غائباً يُحاول وضع دعامة راجعة مع إشراك جراح المسالك.", "إعادة الزرع سابقة لأوانها قبل فك الغرز.", "المدرات لا تزيل الانسداد.", "فغر الكلية ليس الخطوة الأولى أثناء الجراحة."],
@@ -122,8 +122,8 @@ s: "سلس برازي معند مع مصرة سليمة: تحفيز العصب �
 {
 q: "A 30-year-old with Crohn's disease has passage of wind and faeculent discharge through the vagina. Examination shows a low rectovaginal fistula with active proctitis. What is the most appropriate initial management?",
 qa: "امرأة عمرها 30 عاماً مصابة بداء كرون يخرج لديها ريح وإفرازات برازية عبر المهبل. يُظهر الفحص ناسوراً مستقيمياً مهبلياً منخفضاً مع التهاب مستقيم نشط. ما التدبير الأولي الأنسب؟",
-o: ["Immediate rectal advancement flap repair", "Seton drainage and anti-TNF therapy", "Colpocleisis", "Episioproctotomy", "Fibrin glue alone"],
-oa: ["إصلاح فوري بشريحة تقدم مستقيمية", "تصريف بخيط (seton) وعلاج مضاد TNF", "إغلاق المهبل", "بضع المهبل والمستقيم", "غراء الفيبرين وحده"],
+o: ["Immediate rectal advancement flap repair", "Seton drainage and anti-TNF therapy", "Colpocleisis to close the fistula", "Episioproctotomy", "Fibrin glue alone"],
+oa: ["إصلاح فوري بشريحة تقدم مستقيمية", "تصريف بخيط (seton) وعلاج مضاد TNF", "إغلاق المهبل لسد الناسور", "بضع المهبل والمستقيم", "غراء الفيبرين وحده"],
 a: 1,
 r: ["Repair in active proctitis has a high failure rate.", "Right: in Crohn's rectovaginal fistula, control sepsis (loose seton if there is an abscess or tract) and induce remission with biological therapy (anti-TNF) before considering repair. Definitive repair is attempted only when the rectal disease is quiescent; diversion may be needed.", "Colpocleisis does not treat a rectovaginal fistula.", "Episioproctotomy is for obstetric fistulae with a deficient sphincter, not active Crohn's.", "Glue has poor results in Crohn's fistulae."],
 ra: ["الإصلاح مع التهاب مستقيم نشط عالي الفشل.", "صحيح: في ناسور المستقيم المهبلي بداء كرون يُضبط الإنتان (خيط تصريف رخو إن وُجد خراج أو مسار) ويُحرض الهدوء بالعلاج الحيوي (مضاد TNF) قبل التفكير بالإصلاح، ويُحاول الإصلاح النهائي فقط مع هدوء المرض المستقيمي، وقد يلزم التحويل.", "سد المهبل لا يعالج ناسور المستقيم.", "شق المهبل والمستقيم للنواسير التوليدية مع مصرة ناقصة لا لكرون النشط.", "الغراء نتائجه ضعيفة في نواسير كرون."],

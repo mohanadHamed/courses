@@ -122,8 +122,8 @@ s: "فالبروات: وسيلة عالية الفعالية لا تعتمد ع�
 {
 q: "A 26-year-old with a Fontan circulation asks for contraception. Which advice is most appropriate?",
 qa: "امرأة عمرها 26 عاماً لديها دوران فونتان (Fontan) تسأل عن مانع حمل. أي نصيحة هي الأنسب؟",
-o: ["The combined pill is the best choice", "Implant or LNG-IUS, inserted with cardiac support", "Copper IUD in clinic", "Condoms alone are recommended", "Combined pill"],
-oa: ["الحبة المركبة هي الخيار الأفضل", "الغرسة أو LNG-IUS، تُركّب مع دعم قلبي", "لولب نحاسي في العيادة", "يوصى بالواقي وحده", "الحبة المركبة"],
+o: ["The combined pill is the best choice", "Implant or LNG-IUS, inserted with cardiac support", "Copper IUD in clinic", "Condoms alone are recommended", "Combined pill with a progestogen-only break"],
+oa: ["الحبة المركبة هي الخيار الأفضل", "الغرسة أو LNG-IUS، تُركّب مع دعم قلبي", "لولب نحاسي في العيادة", "يوصى بالواقي وحده", "الحبة المركبة مع فاصل بالبروجستوجين"],
 a: 1,
 r: ["Fontan circulation carries a high thrombotic risk; combined methods are UKMEC 4.", "Right: in a Fontan circulation, oestrogen-containing methods are avoided. The implant and LNG-IUS are highly effective. IUD insertion can cause a vasovagal reaction, which is poorly tolerated, so it is planned in a setting with cardiac support.", "IUD insertion needs precautions because of vasovagal risk.", "Condoms alone are less effective, and pregnancy carries high risk.", "DMPA is not contraindicated in all heart disease."],
 ra: ["دوران فونتان يحمل خطر تخثر عالياً والوسائل المركبة فئة 4.", "صحيح: في دوران فونتان تُتجنب الوسائل المحتوية على الإستروجين، والغرسة واللولب الهرموني عاليا الفعالية. وقد يسبب إدخال اللولب نوبة مبهمية لا تُتحمل جيداً، فيُخطط له في مكان مع دعم قلبي.", "إدخال اللولب يحتاج احتياطات لخطر النوبة المبهمية.", "الواقي وحده أقل فعالية والحمل عالي الخطورة.", "DMPA ليس ممنوعاً في كل أمراض القلب."],

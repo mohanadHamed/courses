@@ -582,3 +582,11 @@ every calendar week, by hand, with the university's template.
   are not on the site", asked by the teacher. Only the compulsory topics of
   the course plan: nothing on the optional Extra (the AI of tutudocs.com), no lists, Table Design or Tab in a table (neither syllabus row 4 nor the worksheet of Lecture 4 has them), and no phone calendar or scans (the teacher's decision). Every question (practice and exam) says where it happens ("In Microsoft Word, …"), is a real situation that tests the idea or the basic skill, never where a button is, uses very simple English in short sentences ("In Word: …", about 13 words a question; the questions in English only; the practice reasons also in Arabic), so that a student with very basic English and the digital skills passes. No AI-only question: AI is always joined to an Office skill (a draft edited in Word, a total checked in Excel, no personal data from an Excel list).
   The exam bank (60 questions, 10 medium; Word and an Aiken file for the Moodle import) is private (`courses-private`, `midterm/`). No exam question repeats a practice question (the same situation and answer): the exam asks the same ideas in new situations, or from the other side (the teacher's request of 2026-11-27).
+
+## The HTML worksheet (since 2026-12-12, from Lecture 6)
+
+Every worksheet from Lecture 6 on also comes as one downloadable HTML file
+with a copy button on every text to type (code, formulas, prompts, names, a
+table to type), so students never select text in the PDF with the mouse;
+the PDF stays. The rules (what gets a button, `html-copy:`, `.pdf-only` and
+`.html-only`) are in AUTHORING.md, "The lab model", "The HTML worksheet".

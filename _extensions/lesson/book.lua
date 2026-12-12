@@ -199,4 +199,15 @@ local append = {
   end,
 }
 
-return { collect, keep, append }
+-- Text only for the downloadable HTML worksheet (sheet_html.lua), such as
+-- "Copy them with the Copy button": [text]{.html-only} is not printed.
+local html_only = {
+  Span = function(el)
+    if is_typst() and el.classes:includes("html-only") then return {} end
+  end,
+  Div = function(el)
+    if is_typst() and el.classes:includes("html-only") then return {} end
+  end,
+}
+
+return { html_only, collect, keep, append }

@@ -596,7 +596,9 @@ Part A "a lab computer, or the teacher's laptop on the screen", Part B
 - **File:** `lesson-NN-sheet.qmd` (`format: lesson-typst`, the same
   `lesson:` and `ilos:` as the lecture) → `<prefix>_lectureN_sheet.pdf`.
   The page shows "Worksheet (PDF)" as its first button, and the course page
-  a "Worksheet" link (the notes link is then "Notes").
+  a "Worksheet" link (the notes link is then "Notes"). From
+  `course.worksheet-html-from` on, also a downloadable HTML worksheet with
+  copy buttons (see "The lab model", "The HTML worksheet").
 - **Parts:** the goal (the ILO card, added by `banner.lua`, with a QR card
   to the page); `## Before you start` (what you need, what to do without a
   lab computer, how to check, and `{{< start-files >}}`); then **one
@@ -687,6 +689,47 @@ sizes and the page shown like slides (`paged: true`) are in
 `courses/digital-skills/NOTES.md`, "The lab model"; `check_size.py` checks
 them (`LAB_*`). The sections "Lecture worksheets" and "The page is taught
 in class" apply to the other lectures.
+
+**The HTML worksheet: copy buttons, no text selection** (the teacher's
+request of 2026-12-12). Selecting text in a PDF with the mouse is slow and
+drops words and lines, so from `course.worksheet-html-from: N`
+(`courses/<slug>/_metadata.yml`: Digital Skills from Lecture 6, Big Data
+from Lab 4) every lecture worksheet also comes as **one self-contained HTML
+file**, `<prefix>_lectureN_sheet.html` (the pictures inside it: it opens
+from the desktop of a lab computer without the Internet; the teacher
+downloads it and sends it to the lab computers). The PDF stays, with the
+same name and links (the university platform links it). The page shows
+"⬇ Worksheet (HTML, copy buttons)" next to "⬇ Worksheet (PDF)", and the
+course page a "Worksheet (HTML)" link; both download the file.
+`_extensions/lesson/sheet_html.py` (post-render) makes it from the same
+`lesson-NN-sheet.qmd`: `sheet_html.lua` reads the Typst of the worksheet
+and writes the same steps in HTML (`sheet-template.html`). **Every text
+that the student types in the real app gets a copy button**, so nobody
+selects text with the mouse:
+
+- a framed box, `#box(stroke: ...)[text]` (a formula, a prompt for the AI,
+  a title), `#typebox[...]` and `#rcode(...)` (code): the box; a box of
+  records, one a line with " · " between the fields ("Huda · Amman"): a
+  button for each field;
+- `#table(...)` (data to type): the whole table, tab-separated, so one paste
+  in the first cell fills every cell in Excel;
+- the first bold text after "type" or "Go to" in a step: `Type *excel*.`,
+  `type *shop-* and your first name`, `Go to *tutudocs.com*` (never a key:
+  `*Enter*`, `*Tab*`, `*F12*`, `*Ctrl + S*`);
+- other bold text to type, listed in the front matter of the worksheet:
+  `html-copy: [City, Chocolate]` (its first time only: "Then the field
+  *City*", not the later "Under *City*").
+
+So when you write a worksheet: put every text to type in a framed box, a
+table or `#rcode`, or in bold right after "type"; otherwise add it to
+`html-copy:`. Text for one version only: `[copy it from the page of
+Lab 4]{.pdf-only}`, `[Click **Copy**, then paste it]{.html-only}`. Use only
+the Typst helpers of the worksheets (`#step`, `#mk`, `#tick`, `#shot`,
+`#box`, `#block`, `#grid`, `#table`, `#align`, `#text`, `#raw`, `#tip`,
+`#typebox`, `#rcode`, `#explain`, `#key`, `#h`, `#v`, `#pagebreak`): the
+render prints `sheet_html: unknown Typst function(s)` for any other one.
+Check the result: `python3 _extensions/lesson/sheet_html.py` after a render
+lists the copy buttons of each file.
 
 **The light online activity** (Digital Skills from Online activity 4,
 the teacher's request of 2026-11-24; it replaced "the online activity in

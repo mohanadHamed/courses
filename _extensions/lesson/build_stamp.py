@@ -106,6 +106,10 @@ def main():
             html = f.read()
         if "</body>" not in html:
             continue
+        # The downloadable HTML worksheets (sheet_html.py) are files to keep
+        # on a lab computer, not pages of the site: no build check.
+        if '<meta name="generator" content="sheet_html.py">' in html:
+            continue
         # A page rendered again in this run has no old stamp; an old one is replaced.
         html = re.sub(r'\n<div class="build-stamp" %s>.*?</script>\n' % STAMP_MARK, "\n", html, flags=re.S)
         html = re.sub(r'(\s(?:href|src)="[^"#]*?)[?&]v=[^"&#]*', r"\1", html)

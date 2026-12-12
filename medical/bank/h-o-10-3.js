@@ -60,8 +60,8 @@ xa: "نبّه الأمهات لطلب المساعدة إذا صار الرضي�
 s: "مرضعة: تجنب الكودايين (المستقلبون فائقو السرعة → سمية مورفين عند الرضيع)."
 },
 {
-q: "At a booking visit in Irbid, a woman discloses, when seen alone, that her husband hits her and has threatened her when she is pregnant. She is frightened and does not want the police involved now. What is the most appropriate response?",
-qa: "في زيارة الحجز في إربد، تكشف امرأة، عند رؤيتها وحدها، أن زوجها يضربها وهددها حين كانت حاملاً. هي خائفة ولا تريد إشراك الشرطة الآن. ما الاستجابة الأنسب؟",
+q: "At a booking visit in Irbid, a woman discloses, when seen alone, that her husband hits her and has threatened her when she is pregnant. She does not want the police involved now. What is the most appropriate response?",
+qa: "في زيارة الحجز في إربد، تكشف امرأة، عند رؤيتها وحدها، أن زوجها يضربها وهددها حين كانت حاملاً. لا تريد إشراك الشرطة الآن. ما الاستجابة الأنسب؟",
 o: ["Confront the husband at the next visit to make him stop", "Risk assessment, safety plan and specialist referral", "Report to the police immediately whether she agrees or not", "Advise her to leave home today", "Wait until she raises it again before acting"],
 oa: ["مواجهة الزوج في الزيارة القادمة لجعله يتوقف", "تقييم الخطر، وخطة أمان، وإحالة متخصصة", "الإبلاغ للشرطة فوراً سواء وافقت أم لا", "نصحها بمغادرة المنزل اليوم", "الانتظار حتى تثير الأمر مجدداً قبل التصرف"],
 a: 1,

@@ -60,8 +60,8 @@ xa: "أذية الضفيرة العضدية تسبب ضعفاً من تلف ال
 s: "كسر ترقوة لدى الوليد بعد عسر ولادة الكتف: تعامل لطيف ومسكن؛ يلتئم خلال 2–3 أسابيع؛ افحص الضفيرة العضدية."
 },
 {
-q: "A woman with type 3 female genital mutilation (FGM), done in childhood in her home country, gives birth to a baby girl in a UK hospital. She is opposed to FGM. What must the midwife do?",
-qa: "امرأة لديها ختان إناث من النوع 3 (FGM)، أُجري في طفولتها في بلدها الأصلي، تلد طفلة في مستشفى بريطاني. هي معارضة للختان. ماذا يجب على القابلة أن تفعل؟",
+q: "A woman with type 3 female genital mutilation (FGM), done in childhood in her home country, gives birth to a baby girl in a UK hospital. What must the midwife do?",
+qa: "امرأة لديها ختان إناث من النوع 3 (FGM)، أُجري في طفولتها في بلدها الأصلي، تلد طفلة في مستشفى بريطاني. ماذا يجب على القابلة أن تفعل؟",
 o: ["Report the mother to the police under the mandatory duty", "Record FGM, assess risk to the baby and inform GP/HV", "Nothing, as the mother is opposed to FGM", "Refer the baby to social care in all cases", "Examine the baby's genitalia at every postnatal visit"],
 oa: ["إبلاغ الشرطة عن الأم وفق الواجب الإلزامي", "تسجيل تشويه الأعضاء، وتقييم الخطر على الطفلة، وإبلاغ طبيب الأسرة/الزائرة الصحية", "لا شيء لأن الأم تعارض التشويه", "إحالة الطفلة للرعاية الاجتماعية في كل الحالات", "فحص الأعضاء التناسلية للطفلة في كل زيارة بعد الولادة"],
 a: 1,
@@ -72,8 +72,8 @@ xa: "في بريطانيا يُعد أخذ فتاة إلى الخارج لإجر
 s: "امرأة مختونة تلد طفلة: سجّل الختان، وقيّم خطر الطفلة، وأبلغ طبيب العائلة والزائرة الصحية (FGM-IS)؛ لا إبلاغ إلزامي للشرطة عن البالغة."
 },
 {
-q: "At a postnatal visit 10 days after birth, a woman tells the midwife, while her partner is out of the room, that he has pushed her and choked her, and that he controls her money. She is frightened. What is the most appropriate next step?",
-qa: "في زيارة ما بعد الولادة بعد 10 أيام، تخبر امرأة القابلة، بينما زوجها خارج الغرفة، أنه دفعها وخنقها، وأنه يتحكم بمالها. هي خائفة. ما الخطوة التالية الأنسب؟",
+q: "At a postnatal visit 10 days after birth, a woman tells the midwife, while her partner is out of the room, that he has pushed her and choked her, and that he controls her money. What is the most appropriate next step?",
+qa: "في زيارة ما بعد الولادة بعد 10 أيام، تخبر امرأة القابلة، بينما زوجها خارج الغرفة، أنه دفعها وخنقها، وأنه يتحكم بمالها. ما الخطوة التالية الأنسب؟",
 o: ["Confront the partner when he returns", "Risk assessment (DASH); MARAC if high risk", "Record nothing unless she agrees to report to the police", "Refer her to couples counselling", "Advise her to leave the home today"],
 oa: ["مواجهة الزوج حين يعود", "تقييم الخطر (DASH)؛ و MARAC إن كان الخطر عالياً", "عدم تسجيل شيء ما لم توافق على إبلاغ الشرطة", "إحالتها لإرشاد الأزواج", "نصحها بمغادرة المنزل اليوم"],
 a: 1,

@@ -12,8 +12,8 @@ xa: "اسأل عن برودة اليدين وتغير اللون في أماكن
 s: "تشنج أوعية الحلمة (رينو): يتغير اللون أبيض ثم أزرق ثم أحمر مع البرد؛ الدفء أولاً ثم النيفيديبين المتوافق مع الرضاعة."
 },
 {
-q: "A woman on methadone maintenance, 80 mg daily, is expressing breast milk for her baby born at 30 weeks, now 10 days old on the neonatal unit. Her supply is falling, and she asks for domperidone, which a friend used. What is the most appropriate advice?",
-qa: "امرأة على علاج المداومة بالميثادون، 80 mg يومياً، تشفط حليبها لطفلها المولود في الأسبوع 30، وعمره الآن 10 أيام في وحدة حديثي الولادة. إدرارها يتناقص، وتطلب domperidone الذي استخدمته صديقة. ما النصيحة الأنسب؟",
+q: "A woman on methadone maintenance, 80 mg daily, is expressing breast milk for her baby born at 30 weeks, now 10 days old on the neonatal unit. Her supply is falling, and she asks about domperidone. What is the most appropriate advice?",
+qa: "امرأة على علاج المداومة بالميثادون، 80 mg يومياً، تشفط حليبها لطفلها المولود في الأسبوع 30، وعمره الآن 10 أيام في وحدة حديثي الولادة. إدرارها يتناقص، وتسأل عن domperidone. ما النصيحة الأنسب؟",
 o: ["Domperidone 10 mg three times daily for up to 4 weeks is safe", "Avoid domperidone; express 8+ times a day", "Metoclopramide is preferred because it has no cardiac effects", "Stop methadone", "Start domperidone at 20 mg four times daily for a quicker response"],
 oa: ["domperidone 10 مغ ثلاث مرات يومياً حتى 4 أسابيع آمن", "تجنب domperidone؛ الشفط 8 مرات يومياً أو أكثر", "metoclopramide مفضل لأنه بلا تأثيرات قلبية", "إيقاف methadone", "بدء domperidone بجرعة 20 مغ أربع مرات يومياً لاستجابة أسرع"],
 a: 1,
@@ -108,8 +108,8 @@ xa: "عندما تكون الصورة غير نموذجية، ابحث عن أس
 s: "اكتئاب ما بعد الولادة الشديد مع ذهان وجمود ورفض للطعام والسوائل: علاج بالصدمة الكهربائية بشكل عاجل؛ آمن ويمكن متابعة الرضاعة."
 },
 {
-q: "A healthy term baby is placed skin-to-skin on his first-time mother's chest after a normal birth. Forty minutes later the midwife finds him prone with his face pressed against the breast, blue and limp, while the mother is using her phone. Which statement about sudden unexpected postnatal collapse (SUPC) is correct?",
-qa: "وُضع طفل سليم في تمام الحمل جلداً لجلد على صدر أمه البكر بعد ولادة طبيعية. بعد أربعين دقيقة تجده القابلة منبطحاً ووجهه مضغوط على الثدي، أزرق ورخواً، بينما الأم تستخدم هاتفها. أي عبارة عن الانهيار المفاجئ غير المتوقع بعد الولادة (SUPC) صحيحة؟",
+q: "A healthy term baby is placed skin-to-skin on his first-time mother's chest after a normal birth. Forty minutes later the midwife finds him prone with his face pressed against the breast, blue and limp. Which statement about sudden unexpected postnatal collapse (SUPC) is correct?",
+qa: "وُضع طفل سليم في تمام الحمل جلداً لجلد على صدر أمه البكر بعد ولادة طبيعية. بعد أربعين دقيقة تجده القابلة منبطحاً ووجهه مضغوط على الثدي، أزرق ورخواً. أي عبارة عن الانهيار المفاجئ غير المتوقع بعد الولادة (SUPC) صحيحة؟",
 o: ["It mainly affects preterm babies with known congenital heart disease", "Prevented by observing face and breathing", "Skin-to-skin contact should be delayed until the baby is 2 hours old", "Always fatal", "It is caused by maternal opioid analgesia in almost every case"],
 oa: ["يصيب أساساً الخدج المصابين بمرض قلبي خلقي معروف", "يُمنع بمراقبة الوجه والتنفس", "يجب تأخير تماس الجلد بالجلد حتى يبلغ الطفل ساعتين", "مميت دائماً", "سببه تسكين الأم بالأفيونات في كل الحالات تقريباً"],
 a: 1,

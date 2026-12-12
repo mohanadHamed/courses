@@ -535,6 +535,9 @@ local function is_flexible(kind, x)
 end
 
 local LECTURE_LABEL = nil
+-- course.worksheet-html-from: the lecture worksheets from N on also come as
+-- a downloadable HTML file (sheet_html.py).
+local SHEET_HTML_FROM = nil
 
 local function session_row(dir, wdir, prefix, slides_public, x, in_filling)
   local kind = str(x.kind or "lecture")
@@ -567,6 +570,11 @@ local function session_row(dir, wdir, prefix, slides_public, x, in_filling)
       local sheet = file_exists(base .. "-sheet.qmd")
       if sheet then
         table.insert(parts, string.format('<a class="sl-file" href="%s_sheet.pdf">Worksheet</a>', file))
+        if kind == "lecture" and SHEET_HTML_FROM and n >= SHEET_HTML_FROM then
+          local html = string.format("%s_sheet.html", file)
+          table.insert(parts, string.format('<a class="sl-file" href="%s" download="%s">Worksheet (HTML)</a>',
+            html, html:match("[^/]+$")))
+        end
       end
       if file_exists(base .. "-book.qmd") then
         table.insert(parts, string.format('<a class="sl-file" href="%s.pdf">%s</a>', file, sheet and "Notes" or s.pdf))
@@ -658,6 +666,7 @@ local function schedule(meta)
   local slides_public = config["slides-public"] == true
   local course = meta.course or {}
   LECTURE_LABEL = course["lecture-label"] and pandoc.utils.stringify(course["lecture-label"]) or nil
+  SHEET_HTML_FROM = course["worksheet-html-from"] and tonumber(pandoc.utils.stringify(course["worksheet-html-from"])) or nil
   if data.units then return schedule_units(dir, prefix, slides_public, data.units, data.extras) end
   local lectures = data.lectures or {}
   local out = { '<div class="schedule">' }

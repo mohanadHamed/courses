@@ -321,3 +321,10 @@ absent students study with it.
   file, a script outside 450–1 000 words, and captions that are not the
   lines of the script.
 
+## The HTML worksheet (since 2026-12-12, from Lab 4)
+
+Every worksheet from Lab 4 on also comes as one downloadable HTML file with
+a copy button on every text to type (code, formulas, prompts, names, a
+table to type), so students never select text in the PDF with the mouse;
+the PDF stays. The rules (what gets a button, `html-copy:`, `.pdf-only` and
+`.html-only`) are in AUTHORING.md, "The lab model", "The HTML worksheet".

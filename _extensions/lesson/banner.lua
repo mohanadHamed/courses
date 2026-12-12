@@ -75,11 +75,20 @@ local function download_names(course, stem)
     slides = base and (base .. "_slides.pptx") or (stem .. "-slides.pptx"),
     tasks = base and (base .. "_tasks.pdf") or (stem .. ".pdf"),
     sheet = base and (base .. "_sheet.pdf") or (stem .. "-sheet.pdf"),
+    sheet_html = base and (base .. "_sheet.html") or nil,
   }
 end
 
 local function number(v)
   return v ~= nil and tonumber(str(v)) or nil
+end
+
+-- The downloadable HTML worksheet (sheet_html.py): a lecture worksheet from
+-- `course.worksheet-html-from: N` on (the teacher's request of 2026-12-12).
+local function has_sheet_html(meta, course)
+  local from = course["worksheet-html-from"] and tonumber(str(course["worksheet-html-from"]))
+  local n = meta.lesson and tonumber(str(meta.lesson))
+  return from ~= nil and n ~= nil and not meta.practice and n >= from
 end
 
 -- The worksheet of a lecture (lesson-NN-sheet.qmd) rather than its notes.
@@ -269,7 +278,7 @@ local function is_lab(meta)
   return meta.lab == true or str(meta.lab or "") == "true"
 end
 
-local function hero_note(meta, slides, online, sheet)
+local function hero_note(meta, slides, online, sheet, sheet_html)
   local lines = {}
   if sheet and is_f2f(meta) then
     local practise = meta.practice or schedule_info(session_of(meta)).practises
@@ -280,7 +289,8 @@ local function hero_note(meta, slides, online, sheet)
   elseif sheet and is_lab(meta) then
     -- `lab-app:` names the real app of the worksheet (default: Word).
     table.insert(lines, "In class, about 15 minutes on this page: the ideas on the simulators. Then each student follows "
-      .. "the worksheet (PDF) in " .. str(meta["lab-app"] or "Word") .. " on the lab computer, step by step. At home, the simulators of this page work on a phone.")
+      .. "the worksheet (PDF) in " .. str(meta["lab-app"] or "Word") .. " on the lab computer, step by step. At home, the simulators of this page work on a phone."
+      .. (sheet_html and " On the computer, use the worksheet (HTML): a copy button on every text to type, so you never select text with the mouse." or ""))
   elseif sheet then
     table.insert(lines, "In class, follow the worksheet (PDF): do each experiment on the computer and record your results. "
       .. "On this page every step has its result. The lesson notes (PDF) are a short reference.")
@@ -322,6 +332,12 @@ local function html_lesson(doc, course)
   elseif sheet or book then
     if sheet then
       table.insert(buttons, string.format('<a class="hero-btn" href="%s">⬇ Worksheet (PDF)</a>', esc(names.sheet)))
+      -- The same worksheet as one HTML file with copy buttons (sheet_html.py),
+      -- downloaded to send to the lab computers.
+      if names.sheet_html and has_sheet_html(meta, course) then
+        table.insert(buttons, string.format('<a class="hero-btn" href="%s" download="%s">⬇ Worksheet (HTML, copy buttons)</a>',
+          esc(names.sheet_html), esc(names.sheet_html)))
+      end
     end
     if book then
       table.insert(buttons, string.format('<a class="hero-btn%s" href="%s">⬇ %s (PDF)</a>', sheet and " hero-btn-ghost" or "",
@@ -374,7 +390,7 @@ local function html_lesson(doc, course)
     desc ~= "" and ('<p class="hero-sub">' .. esc(desc) .. "</p>") or "",
     table.concat(chip_html, ""),
     table.concat(buttons, ""),
-    hero_note(meta, slides, online, sheet))
+    hero_note(meta, slides, online, sheet, sheet and names.sheet_html and has_sheet_html(meta, course)))
 
   local blocks = { pandoc.RawBlock("html", hero) }
   -- Every interactive page is shown like slides (lesson-script.html, "paged";

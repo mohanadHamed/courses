@@ -84,8 +84,8 @@ xa: "انصحي بحزام الأمان مع الشريط الأفقي أسفل 
 s: "رضح بسيط بعد الحيوية: تخطيط ≥4 ساعات؛ مع سلبية RhD أضف كلايهاور ومضاد D."
 },
 {
-q: "A woman at 28 weeks arrives after a high-speed road collision. She is hypotensive despite 2 units of blood, with a distended abdomen. The trauma team hesitates to perform CT because of radiation. What is the correct approach?",
-qa: "امرأة في الأسبوع 28 تصل بعد حادث طرق بسرعة عالية. ضغطها منخفض رغم وحدتين من الدم، مع بطن منتفخ. يتردد فريق الرضوض في إجراء CT بسبب الأشعة. ما النهج الصحيح؟",
+q: "A woman at 28 weeks arrives after a high-speed road collision. She is hypotensive despite 2 units of blood, with a distended abdomen. What is the correct approach to imaging?",
+qa: "امرأة في الأسبوع 28 تصل بعد حادث طرق بسرعة عالية. ضغطها منخفض رغم وحدتين من الدم، مع بطن منتفخ. ما النهج الصحيح للتصوير؟",
 o: ["Use ultrasound only and avoid CT throughout pregnancy", "Perform whole-body CT if indicated; maternal assessment takes priority", "Deliver the fetus by caesarean before any imaging", "Limit imaging to plain X-rays with abdominal shielding", "Wait until 34 weeks before CT, if she stabilises"],
 oa: ["استخدام الأمواج فوق الصوتية فقط وتجنب التصوير المقطعي طوال الحمل", "إجراء تصوير مقطعي لكامل الجسم عند الاستطباب؛ تقييم الأم له الأولوية", "توليد الجنين بالقيصرية قبل أي تصوير", "الاقتصار على الصور البسيطة مع حماية البطن", "الانتظار حتى 34 أسبوعاً قبل التصوير المقطعي إن استقرت"],
 a: 1,
@@ -120,8 +120,8 @@ xa: "من أسباب الدم الصفاقي في الحمل أيضاً تمزق
 s: "انتباذ بطاني + انهيار + سائل حر ومشيمة طبيعية = SHiP ← فتح بطن عاجل."
 },
 {
-q: "A woman at low risk of haemorrhage is having a planned caesarean section. A trainee suggests routine prophylactic tranexamic acid. Which statement best reflects current evidence?",
-qa: "امرأة منخفضة الخطورة للنزف تخضع لقيصرية مخططة. يقترح متدرب حمض الترانيكساميك الوقائي الروتيني. أي عبارة تعكس الدليل الحالي أكثر؟",
+q: "A woman at low risk of haemorrhage is having a planned caesarean section. Which statement about prophylactic tranexamic acid best reflects current evidence?",
+qa: "امرأة منخفضة الخطورة للنزف تخضع لقيصرية مخططة. أي عبارة عن حمض الترانيكساميك الوقائي تعكس الدليل الحالي أكثر؟",
 o: ["Routine use halves the need for blood transfusion", "It reduced calculated blood loss but not clinically important outcomes; it is not routine", "It is contraindicated at caesarean because of a high VTE risk", "It should replace oxytocin or carbetocin for prophylaxis", "It is only effective if given after the placenta is delivered"],
 oa: ["الاستخدام الروتيني يخفض الحاجة لنقل الدم للنصف", "خفّض فقد الدم المحسوب لكن لا النتائج المهمة سريرياً؛ ليس روتينياً", "مضاد استطباب في القيصرية بسبب خطر خثاري عالٍ", "يجب أن يحل محل oxytocin أو carbetocin للوقاية", "فعال فقط إن أُعطي بعد خروج المشيمة"],
 a: 1,

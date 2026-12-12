@@ -98,8 +98,8 @@ s: "المبيضات الناكسة → فلوكونازول تحريضي ثم 1
 {
 q: "A 58-year-old has vulval itching with white, atrophic, crinkled skin around the vulva and perianal area in a figure-of-eight pattern, with loss of the labia minora. Which management is most appropriate?",
 qa: "امرأة عمرها 58 عاماً لديها حكة فرجية مع جلد أبيض ضامر متجعد حول الفرج والمنطقة حول الشرج بنمط الرقم ثمانية، مع اختفاء الشفرين الصغيرين. أي تدبير هو الأنسب؟",
-o: ["Topical oestrogen alone", "Clobetasol propionate 0.05% ointment in a reducing regimen and long-term follow-up", "Vulvectomy", "Oral antihistamines only", "Topical testosterone"],
-oa: ["إستروجين موضعي وحده", "مرهم clobetasol propionate 0.05% بنظام متناقص ومتابعة طويلة الأمد", "استئصال الفرج", "مضادات الهيستامين الفموية فقط", "تستوستيرون موضعي"],
+o: ["Topical oestrogen alone", "Clobetasol propionate 0.05% ointment in a reducing regimen and long-term follow-up", "Vulvectomy", "Oral antihistamines", "Topical testosterone"],
+oa: ["إستروجين موضعي وحده", "مرهم clobetasol propionate 0.05% بنظام متناقص ومتابعة طويلة الأمد", "استئصال الفرج", "مضادات الهيستامين الفموية", "تستوستيرون موضعي"],
 a: 1,
 r: ["Does not treat the underlying inflammatory disease.", "Right: lichen sclerosus: ultrapotent topical steroid (e.g. once daily for 4 weeks, alternate days for 4 weeks, then twice weekly for 4 weeks), then as needed. Lifetime risk of vulval SCC is about 4–5%; biopsy any non-healing area, ulcer or lump.", "Not indicated without malignancy.", "Symptomatic only.", "Not effective; no longer used."],
 ra: ["لا يعالج المرض الالتهابي المستبطن.", "صحيح: الحزاز المتصلب: ستيرويد موضعي فائق القوة (مثلاً يومياً 4 أسابيع، ثم يوماً بعد يوم 4 أسابيع، ثم مرتين أسبوعياً 4 أسابيع) ثم عند الحاجة. وخطر سرطان الفرج الحرشفي مدى الحياة نحو 4–5%، وتُخزع أي منطقة لا تلتئم أو قرحة أو كتلة.", "غير مستطب دون خباثة.", "عرضي فقط.", "غير فعال ولم يعد يُستخدم."],
@@ -110,8 +110,8 @@ s: "الحزاز المتصلب → كلوبيتازول 0.05% بنظام متن
 {
 q: "A woman was sexually assaulted by an unknown man 30 hours ago. Which is the most time-critical intervention to discuss now (in addition to emergency contraception)?",
 qa: "تعرضت امرأة لاعتداء جنسي من رجل مجهول قبل 30 ساعة. ما التدخل الأكثر حساسية للوقت الذي يجب مناقشته الآن (إضافة إلى منع الحمل الإسعافي)؟",
-o: ["Hepatitis B vaccination, which must start within 6 hours", "HIV post-exposure prophylaxis (PEPSE), which should start within 72 hours", "Syphilis serology today", "HPV vaccine", "Cervical screening"],
-oa: ["لقاح التهاب الكبد B الذي يجب أن يبدأ خلال 6 ساعات", "الوقاية بعد التعرض لـ HIV (PEPSE)، ويجب أن تبدأ خلال 72 ساعة", "مصليات الإفرنجي اليوم", "لقاح HPV", "تحري عنق الرحم"],
+o: ["Hepatitis B vaccination within 6 hours", "HIV post-exposure prophylaxis (PEPSE), which should start within 72 hours", "Syphilis serology today", "HPV vaccine", "Cervical screening"],
+oa: ["لقاح التهاب الكبد B خلال 6 ساعات", "الوقاية بعد التعرض لـ HIV (PEPSE)، ويجب أن تبدأ خلال 72 ساعة", "مصليات الإفرنجي اليوم", "لقاح HPV", "تحري عنق الرحم"],
 a: 1,
 r: ["Hepatitis B vaccine can be given up to 6 weeks after exposure (ideally sooner).", "Right: PEPSE is offered according to the risk assessment and should start as soon as possible, ideally within 24 hours and not later than 72 hours, for 28 days. Forensic examination, STI screening (repeat at 2 weeks), hepatitis B vaccination and psychological support are also offered.", "Baseline testing is useful but not time-critical.", "Not time-critical.", "Not relevant acutely."],
 ra: ["يمكن إعطاء لقاح التهاب الكبد B حتى 6 أسابيع بعد التعرض (يُفضل أبكر).", "صحيح: تُعرض الوقاية بعد التعرض الجنسي حسب تقييم الخطر وتبدأ بأسرع ما يمكن، يُفضل خلال 24 ساعة ولا تتجاوز 72 ساعة، لمدة 28 يوماً. ويُعرض أيضاً الفحص الجنائي وفحص العدوى المنقولة جنسياً (يُعاد بعد أسبوعين) ولقاح التهاب الكبد B والدعم النفسي.", "الفحص الأساسي مفيد لكنه ليس حرجاً زمنياً.", "ليس حرجاً زمنياً.", "غير ذي صلة حالياً."],
@@ -134,8 +134,8 @@ s: "متدثرة في الحمل → أزيثرومايسين 1 غ ثم 500 مل
 {
 q: "A woman with type III female genital mutilation (infibulation) is seen at 20 weeks of pregnancy. She has difficulty passing urine and cannot be examined vaginally. What does RCOG GTG 53 recommend?",
 qa: "تُرى امرأة لديها تشويه للأعضاء التناسلية الأنثوية من النمط III (الختان التخييطي) في الأسبوع 20 من الحمل. تجد صعوبة في التبول ولا يمكن فحصها مهبلياً. بماذا يوصي RCOG GTG 53؟",
-o: ["Deinfibulation only at the time of delivery in all cases", "Offer antenatal deinfibulation, ideally in the second trimester", "Caesarean section is mandatory for all women with FGM", "Reinfibulation after birth if requested", "No intervention is needed in pregnancy"],
-oa: ["فك الختان فقط وقت الولادة في كل الحالات", "اعرضي فك الختان قبل الولادة، ويفضل في الثلث الثاني", "القيصرية إلزامية لكل النساء المختونات", "إعادة الخياطة بعد الولادة إن طُلب ذلك", "لا حاجة لتدخل في الحمل"],
+o: ["Deinfibulation at delivery", "Offer antenatal deinfibulation, ideally in the second trimester", "Elective caesarean section", "Reinfibulation after birth if requested", "No intervention is needed in pregnancy"],
+oa: ["فك الختان وقت الولادة", "اعرضي فك الختان قبل الولادة، ويفضل في الثلث الثاني", "قيصرية انتخابية", "إعادة الخياطة بعد الولادة إن طُلب ذلك", "لا حاجة لتدخل في الحمل"],
 a: 1,
 r: ["Intrapartum deinfibulation is an option, but antenatal deinfibulation is recommended where vaginal access is restricted or urination is impaired.", "Right: RCOG GTG 53: offer deinfibulation antenatally (ideally in the second trimester) or in the first stage of labour; it allows examination, catheterisation and vaginal birth. Caesarean section is not indicated for FGM alone. Reinfibulation is unlawful in the UK.", "Not indicated for FGM alone.", "Unlawful in the UK and not offered.", "She has symptoms requiring intervention."],
 ra: ["فك التخييط أثناء الولادة خيار، لكن يوصى به قبل الولادة عند تقييد الوصول المهبلي أو صعوبة التبول.", "صحيح: حسب RCOG GTG 53 يُعرض فك التخييط قبل الولادة (يُفضل في الثلث الثاني) أو في المرحلة الأولى من المخاض، ويسمح بالفحص والقثطرة والولادة المهبلية. ولا تُستطب القيصرية للختان وحده، وإعادة التخييط غير قانونية في بريطانيا.", "غير مستطبة للختان وحده.", "غير قانونية في بريطانيا ولا تُعرض.", "لديها أعراض تتطلب التدخل."],
@@ -146,8 +146,8 @@ s: "ختان من النوع الثالث في الحمل → فك التخيي�
 {
 q: "A 19-year-old has her first episode of painful genital ulcers. HSV-2 PCR is positive. She is not pregnant. Which statement is most accurate?",
 qa: "فتاة عمرها 19 عاماً لديها أول نوبة من تقرحات تناسلية مؤلمة. اختبار PCR لـ HSV-2 إيجابي. هي غير حامل. أي عبارة هي الأدق؟",
-o: ["Treatment is not needed", "Oral aciclovir for 5 days, started within 5 days of onset", "Topical aciclovir is more effective than oral", "Partners should all receive aciclovir prophylaxis", "Suppressive therapy must be started immediately after the first episode, whatever its severity"],
-oa: ["لا حاجة للعلاج", "aciclovir فموي لمدة 5 أيام يبدأ خلال 5 أيام من البدء", "aciclovir الموضعي أكثر فعالية من الفموي", "يجب أن يتلقى كل الشركاء وقاية بـ aciclovir", "يجب بدء العلاج الكابت فوراً بعد النوبة الأولى أياً كانت شدتها"],
+o: ["Treatment is not needed", "Oral aciclovir for 5 days, started within 5 days of onset", "Topical aciclovir is more effective than oral", "Aciclovir prophylaxis for partners", "Start suppressive therapy now"],
+oa: ["لا حاجة للعلاج", "aciclovir فموي لمدة 5 أيام يبدأ خلال 5 أيام من البدء", "aciclovir الموضعي أكثر فعالية من الفموي", "وقاية بـ aciclovir للشركاء", "بدء العلاج الكابت الآن"],
 a: 1,
 r: ["Antivirals reduce severity and duration of first episodes.", "Right: BASHH: oral antivirals (aciclovir, valaciclovir or famciclovir) for 5 days, started within 5 days of onset or while new lesions are forming; give analgesia, saline bathing, and consider catheterisation for urinary retention. Counsel about recurrence and transmission.", "Topical treatment is of limited benefit.", "Partner prophylaxis is not recommended.", "Suppression is considered with frequent recurrences (e.g. ≥6 a year)."],
 ra: ["تقلل مضادات الفيروسات شدة النوبة الأولى ومدتها.", "صحيح: حسب BASHH مضادات فيروسية فموية (أسيكلوفير، فالاسيكلوفير، فامسيكلوفير) 5 أيام تبدأ خلال 5 أيام من البدء أو أثناء تشكل آفات جديدة، مع التسكين والاستحمام الملحي، والقثطرة عند احتباس البول. وتُستشار حول النكس والانتقال.", "العلاج الموضعي محدود الفائدة.", "لا يوصى بوقاية الشريك.", "يُدرس الكبت مع النكس المتكرر (مثل ≥6 مرات سنوياً)."],

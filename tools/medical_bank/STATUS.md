@@ -14,13 +14,13 @@ Last updated: 2026-12-07. Work branch: `ccr-cfd68d20-drv5hr` (earlier: `ccr-6215
 
 ## Current state
 
-- **Hard bank: 2058 questions** (2014 written ones plus the 44 recalled questions of the December 2026 exam). The home page shows rounded-down counts, not exact ones (`approx()` in `exam.js`: tens below 100, fifties below 1000, then five hundreds), so it reads "2000+". Validator: right answer longest in about 12%, shortest in about 5% (chance is about 20%).
+- **Hard bank: 2058 questions** (2014 written ones plus the 44 recalled questions of the December 2026 exam). The home page shows rounded-down counts, not exact ones (`approx()` in `exam.js`: tens below 100, fifties below 1000, then five hundreds), so it reads "2000+". Validator: right answer longest in about 20%, shortest in about 5% (chance is about 20%). Mean option length: right answer 48 characters, wrong options 41.
 - **Round 3 is complete for all 22 chapters** and was published to main (commit b237f25, cache key `?v=hard6`). The 11 obstetric round-4 files were published with cache key `?v=hard7`.
 - **Round 4 is complete for all 22 chapters.** h-g-08-4 to h-g-11-4 were added on 2026-12-07.
 - **Round 5 is complete for all 22 chapters** (h-g-07-5 to h-g-11-5 added on 2026-12-07). Goal set by the user: about 2000 questions.
 - **Round 6 is complete for all 22 chapters** (h-o-04-6 to h-g-11-6 added on 2026-12-07).
 - **Round 7 started:** h-o-01-7 to h-o-04-7 done (15 questions each).
-- **Cache key is now `?v=hard14`** (2026-12-12: the time slider on the settings page, the past-exam chapters and the difficulty review). Bump it to `?v=hard15` at the next publish.
+- **Cache key is now `?v=hard15`** (2026-12-12: the time slider, the past-exam chapters, the difficulty review and the absolute-word rewrite). Bump it to `?v=hard16` at the next publish.
 - **Time slider, 2026-12-12.** The settings page has a time slider from 30 to 300 minutes in steps of 10 (default 120 for the default 50 questions). The time follows the question count until the user moves the slider.
 - **Past exam, 2026-12-12.** The user sent the recalled December 2026 Jordanian council exam (44 questions) and asked for it to be added as it is. Chapters `h-o-12` (25 obstetric questions) and `h-g-12` (19 gynaecology questions), titled "Past exam questions, December 2026 (recall)". These questions:
   - keep the original number of options (3 to 15) and their order: `keep: true` (no shuffling; the validator allows 3–15 options when `keep` is set and leaves them out of the position and length statistics);
@@ -30,7 +30,8 @@ Last updated: 2026-12-07. Work branch: `ccr-cfd68d20-drv5hr` (earlier: `ccr-6215
   - about 100 stems lost hint sentences (see "Style rules" below);
   - 92 throwaway distractors ("None", "Ignore it", "Not studied" and so on) were replaced by plausible wrong options, with Arabic and reasons;
   - 611 justification clauses ("..., because X") that only wrong options had were removed, in English and Arabic.
-  - **Still to do:** absolute words. In 928 questions only the wrong options contain words such as "only", "all", "every", "any", "always", "never" or "must" (15% of distractors against 3% of right answers). Each needs a hand rewrite, because deleting the word can make the option right.
+  - **Absolute words: done (2026-12-12).** 1,295 wrong options that contained "only", "all", "every", "any", "always", "never", "must" and similar were rewritten by hand, so each stays wrong without the word. Absolute words are now in 1.2% of wrong options and 3.2% of right answers. What remains is frequencies ("every 6 months") and names ("progestogen-only pill", "freeze-all").
+  - **Still to do:** option lengths. In 902 questions the shortest wrong option is under 40% of the right answer's length (for example a one-word drug against a full sentence), and the right answer is the shortest option in only 5%. Lengthen the short wrong options so the five are close in length and form.
 - **The options in Arabic (`oa`), 2026-12-08.** Every hard question has `oa`: the five options in formal medical Arabic, in the same order as `o`. After **Check**, each option is shown in its own card: the option, its Arabic translation under it, and a labelled box saying why it is right or wrong. The right option has a green frame and a "✓ Correct answer" badge; the wrong options have red frames. A "Final result" box at the bottom names the right option and why. Every new question needs its `oa`. An option may stay in English only when it is the same text as `o` (a drug name, a stage code, a number); the validator checks this.
 - **The question in Arabic (`qa`), 2026-12-07.** Every hard question has `qa`, the case and the question in formal medical Arabic (abbreviations, guideline, trial and drug names stay in English). The page shows it only after **Check** and in the review: the real exam is in English only, so before the answer everything is in English. Every new question needs its `qa` (the validator checks it for HARD chapters).
 

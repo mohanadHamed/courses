@@ -1,7 +1,7 @@
 MEDBANK.add("h-g-03", [
 {
-q: "A stable woman with a 25-mm unruptured tubal ectopic pregnancy and an hCG of 2,800 IU/L is to have methotrexate. A colleague suggests adding oral gefitinib, because earlier small studies suggested faster resolution. What did the GEM3 randomised trial (2023) show?",
-qa: "امرأة مستقرة لديها حمل بوقي غير متمزق بقطر 25 مم وhCG بقيمة 2,800 IU/L ستتلقى الميثوتريكسات. يقترح زميل إضافة الجيفيتينيب الفموي لأن دراسات صغيرة سابقة أشارت إلى زوال أسرع. ماذا أظهرت التجربة العشوائية GEM3 (2023)؟",
+q: "A stable woman with a 25-mm unruptured tubal ectopic pregnancy and an hCG of 2,800 IU/L is to have methotrexate. What did the GEM3 randomised trial (2023) show about adding oral gefitinib?",
+qa: "امرأة مستقرة لديها حمل بوقي غير متمزق بقطر 25 مم وhCG بقيمة 2,800 IU/L ستتلقى الميثوتريكسات. ماذا أظهرت التجربة العشوائية GEM3 (2023) عن إضافة الجيفيتينيب الفموي؟",
 o: ["Gefitinib halved the need for surgery and should now be added for every woman given methotrexate", "No fewer surgeries with gefitinib, and more side effects", "Gefitinib alone, without methotrexate, was as effective as surgery for tubal ectopic pregnancy", "Gefitinib increased the risk of tubal rupture and is contraindicated in all women", "Not studied"],
 oa: ["gefitinib نصّف الحاجة للجراحة ويجب إضافته الآن لكل امرأة تُعطى methotrexate", "لا انخفاض في الجراحات مع gefitinib، وآثار جانبية أكثر", "gefitinib وحده دون methotrexate كان فعالاً كالجراحة في الحمل البوقي", "gefitinib زاد خطر تمزق البوق وهو مضاد استطباب لكل النساء", "لم يُدرس"],
 a: 1,

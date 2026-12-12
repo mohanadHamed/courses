@@ -1,7 +1,7 @@
 MEDBANK.add("h-g-03", [
 {
-q: "A 34-year-old with four unexplained first-trimester miscarriages has read about 'immune causes' and asks for uterine natural killer (NK) cell testing and treatment with prednisolone or intravenous immunoglobulin in her next pregnancy. According to ESHRE (2022), what is the correct advice?",
-qa: "امرأة عمرها 34 عاماً لديها أربعة إجهاضات غير مفسرة في الثلث الأول قرأت عن «أسباب مناعية» وتطلب فحص الخلايا القاتلة الطبيعية (NK) في الرحم والعلاج بالبريدنيزولون أو الغلوبولين المناعي الوريدي في حملها القادم. وفق ESHRE (2022)، ما النصيحة الصحيحة؟",
+q: "A 34-year-old with four unexplained first-trimester miscarriages asks about uterine natural killer (NK) cell testing and treatment with prednisolone or intravenous immunoglobulin in her next pregnancy. According to ESHRE (2022), what is the correct advice?",
+qa: "امرأة عمرها 34 عاماً لديها أربعة إجهاضات غير مفسرة في الثلث الأول تسأل عن فحص الخلايا القاتلة الطبيعية (NK) في الرحم والعلاج بالبريدنيزولون أو الغلوبولين المناعي الوريدي في حملها القادم. وفق ESHRE (2022)، ما النصيحة الصحيحة؟",
 o: ["NK cell testing is recommended, and prednisolone should be given if counts are high", "Neither NK testing nor immunotherapy is recommended", "Intravenous immunoglobulin is recommended for all women with four or more losses", "Intralipid", "Lymphocyte immunisation with her husband's cells is the first-line treatment"],
 oa: ["يوصى بفحص الخلايا القاتلة الطبيعية، ويجب إعطاء prednisolone إن كان عددها مرتفعاً", "لا يوصى بفحص الخلايا القاتلة ولا بالعلاج المناعي", "يوصى بالغلوبولين المناعي الوريدي لكل النساء ذوات أربعة إجهاضات أو أكثر", "Intralipid", "التمنيع باللمفاويات بخلايا زوجها هو العلاج الأول"],
 a: 1,
@@ -12,8 +12,8 @@ xa: "توصي ESHRE في الإسقاط المتكرر بفحص أضداد ال�
 s: "الإسقاط المتكرر غير المفسر: لا يُوصى بفحص الخلايا القاتلة الطبيعية ولا بالعلاجات المناعية (ESHRE 2022)."
 },
 {
-q: "A couple with three unexplained first-trimester miscarriages and normal parental karyotypes ask about IVF with preimplantation genetic testing for aneuploidy (PGT-A) to 'select normal embryos'. The woman is 32 and conceives easily. What does ESHRE (2022) advise?",
-qa: "زوجان لديهما ثلاثة إجهاضات غير مفسرة في الثلث الأول ونمط نووي طبيعي لكليهما يسألان عن أطفال الأنابيب مع الفحص الجيني قبل الانغراس لاختلال الصيغة الصبغية (PGT-A) «لانتقاء أجنة طبيعية». المرأة بعمر 32 عاماً وتحمل بسهولة. بماذا تنصح ESHRE (2022)؟",
+q: "A couple with three unexplained first-trimester miscarriages and normal parental karyotypes ask about IVF with preimplantation genetic testing for aneuploidy (PGT-A). The woman is 32 and conceives easily. What does ESHRE (2022) advise?",
+qa: "زوجان لديهما ثلاثة إجهاضات غير مفسرة في الثلث الأول ونمط نووي طبيعي لكليهما يسألان عن أطفال الأنابيب مع الفحص الجيني قبل الانغراس لاختلال الصيغة الصبغية (PGT-A). المرأة بعمر 32 عاماً وتحمل بسهولة. بماذا تنصح ESHRE (2022)؟",
 o: ["PGT-A is recommended for all couples with three or more losses", "PGT-A is not recommended for unexplained loss", "PGT-A should be used only if the couple can afford it", "Mandatory", "PGT-A doubles the live birth rate and halves the time to pregnancy in this group"],
 oa: ["يوصى بـ PGT-A لكل الأزواج ذوي ثلاثة إجهاضات أو أكثر", "لا يوصى بـ PGT-A للإجهاض غير المفسر", "يجب استخدام PGT-A فقط إن استطاع الزوجان تحمل تكلفته", "إلزامي", "PGT-A يضاعف معدل الولادة الحية وينصّف الوقت حتى الحمل في هذه الفئة"],
 a: 1,
@@ -144,8 +144,8 @@ xa: "إذا وجد شفط الرحم زغابات مشيمائية فالتشخ�
 s: "قبل الميثوتريكسات لحمل مجهول الموقع مستمر: يجب استبعاد حمل حي داخل الرحم بقياسات hCG متسلسلة وصور متكررة."
 },
 {
-q: "A woman conceives 6 weeks after a single dose of methotrexate for a tubal ectopic pregnancy, although she was advised to wait 3 months. An early scan shows a live intrauterine pregnancy. She is anxious about the methotrexate. What is the most appropriate advice?",
-qa: "امرأة حملت بعد 6 أسابيع من جرعة واحدة من الميثوتريكسات لحمل بوقي، مع أنها نُصحت بالانتظار 3 أشهر. يُظهر تصوير مبكر حملاً حياً داخل الرحم. هي قلقة بسبب الميثوتريكسات. ما النصيحة الأنسب؟",
+q: "A woman conceives 6 weeks after a single dose of methotrexate for a tubal ectopic pregnancy, although she was advised to wait 3 months. An early scan shows a live intrauterine pregnancy. What is the most appropriate advice?",
+qa: "امرأة حملت بعد 6 أسابيع من جرعة واحدة من الميثوتريكسات لحمل بوقي، مع أنها نُصحت بالانتظار 3 أشهر. يُظهر تصوير مبكر حملاً حياً داخل الرحم. ما النصيحة الأنسب؟",
 o: ["Termination is recommended because of a high risk of methotrexate embryopathy", "Reassure; take folic acid; routine anomaly scan", "Start high-dose folinic acid daily until 20 weeks to reverse the effect", "Amniocentesis", "Repeat methotrexate is needed, as the ectopic may persist"],
 oa: ["يوصى بالإنهاء بسبب خطر مرتفع لاعتلال المضغة بـ methotrexate", "الطمأنة؛ وتناول حمض الفوليك؛ وصدى التشوهات الروتيني", "ابدئي حمض الفولينيك بجرعة عالية يومياً حتى 20 أسبوعاً لعكس التأثير", "بزل السلى", "يلزم تكرار methotrexate لأن الحمل خارج الرحم قد يستمر"],
 a: 1,

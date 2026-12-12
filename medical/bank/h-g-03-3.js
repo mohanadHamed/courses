@@ -96,8 +96,8 @@ xa: "قد تسبب عدوى المطثيات انحلال الدم وتدهور�
 s: "إجهاض إنتاني مع بقايا: مضادات وريدية واسعة + تفريغ جراحي سريع."
 },
 {
-q: "A woman with a pregnancy of unknown location has hCG 1,200 IU/L. A colleague suggests a single serum progesterone to decide whether this is an ectopic pregnancy. What does NICE advise?",
-qa: "امرأة لديها حمل مجهول الموقع وhCG بقيمة 1,200 IU/L. يقترح زميل قياس البروجسترون في المصل مرة واحدة لتقرير هل هو حمل خارج الرحم. بماذا تنصح NICE؟",
+q: "A woman with a pregnancy of unknown location has hCG 1,200 IU/L. What does NICE advise about the role of a single serum progesterone?",
+qa: "امرأة لديها حمل مجهول الموقع وhCG بقيمة 1,200 IU/L. بماذا تنصح NICE بشأن دور قياس البروجسترون في المصل مرة واحدة؟",
 o: ["A progesterone below 20 nmol/L confirms an ectopic pregnancy", "Do not use serum progesterone to diagnose ectopic pregnancy", "Progesterone above 25 nmol/L excludes ectopic pregnancy", "Progesterone is the first test before ultrasound", "Progesterone predicts the site of the pregnancy"],
 oa: ["بروجسترون أقل من 20 نانومول/ل يؤكد الحمل خارج الرحم", "لا تستخدمي البروجسترون المصلي لتشخيص الحمل خارج الرحم", "بروجسترون فوق 25 نانومول/ل ينفي الحمل خارج الرحم", "البروجسترون هو الاختبار الأول قبل الصدى", "البروجسترون يتنبأ بموضع الحمل"],
 a: 1,

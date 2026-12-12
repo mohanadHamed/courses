@@ -132,8 +132,8 @@ xa: "إدارة الوزن قبل الحمل وحمض الفوليك ومراج�
 s: "PCOS تخطط للحمل → OGTT 75 غ قبل الحمل (أو قبل 20 أسبوعاً) ثم 24–28 أسبوعاً."
 },
 {
-q: "A woman with PCOS asks whether she should take myo-inositol supplements, which she has read can restore ovulation. According to the 2023 International PCOS Guideline, what is the most accurate advice?",
-qa: "امرأة مصابة بتكيس المبايض تسأل هل تتناول مكملات الميو-إينوزيتول التي قرأت أنها تعيد الإباضة. وفق الدليل الدولي لتكيس المبايض لعام 2023، ما النصيحة الأدق؟",
+q: "A woman with PCOS asks whether she should take myo-inositol supplements to restore ovulation. According to the 2023 International PCOS Guideline, what is the most accurate advice?",
+qa: "امرأة مصابة بتكيس المبايض تسأل هل تتناول مكملات الميو-إينوزيتول لاستعادة الإباضة. وفق الدليل الدولي لتكيس المبايض لعام 2023، ما النصيحة الأدق؟",
 o: ["Inositol is first-line for ovulation induction, ahead of letrozole", "Inositol is experimental; evidence is limited", "Inositol is proven to improve live birth rates and should be offered to all", "Inositol is contraindicated in PCOS because it worsens insulin resistance", "Inositol can replace metformin for women with diabetes"],
 oa: ["الإينوزيتول خط أول لتحريض الإباضة قبل letrozole", "الإينوزيتول تجريبي؛ والأدلة محدودة", "ثبت أن الإينوزيتول يحسّن معدلات الولادة الحية ويجب عرضه على الجميع", "الإينوزيتول مضاد استطباب في PCOS لأنه يفاقم مقاومة الإنسولين", "يمكن أن يحل الإينوزيتول محل metformin لدى مريضات السكري"],
 a: 1,

@@ -96,8 +96,8 @@ xa: "أطفال الأنابيب حسب NICE: دون 40 ثلاث دورات كا
 s: "41 عاماً بلا أطفال أنابيب سابقة واحتياطي طبيعي → دورة كاملة واحدة (NICE)."
 },
 {
-q: "A couple have a single blastocyst transferred to avoid twins. They are surprised when the 7-week scan shows two embryos in one gestational sac. Which statement is correct?",
-qa: "نُقلت لزوجين كيسة أريمية واحدة لتجنب التوائم. يُفاجآن بأن تصوير الأسبوع 7 يُظهر مضغتين في كيس حملي واحد. أي عبارة صحيحة؟",
+q: "A couple have a single blastocyst transferred to avoid twins. The 7-week scan shows two embryos in one gestational sac. Which statement is correct?",
+qa: "نُقلت لزوجين كيسة أريمية واحدة لتجنب التوائم. يُظهر تصوير الأسبوع 7 مضغتين في كيس حملي واحد. أي عبارة صحيحة؟",
 o: ["This cannot happen after a single embryo transfer, so another embryo must have been transferred by mistake", "Monozygotic twinning is more common after ART", "Monozygotic twins after IVF are always dichorionic, because the embryo splits before day 3", "The risk of monozygotic twinning is lower after IVF than after natural conception", "Superfetation"],
 oa: ["لا يمكن أن يحدث هذا بعد نقل جنين واحد، فلا بد أن جنيناً آخر نُقل خطأً", "التوأمة وحيدة الزيجوت أشيع بعد التقانات المساعدة", "التوائم وحيدة الزيجوت بعد التلقيح الاصطناعي ثنائية المشيماء دائماً لأن الجنين ينقسم قبل اليوم 3", "خطر التوأمة وحيدة الزيجوت أقل بعد التلقيح الاصطناعي منه بعد الحمل الطبيعي", "الحمل الفوقي (superfetation)"],
 a: 1,

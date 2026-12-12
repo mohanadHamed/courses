@@ -48,8 +48,8 @@ xa: "العوامل المؤلكلة (كالسيكلوفوسفاميد والب�
 s: "مراهق بعد البلوغ قبل العلاج الكيميائي: حفظ السائل المنوي بالتجميد قبل بدء العلاج."
 },
 {
-q: "A 29-year-old with PCOS, AMH 12 ng/mL and an antral follicle count of 60 had severe OHSS in a previous IVF cycle. She wants IVF again but fears OHSS. Which option uses little or no gonadotrophin stimulation and so almost eliminates OHSS?",
-qa: "امرأة عمرها 29 عاماً مصابة بتكيس المبايض، AMH لديها 12 ng/mL وعدد الجريبات الغارية 60، أُصيبت بفرط تنبيه المبيض (OHSS) شديد في دورة أطفال أنابيب سابقة. تريد أطفال الأنابيب مجدداً لكنها تخشى OHSS. أي خيار يستخدم تنشيطاً قليلاً أو معدوماً بالموجهات القندية فيكاد يلغي خطر OHSS؟",
+q: "A 29-year-old with PCOS, AMH 12 ng/mL and an antral follicle count of 60 had severe OHSS in a previous IVF cycle. She wants IVF again. Which option uses little or no gonadotrophin stimulation and so almost eliminates OHSS?",
+qa: "امرأة عمرها 29 عاماً مصابة بتكيس المبايض، AMH لديها 12 ng/mL وعدد الجريبات الغارية 60، أُصيبت بفرط تنبيه المبيض (OHSS) شديد في دورة أطفال أنابيب سابقة. تريد أطفال الأنابيب مجدداً. أي خيار يستخدم تنشيطاً قليلاً أو معدوماً بالموجهات القندية فيكاد يلغي خطر OHSS؟",
 o: ["Long GnRH agonist protocol with a high gonadotrophin dose", "In vitro maturation (IVM) of immature oocytes", "Natural cycle IVF with no monitoring", "Clomifene", "Laparoscopic ovarian drilling with no further treatment for at least 3 years"],
 oa: ["بروتوكول ناهض GnRH الطويل مع جرعة موجهات عالية", "الإنضاج في المختبر (IVM) للبويضات غير الناضجة", "تلقيح اصطناعي بدورة طبيعية دون مراقبة", "clomifene", "تثقيب المبيض بالتنظير دون علاج آخر لمدة 3 سنوات على الأقل"],
 a: 1,
@@ -72,8 +72,8 @@ xa: "يُفضل الأطفال الأنابيب إذا كانت أكبر سنا�
 s: "عكس التعقيم الأنبوبي ينجح أكثر تحت عمر 37 مع المشابك وطول أنبوب كافٍ (4 سم فأكثر)؛ مع خطر أعلى للحمل الهاجر."
 },
 {
-q: "A couple with unexplained infertility and normal semen are starting their first IVF cycle. The clinic offers ICSI for all oocytes 'to improve fertilisation'. What does the evidence show?",
-qa: "زوجان لديهما عقم غير مفسر وسائل منوي طبيعي يبدآن أول دورة أطفال أنابيب. تعرض العيادة الحقن المجهري (ICSI) لكل البويضات «لتحسين الإخصاب». ماذا يُظهر الدليل؟",
+q: "A couple with unexplained infertility and normal semen are starting their first IVF cycle. The clinic offers ICSI for all oocytes. What does the evidence show?",
+qa: "زوجان لديهما عقم غير مفسر وسائل منوي طبيعي يبدآن أول دورة أطفال أنابيب. تعرض العيادة الحقن المجهري (ICSI) لكل البويضات. ماذا يُظهر الدليل؟",
 o: ["ICSI doubles the live birth rate in non-male factor infertility", "No higher live birth rate than standard IVF", "ICSI should be used because conventional IVF often has total fertilisation failure", "Cheaper", "ICSI reduces the risk of birth defects compared with conventional IVF"],
 oa: ["ICSI يضاعف معدل الولادة الحية في العقم غير الذكوري", "لا معدل ولادة حية أعلى من التلقيح الاصطناعي المعياري", "يجب استخدام ICSI لأن التلقيح التقليدي كثيراً ما يفشل فيه الإخصاب كلياً", "أرخص", "ICSI يقلل خطر العيوب الولادية مقارنة بالتلقيح التقليدي"],
 a: 1,

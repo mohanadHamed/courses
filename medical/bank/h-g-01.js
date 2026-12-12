@@ -24,8 +24,8 @@ xa: "الخصوبة: المبيضان يعملان، فالذرية الجيني
 s: "MRKH → الموسعات المهبلية خط أول + تصوير الكلى."
 },
 {
-q: "A 14-year-old, 18 months after menarche, has cycles every 40 days and mild acne. Her mother has PCOS and requests an ultrasound to diagnose it. What does the 2023 International PCOS guideline advise?",
-qa: "فتاة عمرها 14 عاماً، بعد 18 شهراً من الحيضة الأولى، دوراتها كل 40 يوماً ولديها حب شباب خفيف. والدتها مصابة بتكيس المبايض (PCOS) وتطلب تصويراً بالأمواج فوق الصوتية لتشخيصه. بماذا ينصح الدليل الدولي لتكيس المبايض لعام 2023؟",
+q: "A 14-year-old, 18 months after menarche, has cycles every 40 days and mild acne. Her mother has PCOS. What does the 2023 International PCOS guideline advise about her assessment?",
+qa: "فتاة عمرها 14 عاماً، بعد 18 شهراً من الحيضة الأولى، دوراتها كل 40 يوماً ولديها حب شباب خفيف. والدتها مصابة بتكيس المبايض (PCOS). بماذا ينصح الدليل الدولي لتكيس المبايض لعام 2023 بشأن تقييمها؟",
 o: ["Ultrasound is diagnostic if there are ≥20 follicles per ovary", "Ultrasound is not used for diagnosis within 8 years of menarche", "Serum AMH is diagnostic in adolescents", "She meets Rotterdam criteria and needs metformin", "Diagnose PCOS on the family history and acne together, then start a combined pill and spironolactone"],
 oa: ["التصوير بالصدى مشخّص إن وُجد ≥20 جُريباً لكل مبيض", "لا يُستخدم التصوير بالصدى للتشخيص خلال 8 سنوات من البدء الطمثي", "AMH المصلي مشخّص لدى المراهقات", "تستوفي معايير روتردام وتحتاج metformin", "شخّصي PCOS بالقصة العائلية والعُد معاً ثم ابدئي حبة مركبة وspironolactone"],
 a: 1,

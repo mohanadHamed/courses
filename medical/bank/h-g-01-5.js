@@ -24,8 +24,8 @@ xa: "يجب تجنب استئصال الأكياس المبيضية أو الم�
 s: "بلوغ مبكر محيطي مع نزف مهبلي وكيس مبيضي وبقع قهوة بحليب مسننة الحواف وغونادوتروبينات مكبوتة: McCune–Albright (GNAS)؛ ليتروزول وتجنب الجراحة."
 },
 {
-q: "A 29-year-old has regular 28-day cycles, no hirsutism or acne, and a normal testosterone. A pelvic ultrasound done for pain reports 24 follicles in each ovary. She is worried she has PCOS. What is the correct interpretation?",
-qa: "امرأة عمرها 29 عاماً دوراتها منتظمة كل 28 يوماً، دون شعرانية أو حب شباب، والتستوستيرون طبيعي. يذكر تصوير حوضي أُجري بسبب ألم وجود 24 جريباً في كل مبيض. تخشى أن تكون مصابة بتكيس المبايض. ما التفسير الصحيح؟",
+q: "A 29-year-old has regular 28-day cycles, no hirsutism or acne, and a normal testosterone. A pelvic ultrasound done for pain reports 24 follicles in each ovary. What is the correct interpretation?",
+qa: "امرأة عمرها 29 عاماً دوراتها منتظمة كل 28 يوماً، دون شعرانية أو حب شباب، والتستوستيرون طبيعي. يذكر تصوير حوضي أُجري بسبب ألم وجود 24 جريباً في كل مبيض. ما التفسير الصحيح؟",
 o: ["She has PCOS, as she meets the follicle threshold", "Not PCOS: polycystic morphology alone is common", "PCOS should be confirmed with AMH", "Start metformin", "She has PCOS and needs annual glucose tolerance tests"],
 oa: ["لديها PCOS لأنها تحقق عتبة عدد الجريبات", "ليس PCOS: الشكل متعدد الكيسات وحده شائع", "يجب تأكيد PCOS بـ AMH", "ابدئي metformin", "لديها PCOS وتحتاج اختبار تحمل غلوكوز سنوياً"],
 a: 1,
@@ -48,8 +48,8 @@ xa: "المظاهر الأكثر تمييزاً لمتلازمة كوشينغ ع
 s: "اختبار كبت ديكساميثازون إيجابي لدى امرأة على حبوب منع الحمل المركبة: قد يكون إيجابياً كاذباً (ارتفاع CBG)؛ أوقف الحبة 6 أسابيع أو استخدم كورتيزول البول الحر أو اللعاب الليلي."
 },
 {
-q: "A 27-year-old stopped her combined pill 6 months ago to try to conceive and has had no period since. Pregnancy tests are negative. Her GP calls this 'post-pill amenorrhoea' and advises waiting. What is the most appropriate action?",
-qa: "امرأة عمرها 27 عاماً أوقفت حبوب منع الحمل المركبة قبل 6 أشهر لتحاول الحمل ولم تأتها أي دورة منذ ذلك. اختبارات الحمل سلبية. يسمي طبيبها ذلك «انقطاع طمث ما بعد الحبوب» وينصح بالانتظار. ما الإجراء الأنسب؟",
+q: "A 27-year-old stopped her combined pill 6 months ago to try to conceive and has had no period since. Pregnancy tests are negative. What is the most appropriate action?",
+qa: "امرأة عمرها 27 عاماً أوقفت حبوب منع الحمل المركبة قبل 6 أشهر لتحاول الحمل ولم تأتها أي دورة منذ ذلك. اختبارات الحمل سلبية. ما الإجراء الأنسب؟",
 o: ["Wait another 6 months, as the pill suppresses the ovaries", "Investigate as secondary amenorrhoea now", "Restart the pill to 'reset' her cycles", "Start clomifene without tests", "Endometrial biopsy"],
 oa: ["انتظري 6 أشهر أخرى لأن الحبة تثبط المبيضين", "استقصيها الآن كانقطاع طمث ثانوي", "أعيدي الحبة \"لإعادة ضبط\" دوراتها", "ابدئي clomifene دون فحوص", "خزعة بطانة الرحم"],
 a: 1,
@@ -60,8 +60,8 @@ xa: "قد تتأخر عودة الخصوبة حتى سنة بعد حقن ميد�
 s: "انقطاع الطمث 6 أشهر بعد إيقاف الحبة المركبة: ليس 'انقطاعاً بعد الحبة'؛ استقصِه كانقطاع طمث ثانوي."
 },
 {
-q: "A 30-year-old with PCOS and moderate facial hirsutism is actively trying to conceive with letrozole. She is distressed by her facial hair. Which treatment is most appropriate now?",
-qa: "امرأة عمرها 30 عاماً مصابة بتكيس المبايض وشعرانية وجهية متوسطة تحاول الحمل بنشاط على الليتروزول. يزعجها شعر وجهها. أي علاج هو الأنسب الآن؟",
+q: "A 30-year-old with PCOS and moderate facial hirsutism is actively trying to conceive with letrozole. Which treatment for her hirsutism is most appropriate now?",
+qa: "امرأة عمرها 30 عاماً مصابة بتكيس المبايض وشعرانية وجهية متوسطة تحاول الحمل بنشاط على الليتروزول. أي علاج للشعرانية هو الأنسب الآن؟",
 o: ["Spironolactone 100 mg daily", "Laser or electrolysis for facial hair", "Finasteride 5 mg daily", "Combined pill with cyproterone acetate", "Topical eflornithine twice daily through pregnancy"],
 oa: ["spironolactone 100 ملغ يومياً", "الليزر أو التحليل الكهربائي لشعر الوجه", "finasteride 5 ملغ يومياً", "حبة مركبة مع cyproterone acetate", "eflornithine موضعي مرتين يومياً طوال الحمل"],
 a: 1,
@@ -156,8 +156,8 @@ xa: "يرتبط مرض الصمامات بالكابرغولين بتحريض م
 s: "كابرغولين لورم برولاكتيني: تخطيط صدى قلب عند البدء ثم كل 5 سنوات إن كانت الجرعة 2 ملغ/أسبوع أو أقل، وسنوياً إن زادت."
 },
 {
-q: "A 20-year-old with anorexia nervosa (BMI 15.2 kg/m²) has amenorrhoea, fatigue and cold intolerance. TSH is 1.4 mU/L, free T4 is at the lower limit of normal and free T3 is low. Her GP suggests levothyroxine. What is the best advice?",
-qa: "امرأة عمرها 20 عاماً مصابة بفقدان الشهية العصبي (مؤشر كتلة الجسم 15.2 كغ/م²) لديها انقطاع طمث وتعب وعدم تحمل البرد. TSH بقيمة 1.4 mU/L، وT4 الحر في الحد الأدنى الطبيعي، وT3 الحر منخفض. يقترح طبيبها الليفوثيروكسين. ما أفضل نصيحة؟",
+q: "A 20-year-old with anorexia nervosa (BMI 15.2 kg/m²) has amenorrhoea, fatigue and cold intolerance. TSH is 1.4 mU/L, free T4 is at the lower limit of normal and free T3 is low. What is the most appropriate management of her thyroid results?",
+qa: "امرأة عمرها 20 عاماً مصابة بفقدان الشهية العصبي (مؤشر كتلة الجسم 15.2 كغ/م²) لديها انقطاع طمث وتعب وعدم تحمل البرد. TSH بقيمة 1.4 mU/L، وT4 الحر في الحد الأدنى الطبيعي، وT3 الحر منخفض. ما التدبير الأنسب لنتائج الغدة الدرقية لديها؟",
 o: ["Start levothyroxine for central hypothyroidism", "Do not treat; adaptive low T3 recovers", "Start liothyronine (T3)", "Check thyroid antibodies and treat if positive", "Pituitary MRI"],
 oa: ["ابدئي levothyroxine لقصور درق مركزي", "لا تعالجي؛ انخفاض T3 التكيفي يتعافى", "ابدئي liothyronine (T3)", "افحصي أضداد الدرق وعالجي إن كانت إيجابية", "MRI النخامى"],
 a: 1,

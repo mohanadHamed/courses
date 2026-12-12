@@ -84,8 +84,8 @@ xa: "في الأردن البويضات المتبرع بها غير مسموح�
 s: "ضعيفة الاستجابة: لا هرمون نمو ولا DHEA ولا تستوستيرون (ESHRE)؛ لا تزد الجرعة فوق 300–450."
 },
 {
-q: "A 31-year-old with stage III–IV endometriosis is starting IVF. Her gynaecologist suggests 3–6 months of GnRH agonist down-regulation before stimulation to improve her chance of live birth. What does ESHRE (2022) say?",
-qa: "امرأة عمرها 31 عاماً مصابة بالانتباذ البطاني الرحمي من المرحلة III–IV تبدأ أطفال الأنابيب. يقترح طبيبها تثبيطاً بناهض GnRH لمدة 3–6 أشهر قبل التنشيط لزيادة فرصتها في ولادة حية. ماذا تقول ESHRE (2022)؟",
+q: "A 31-year-old with stage III–IV endometriosis is starting IVF. What does ESHRE (2022) say about 3–6 months of GnRH agonist down-regulation before stimulation?",
+qa: "امرأة عمرها 31 عاماً مصابة بالانتباذ البطاني الرحمي من المرحلة III–IV تبدأ أطفال الأنابيب. ماذا تقول ESHRE (2022) عن التثبيط بناهض GnRH لمدة 3–6 أشهر قبل التنشيط؟",
 o: ["It is strongly recommended for all women with endometriosis", "Not recommended, as benefit is unproven", "It should be used only with endometriomas over 4 cm", "It should be replaced by 6 months of dienogest", "Mandatory before FET"],
 oa: ["يوصى به بقوة لكل مصابات الانتباذ البطاني", "لا يوصى به لأن الفائدة غير مثبتة", "يُستخدم فقط مع الأكياس البطانية فوق 4 سم", "يجب استبداله بـ dienogest لمدة 6 أشهر", "إلزامي قبل نقل الأجنة المجمدة"],
 a: 1,

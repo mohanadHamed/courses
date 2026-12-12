@@ -25,15 +25,18 @@ const stems = new Map();
 for (const q of B.questions) {
   const bad = (m) => errors.push(`${q.id}: ${m}`);
   if (typeof q.q !== "string" || q.q.length < 20) bad("question text");
-  if (!Array.isArray(q.o) || q.o.length !== 5) bad("needs 5 options");
-  else if (new Set(q.o.map((x) => x.trim().toLowerCase())).size !== 5) bad("two options are the same");
-  if (!Number.isInteger(q.a) || q.a < 0 || q.a > 4) bad("answer index");
-  for (const k of ["r", "ra"]) if (!Array.isArray(q[k]) || q[k].length !== 5 || q[k].some((x) => !x || typeof x !== "string")) bad(k + " needs 5 reasons");
+  // Five options, except past-exam questions (keep: true), which keep the
+  // exam's own options and order (3 to 15 options).
+  const nO = Array.isArray(q.o) ? q.o.length : 0;
+  if (q.keep ? nO < 3 || nO > 15 : nO !== 5) bad(q.keep ? "needs 3 to 15 options" : "needs 5 options");
+  else if (new Set(q.o.map((x) => x.trim().toLowerCase())).size !== nO) bad("two options are the same");
+  if (!Number.isInteger(q.a) || q.a < 0 || q.a >= nO) bad("answer index");
+  for (const k of ["r", "ra"]) if (!Array.isArray(q[k]) || q[k].length !== nO || q[k].some((x) => !x || typeof x !== "string")) bad(k + " needs one reason per option");
   for (const k of ["x", "xa", "s"]) if (typeof q[k] !== "string" || q[k].length < 10) bad(k + " missing");
   if (q.ra && q.ra.some((x) => !AR.test(x))) bad("ra not Arabic");
   const isHard = (B.chapters.find((c) => c.id === q.ch) || {}).src === "HARD";
   if (isHard && (typeof q.qa !== "string" || !AR.test(q.qa))) bad("qa (the question in Arabic) missing");
-  if (isHard && (!Array.isArray(q.oa) || q.oa.length !== 5 || q.oa.some((x, k) => typeof x !== "string" || !x.trim() || (!AR.test(x) && x.toLowerCase() !== String(q.o[k]).toLowerCase())))) bad("oa (the 5 options in Arabic) missing; an option may stay in English only when it is the same text, such as a drug name or a number");
+  if (isHard && (!Array.isArray(q.oa) || q.oa.length !== nO || q.oa.some((x, k) => typeof x !== "string" || !x.trim() || (!AR.test(x) && x.toLowerCase() !== String(q.o[k]).toLowerCase())))) bad("oa (the options in Arabic) missing; an option may stay in English only when it is the same text, such as a drug name or a number");
   if (!AR.test(q.xa || "") || !AR.test(q.s || "")) bad("xa or s not Arabic");
   const key = (q.q || "").toLowerCase().replace(/\W+/g, " ").trim();
   if (stems.has(key)) bad("same question as " + stems.get(key));
@@ -42,7 +45,7 @@ for (const q of B.questions) {
 const by = {};
 B.questions.forEach((q) => { by[q.ch] = (by[q.ch] || 0) + 1; });
 const pos = [0, 0, 0, 0, 0];
-B.questions.forEach((q) => pos[q.a]++);
+B.questions.filter((q) => !q.keep).forEach((q) => pos[q.a]++);
 let o = 0, g = 0, bp = 0, hard = 0;
 for (const c of B.chapters) {
   const n = by[c.id] || 0;
@@ -55,7 +58,7 @@ console.log(`\nObstetrics ${o} · Gynaecology ${g} · Total ${o + g} (hard ${har
 console.log(`Right answer position A-E (before shuffling): ${pos.join(" ")}`);
 // In the hard bank, the right answer should not stand out as the longest
 // option (a cue a test-wise candidate would use).
-const hardQ = B.questions.filter((q) => (B.chapters.find((c) => c.id === q.ch) || {}).src === "HARD");
+const hardQ = B.questions.filter((q) => !q.keep && (B.chapters.find((c) => c.id === q.ch) || {}).src === "HARD");
 const longest = hardQ.filter((q) => { const L = q.o.map((x) => x.length); return L[q.a] === Math.max(...L); });
 if (hardQ.length) {
   const share = longest.length / hardQ.length;

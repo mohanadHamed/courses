@@ -32,7 +32,7 @@
   const refOf = () => REF;
   const nameOf = (c) => BOOK[c.book].en;
   const KEY = "medexam.obgyn.v1.";
-  const LETTERS = "ABCDE";
+  const LETTERS = "ABCDEFGHIJKLMNO";
 
   const app = document.getElementById("mx-app");
   const B = window.MEDBANK;
@@ -112,7 +112,12 @@
       rest.sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0));
       picked.push(...rest.slice(0, N_QUESTIONS - picked.length));
     }
-    return shuffle(picked).map((q) => ({ id: q.id, order: shuffle([0, 1, 2, 3, 4]), chosen: null }));
+    // Past-exam questions (keep: true) show their options in the exam's own
+    // order; all others are shuffled. Questions may have 3 to 15 options.
+    return shuffle(picked).map((q) => {
+      const idx = q.o.map((_, i) => i);
+      return { id: q.id, order: q.keep ? idx : shuffle(idx), chosen: null };
+    });
   };
 
   // Rounded-down counts for the home page ("2000+", "100+", "20+"), so exact
@@ -272,7 +277,7 @@
   };
   const stopTimer = () => { if (timerId) clearInterval(timerId); timerId = null; };
 
-  // Before the check: the five options as buttons (English only, as in the
+  // Before the check: the options as buttons (English only, as in the
   // real exam). After the check: one separate card for each option, with the
   // option, its Arabic translation (oa) and a box that says why it is right
   // or wrong (r in English, ra in Arabic). The frame of the right option is
@@ -335,7 +340,7 @@
         <div class="mx-exp"><h4>Explanation</h4><p>${esc(q.x)}</p></div>
         <div class="mx-exp mx-ar" dir="rtl" lang="ar"><h4>الشرح</h4><p>${esc(q.xa)}</p></div>
         <div class="mx-sum" dir="rtl" lang="ar"><h4>الخلاصة</h4><p>${esc(q.s)}</p></div>
-        <p class="mx-src">${refOf(c)} · ${BOOK[c.book].en}: ${esc(c.en)}</p>
+        <p class="mx-src">${q.tag ? `<b>${esc(q.tag)}</b> · ` : ""}${refOf(c)} · ${BOOK[c.book].en}: ${esc(c.en)}</p>
       </section>`;
   };
 
@@ -474,12 +479,12 @@
     window.scrollTo(0, 0);
   };
 
-  // Keys: A-E or 1-5 choose, Enter checks or goes on.
+  // Keys: a letter or 1-9 chooses, Enter checks or goes on.
   document.addEventListener("keydown", (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const btns = [...app.querySelectorAll(".mx-q .mx-opt:not([disabled])")];
     const k = e.key.toUpperCase();
-    const n = "12345".indexOf(k) >= 0 ? "12345".indexOf(k) : LETTERS.indexOf(k);
+    const n = "123456789".indexOf(k) >= 0 ? "123456789".indexOf(k) : LETTERS.indexOf(k);
     if (btns.length && n >= 0 && k.length === 1) { btns[n] && btns[n].click(); return; }
     if (e.key === "Enter") {
       const b = app.querySelector('.mx-q [data-act="check"]:not([disabled]), .mx-q [data-act="next"]');

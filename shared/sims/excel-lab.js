@@ -52,7 +52,10 @@
     } catch (e) { return "#NAME?"; }
   }
   const show = (rf) => { const v = val(rf); const cell = S.cells[rf]; if (cell && cell.raw.includes("%") && cell.raw[0] !== "=") return cell.raw; return v === 0 && !cell ? "" : String(v); };
-  function shift(raw, dr, dc) { return raw.replace(/(\$?)([A-Z])(\$?)(\d+)/g, (m, d1, col, d2, row) =>
+  // A formula is kept in capitals, as Excel does (=b7/$b$4 becomes =B7/$B$4), so its
+  // references move when it is copied down, however the student typed it.
+  const caps = (t) => t[0] === "=" ? t.replace(/"[^"]*"|[^"]+/g, (m) => (m[0] === '"' ? m : m.toUpperCase())) : t;
+  function shift(raw, dr, dc) { return caps(raw).replace(/(\$?)([A-Z])(\$?)(\d+)/g, (m, d1, col, d2, row) =>
     (d1 ? d1 + col : L(col.charCodeAt(0) - 65 + dc)) + (d2 ? d2 + row : String(+row + dr))); }
 
   // ---------- The window ----------
@@ -195,7 +198,7 @@
   document.addEventListener("mouseup", () => { S.drag = false; });
   function startEdit(r, c, text) { S.sel = [r, c]; S.end = null; S.edit = [r, c]; S.edit.text = text; draw(); }
   function commit(move) {
-    const [r, c] = S.edit; const text = S.edit.text.trim();
+    const [r, c] = S.edit; const text = caps(S.edit.text.trim());
     if (text) S.cells[ref(r, c)] = { raw: text }; else delete S.cells[ref(r, c)];
     S.edit = null;
     if (text[0] === "=") { const v = val(ref(r, c)); say(typeof v === "number" ? `<b>${text}</b> gives <b>${v}</b>. Change a number that it uses: the result changes by itself.` : `<b>${text}</b>: ${v}. Check the spelling of the formula.`, typeof v !== "number"); }

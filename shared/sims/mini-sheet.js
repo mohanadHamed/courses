@@ -147,7 +147,8 @@
     S.set = (a, v) => {
       if (locked.has(a)) { o.say && o.say("This cell is part of the data. Choose another cell."); return; }
       const t = String(v).trim();
-      if (t === "") delete S.data[a]; else S.data[a] = t[0] === "=" ? t : isNaN(+t) ? t : +t;
+      // A formula is kept in capitals, as Excel does, so its references move when it is copied.
+      if (t === "") delete S.data[a]; else S.data[a] = t[0] === "=" ? t.replace(/"[^"]*"|[^"]+/g, (m) => (m[0] === '"' ? m : m.toUpperCase())) : isNaN(+t) ? t : +t;
       render(); check(); o.onChange && o.onChange(S);
     };
     inp.addEventListener("keydown", (e) => { if (e.key === "Enter") { S.set(S.sel, inp.value); const r = +S.sel.slice(1); if (r < R) S.select(S.sel[0] + (r + 1)); } });

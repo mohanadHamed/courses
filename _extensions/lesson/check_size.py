@@ -1067,26 +1067,19 @@ def code_explain_warnings(page_body, sheet_body, rel):
 
 
 def lab_marks_warnings(sheet_path, rel, marked=False):
-    """Labs 1-4 of Big Data show no marks (courses/big-data/NOTES.md, "No marks
-    on the worksheets", 2026-11-27): no "· M marks" in a task heading, no
-    "(1 mark)", no "Marks:" line and no "Your mark" box. From `marked-labs-from`
-    (Lab 5, the teacher's request of 2026-12-18, "The marked labs") the
-    worksheet is marked out of 10: every task heading ends "· M marks", the
-    marks add up to 10, and the worksheet has its Hand in section."""
+    """A Big Data worksheet shows no marks (courses/big-data/NOTES.md, "No
+    marks on the worksheets", 2026-11-27, and for the marked labs too, the
+    teacher's request of 2026-12-18): no "· M marks" in a task heading, no
+    "(1 mark)", no "Marks:" line and no "Your mark" box. From
+    `marked-labs-from` (Lab 5, "The marked labs") the teacher marks the files
+    that the student hands in, with the private grading guide, so the
+    worksheet ends with its Hand in section."""
     body = read(sheet_path)
     name = rel[:-4] + "-sheet.qmd"
-    if not marked:
-        if re.search(r"^## Task \d+ ·.*· \d+ marks?[ \t]*$|\(\d+ marks?\)|\*\*Marks:\*\*|Your mark", body, re.M):
-            return ['%s: a Big Data worksheet shows no marks (task headings, "Finished early?", the first lines, a "Your mark" box)' % name]
-        return []
     out = []
-    tasks = re.findall(r"^## Task \d+ ·.*$", body, re.M)
-    marks = [re.search(r"· (\d+) marks?[ \t]*$", t) for t in tasks]
-    if not tasks or not all(marks):
-        out.append('%s: a marked lab: every task heading ends with "· M marks"' % name)
-    elif sum(int(m.group(1)) for m in marks) != 10:
-        out.append("%s: the marks of the tasks add up to %d, not 10" % (name, sum(int(m.group(1)) for m in marks)))
-    if not re.search(r"^## Hand in\b", body, re.M):
+    if re.search(r"^## Task \d+ ·.*· \d+ marks?[ \t]*$|\(\d+ marks?\)|\(no marks\)|\*\*Marks:\*\*|\[\*Marks\*\]|Your mark|out of 10", body, re.M):
+        out.append('%s: a Big Data worksheet shows no marks (task headings, "Finished early?", the first lines, a table of marks)' % name)
+    if marked and not re.search(r"^## Hand in\b", body, re.M):
         out.append('%s: a marked lab has a "## Hand in" section (the files that the teacher marks)' % name)
     return out
 

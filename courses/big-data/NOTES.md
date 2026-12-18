@@ -282,12 +282,11 @@ the page:
   check code, the results with **native Excel charts**, the script, the
   Console, the clean table) and the script `labN_<ID>.R`. The CSV that the
   R Lab writes is byte for byte the one that R 4.6 writes.
-- **The marks:** each task heading of the worksheet ends `· M marks`, the
-  tasks add up to 10, the page shows the same table ("How your work is
-  marked"), and the worksheet ends with **Hand in** (a box to tick for each
-  file) and the table of marks with a column for the teacher. *Finished
-  early?* has no marks. `check_size.py` checks the headings, the total and
-  the Hand in section.
+- **The marks are not on the worksheet** (the teacher's request of
+  2026-12-18): no "· M marks" in the task headings, no table of marks, no
+  "Your mark". The worksheet ends with **Hand in** (a box to tick for each
+  file). The marks are in the teacher's guide. `check_size.py` checks that
+  the worksheet shows no marks and has its Hand in section.
 - **The teacher's guide** (private, `lab-materials/LabN_Grading_Guide`):
   the answers, how to check each file type in a minute, and the marks.
 

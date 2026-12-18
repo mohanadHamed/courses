@@ -1,13 +1,14 @@
 ---
 title: "The Problem and the Data: Cleaning the Shop Data in R"
-description: "Worksheet · Make a project on the Desktop with your ID, find the problems of the shop data, clean it, add Revenue, and save a real file. Your teacher marks your files out of 10."
+description: "Worksheet · Make a project on the Desktop with your ID, find the problems of the shop data, clean it, add Revenue, and save real files to hand in."
 lesson: 5
 ilos: [C3]
 # The lab model for business students (courses/big-data/NOTES.md), in the real
 # RStudio of the lab computers (Windows). New in Lab 5 (the teacher's request of
-# 2026-12-18): the lab stands alone, and it is marked out of 10 from the files that
-# the student hands in (the project folder lab5_<ID> on the Desktop: lab5.R and
-# clean_sales.csv). Without RStudio, the R Lab of the page of Lab 5 takes the same
+# 2026-12-18): the lab stands alone, and the student hands in real files (the
+# project folder lab5_<ID> on the Desktop: lab5.R and clean_sales.csv). The
+# worksheet shows no marks (the teacher's request of 2026-12-18); the teacher
+# marks with the private grading guide. Without RStudio, the R Lab of the page of Lab 5 takes the same
 # code and saves the files with its Hand in box. Every picture is the R Lab
 # (tools/bq_sim_shots.sh, the orange numbers). No package.
 lab: true
@@ -56,10 +57,9 @@ click. Tick the box `#tick`{=typst} after each step. Stuck? Raise your hand.
 - **No RStudio on your computer?** Do the same steps on the **R Lab**: the
   page of Lab 5, section **5.5 Do it**. At the end, its **Hand in** box saves
   your files on the computer.
-- **Your mark: 10.** Your teacher marks the files in your project folder on
-  the Desktop. **No file, no marks.**
+- **Hand in:** at the end, your files in your project folder on the Desktop.
 
-## Task 1 · A project on the Desktop, with your ID · 2 marks
+## Task 1 · A project on the Desktop, with your ID
 
 ```{=typst}
 #step(1, [Open *RStudio*. Click *File* #mk(1), then *New Project…* #mk(2). Click *New Directory*, then *New Project*.], img: "images/r5-file-menu.png", w: 100%, left: 46%)
@@ -96,7 +96,7 @@ then write **your** name and ID in line 1.]{.html-only}
 
 #pagebreak(weak: true)
 
-## Task 2 · Find the problems · 3 marks
+## Task 2 · Find the problems
 
 Type three more lines under the others, and **Run** each one.
 
@@ -114,7 +114,7 @@ Type three more lines under the others, and **Run** each one.
 #step(1, [*Run* the three lines #mk(1). The Console #mk(2): *[1] 4350*, *[1] 514*, *[1] 154*.], img: "images/r5-problems.png", w: 100%, left: 46%)
 ```
 
-## Task 3 · Clean, add Revenue, save the file · 5 marks
+## Task 3 · Clean, add Revenue, save the file
 
 Type five more lines. The first one is long: copy it from the page, section
 **5.4**.
@@ -155,19 +155,8 @@ Type five more lines. The first one is long: copy it from the page, section
   #v(3pt)
   *Raise your hand:* your teacher collects your files.
 ]
-#v(6pt)
-#block(breakable: false, width: 100%)[
-  #set text(size: 9.5pt)
-  #table(columns: (auto, 1fr, auto, auto), inset: (x: 7pt, y: 4pt), stroke: 0.5pt + luma(170), fill: (x, y) => if y == 0 { luma(240) },
-    [*Task*], [*What your teacher checks in your files*], [*Marks*], [*Your mark*],
-    [1], [The folder *lab5\_ID* on the Desktop; line 1: name and ID; *sales* read (21019 rows)], [2], [],
-    [2], [The three problems: 4350, 514, 154], [3], [],
-    [3], [*clean* (16251 rows: 2), *Revenue* (1), *clean\_sales.csv* (1), *lab5.R* saved (1)], [5], [],
-    [], [*Total*], [*10*], [],
-  )
-]
 #v(8pt)
-#tip[*Finished early?* (no marks) The big sales. Type and run:
+#tip[*Finished early?* The big sales. Type and run:
   #rcode(
   "big <- subset(clean, Revenue >= 1000)",
   "View(big)",

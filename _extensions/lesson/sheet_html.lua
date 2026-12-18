@@ -712,6 +712,8 @@ end
 CALLS.table = render_table
 
 CALLS.tip = function(v, ctx) return '<div class="tip">' .. render_args(v, ctx) .. "</div>" end
+-- The Hand in box of a marked lab (Big Data, from Lab 5): the files that the teacher marks.
+CALLS.handin = function(v, ctx) return '<div class="handin">' .. render_args(v, ctx) .. "</div>" end
 
 -- A framed block of text to type (Word: the lines of a letter).
 CALLS.typebox = function(v, ctx)

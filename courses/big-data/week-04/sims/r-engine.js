@@ -1,5 +1,5 @@
-// R engine of the R Lab (Big Data Lab 4): a small R that runs the R of the
-// lab exactly as R 4.6 does, with the same printing and the same messages
+// R engine of the R Labs (Big Data Labs 4 and 5): a small R that runs the R of the
+// labs exactly as R 4.6 does, with the same printing and the same messages
 // (checked against Rscript on the same file), so that the R Lab can take the
 // place of RStudio when it is not on the lab computers.
 //
@@ -7,11 +7,13 @@
 // + - * / ^, comparisons, & |, !, and the functions download.file,
 // read.csv, nrow, ncol, dim, names, colnames, head, tail, View, print,
 // summary (of numbers), subset, length, sum, mean, median, min, max, round,
-// is.na, c, class, getwd, ls, rm. A known R function that this lab does not
+// is.na, c, class, getwd, ls, rm; from Lab 5 a new column (sales$Revenue <- …)
+// and write.csv (the file is kept with its text, as R writes it, so the R Lab
+// can save it on the student's computer). A known R function that this lab does not
 // need says so in a grey note (never a made-up R message); an unknown name
 // gives R's own error. The files are a small folder tree (~ = Documents).
 //
-//   const R = RLab.create({ csv: text, fileName, url, home });
+//   const R = RLab.create({ csv: text, fileName, url, home, lab: 5 });
 //   const res = R.run("nrow(sales)", { width: 64 });
 //   // res.lines: [{ k: "out" | "err" | "warn" | "note", t: "…" }], res.more (an open bracket: "+"),
 //   // res.view: an object to show in the data viewer, res.ok: no error.
@@ -291,19 +293,18 @@
     return stmts;
   }
 
-  // ---------- Known R functions that Lab 4 does not need ----------
+  // ---------- Known R functions that the lab does not need ----------
+  // DOLLAR: " and $ makes a column" from Lab 5 (the lab that makes a column with $).
+  const DPLYR = "filter(), select(), mutate() and arrange() are in the package dplyr, for a later lab: today subset() keeps the rowsDOLLAR.";
   const LATER = {
-    filter: "filter(), select(), mutate() and arrange() are in the package dplyr: Lab 5.",
-    select: "filter(), select(), mutate() and arrange() are in the package dplyr: Lab 5.",
-    mutate: "filter(), select(), mutate() and arrange() are in the package dplyr: Lab 5.",
-    arrange: "filter(), select(), mutate() and arrange() are in the package dplyr: Lab 5.",
+    filter: DPLYR, select: DPLYR, mutate: DPLYR, arrange: DPLYR,
     group_by: "group_by() and summarise() are in the package dplyr: Lab 6.", summarise: "group_by() and summarise() are in the package dplyr: Lab 6.",
     summarize: "group_by() and summarise() are in the package dplyr: Lab 6.", ggplot: "ggplot() draws charts: Lab 6.",
-    library: "Lab 4 needs no package: everything today is in R itself.", require: "Lab 4 needs no package: everything today is in R itself.",
-    "install.packages": "Lab 4 needs no package: everything today is in R itself.",
+    library: "LAB needs no package: everything today is in R itself.", require: "LAB needs no package: everything today is in R itself.",
+    "install.packages": "LAB needs no package: everything today is in R itself.",
     setwd: "The project sets the folder for you: no setwd() needed.", q: "Not in the R Lab: close the tab instead.", quit: "Not in the R Lab: close the tab instead.",
   };
-  const KNOWN = "str table plot hist barplot aggregate unique sort order rev paste paste0 seq rep sapply lapply apply which factor as.numeric as.character as.integer as.Date nchar toupper tolower write.csv read.table data.frame list matrix cat format colMeans rowSums colSums quantile sd var cor lm merge rbind cbind ifelse Sys.time Sys.Date typeof levels any all abs sqrt exp log glimpse rownames prop.table cumsum range table tapply with within transform order sample set.seed head.matrix duplicated complete.cases na.omit help example print.data.frame file.exists list.files dir readLines writeLines source save load readRDS saveRDS".split(" ");
+  const KNOWN = "str table plot hist barplot aggregate unique sort order rev paste paste0 seq rep sapply lapply apply which factor as.numeric as.character as.integer as.Date nchar toupper tolower read.table data.frame list matrix cat format colMeans rowSums colSums quantile sd var cor lm merge rbind cbind ifelse Sys.time Sys.Date typeof levels any all abs sqrt exp log glimpse rownames prop.table cumsum range table tapply with within transform order sample set.seed head.matrix duplicated complete.cases na.omit help example print.data.frame file.exists list.files dir readLines writeLines source save load readRDS saveRDS".split(" ");
 
   // ---------- The engine ----------
   function create(opts) {
@@ -312,6 +313,7 @@
     let cwd = home;
     const env = new Map();
     const fileName = opts.fileName, url = opts.url, csv = opts.csv;
+    const LAB = "Lab " + (opts.lab || 4);
     const csvSize = new Blob([csv]).size;
     let lines, warnings, view, width, ok, events;
 
@@ -378,7 +380,7 @@
         }
         case "bin": return binary(e, scope);
         case "call": return call(e, scope);
-        case "index": throw note("Square brackets [ ] are not in Lab 4: use subset() to keep rows.");
+        case "index": throw note("Square brackets [ ] are not in " + LAB + ": use subset() to keep rows.");
       }
       throw new RError("cannot evaluate this");
     }
@@ -397,6 +399,7 @@
       if (e.op === "<-" || e.op === "=" || e.op === "<<-" || e.op === "->") {
         const target = e.op === "->" ? e.b : e.a, value = e.op === "->" ? e.a : e.b;
         if (target.k === "str") target.k = "id";
+        if (target.k === "dollar") return setColumn(target, value, scope);
         if (target.k !== "id") throw new RError("invalid (do_set) left-hand side to assignment", null);
         const v = evalIn(value, scope);
         if (v.t === "fn") throw note("A function cannot be stored here: add its brackets, for example nrow(sales).");
@@ -431,6 +434,7 @@
           if (isNA(x) || isNA(y)) return null; return false;
         }));
       }
+      if (a.t === "null" || b.t === "null") { const o = a.t === "null" ? b : a; if (o.t === "chr") throw new RError("non-numeric argument to binary operator", deparse(e)); return NUM([], !!o.int || o.t === "lgl" || o.t === "null"); }
       const xa = asNums(a, e), xb = asNums(b, e);
       if (!xa.length || !xb.length) return NUM([]);
       const f = { "+": (x, y) => x + y, "-": (x, y) => x - y, "*": (x, y) => x * y, "/": (x, y) => x / y, "^": (x, y) => x ** y }[e.op];
@@ -439,18 +443,57 @@
       return NUM(Array.from({ length: n }, (_, i) => { const x = xa[i % xa.length], y = xb[i % xb.length]; return isNA(x) || isNA(y) ? null : f(x, y); }), int);
     }
     const len = (x) => (x.t === "df" ? x.names.length : x.t === "null" ? 0 : x.v.length);
+    // sales$Revenue <- sales$Quantity * sales$Price: a new column (or a new value of a column), as R does.
+    function setColumn(target, value, scope) {
+      if (target.a.k !== "id") throw note("In " + LAB + ", a new column goes into a table by its name, for example clean$Revenue <- clean$Quantity * clean$Price.");
+      const name = target.a.v;
+      if (!env.has(name)) throw new RError("object '" + name + "' not found", null);
+      const df = env.get(name);
+      if (df.t !== "df") throw note("$ makes a column of a table (a data frame), for example clean$Revenue.");
+      const v = evalIn(value, scope);
+      if (v.t === "df" || v.t === "fn") throw note("A column gets a list of values, for example clean$Quantity * clean$Price.");
+      const out = { t: "df", names: df.names.slice(), cols: df.cols.slice(), rn: df.rn, nrow: df.nrow };
+      const j = out.names.indexOf(target.name);
+      if (v.t === "null") {
+        if (j >= 0) { out.names.splice(j, 1); out.cols.splice(j, 1); }
+      } else {
+        const n = v.v.length;
+        if (n !== df.nrow && (n === 0 || n > df.nrow || df.nrow % n !== 0))
+          throw new RError("replacement has " + n + " row" + (n === 1 ? "" : "s") + ", data has " + df.nrow, "`$<-.data.frame`(`*tmp*`, " + target.name + ", value = " + (n ? deparse(value) : v.t === "chr" ? "character(0)" : v.int ? "integer(0)" : "numeric(0)") + ")");
+        const col = Object.assign({}, v, { v: Array.from({ length: df.nrow }, (_, i) => v.v[i % n]), names: undefined });
+        if (j >= 0) out.cols[j] = col; else { out.names.push(target.name); out.cols.push(col); }
+      }
+      env.set(name, out);
+      events.push({ assign: name, column: target.name });
+      return { invisible: true, value: v };
+    }
+    // write.csv(x, file, row.names = TRUE): the text that R writes (numbers with 15 digits, text in quotes, NA).
+    function csvText(df, rowNames) {
+      const q = (s) => '"' + String(s).replace(/"/g, '""') + '"';
+      const cell = (c, i) => {
+        const x = c.v[i];
+        if (isNA(x)) return "NA";
+        if (c.t === "chr") return q(x);
+        if (c.t === "lgl") return x ? "TRUE" : "FALSE";
+        if (c.int) return String(x);
+        return String(Number(x.toPrecision(15)));
+      };
+      const out = [(rowNames ? ['""'] : []).concat(df.names.map(q)).join(",")];
+      for (let i = 0; i < df.nrow; i++) out.push((rowNames ? [q(df.rn[i])] : []).concat(df.cols.map((c) => cell(c, i))).join(","));
+      return out.join("\n") + "\n";
+    }
     function note(msg) { const err = new RError(msg); err.note = true; return err; }
 
     function call(e, scope) {
-      if (e.f.k !== "id") throw note("Not in Lab 4.");
+      if (e.f.k !== "id") throw note("Not in " + LAB + ".");
       const name = e.f.v;
       const ct = callText(e);
       if (env.has(name) && env.get(name).t !== "fn") {
         if (!FUN[name]) throw new RError('could not find function "' + name + '"', ct);
       }
-      if (LATER[name]) throw note(LATER[name]);
+      if (LATER[name]) throw note(LATER[name].replace("LAB", LAB).replace("DOLLAR", (opts.lab || 4) >= 5 ? " and $ makes a column" : ""));
       if (!FUN[name]) {
-        if (KNOWN.includes(name)) throw note(name + "() is a real R function, but the R Lab runs only the R of Lab 4. In RStudio it works.");
+        if (KNOWN.includes(name)) throw note(name + "() is a real R function, but the R Lab runs only the R of " + LAB + ". In RStudio it works.");
         throw new RError('could not find function "' + name + '"', ct);
       }
       return FUN[name](e.args, scope, ct, e);
@@ -486,6 +529,21 @@
         events.push({ file: dest });
         return { invisible: true, value: NUM([0], true) };
       },
+      "write.csv": (args, scope, ct) => {
+        const m = match(args, ["x", "file", "row.names", "..."]);
+        const x = ev(need(m, "x", "", ct), scope);
+        if (!m.file) throw note("write.csv() needs a file name too, for example write.csv(clean, \"clean_sales.csv\", row.names = FALSE).");
+        const f = str1(ev(m.file, scope), "file", ct);
+        if (x.t !== "df") throw note("write.csv() saves a table (a data frame) in this lab, for example write.csv(clean, \"clean_sales.csv\", row.names = FALSE).");
+        if (!/\.csv$/i.test(f)) lines.push({ k: "note", t: "A CSV file usually ends with .csv, so that Excel opens it." });
+        const rn = m["row.names"] ? ev(m["row.names"], scope) : LGL([true]);
+        const text = csvText(x, !(rn.t === "lgl" && rn.v[0] === false));
+        const path = filePath(f), dir = path.slice(0, path.lastIndexOf("/")), base = path.slice(path.lastIndexOf("/") + 1);
+        if (!fs.has(dir)) throw Object.assign(new RError("cannot open the connection", "file(file, ifelse(append, \"a\", \"w\"))"), { warn: "In file(file, ifelse(append, \"a\", \"w\")) :\n  cannot open file '" + f + "': No such file or directory" });
+        folder(dir).set(base, { size: new Blob([text]).size, text, rows: x.nrow, when: new Date() });
+        events.push({ file: base, written: true });
+        return { invisible: true, value: NULLV };
+      },
       "read.csv": (args, scope, ct) => {
         const m = match(args, ["file", "header", "sep", "quote", "dec", "fill", "comment.char", "..."]);
         const fv = ev(need(m, "file", "", ct), scope);
@@ -497,6 +555,7 @@
         const path = filePath(f), dir = path.slice(0, path.lastIndexOf("/")), base = path.slice(path.lastIndexOf("/") + 1);
         const file = fs.has(dir) && fs.get(dir).get(base);
         if (!file) throw Object.assign(new RError("cannot open the connection", 'file(file, "rt")'), { warn: 'In file(file, "rt") :\n  cannot open file \'' + f + "': No such file or directory" });
+        if (file.text) { events.push({ read: true }); return toDf(file.text); }
         if (!file.data) throw note("This file is not the data of the shop.");
         return readTable();
       },
@@ -520,7 +579,7 @@
         if (x.t === "chr") {
           const v = CHR([String(x.v.length), "character", "character"]); v.names = ["Length", "Class", "Mode"]; return v;
         }
-        if (x.t !== "num" && x.t !== "lgl") throw note("summary() of this is not in Lab 4.");
+        if (x.t !== "num" && x.t !== "lgl") throw note("summary() of this is not in " + LAB + ".");
         const nas = x.v.filter(isNA).length, v = x.v.filter((a) => !isNA(a)).map(Number).sort((a, b) => a - b);
         const q = (pr) => { const h = (v.length - 1) * pr, lo = Math.floor(h); return v[lo] + (h - lo) * ((v[lo + 1] === undefined ? v[lo] : v[lo + 1]) - v[lo]); };
         const vals = [v[0], q(0.25), q(0.5), v.reduce((s, a) => s + a, 0) / v.length, q(0.75), v[v.length - 1]];
@@ -555,7 +614,7 @@
       c: (args, scope) => {
         const parts = args.map((a) => ev(a.e, scope)).filter((x) => x.t !== "null");
         if (!parts.length) return NULLV;
-        if (parts.some((x) => x.t === "df")) throw note("c() of tables is not in Lab 4.");
+        if (parts.some((x) => x.t === "df")) throw note("c() of tables is not in " + LAB + ".");
         if (parts.some((x) => x.t === "chr")) return CHR([].concat(...parts.map((x) => (x.t === "chr" ? x.v : x.t === "lgl" ? fmtLgl(x.v) : fmtNum(x).map((s, i) => (isNA(x.v[i]) ? null : String(x.v[i])))))));
         if (parts.every((x) => x.t === "lgl")) return LGL([].concat(...parts.map((x) => x.v)));
         return NUM([].concat(...parts.map((x) => x.v.map((v) => (typeof v === "boolean" ? Number(v) : v)))), parts.every((x) => x.int || x.t === "lgl"));
@@ -590,7 +649,7 @@
       let vals = [];
       for (const x of parts) {
         if (x.t === "df") throw note(f + "() of one column in this lab, for example " + f + "(sales$Quantity).");
-        if (x.t === "chr") { if (f === "min" || f === "max") throw note(f + "() of text is not in Lab 4."); throw new RError("invalid 'type' (character) of argument", ct); }
+        if (x.t === "chr") { if (f === "min" || f === "max") throw note(f + "() of text is not in " + LAB + "."); throw new RError("invalid 'type' (character) of argument", ct); }
         vals = vals.concat(x.v.map((v) => (typeof v === "boolean" ? Number(v) : v)));
       }
       const int = parts.every((x) => x.int || x.t === "lgl");
@@ -667,8 +726,9 @@
       env: () => [...env.entries()].sort((a, b) => a[0].toLowerCase().localeCompare(b[0].toLowerCase())).map(([name, v]) => ({ name, v, df: v.t === "df", text: describe(v) })),
       get: (n) => env.get(n),
       has: (n) => env.has(n),
-      files: (d = cwd) => [...folder(d).entries()].map(([name, f]) => ({ name, size: f.size, when: f.when })),
-      addFile: (d, name, size) => folder(d).set(name, { size, when: new Date() }),
+      files: (d = cwd) => [...folder(d).entries()].map(([name, f]) => ({ name, size: f.size, when: f.when, text: f.text, rows: f.rows })),
+      file: (d, name) => (fs.has(d) ? fs.get(d).get(name) : undefined),
+      addFile: (d, name, size, text) => folder(d).set(name, { size, when: new Date(), text }),
       hasFile: (d, name) => fs.has(d) && fs.get(d).has(name),
       mkdir: (d) => folder(d),
       cd: (d) => { cwd = d; folder(d); },

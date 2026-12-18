@@ -1,0 +1,180 @@
+---
+title: "The Problem and the Data: Cleaning the Shop Data in R"
+description: "Worksheet · Make a project on the Desktop with your ID, find the problems of the shop data, clean it, add Revenue, and save a real file. Your teacher marks your files out of 10."
+lesson: 5
+ilos: [C3]
+# The lab model for business students (courses/big-data/NOTES.md), in the real
+# RStudio of the lab computers (Windows). New in Lab 5 (the teacher's request of
+# 2026-12-18): the lab stands alone, and it is marked out of 10 from the files that
+# the student hands in (the project folder lab5_<ID> on the Desktop: lab5.R and
+# clean_sales.csv). Without RStudio, the R Lab of the page of Lab 5 takes the same
+# code and saves the files with its Hand in box. Every picture is the R Lab
+# (tools/bq_sim_shots.sh, the orange numbers). No package.
+lab: true
+lab-app: "RStudio on the lab computer, or the R Lab (a simulator, on the page of Lab 5)"
+format: lesson-typst
+---
+
+```{=typst}
+// Straight quotes: code copied from the PDF must run ("clean_sales.csv", not curly quotes).
+#set smartquote(enabled: false)
+#let mk(n) = box(baseline: 22%, circle(radius: 5.8pt, fill: rgb("#d9480f"), stroke: none, inset: 0pt)[#set align(center + horizon); #text(fill: white, weight: "bold", size: 8pt)[#n]])
+#let tick = box(baseline: 12%, width: 10pt, height: 10pt, stroke: 0.9pt + luma(70), radius: 2pt)
+#let shot(path, w: 100%) = block(breakable: false, stroke: 0.8pt + luma(150), radius: 6pt, clip: true, image(path, width: w))
+#let typebox(body) = block(width: 100%, breakable: false, fill: rgb("#f1f3f4"), stroke: 0.8pt + rgb("#1a73e8"), radius: 5pt, inset: (x: 12pt, y: 9pt), body)
+// R code as plain strings (no markup inside: // and _ are code, not a comment or emphasis), one string a line.
+#let rcode(..lines) = typebox[#set text(font: "DejaVu Sans Mono", size: 9.5pt); #set par(justify: false, leading: 0.55em); #raw(lines.pos().join("\n"), block: true)]
+#let key(k) = box(inset: (x: 3pt, y: 1pt), stroke: 0.6pt + luma(120), radius: 2pt, text(size: 8.5pt, k))
+// What each line of the code does: (code, meaning) pairs, under the code box.
+#let explain(..pairs) = block(width: 100%, breakable: false, above: 6pt, table(columns: (auto, 1fr), inset: (x: 7pt, y: 4.5pt), stroke: 0.5pt + luma(190),
+  fill: (x, y) => if y == 0 { luma(240) },
+  [*Line*], [*What it does*],
+  ..pairs.pos().map(((c, m)) => (text(font: "DejaVu Sans Mono", size: 8.5pt, c), text(size: 9.5pt, m))).flatten()))
+#let tip(body) = block(width: 100%, breakable: false, fill: rgb("#fff4e6"), stroke: (left: 3pt + rgb("#d9480f")), inset: (x: 10pt, y: 7pt), radius: 3pt, body)
+#let handin(body) = block(width: 100%, breakable: false, fill: rgb("#ebfbee"), stroke: 1pt + rgb("#2f9e44"), inset: (x: 12pt, y: 9pt), radius: 5pt, body)
+// One step: the box to tick, its number and what to do on the left; its screen on the right.
+#let step(n, body, img: none, w: 100%, left: 40%, after: none) = block(breakable: false, above: 9pt, below: 9pt, width: 100%)[
+  #set par(justify: false, leading: 0.62em)
+  #let words = grid(columns: (auto, 1fr), column-gutter: 6pt, [#tick #h(1pt) *#n.*], body)
+  #if img == none { words } else {
+    grid(columns: (left, 1fr), column-gutter: 12pt, align: (top, top), words, align(center, shot(img, w: w)))
+  }
+  #if after != none { v(4pt); after }
+]
+```
+
+
+::: {.lead}
+**Today's activity:** clean the data of the online shop in **R** and hand in
+**real files**. Lab 5 **stands alone**: you need nothing from Lab 4. Do the
+three tasks in order, with your teacher. The **orange numbers** show where to
+click. Tick the box `#tick`{=typst} after each step. Stuck? Raise your hand.
+:::
+
+- **You need:** **RStudio** on the lab computer, and Chrome with the course
+  site (the page of **Lab 5**). No account, no package.
+- **No RStudio on your computer?** Do the same steps on the **R Lab**: the
+  page of Lab 5, section **5.5 Do it**. At the end, its **Hand in** box saves
+  your files on the computer.
+- **Your mark: 10.** Your teacher marks the files in your project folder on
+  the Desktop. **No file, no marks.**
+
+## Task 1 · A project on the Desktop, with your ID · 2 marks
+
+```{=typst}
+#step(1, [Open *RStudio*. Click *File* #mk(1), then *New Project…* #mk(2). Click *New Directory*, then *New Project*.], img: "images/r5-file-menu.png", w: 100%, left: 46%)
+#step(2, [In *Directory name* #mk(1), type *lab5\_* and your student ID, for example *lab5\_20231234*. Click *Browse…* #mk(2).], img: "images/r5-wizard-3.png", w: 100%, left: 46%)
+#step(3, [Click *Desktop* #mk(1), then *Select Folder* #mk(2).], img: "images/r5-browse.png", w: 100%, left: 46%)
+#step(4, [The project goes on the Desktop #mk(1). Click *Create Project* #mk(2).], img: "images/r5-create.png", w: 100%, left: 46%)
+#step(5, [RStudio opens your project #mk(1); *Files* shows the Desktop #mk(2). Open a script: *File*, *New File*, *R Script*.], img: "images/r5-project.png", w: 100%, left: 46%)
+```
+
+#pagebreak(weak: true)
+
+Type these four lines in the script, with **your** name and ID in line 1.
+[**The second line is long: copy it from the page of Lab 5, section 5.2**
+(the copy button of the code), then paste it in the script.]{.pdf-only}[Click
+**Copy** at the right of the lines, paste them in the script (**Ctrl + V**),
+then write **your** name and ID in line 1.]{.html-only}
+
+```{=typst}
+#rcode(
+  "# Lab 5 · Name: Ahmad Ali · ID: 20231234",
+  "download.file(\"https://mohanadhamed.github.io/courses/courses/big-data/week-04/files/online_retail_2010.csv\", \"online_retail_2010.csv\")",
+  "sales <- read.csv(\"online_retail_2010.csv\")",
+  "nrow(sales)",
+)
+#explain(
+  ("# Lab 5 · Name: … · ID: …", [A comment: R skips a line that starts with \#. Your name and ID, for your teacher.]),
+  ("download.file(\"https://…\", \"online_retail_2010.csv\")", [Copy the file from this address into the project, with this name.]),
+  ("sales <- read.csv(\"online_retail_2010.csv\")", [Read the CSV file into a table; the arrow #raw("<-") keeps it as *sales*.]),
+  ("nrow(sales)", [Count the rows.]),
+)
+#step(6, [Line 1 #mk(1): your name and your ID, after *\#*.], img: "images/r5-idline.png", w: 100%, left: 46%)
+#step(7, [Cursor on the line *download.file*. Click *Run*, then *Run* again for each line #mk(1). The Environment: *sales: 21019 obs.* #mk(2); the file in *Files* #mk(3). *nrow(sales)*: *[1] 21019*.], img: "images/r5-read.png", w: 100%, left: 46%)
+```
+
+#pagebreak(weak: true)
+
+## Task 2 · Find the problems · 3 marks
+
+Type three more lines under the others, and **Run** each one.
+
+```{=typst}
+#rcode(
+  "sum(is.na(sales$Customer.ID))",
+  "sum(sales$Quantity < 0)",
+  "sum(sales$Price == 0)",
+)
+#explain(
+  ("sum(is.na(sales$Customer.ID))", [is.na() is TRUE for each row with no customer number (NA); sum() counts the TRUE.]),
+  ("sum(sales$Quantity < 0)", [Count the returns: a negative quantity.]),
+  ("sum(sales$Price == 0)", [Count the free items: two equal signs #raw("==") compare.]),
+)
+#step(1, [*Run* the three lines #mk(1). The Console #mk(2): *[1] 4350*, *[1] 514*, *[1] 154*.], img: "images/r5-problems.png", w: 100%, left: 46%)
+```
+
+## Task 3 · Clean, add Revenue, save the file · 5 marks
+
+Type five more lines. The first one is long: copy it from the page, section
+**5.4**.
+
+```{=typst}
+#rcode(
+  "clean <- subset(sales, !is.na(Customer.ID) & Quantity > 0 & Price > 0)",
+  "nrow(clean)",
+  "clean$Revenue <- clean$Quantity * clean$Price",
+  "sum(clean$Revenue)",
+  "write.csv(clean, \"clean_sales.csv\", row.names = FALSE)",
+)
+#explain(
+  ("clean <- subset(sales, !is.na(Customer.ID) & …)", [Keep a row only when all three are TRUE: a customer (! = not), a quantity above 0, a price above 0 (& = and).]),
+  ("nrow(clean)", [Count the clean rows.]),
+  ("clean$Revenue <- clean$Quantity * clean$Price", [A new column: Quantity times Price, for each row.]),
+  ("sum(clean$Revenue)", [The money of the clean sales, in £.]),
+  ("write.csv(clean, \"clean_sales.csv\", row.names = FALSE)", [Save the table as a CSV file in the project, with no column of row numbers.]),
+)
+#step(1, [*Run* the lines *clean \<- subset(…)* #mk(1) and *nrow(clean)*. The Environment: *clean: 16251 obs.* #mk(2); the Console *[1] 16251* #mk(3).], img: "images/r5-clean.png", w: 100%, left: 46%)
+#step(2, [*Run* the two lines of *Revenue* #mk(1). *clean* has *9 variables* #mk(2); the Console *[1] 362394.2* #mk(3).], img: "images/r5-revenue.png", w: 100%, left: 46%)
+#step(3, [Cursor on *write.csv* #mk(1). *Run* #mk(2). *clean\_sales.csv* is in *Files* #mk(3).], img: "images/r5-write.png", w: 100%, left: 46%)
+#step(4, [Click *File*, then *Save*. In *File name* #mk(1), type *lab5*. Click *Save* #mk(2).], img: "images/r5-save.png", w: 100%, left: 46%)
+#step(5, [The tab #mk(1) and *Files* #mk(2) show *lab5.R*, next to *clean\_sales.csv* #mk(3).], img: "images/r5-saved.png", w: 100%, left: 46%)
+```
+
+## Hand in
+
+```{=typst}
+#handin[
+  #set par(spacing: 0.9em, justify: false)
+  *In RStudio:* your files are already on the Desktop, in the folder *lab5\_your ID*. Check: \
+  #tick #h(4pt) The folder *lab5\_your ID* is on the Desktop. \
+  #tick #h(4pt) It holds *lab5.R* (saved: no red \* on the tab) and *clean\_sales.csv*. \
+  #v(3pt)
+  *On the R Lab:* under the simulator, in *Hand in*, type your name and ID. Click *Save the Excel report*, then *Save the R script*. Chrome asks where: click *Desktop*, then *Save*. \
+  #tick #h(4pt) *lab5\_your ID.xlsx* and *lab5\_your ID.R* are on the Desktop. \
+  #v(3pt)
+  *Raise your hand:* your teacher collects your files.
+]
+#v(6pt)
+#block(breakable: false, width: 100%)[
+  #set text(size: 9.5pt)
+  #table(columns: (auto, 1fr, auto, auto), inset: (x: 7pt, y: 4pt), stroke: 0.5pt + luma(170), fill: (x, y) => if y == 0 { luma(240) },
+    [*Task*], [*What your teacher checks in your files*], [*Marks*], [*Your mark*],
+    [1], [The folder *lab5\_ID* on the Desktop; line 1: name and ID; *sales* read (21019 rows)], [2], [],
+    [2], [The three problems: 4350, 514, 154], [3], [],
+    [3], [*clean* (16251 rows: 2), *Revenue* (1), *clean\_sales.csv* (1), *lab5.R* saved (1)], [5], [],
+    [], [*Total*], [*10*], [],
+  )
+]
+#v(8pt)
+#tip[*Finished early?* (no marks) The big sales. Type and run:
+  #rcode(
+  "big <- subset(clean, Revenue >= 1000)",
+  "View(big)",
+)
+  #explain(
+    ("subset(clean, Revenue >= 1000)", [Keep the sales of £1,000 or more, from the clean table.]),
+    ("View(big)", [Open them in a tab: *16* rows; the biggest is £5,179.20.]),
+  )
+]
+```

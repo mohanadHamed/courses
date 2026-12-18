@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: R Lab 5: clean the shop data, then hand in</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <link rel="stylesheet" href="../../week-04/sims/rlab.css">
+  <style>
+    /* Lab 5: the Choose Directory dialog of Windows (the project on the Desktop) and the Hand in box. */
+    .rs .rs-dim2 { z-index: 9; background: rgba(40, 48, 56, 0.2); }
+    .rs .rs-browse { width: min(620px, 100%); }
+    .rs .rs-bwrap { display: grid; grid-template-columns: 150px 1fr; gap: 8px; min-height: 150px; }
+    .rs .rs-nav { display: flex; flex-direction: column; gap: 2px; border-right: 1px solid #e1e6ea; padding-right: 6px; }
+    .rs .rs-nav button { text-align: left; background: none; border: 0; border-radius: 3px; padding: 4px 6px; cursor: pointer; white-space: nowrap; }
+    .rs .rs-nav button:hover { background: #eef4fb; }
+    .rs .rs-nav button.on { background: #cce4f7; font-weight: 600; }
+    .handin { margin: 14px 0 6px; border: 2px solid #2f9e44; border-radius: 10px; padding: 10px 14px 6px; background: #f4fbf5; }
+    .handin h2 { margin: 0 0 4px; font-size: 1.15rem; color: #2b8a3e; }
+    .handin .h-who { display: flex; flex-wrap: wrap; gap: 10px 18px; margin: 8px 0; }
+    .handin .h-who label { display: flex; flex-direction: column; font-weight: 700; font-size: 0.9rem; gap: 3px; }
+    .handin .h-who input { font: inherit; font-weight: 400; padding: 5px 8px; border: 1px solid #adb5bd; border-radius: 6px; min-width: 220px; }
+    .handin .h-marks { font-size: 0.9rem; background: #fff; border: 1px solid #d3e9d7; border-radius: 8px; padding: 6px 10px; }
+    .handin .h-marks ul { margin: 4px 0 0; padding-left: 18px; columns: 2 300px; }
+    .handin .h-marks li { color: #868e96; } .handin .h-marks li.ok { color: #2b8a3e; } .handin .h-marks li.ok::marker { content: "✓ "; }
+    .handin .h-marks i { color: #868e96; font-style: normal; font-size: 0.82rem; }
+    .handin .h-say { margin: 6px 0; font-size: 0.92rem; } .handin .h-say.good { color: #2b8a3e; } .handin .h-say.bad { color: #c92a2a; }
+    body.shot .handin { display: none; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>R Lab 5: clean the shop data, then hand in</h1>
+  <p class="hint">The whole worksheet of Lab 5 on a simulator of <b>RStudio</b> that gives the answers of real R. It starts from nothing: no file of Lab 4 is needed. At the end, <b>Hand in</b> saves two real files on your computer for your teacher. Your work stays in this browser until you click <b>Start again</b>.</p>
+  <div class="rs" id="rs"></div>
+  <details class="r-try" id="try"></details>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <section class="handin" id="handin"></section>
+  <div class="row"><button id="reset" type="button" class="ghost">Start again</button></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script src="../../../../shared/sims/xlsx-lite.js"></script>
+<script src="../../week-04/sims/r-engine.js"></script>
+<script src="rlab5.js"></script>
+</body>
+</html>

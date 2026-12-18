@@ -24,8 +24,9 @@ where this file differs, it wins for this course.
     installed on the lab computers before Lab 4). One problem through all
     five labs: the transactions of a real online shop (Online Retail II,
     UCI, CC BY 4.0).
-- **No marks on the worksheets** (the teacher's decision of 2026-11-27:
-  the labs do not focus on marks now). A task heading is `## Task N ·
+- **No marks on the worksheets of Labs 1–4** (the teacher's decision of
+  2026-11-27: the labs do not focus on marks now; **from Lab 5 the labs are
+  marked**: below, "The marked labs"). A task heading is `## Task N ·
   title`, with no marks; no marks in the first lines, no "(1 mark)" on
   *Finished early?*, and no "Your mark" box. The worksheet ends with *Show
   your teacher* and the *Finished early?* box. `check_size.py` warns about
@@ -250,6 +251,45 @@ plan of 2026-12-11):
 - **The prep video** is made as in Labs 1–3: the Arabic script, the
   teacher's voice, and pictures of the R Lab (not a live recording on a
   Mac: its keys and menus differ from Windows).
+- **Lab 5** (`week-05/sims/r-lab.html`, `rlab5.js`, with the engine and the
+  look of Lab 4): the project on the Desktop (the wizard's **Browse…** and a
+  Windows *Choose Directory*), the comment with the name and ID, `is.na`,
+  `sum` of a condition, `subset` with `!` and `&`, a new column with `$`,
+  `write.csv`, and the Hand in box. Base R only (no package: RStudio might
+  come without tidyverse). The real answers: no customer 4350, returns 514,
+  price 0 154, clean 16251 rows, `sum(clean$Revenue)` 362394.2, `big`
+  (Revenue >= 1000) 16 rows.
+
+## The marked labs: real files, out of 10 (from Lab 5, 2026-12-18)
+
+The teacher was asked to mark the students in the best way. From Lab 5
+(`marked-labs-from: 5` in `_metadata.yml`) every lab is marked **out of 10
+from the files that the student hands in**, not from a screen or a number on
+the page:
+
+- **Each lab stands alone** (the teacher's rule of 2026-12-18): it starts
+  from nothing (a new project, the file downloaded again), never from the
+  files of an earlier lab, because many students miss a lab.
+- **In RStudio** the project is made **on the Desktop** (New Project ›
+  Browse… › Desktop) and named **labN_<student ID>**; line 1 of the script is
+  a comment with the student's name and ID; the script (`labN.R`) and the
+  files that the code saves (`write.csv`) are the hand-in, already in that
+  folder.
+- **On the R Lab** the same steps, then a **Hand in** box under the
+  simulator saves **real files on the computer** (`shared/sims/xlsx-lite.js`:
+  Chrome asks where, the Desktop first; other browsers download): an Excel
+  report `labN_<ID>.xlsx` (the student, the marks that the R Lab checked, a
+  check code, the results with **native Excel charts**, the script, the
+  Console, the clean table) and the script `labN_<ID>.R`. The CSV that the
+  R Lab writes is byte for byte the one that R 4.6 writes.
+- **The marks:** each task heading of the worksheet ends `· M marks`, the
+  tasks add up to 10, the page shows the same table ("How your work is
+  marked"), and the worksheet ends with **Hand in** (a box to tick for each
+  file) and the table of marks with a column for the teacher. *Finished
+  early?* has no marks. `check_size.py` checks the headings, the total and
+  the Hand in section.
+- **The teacher's guide** (private, `lab-materials/LabN_Grading_Guide`):
+  the answers, how to check each file type in a minute, and the marks.
 
 ## The prep video (since 2026-11-21)
 

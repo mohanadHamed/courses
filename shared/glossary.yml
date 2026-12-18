@@ -4098,3 +4098,23 @@ assign-arrow:
   en: assignment arrow (<-)
   ar: سهم الإسناد (<-)
   def: The sign <- in R, which keeps the answer of its right side under the name on its left side.
+
+missing-value-na:
+  en: missing value (NA in R)
+  ar: قيمة مفقودة (NA في R)
+  def: A cell with no value; R writes NA (not available), and is.na() gives TRUE for each such cell.
+
+r-comment:
+  en: comment (# in R)
+  ar: تعليق (# في R)
+  def: A line or the end of a line that starts with #; R skips it, so it holds notes for people, such as your name and ID.
+
+new-column:
+  en: new column (calculated)
+  ar: عمود جديد (محسوب)
+  def: A column made from other columns, for example clean$Revenue <- clean$Quantity * clean$Price, one value for each row.
+
+write-csv:
+  en: write.csv
+  ar: الدالة write.csv (حفظ جدول في ملف)
+  def: The R command that saves a table (a data frame) as a CSV file in the project folder, ready for Excel or for R again.

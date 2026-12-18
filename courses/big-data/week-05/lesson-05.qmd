@@ -1,0 +1,232 @@
+---
+title: "The Problem and the Data: Cleaning the Shop Data in R"
+description: "Lab 5 starts from nothing: a project on the Desktop with your ID, the file of the online shop, its three problems (no customer, returns, a price of 0), a clean table with a new column Revenue, and a real file saved for the teacher. The big picture first, then step by step, in RStudio or on the R Lab of this page."
+lesson: 5
+ilos: [C3]
+# The lab model for business students (courses/big-data/NOTES.md). New in Lab 5
+# (the teacher's request of 2026-12-18): the lab stands alone (no file of Lab 4),
+# and the student hands in real files that the teacher marks out of 10: in RStudio
+# the project folder lab5_<ID> on the Desktop (lab5.R, clean_sales.csv); on the R
+# Lab the Hand in box saves lab5_<ID>.xlsx (report, marks, two charts, the script,
+# the Console, the clean table) and lab5_<ID>.R on the computer. Base R only.
+lab: true
+lab-app: "RStudio on the lab computer, or the R Lab (a simulator, on this page)"
+format: lesson-html
+---
+
+## Before the lab: the video
+
+::: {.prep-video}
+Watch it **before the lab**: the ideas of today, then what you do in the
+lab and what you hand in. In Arabic, with the words of the lab in English.
+
+{{< watch file="videos/lab5-intro.mp4" captions="videos/lab5-intro.vtt" poster="videos/lab5-intro.png" script="videos/lab5-intro-script.txt" title="Lab 5 before the lab: clean the shop data" length="9:13" lang="ar" >}}
+:::
+
+## Today in the lab
+
+::: {.lab-plan}
+1. **The big picture**: find, clean, hand in.
+2. **Step by step:** RStudio or the **R Lab**. Nothing from Lab 4.
+3. **Hand in** two files: **10 marks** (**2**, **3**, **5**). No file, no marks.
+:::
+
+![Today: a clean table, a real file.](images/r5-write.png){width=60%}
+
+## Key terms
+
+{{< glossary data-cleaning missing-value-na r-comment new-column write-csv >}}
+
+## 5.1 The big picture
+
+### On the simulator
+
+Click the three steps in order.
+
+::: {.sim-part}
+{{< sim file="sims/big-picture.html" poster="sims/big-picture.png" title="Lab 5 in three clicks: find, clean, hand in" height="860" >}}
+:::
+
+## 5.2 A project on the Desktop
+
+### The idea
+
+- Your **hand-in**: the folder **lab5_** and your ID, on the **Desktop**.
+- Line 1: a **comment** (**#**), your name and ID.
+
+### The code, line by line
+
+```r
+# Lab 5 · Name: Ahmad Ali · ID: 20231234
+download.file("https://mohanadhamed.github.io/courses/courses/big-data/week-04/files/online_retail_2010.csv", "online_retail_2010.csv")
+sales <- read.csv("online_retail_2010.csv")
+nrow(sales)
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `# Lab 5 · Name: … · ID: …` | A comment: R skips it. |
+| `download.file(…)` | Copy the file into the project. |
+| `sales <- read.csv(…)` | Read it as **sales**. |
+| `nrow(sales)` | `[1] 21019` rows. |
+:::
+
+### Task 1, screen by screen
+
+:::: {.word-part data-app="RStudio (or the R Lab, 5.5)"}
+::: {.screens}
+![[1]{.step-n} **File** [2]{.step-n} **New Project…**, then **New Directory**, **New Project**.](images/r5-file-menu.png)
+
+![[1]{.step-n} **Directory name**: **lab5_** and your ID. [2]{.step-n} **Browse…**](images/r5-wizard-3.png)
+
+![[1]{.step-n} **Desktop**. [2]{.step-n} **Select Folder**.](images/r5-browse.png)
+
+![[1]{.step-n} The Desktop. [2]{.step-n} **Create Project**.](images/r5-create.png)
+
+![[1]{.step-n} The project **lab5_…** [2]{.step-n} on the Desktop.](images/r5-project.png)
+
+![[1]{.step-n} Line 1: your name and ID. [2]{.step-n} **Type for me: Task 1** (the R Lab only).](images/r5-idline.png)
+
+![[1]{.step-n} **Run** each line. [2]{.step-n} **sales**: 21019 obs. [3]{.step-n} The file in **Files**.](images/r5-read.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 1 · The hand-in folder"}
+Choose the right answer.
+
+::: {.match extra="shop, in Documents|lab5, in Downloads"}
+Your student ID is 20231234. Which project does your teacher mark?
+:   lab5_20231234, on the Desktop
+
+    Why: the folder name holds your ID, so the teacher knows whose work it is, and the Desktop is where the teacher collects it.
+:::
+:::
+
+## 5.3 Find the problems
+
+### The idea
+
+- **is.na()** finds a missing value (**NA**).
+- **sum()** counts the **TRUE** answers.
+
+### The code, line by line
+
+```r
+sum(is.na(sales$Customer.ID))
+sum(sales$Quantity < 0)
+sum(sales$Price == 0)
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `sum(is.na(sales$Customer.ID))` | No customer: `[1] 4350`. |
+| `sum(sales$Quantity < 0)` | Returns: `[1] 514`. |
+| `sum(sales$Price == 0)` | Price 0: `[1] 154`. |
+:::
+
+::: {.sim-part}
+{{< sim file="sims/problems-steps.html" poster="sims/problems-steps.png" title="Code Steps: is.na, sum and the problems of the data" height="640" >}}
+:::
+
+### Task 2, screen by screen
+
+:::: {.word-part data-app="RStudio (or the R Lab, 5.5)"}
+::: {.screens}
+![[1]{.step-n} **Run** the three lines. [2]{.step-n} **4350**, **514**, **154**.](images/r5-problems.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 2 · sales$"}
+Choose the right answer.
+
+::: {.match extra="[1] 4350|[1] 0"}
+A student types sum(is.na(Customer.ID)), without sales$. What does R answer?
+:   Error: object 'Customer.ID' not found
+
+    Why: outside subset(), R does not know which table the column is in: write the table, then $, then the column.
+:::
+:::
+
+## 5.4 Clean, add Revenue, save
+
+### The idea
+
+- **!** = not, **&** = and.
+- **$**: a new column. **write.csv**: a file.
+
+### The code, line by line
+
+```r
+clean <- subset(sales, !is.na(Customer.ID) & Quantity > 0 & Price > 0)
+nrow(clean)
+clean$Revenue <- clean$Quantity * clean$Price
+sum(clean$Revenue)
+write.csv(clean, "clean_sales.csv", row.names = FALSE)
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `clean <- subset(sales, …)` | Keep the good rows as **clean**. |
+| `nrow(clean)` | `[1] 16251` rows. |
+| `clean$Revenue <- clean$Quantity * clean$Price` | A new column. |
+| `sum(clean$Revenue)` | `[1] 362394.2` (£). |
+| `write.csv(clean, "clean_sales.csv", …)` | Save a CSV file. |
+:::
+
+::: {.sim-part}
+{{< sim file="sims/clean-steps.html" poster="sims/clean-steps.png" title="Code Steps: clean, a new column, write.csv" height="700" >}}
+:::
+
+### Task 3, screen by screen
+
+:::: {.word-part data-app="RStudio (or the R Lab, 5.5)"}
+::: {.screens}
+![[1]{.step-n} **subset**, then **nrow**. [2]{.step-n} **clean**: 16251 obs. [3]{.step-n} `[1] 16251`.](images/r5-clean.png)
+
+![[1]{.step-n} The new column. [2]{.step-n} **clean**: 9 variables. [3]{.step-n} `[1] 362394.2`.](images/r5-revenue.png)
+
+![[1]{.step-n} **write.csv** [2]{.step-n} **Run**. [3]{.step-n} **clean_sales.csv** in Files.](images/r5-write.png)
+
+![[1]{.step-n} **File, Save**: **lab5**. [2]{.step-n} **Save**.](images/r5-save.png)
+
+![[1]{.step-n} **lab5.R** [2]{.step-n} in Files, [3]{.step-n} with **clean_sales.csv**.](images/r5-saved.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 3 · & or |"}
+Choose the right answer.
+
+::: {.match extra="16,251: the same rows|4,350"}
+In the line of subset, a student types | (or) instead of the first &. How many rows stay?
+:   20,853: most dirty rows stay
+
+    Why: with OR a row stays when one condition is true; to clean, every condition must be true, so we join them with &.
+:::
+:::
+
+## 5.5 Do it, then hand in
+
+**Hand in:** RStudio, the folder **lab5_*ID*** on the Desktop; the R Lab, its
+**Hand in** box.
+
+**The R Lab** ([full page](sims/r-lab.html){target="_blank" rel="noopener"})
+
+::: {.sim-part}
+{{< sim file="sims/r-lab.html" poster="sims/r-lab.png" title="R Lab 5: clean the shop data, then hand in" height="1500" >}}
+:::
+
+## Summary {.summary}
+
+- Lab 5 stands alone: a new project, named lab5_ and your ID, on the Desktop, and the file read again.
+- A comment starts with #: R skips it, so line 1 holds your name and ID for your teacher.
+- is.na() finds missing values (NA), and sum() counts the TRUE answers: 4350 rows with no customer, 514 returns, 154 free items.
+- subset keeps a row only when every condition joined by & is TRUE; ! means not: 16251 clean rows.
+- $ makes a new column from other columns: Revenue = Quantity × Price, £362,394.20 in all.
+- write.csv saves a table as a real CSV file; the script and this file are what your teacher marks.
+
+::: {.lab-score}
+Your score in this lab appears here: open the page in a browser.
+:::

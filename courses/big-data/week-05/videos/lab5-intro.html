@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prep video: Lab 5, cleaning the shop data in R</title>
+<!-- The pictures of the prep video of Big Data Lab 5 (courses/big-data/NOTES.md,
+     "The prep video"). One scene for each scene of lab5-intro-script.txt
+     (Arabic, read by the teacher; one picture step for each line); the words on
+     screen are in English, the words of the lab. The pictures of RStudio are the
+     R Lab simulator (../images/r5-*.png). make-course-video.sh makes the video. -->
+</head>
+<body>
+<script>
+window.VIDEO = { label: "Big Data · Lab 5", title: "Clean the shop data in R", captions: false,
+  colors: { accent: "#C92A2A", accent2: "#FFA8A8", soft: "#FFF0F0", page: "#FFFAFA", line: "#F1D3D3", ink: "#2B1E1E", grey: "#6F6262" },
+  scenes: [] };
+</script>
+<script src="../../../../shared/sims/recordings/video-kit.js"></script>
+<script>
+const { C, text, spans, rect, pill, arrow, show, group, el, image, code } = VK;
+const IMG = (n) => "../images/" + n;
+const SIM = (n) => "../sims/" + n;
+const GREEN = "#2F9E44", BLUE = "#1971C2", ORANGE = "#E8590C";
+
+function head(g, s, o = {}) { return text(g, 60, o.y || 110, s, { size: o.size || 44, weight: 800, fill: C.accent, o: o.o }); }
+// A note: one line of text in a soft box.
+function note(g, x, y, s, o = {}) {
+  const size = o.size || 28, w = o.w || s.length * size * 0.52 + 44;
+  const gg = group(g, o);
+  rect(gg, x, y, w, size + 30, { fill: o.fill || C.soft, stroke: "none", r: 14 });
+  rect(gg, x, y, 8, size + 30, { fill: o.barColor || C.accent, r: 4 });
+  text(gg, x + 26, y + size + 7, s, { size, weight: o.weight || 700, mono: o.mono, fill: C.ink });
+  return gg;
+}
+const good = (g, x, y, s, o = {}) => note(g, x, y, s, Object.assign({ fill: "#EBFBEE", barColor: GREEN }, o));
+// A small table: head, rows, widths; o.mark: a column to light; o.bad: rows to cross out.
+function tbl(g, x, y, headRow, rows, widths, o = {}) {
+  const gg = group(g, o), rh = o.rh || 38, size = o.size || 20;
+  let cx = x;
+  headRow.forEach((h, c) => { rect(gg, cx, y, widths[c], rh, { fill: "#F1F3F5", stroke: "#DEE2E6", sw: 1, r: 0 });
+    text(gg, cx + 10, y + rh * 0.68, h, { size: size * 0.9, weight: 800, mono: true }); cx += widths[c]; });
+  rows.forEach((r, i) => {
+    cx = x;
+    const bad = (o.bad || []).includes(i);
+    r.forEach((v, c) => {
+      rect(gg, cx, y + rh * (i + 1), widths[c], rh, { fill: bad ? "#FFF5F5" : "#fff", stroke: "#DEE2E6", sw: 1, r: 0 });
+      text(gg, cx + 10, y + rh * (i + 1) + rh * 0.68, v, { size, weight: c === o.mark ? 800 : 600, mono: true,
+        fill: v === "null" ? "#ADB5BD" : c === o.mark ? C.accent : bad ? "#C92A2A" : C.ink });
+      cx += widths[c];
+    });
+    if (bad) rect(gg, x, y + rh * (i + 1) + rh / 2 - 1.5, widths.reduce((a, b) => a + b, 0), 3, { fill: "#C92A2A", r: 1 });
+  });
+  return gg;
+}
+function card(g, x, y, w, h, title, lines, o = {}) {
+  const gg = group(g, o);
+  rect(gg, x, y, w, h, { fill: C.paper, stroke: C.line, r: 16 });
+  pill(gg, x + 18, y + 18, title, { size: 22, fill: o.fill || C.accent, ink: "#fff" });
+  lines.forEach((s, i) => text(gg, x + 22, y + 100 + i * 34, s, { size: 23 }));
+  return gg;
+}
+
+// The link of the page of Lab 5: the student opens it to try the R Lab.
+const LINK = "mohanadhamed.github.io/courses/courses/big-data/week-05/lesson-05.html";
+function linkBar(g, x, y, w, o = {}) {
+  const gg = group(g, o), h = o.h || 52;
+  rect(gg, x, y, w, h, { fill: C.accent, r: 14 });
+  text(gg, x + 22, y + h * 0.66, o.label || "Do it yourself:", { size: o.size || 24, weight: 800, fill: "#fff" });
+  text(gg, x + (o.pad || 230), y + h * 0.66, LINK, { size: o.size || 24, weight: 700, mono: true, fill: "#fff" });
+  return gg;
+}
+// A bar of a chart: a label, a bar as long as the value, the value.
+function bar(g, x, y, label, v, max, w, color, o = {}) {
+  const gg = group(g, o);
+  text(gg, x, y + 26, label, { size: o.size || 24, weight: 700 });
+  rect(gg, x + (o.lw || 260), y, Math.max(6, w * v / max), 36, { fill: color, r: 6 });
+  text(gg, x + (o.lw || 260) + Math.max(6, w * v / max) + 14, y + 27, o.show || v.toLocaleString("en-US"), { size: o.size || 24, weight: 800, mono: true });
+  return gg;
+}
+// A file on the Desktop: an icon and its name.
+function fileCard(g, x, y, name, sub, color, o = {}) {
+  const gg = group(g, o);
+  rect(gg, x, y, 360, 96, { fill: "#fff", stroke: color, sw: 3, r: 14 });
+  rect(gg, x + 18, y + 20, 44, 56, { fill: color, r: 6 });
+  text(gg, x + 80, y + 44, name, { size: 24, weight: 800, mono: true });
+  text(gg, x + 80, y + 76, sub, { size: 19, fill: C.grey });
+  return gg;
+}
+
+VIDEO.scenes = [
+  // 1. Title: Lab 5, data cleaning; two new things. (5 lines)
+  (g, k, p) => {
+    rect(g, 60, 80, 1160, 200, { fill: C.paper, stroke: C.line, r: 26, o: show(k, 0, p) });
+    rect(g, 60, 80, 16, 200, { fill: C.accent, r: 8, o: show(k, 0, p) });
+    text(g, 120, 160, "Lab 5 · Clean the shop data in R", { size: 50, weight: 800, fill: C.accent, o: show(k, 0, p) });
+    text(g, 120, 228, "Big Data and Data Analysis", { size: 32, o: show(k, 0, p) });
+    note(g, 90, 320, "Data cleaning: before we trust a total", { size: 30, o: show(k, 1, p) });
+    pill(g, 90, 410, "New in Lab 5", { size: 26, fill: C.accent, ink: "#fff", o: show(k, 2, p) });
+    good(g, 90, 470, "1 · It stands alone: nothing from Lab 4", { size: 28, o: show(k, 3, p) });
+    good(g, 90, 550, "2 · You hand in real files: a mark out of 10", { size: 28, o: show(k, 4, p) });
+    linkBar(g, 60, 640, 1160, { o: show(k, 0, p), size: 22, pad: 215 });
+  },
+  // 2. Why clean: dirty rows make a wrong total. (5)
+  (g, k, p) => {
+    head(g, "Why clean the data?", { o: show(k, 0, p) });
+    note(g, 60, 150, "Real data is not always clean", { size: 30, o: show(k, 1, p) });
+    tbl(g, 60, 240, ["Invoice", "Quantity", "Price", "Customer.ID"],
+      [["489434", "12", "6.95", "13085"], ["489548", "25", "0.65", "NA"], ["C489459", "-3", "4.25", "17592"], ["491066", "-67", "0.00", "NA"]],
+      [200, 170, 150, 220], { size: 22, bad: k >= 2 ? [1, 2, 3] : [], o: show(k, 2, p) });
+    text(g, 860, 330, "no customer", { size: 24, weight: 800, fill: C.accent, o: show(k, 2, p) });
+    text(g, 860, 370, "a return", { size: 24, weight: 800, fill: C.accent, o: show(k, 2, p) });
+    text(g, 860, 410, "price 0, no customer", { size: 24, weight: 800, fill: C.accent, o: show(k, 2, p) });
+    note(g, 60, 470, "With these rows, the total of the sales is wrong", { size: 28, o: show(k, 3, p) });
+    good(g, 60, 560, "1 · Find the problems  →  2 · Keep the good rows", { size: 28, o: show(k, 4, p) });
+  },
+  // 3. Where to work. (4)
+  (g, k, p) => {
+    head(g, "Where do you work? As in Lab 4", { o: show(k, 0, p) });
+    card(g, 60, 150, 540, 200, "RStudio on the lab computer", ["installed? work there,", "with your worksheet"], { o: show(k, 1, p) });
+    image(g, SIM("r-lab.png"), 660, 140, 560, 330, { o: show(k, 2, p) });
+    text(g, 940, 500, "No RStudio? The R Lab, on the page of Lab 5", { size: 22, anchor: "middle", weight: 800, o: show(k, 2, p) });
+    good(g, 60, 560, "The same code, the same answers, real files to hand in", { size: 28, o: show(k, 3, p) });
+  },
+  // 4. Task 1: the project on the Desktop. (5)
+  (g, k, p) => {
+    head(g, "Task 1 · A project on the Desktop", { o: show(k, 0, p) });
+    image(g, IMG("r5-file-menu.png"), 60, 140, 360, 160, { o: show(k, 1, p) });
+    text(g, 240, 330, "File › New Project…", { size: 22, anchor: "middle", weight: 800, o: show(k, 1, p) });
+    image(g, IMG("r5-wizard-3.png"), 450, 140, 380, 270, { o: show(k, 2, p) });
+    text(g, 640, 440, "Directory name: lab5_20231234", { size: 22, anchor: "middle", weight: 800, mono: true, o: show(k, 2, p) });
+    image(g, IMG("r5-browse.png"), 860, 140, 380, 270, { o: show(k, 3, p) });
+    text(g, 1050, 440, "Browse… › Desktop › Select Folder", { size: 20, anchor: "middle", weight: 800, o: show(k, 3, p) });
+    good(g, 60, 500, "This folder is your hand-in: your ID in its name, on the Desktop", { size: 26, o: show(k, 4, p) });
+  },
+  // 5. Line 1: a comment with the name and ID; read the file. (5)
+  (g, k, p) => {
+    head(g, "A script: line 1 is your name and ID", { o: show(k, 0, p) });
+    code(g, 60, 150, ["# Lab 5 · Name: Ahmad Ali · ID: 20231234", 'download.file("https://…/online_retail_2010.csv", …)', 'sales <- read.csv("online_retail_2010.csv")', "nrow(sales)"],
+      { size: 24, w: 1000, hl: k === 1 || k === 2 ? [0] : k === 3 ? [1, 2] : k === 4 ? [3] : [], o: show(k, 0, p) });
+    note(g, 60, 370, "#  = a comment: R skips it · your teacher reads it", { size: 28, o: show(k, 2, p) });
+    note(g, 60, 460, "download.file, then read.csv: as in Lab 4", { size: 28, o: show(k, 3, p) });
+    good(g, 60, 550, "nrow(sales)  →  [1] 21019", { size: 30, mono: true, o: show(k, 4, p) });
+  },
+  // 6. Task 2: NA, $, is.na, sum. (6)
+  (g, k, p) => {
+    head(g, "Task 2 · Rows with no customer", { o: show(k, 0, p) });
+    pill(g, 60, 150, "NA", { size: 40, mono: true, fill: C.accent, ink: "#fff", o: show(k, 2, p) });
+    text(g, 180, 190, "= not available: a missing value", { size: 30, o: show(k, 2, p) });
+    code(g, 60, 250, ["sum(is.na(sales$Customer.ID))"], { size: 34, w: 820, hl: [0], o: show(k, 3, p) });
+    note(g, 60, 360, "sales $ Customer.ID  =  the column Customer.ID of the table sales", { size: 26, o: show(k, 4, p) });
+    note(g, 60, 450, "is.na: TRUE for each row with no customer · sum: counts the TRUE", { size: 26, o: show(k, 5, p) });
+    good(g, 60, 550, "[1] 4350", { size: 34, mono: true, o: show(k, 5, p) });
+  },
+  // 7. Returns and price 0; == compares. (5)
+  (g, k, p) => {
+    head(g, "Two more problems", { o: show(k, 0, p) });
+    code(g, 60, 150, ["sum(sales$Quantity < 0)"], { size: 32, w: 700, hl: k === 1 ? [0] : [], o: show(k, 1, p) });
+    good(g, 800, 150, "[1] 514  returns", { size: 28, mono: true, o: show(k, 1, p) });
+    code(g, 60, 280, ["sum(sales$Price == 0)"], { size: 32, w: 700, hl: k >= 2 && k <= 3 ? [0] : [], o: show(k, 2, p) });
+    good(g, 800, 280, "[1] 154  free items", { size: 28, mono: true, o: show(k, 3, p) });
+    note(g, 60, 410, "==  two equal signs: compare", { size: 30, mono: true, o: show(k, 4, p) });
+    note(g, 60, 500, "<-  the arrow: keep", { size: 30, mono: true, o: show(k, 4, p) });
+    image(g, IMG("r5-problems.png"), 760, 380, 460, 320, { o: show(k, 4, p) });
+  },
+  // 8. Task 3: subset with ! and &. (6)
+  (g, k, p) => {
+    head(g, "Task 3 · Keep the good rows", { o: show(k, 0, p) });
+    code(g, 60, 150, ["clean <- subset(sales, !is.na(Customer.ID) & Quantity > 0 & Price > 0)"], { size: 24, w: 1160, hl: [0], o: show(k, 1, p) });
+    const items = [["!is.na(Customer.ID)", "!  = not: it has a customer", 2], ["Quantity > 0", "not a return", 3], ["Price > 0", "not free", 3]];
+    items.forEach(([c, m, i], j) => { const gg = group(g, { o: show(k, i, p) });
+      pill(gg, 60, 250 + j * 80, c, { size: 24, mono: true, fill: C.soft }); text(gg, 420, 286 + j * 80, m, { size: 26 }); });
+    note(g, 60, 500, "&  = and: the row stays only when all three are TRUE", { size: 28, o: show(k, 4, p) });
+    good(g, 60, 590, "nrow(clean)  →  [1] 16251", { size: 30, mono: true, o: show(k, 5, p) });
+  },
+  // 9. A new column: Revenue. (5)
+  (g, k, p) => {
+    head(g, "A new column: Revenue", { o: show(k, 0, p) });
+    code(g, 60, 150, ["clean$Revenue <- clean$Quantity * clean$Price", "sum(clean$Revenue)"], { size: 28, w: 900, hl: k === 1 || k === 2 ? [0] : k >= 3 ? [1] : [], o: show(k, 1, p) });
+    tbl(g, 60, 300, ["Quantity", "Price", "Revenue"], [["12", "6.95", "83.4"], ["12", "2.10", "25.2"], ["6", "2.95", "17.7"]], [170, 150, 170], { size: 24, mark: 2, o: show(k, 2, p) });
+    text(g, 640, 360, "Quantity × Price, for each row", { size: 26, weight: 700, o: show(k, 2, p) });
+    good(g, 640, 410, "[1] 362394.2  ≈ £362,394", { size: 30, mono: true, o: show(k, 3, p) });
+    note(g, 640, 510, "The money of the clean sales", { size: 28, o: show(k, 4, p) });
+  },
+  // 10. write.csv and save the script. (5)
+  (g, k, p) => {
+    head(g, "Save a real file: write.csv", { o: show(k, 0, p) });
+    code(g, 60, 150, ['write.csv(clean, "clean_sales.csv", row.names = FALSE)'], { size: 28, w: 1000, hl: [0], o: show(k, 1, p) });
+    note(g, 60, 260, "row.names = FALSE: no column of row numbers", { size: 26, o: show(k, 2, p) });
+    image(g, IMG("r5-write.png"), 60, 340, 480, 330, { o: show(k, 3, p) });
+    text(g, 300, 700, "clean_sales.csv in Files: Excel opens it", { size: 22, anchor: "middle", weight: 800, o: show(k, 3, p) });
+    image(g, IMG("r5-saved.png"), 640, 340, 480, 330, { o: show(k, 4, p) });
+    text(g, 880, 700, "File › Save: lab5.R", { size: 22, anchor: "middle", weight: 800, o: show(k, 4, p) });
+  },
+  // 11. Hand in: RStudio folder, or the R Lab's Hand in box. (6)
+  (g, k, p) => {
+    head(g, "Hand in", { o: show(k, 0, p) });
+    pill(g, 60, 140, "In RStudio", { size: 26, fill: C.accent, ink: "#fff", o: show(k, 1, p) });
+    rect(g, 60, 200, 520, 280, { fill: "#FFF9DB", stroke: "#F59F00", sw: 3, r: 16, o: show(k, 1, p) });
+    text(g, 90, 245, "📁 Desktop › lab5_20231234", { size: 24, weight: 800, o: show(k, 1, p) });
+    fileCard(g, 90, 262, "lab5.R", "the script", BLUE, { o: show(k, 2, p) });
+    fileCard(g, 90, 368, "clean_sales.csv", "16,251 rows", GREEN, { o: show(k, 2, p) });
+    pill(g, 660, 140, "On the R Lab", { size: 26, fill: C.accent, ink: "#fff", o: show(k, 3, p) });
+    rect(g, 660, 200, 560, 330, { fill: "#EBFBEE", stroke: GREEN, sw: 3, r: 16, o: show(k, 3, p) });
+    text(g, 690, 245, "Hand in", { size: 28, weight: 800, fill: GREEN, o: show(k, 3, p) });
+    const f = group(g, { o: show(k, 4, p) });
+    rect(f, 690, 270, 500, 46, { fill: "#fff", stroke: "#CED4DA", r: 8 }); text(f, 705, 302, "Name: Ahmad Ali   ID: 20231234", { size: 22 });
+    pill(f, 690, 335, "Save the Excel report", { size: 22, fill: GREEN, ink: "#fff" }); pill(f, 690, 400, "Save the R script", { size: 22, fill: GREEN, ink: "#fff" });
+    good(g, 690, 465, "Chrome: Desktop › Save", { size: 24, o: show(k, 5, p) });
+    note(g, 60, 590, "Two files on the Desktop: your teacher marks them", { size: 26, o: show(k, 5, p) });
+  },
+  // 12. The Excel report: info, marks, two charts, script, Console, clean data. (4)
+  (g, k, p) => {
+    head(g, "lab5_20231234.xlsx: all your work", { o: show(k, 0, p) });
+    const tabs = ["Report", "Marks", "Script", "Console", "Clean data"];
+    tabs.forEach((t, i) => pill(g, 60 + i * 200, 140, t, { size: 22, fill: i === 0 ? GREEN : C.soft, ink: i === 0 ? "#fff" : C.ink, o: show(k, i < 2 ? 0 : 3, p) }));
+    const c1 = group(g, { o: show(k, 1, p) });
+    rect(c1, 60, 210, 560, 330, { fill: "#fff", stroke: C.line, r: 14 }); text(c1, 80, 250, "Rows: before and after cleaning", { size: 22, weight: 800 });
+    [["All rows", 21019, BLUE], ["No customer", 4350, ORANGE], ["Returns", 514, ORANGE], ["Price 0", 154, ORANGE], ["Clean", 16251, GREEN]].forEach(([l, v, c], i) =>
+      bar(c1, 80, 275 + i * 50, l, v, 21019, 240, c, { size: 20, lw: 150 }));
+    const c2 = group(g, { o: show(k, 2, p) });
+    rect(c2, 660, 210, 560, 330, { fill: "#fff", stroke: C.line, r: 14 }); text(c2, 680, 250, "Revenue: the top countries (£)", { size: 22, weight: 800 });
+    [["UK", 305192], ["EIRE", 16022], ["Netherlands", 10721], ["Germany", 8691], ["France", 4939]].forEach(([l, v], i) =>
+      bar(c2, 680, 275 + i * 50, l, v, 305192, 200, BLUE, { size: 20, lw: 150 }));
+    note(g, 60, 580, "+ the script, the Console and the clean table", { size: 26, o: show(k, 3, p) });
+  },
+  // 13. The marks; common mistakes. (5)
+  (g, k, p) => {
+    head(g, "Your mark: 10", { o: show(k, 0, p) });
+    tbl(g, 60, 150, ["Task", "Marks"], [["1 · project and read", "2"], ["2 · the three problems", "3"], ["3 · clean, Revenue, save", "5"]], [420, 140], { size: 24, mark: 1, o: show(k, 1, p) });
+    note(g, 700, 170, "No file, no marks", { size: 34, o: show(k, 2, p) });
+    note(g, 60, 360, "Price  ≠  price : capital and small letters", { size: 28, mono: true, o: show(k, 3, p) });
+    note(g, 60, 450, "sum(is.na(Customer.ID))  →  Error: object 'Customer.ID' not found", { size: 22, mono: true, w: 1160, o: show(k, 4, p) });
+    good(g, 60, 540, "Outside subset: sales$Customer.ID", { size: 28, mono: true, o: show(k, 4, p) });
+  },
+  // 14. In the lab. (4)
+  (g, k, p) => {
+    head(g, "In the lab, together with your teacher", { o: show(k, 0, p) });
+    ["Find", "Clean", "Hand in"].forEach((t, i) => pill(g, 60 + i * 260, 150, (i + 1) + " · " + t, { size: 26, fill: C.soft, o: show(k, 0, p) }));
+    card(g, 60, 230, 360, 160, "Task 1", ["lab5_ID on the Desktop,", "read sales: 21019"], { o: show(k, 1, p) });
+    card(g, 460, 230, 360, 160, "Task 2", ["the problems:", "4350 · 514 · 154"], { o: show(k, 1, p) });
+    card(g, 860, 230, 360, 160, "Task 3", ["clean: 16251 rows,", "Revenue, the files"], { o: show(k, 1, p), fill: GREEN });
+    note(g, 60, 420, "Show me: the picture of each step, under the R Lab", { size: 26, o: show(k, 1, p) });
+    note(g, 60, 510, "Finished early? Revenue >= 1000: 16 rows", { size: 26, o: show(k, 2, p) });
+    linkBar(g, 60, 620, 1160, { o: show(k, 3, p), size: 20, pad: 245, label: "Before the lab, try it:" });
+  },
+];
+</script>
+</body>
+</html>

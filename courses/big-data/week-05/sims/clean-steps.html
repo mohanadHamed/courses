@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Code Steps: clean, a new column, write.csv</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    .cs-wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+    .cs-wrap > div { min-width: 0; }
+    .cs-wrap > div:last-child { overflow-x: auto; }
+    @media (max-width: 700px) { .cs-wrap { grid-template-columns: 1fr; } }
+    .cs-code { background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 6px 0; font-size: 0.86rem; overflow-x: auto; }
+    .cs-line { display: flex; gap: 10px; padding: 3px 10px; cursor: pointer; white-space: pre; }
+    .cs-line:hover { background: #eef2f6; }
+    .cs-line.on { background: #ffe8cc; box-shadow: inset 4px 0 0 #d9480f; font-weight: 700; }
+    .cs-n { color: #9aa0a6; min-width: 1.2em; text-align: right; }
+    .cs-line code { font-family: Consolas, Menlo, monospace; background: none; color: #3c4043; padding: 0; }
+    .cs-title { font-weight: 800; color: var(--sim-accent); margin: 10px 0 4px; font-size: 1.02rem; }
+    .cs-text { font-size: 0.95rem; line-height: 1.5; }
+    .cs-text code { background: #fff3e6; color: #a3360b; padding: 0 4px; border-radius: 4px; }
+    .cs-table { border-collapse: collapse; font-size: 0.84rem; margin-top: 4px; }
+    .cs-table th, .cs-table td { border: 1px solid #dee2e6; padding: 3px 9px; text-align: left; white-space: nowrap; }
+    .cs-table th { background: #f1f3f5; }
+    .cs-table .mk { outline: 2px solid #d9480f; outline-offset: -2px; font-weight: 700; }
+    .cs-rows { font-size: 0.8rem; color: #666; margin-top: 3px; }
+    .cs-nav { display: flex; gap: 8px; margin: 10px 0 0; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Code Steps: clean, a new column, write.csv</h1>
+  <p class="hint">The code of Task 3, on the same <b>6 rows</b>. A row stays only when all three conditions are TRUE; then a new column, then a real file.</p>
+  <div class="cs-wrap">
+    <div>
+      <div class="cs-code" id="code"></div>
+      <div class="cs-title" id="title"></div>
+      <div class="cs-text" id="text"></div>
+      <div class="cs-nav"><button id="back" type="button" class="ghost">◀ Back</button><button id="next" type="button">Next step ▶</button></div>
+    </div>
+    <div>
+      <b>What R has after this step</b>
+      <table class="cs-table" id="table"></table>
+      <div class="cs-rows" id="rows"></div>
+    </div>
+  </div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script>
+(() => {
+  // 6 real rows of online_retail_2010.csv (the row names are the numbers of the rows in the file).
+  const H = ["", "Invoice", "Description", "Quantity", "Price", "Customer.ID"];
+  const R = [["1", "489434", "CHRISTMAS GLASS BALL", "12", "6.95", "13085"], ["2", "489436", "METAL SIGN", "12", "2.10", "13078"],
+    ["44", "489548", "RED SPOTTY PAPER CUPS", "25", "0.65", "NA"], ["9", "C489459", "BLUE SWEETHEART BRACELET", "-3", "4.25", "17592"],
+    ["840", "491066", "", "-67", "0.00", "NA"], ["5", "489442", "FELTCRAFT DOLL ROSIE", "6", "2.95", "13635"]];
+  const add = (f) => R.map((r) => r.concat([f(r) ? "TRUE" : "FALSE"]));
+  const ok = (r) => r[5] !== "NA" && Number(r[3]) > 0 && Number(r[4]) > 0;
+  const C = R.filter(ok);
+  const rev = (r) => (Number(r[3]) * Number(r[4])).toFixed(2).replace(/0$/, "");
+  const C2 = C.map((r) => r.concat([rev(r)]));
+  const TF = (b) => (b ? "TRUE" : "FALSE");
+  window.CODE_STEPS = {
+    lines: ["clean <- subset(sales, !is.na(Customer.ID) & Quantity > 0 & Price > 0)", "nrow(clean)", "clean$Revenue <- clean$Quantity * clean$Price", "sum(clean$Revenue)", "write.csv(clean, \"clean_sales.csv\", row.names = FALSE)"],
+    steps: [
+      { lines: [0], title: "!is.na(Customer.ID): has a customer",
+        text: "<b>!</b> means NOT: it turns TRUE into FALSE. <code>!is.na(Customer.ID)</code> is TRUE when the row <b>has</b> a customer number.",
+        head: H.concat(["!is.na"]), rows: R.map((r) => r.concat([TF(r[5] !== "NA")])), mark: 6 },
+      { lines: [0], title: "Quantity > 0 and Price > 0",
+        text: "Two more questions: a real sale has a quantity above 0 (not a return) and a price above 0 (not a free item).",
+        head: H.concat(["!is.na", "Q > 0", "P > 0"]), rows: R.map((r) => r.concat([TF(r[5] !== "NA"), TF(Number(r[3]) > 0), TF(Number(r[4]) > 0)])) },
+      { lines: [0], title: "&: all three must be TRUE",
+        text: "<b>&amp;</b> means AND: the row is TRUE only when all three answers are TRUE. Rows 44 (no customer), 9 (a return) and 840 (all three problems) are FALSE.",
+        head: H.concat(["all three (&)"]), rows: R.map((r) => r.concat([TF(ok(r))])), mark: 6, groups: R.map((r) => (ok(r) ? 1 : 3)) },
+      { lines: [0, 1], title: "subset, the arrow, nrow: the clean table",
+        text: "<code>subset</code> keeps the TRUE rows; the arrow keeps them as <b>clean</b>; <code>nrow(clean)</code> counts them: 3 here, <code>[1] 16251</code> in the lab. The table <b>sales</b> does not change.",
+        head: H, rows: C },
+      { lines: [2], title: "clean$Revenue <-: a new column",
+        text: "On the left, a column that does not exist yet: <code>clean$Revenue</code>. On the right, <code>Quantity * Price</code> for each row (<b>*</b> = times). The arrow puts the answers in the new column.",
+        head: H.concat(["Revenue"]), rows: C2, mark: 6 },
+      { lines: [3], title: "sum(clean$Revenue): the money",
+        text: "The sum of the new column: the money of the clean sales, £126.30 here. In the lab: <code>[1] 362394.2</code>, about £362,394.",
+        head: ["The Console"], rows: [["> sum(clean$Revenue)"], ["[1] 126.3"]] },
+      { lines: [4], title: "write.csv: a real file",
+        text: "<code>write.csv</code> saves the table <b>clean</b> as a CSV file in the project folder: the table, then the file name in quotes. <code>row.names = FALSE</code>: no extra column of row numbers. Excel opens the file.",
+        head: ["clean_sales.csv (in Files)"], rows: [["\"Invoice\",\"Description\",\"Quantity\",\"Price\",\"Customer.ID\",\"Revenue\""]].concat(C2.map((r) => ['"' + r[1] + '","' + r[2] + '",' + r[3] + "," + Number(r[4]) + "," + r[5] + "," + r[6]])) },
+    ],
+    done: "All the lines are explained: & keeps a row only when every condition is TRUE, $ makes a new column, and write.csv saves the clean table in a real file. In the lab: 16251 rows, £362,394.20.",
+  };
+})();
+</script>
+<script src="../../../../shared/sims/code-steps.js"></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 #!/bin/sh
-# The screens of the Big Data worksheets (Labs 2-4): each one is a
+# The screens of the Big Data worksheets (Labs 2-5): each one is a
 # simulator of the page itself (<sim>.html?shot=<name>), with its orange
 # numbers, taken with headless Chrome. Labs 2-3 are done on these
 # simulators (no Google account), so their pictures match them exactly.
@@ -26,6 +26,10 @@ r4-file-menu:week-04/r-lab:file-menu:430 r4-wizard-1:week-04/r-lab:wizard-1:700 
 r4-wizard-3:week-04/r-lab:wizard-3:700 r4-new-script:week-04/r-lab:new-script:430 r4-panes:week-04/r-lab:panes:700
 r4-download:week-04/r-lab:download:700 r4-read:week-04/r-lab:read:700 r4-look:week-04/r-lab:look:700
 r4-subset:week-04/r-lab:subset:700 r4-save:week-04/r-lab:save:700 r4-saved:week-04/r-lab:saved:700 r4-view:week-04/r-lab:view:700
+r5-file-menu:week-05/r-lab:file-menu:430 r5-wizard-1:week-05/r-lab:wizard-1:700 r5-wizard-2:week-05/r-lab:wizard-2:700
+r5-wizard-3:week-05/r-lab:wizard-3:700 r5-browse:week-05/r-lab:browse:700 r5-create:week-05/r-lab:create:700 r5-project:week-05/r-lab:project:700
+r5-new-script:week-05/r-lab:new-script:430 r5-idline:week-05/r-lab:idline:700 r5-read:week-05/r-lab:read:700 r5-problems:week-05/r-lab:problems:700
+r5-clean:week-05/r-lab:clean:700 r5-revenue:week-05/r-lab:revenue:700 r5-write:week-05/r-lab:write:700 r5-save:week-05/r-lab:save:700 r5-saved:week-05/r-lab:saved:700
 "
 PROFILE=$(mktemp -d)
 for s in $SHOTS; do

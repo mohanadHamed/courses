@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Lab 5 in three clicks: find, clean, hand in</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    /* The big picture of Lab 2, for the teacher on the smart screen: big
+       words, one click for each idea, the data and the questions ready. */
+    .bp-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 6px 0 12px; }
+    .sim button.bp-step { box-shadow: none; transform: none; } .sim button.bp-step:hover { background: #fff8f8; }
+    .sim button.bp-step { border: 2px solid #f1d3d3; border-radius: 14px; padding: 10px 12px; background: #fff; text-align: left; cursor: pointer; font: inherit; color: #2b1e1e; }
+    .bp-step b { display: block; font-size: 1.15rem; color: #c92a2a; }
+    .bp-step span { font-size: 0.88rem; color: #6f6262; }
+    .sim button.bp-step.on { border-color: #c92a2a; background: #fff0f0; box-shadow: 0 0 0 3px #ffa8a8; }
+    .bp-step.done b::after { content: " ✓"; color: #2f9e44; }
+    .sim button.bp-step:disabled { opacity: 0.45; cursor: default; }
+    @media (max-width: 640px) { .bp-flow { grid-template-columns: 1fr; } }
+    .bp-stage { border: 1px solid #dee2e6; border-radius: 12px; padding: 14px; background: #fffafa; min-height: 300px; }
+    .bp-say { font-size: 1.15rem; font-weight: 700; margin: 0 0 10px; }
+    .bp-say small { display: block; font-weight: 500; color: #6f6262; font-size: 0.92rem; margin-top: 3px; }
+    .bp-file { font-family: Consolas, Menlo, monospace; font-size: 0.86rem; background: #fff; border: 1px solid #ced4da; border-radius: 8px; padding: 8px 10px; overflow-x: auto; white-space: pre; line-height: 1.6; }
+    .bp-file .h { color: #c92a2a; font-weight: 800; }
+    .bp-file .c { color: #d9480f; font-weight: 800; }
+    .bp-scroll { overflow-x: auto; }
+    table.bp-t { border-collapse: collapse; font-size: 0.86rem; background: #fff; }
+    table.bp-t th, table.bp-t td { border: 1px solid #dee2e6; padding: 4px 8px; text-align: left; white-space: nowrap; }
+    table.bp-t th { background: #f1f3f5; }
+    table.bp-t th small { display: block; color: #1971c2; font-family: Consolas, Menlo, monospace; font-weight: 700; }
+    table.bp-t td.nul { color: #adb5bd; font-style: italic; }
+    .bp-count { font-size: 1.6rem; font-weight: 800; color: #2f9e44; margin: 8px 0 0; }
+    .bp-qs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .bp-qs button.on { background: #c92a2a; color: #fff; }
+    .bp-sql { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; align-items: baseline; background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 8px 12px; margin-bottom: 10px; }
+    .bp-sql code { font-family: Consolas, Menlo, monospace; font-size: 0.95rem; font-weight: 700; color: #3c4043; background: none; padding: 0; white-space: pre; }
+    .bp-sql span { color: #6f6262; font-size: 0.92rem; }
+    .bp-wait { color: #6f6262; font-style: italic; }
+      .bp-bars { display: grid; gap: 8px; margin: 10px 0; max-width: 640px; }
+    .bp-bar { display: grid; grid-template-columns: 220px 1fr 70px; align-items: center; gap: 10px; font-size: 0.95rem; }
+    .bp-bar i { display: block; height: 22px; border-radius: 6px; background: #e8590c; transition: width .8s; }
+    .bp-bar i.ok { background: #2f9e44; } .bp-bar i.all { background: #1971c2; }
+    .bp-bar b { text-align: right; font-variant-numeric: tabular-nums; }
+    .bp-files { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
+    .bp-files div { border: 2px solid #2f9e44; border-radius: 10px; padding: 8px 12px; background: #fff; font-weight: 700; }
+    .bp-files small { display: block; font-weight: 500; color: #6f6262; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Lab 5 in three clicks: find, clean, hand in</h1>
+  <p class="hint">The whole lab in one picture, in <b>R</b>. Click the three steps in order. The data is the file of the online shop of Labs 2–4 (1 row in every 25), read again from the Internet: nothing from Lab 4 is needed.</p>
+  <div class="bp-flow">
+    <button class="bp-step" data-s="0" type="button"><b>1 · Find</b><span>The problems of the data</span></button>
+    <button class="bp-step" data-s="1" type="button" disabled><b>2 · Clean</b><span>Keep the good rows; add Revenue</span></button>
+    <button class="bp-step" data-s="2" type="button" disabled><b>3 · Hand in</b><span>Real files for the teacher</span></button>
+  </div>
+  <div class="bp-stage" id="stage"><p class="bp-say">Click <b>1 · Find</b>.<small>Every click shows one idea of today's lab.</small></p></div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <div class="row"><button id="reset" type="button" class="ghost">Start again</button></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script src="../../week-04/sims/r-engine.js"></script>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const num = (n) => Number(n).toLocaleString("en-US");
+  const FILE = "online_retail_2010.csv";
+  const URL0 = "https://mohanadhamed.github.io/courses/courses/big-data/week-04/files/" + FILE;
+  let R, st;
+  const reset = () => { st = { s: -1, seen: new Set() }; };
+  const MISSIONS = [["<b>Find</b>: three problems of the data", () => st.seen.has(0)], ["<b>Clean</b>: the clean table and its revenue", () => st.seen.has(1)],
+    ["<b>Hand in</b>: the files for the teacher", () => st.seen.has(2)]];
+  function steps() {
+    const ol = $("#jobs"); ol.innerHTML = ""; let k = 0;
+    MISSIONS.forEach(([t, ok]) => { const li = document.createElement("li"); li.innerHTML = t; if (ok()) { li.className = "ok"; k++; } ol.appendChild(li); });
+    $("#progress").textContent = k + " of " + MISSIONS.length + " done";
+    document.querySelectorAll(".bp-step").forEach((b, i) => {
+      b.classList.toggle("on", i === st.s); b.classList.toggle("done", st.seen.has(i));
+      b.disabled = i > 0 && !st.seen.has(i - 1);
+    });
+    if (MISSIONS.every(([, ok]) => ok())) { $("#msg").className = "message good"; $("#msg").innerHTML = "<b>That is the whole lab: find, clean, hand in.</b> Now we do the same steps, one by one, in RStudio or on the R Lab."; }
+  }
+  const code = (lines) => '<div class="bp-sql">' + lines.map(([c, m]) => "<code>" + esc(c) + "</code><span>" + esc(m) + "</span>").join("") + "</div>";
+  const one = (c) => R.run(c).lines.map((l) => l.t).join(" ").replace("[1] ", "");
+  function bars(list, max) {
+    return '<div class="bp-bars">' + list.map(([t, v, cls]) => '<div class="bp-bar"><span>' + esc(t) + '</span><i class="' + cls + '" style="width:0" data-w="' + Math.max(1, Math.round(100 * v / max)) + '%"></i><b>' + num(v) + "</b></div>").join("") + "</div>";
+  }
+  function grow() { setTimeout(() => document.querySelectorAll(".bp-bar i").forEach((i) => { i.style.width = i.dataset.w; }), 60); }
+  function show(s) {
+    st.s = s; st.seen.add(s);
+    const stage = $("#stage");
+    if (s === 0) {
+      const na = Number(one("sum(is.na(sales$Customer.ID))")), ret = Number(one("sum(sales$Quantity < 0)")), free = Number(one("sum(sales$Price == 0)"));
+      stage.innerHTML = '<p class="bp-say">Real data is <b>dirty</b>: before we trust a total, we look for the problems.' +
+        "<small>Each line asks every row a yes/no question; sum() counts the yes answers.</small></p>" +
+        code([["sum(is.na(sales$Customer.ID))", "rows with no customer (NA = not available)"], ["sum(sales$Quantity < 0)", "returns: items sent back"], ["sum(sales$Price == 0)", "free items: a price of 0"]]) +
+        bars([["All the rows", 21019, "all"], ["No customer (NA)", na, ""], ["Returns", ret, ""], ["Price 0", free, ""]], 21019);
+      grow();
+      say("<b>Find:</b> 4,350 + 514 + 154 rows are not clean sales. Next: <b>2 · Clean</b>.");
+    }
+    if (s === 1) {
+      R.run("clean <- subset(sales, !is.na(Customer.ID) & Quantity > 0 & Price > 0)"); R.run("clean$Revenue <- clean$Quantity * clean$Price");
+      const c = R.get("clean"), rev = one("sum(clean$Revenue)");
+      stage.innerHTML = '<p class="bp-say">Keep only the good rows, then add a column: <b>Revenue = Quantity × Price</b>.' +
+        "<small>! = not · &amp; = and: a row stays when all three are TRUE.</small></p>" +
+        code([["clean <- subset(sales, !is.na(Customer.ID) & Quantity > 0 & Price > 0)", "keep the good rows as clean"], ["clean$Revenue <- clean$Quantity * clean$Price", "a new column, for every row"], ["sum(clean$Revenue)", "the money of the clean sales"]]) +
+        bars([["All the rows", 21019, "all"], ["Clean rows", c.nrow, "ok"]], 21019) +
+        '<div class="bp-count">sum(clean$Revenue): £' + Number(rev).toLocaleString("en-US", { minimumFractionDigits: 2 }) + "</div>";
+      grow();
+      say("<b>Clean:</b> 16,251 rows we can trust, and the money they bring. Next: <b>3 · Hand in</b>.");
+    }
+    if (s === 2) {
+      stage.innerHTML = '<p class="bp-say">Save the work in <b>real files</b>: your teacher marks the files.' +
+        "<small>In RStudio: the project folder on the Desktop. On the R Lab: the Hand in box saves the files on the computer.</small></p>" +
+        code([["write.csv(clean, \"clean_sales.csv\", row.names = FALSE)", "save the clean table as a CSV file"], ["File › Save: lab5", "save the script: lab5.R"]]) +
+        '<div class="bp-files"><div>📁 lab5_20231234<small>on the Desktop: the student ID in the name</small></div><div>📄 lab5.R<small>the script: name and ID in line 1</small></div>' +
+        '<div>📊 clean_sales.csv<small>16,251 rows, with Revenue</small></div><div>📗 lab5_20231234.xlsx<small>R Lab only: report, marks, 2 charts</small></div></div>' +
+        '<div class="bp-count">10 marks: the files show every step.</div>';
+      say("<b>Hand in:</b> no file, no marks. The file shows each step, so the mark is fair.");
+    }
+    steps();
+  }
+  function say(t) { const m = $("#msg"); m.className = "message"; m.innerHTML = t; }
+  document.querySelector(".bp-flow").addEventListener("click", (e) => { const b = e.target.closest(".bp-step"); if (b && !b.disabled && R) show(Number(b.dataset.s)); });
+  $("#reset").addEventListener("click", () => { reset(); $("#stage").innerHTML = '<p class="bp-say">Click <b>1 · Find</b>.</p>'; say("Start: click <b>1 · Find</b>."); steps(); });
+  reset(); steps(); say("Opening the data…");
+  (async () => {
+    const csv = await (await fetch("../../week-04/files/" + FILE)).text();
+    R = window.RLab.create({ csv, fileName: FILE, url: URL0, home: "~", lab: 5 });
+    R.run('download.file("' + URL0 + '", "' + FILE + '")'); R.run('sales <- read.csv("' + FILE + '")');
+    say("Start: click <b>1 · Find</b>.");
+    if (/demo/.test(location.search)) { show(0); setTimeout(() => show(1), 900); }
+  })().catch((e) => say("The simulator could not start: " + esc(e.message) + ". Reload the page."));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quick Quiz · Excel</title>
+<style>
+:root { --a: #d9480f; --ink: #22262a; --soft: #5b6570; --line: #d5dade; --x: #1d7044; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font: 18px/1.5 "Segoe UI", system-ui, -apple-system, "Noto Sans", Tahoma, Arial, sans-serif; color: var(--ink); background: #f6f4f2; min-height: 100vh; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid #1c6dd0; outline-offset: 2px; }
+[hidden] { display: none !important; }
+.wrap { max-width: 900px; margin: 0 auto; padding: 16px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px 28px; }
+h1 { font-size: 30px; margin: 0 0 4px; color: #7a2706; }
+.ar { direction: rtl; text-align: right; color: var(--soft); font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif; }
+label { display: block; font-weight: 600; margin: 18px 0 6px; }
+input { width: 100%; max-width: 420px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 8px; font-size: 20px; }
+.main { background: var(--a); color: #fff; border: 0; border-radius: 9px; padding: 11px 26px; font-weight: 700; }
+.main:disabled { opacity: .5; cursor: default; }
+.ghost { background: #fff; border: 2px solid var(--line); border-radius: 9px; padding: 9px 22px; font-weight: 600; }
+.err { color: #b3261e; font-weight: 600; min-height: 1.6em; margin: 10px 0 0; }
+.small { font-size: 15px; color: var(--soft); }
+#bar { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid var(--line); }
+#bar .wrap { display: flex; align-items: center; gap: 16px; padding-top: 10px; padding-bottom: 10px; }
+#who { flex: 1; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#clock { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; }
+#clock.low { color: #b3261e; }
+#dots { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+#dots button { width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--line); background: #fff; font-weight: 600; padding: 0; }
+#dots .has { background: #ffe8db; border-color: #f0b393; }
+#dots .now { border-color: var(--a); box-shadow: 0 0 0 2px var(--a); }
+.q { font-size: 23px; line-height: 1.4; margin: 0; font-weight: 600; }
+.q + .ar { margin: 4px 0 18px; font-size: 18px; }
+.opts { display: grid; gap: 10px; }
+.opt { text-align: left; background: #fff; border: 2px solid var(--line); border-radius: 10px; padding: 12px 16px; font-size: 20px; }
+.opt.on, .pic.on { border-color: var(--a); background: #fff3ec; }
+code { font-family: Consolas, "Courier New", monospace; }
+.pics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.pic { background: #fff; border: 2px solid var(--line); border-radius: 10px; padding: 12px; }
+.pic svg { width: 100%; height: 130px; display: block; }
+.foot { display: flex; justify-content: space-between; margin-top: 20px; }
+/* Excel */
+.xl { border: 1px solid #b9c2c9; border-radius: 8px; overflow: hidden; }
+.tabs { display: flex; background: var(--x); padding: 6px 8px 0; gap: 4px; }
+.tabs button { background: none; border: 0; color: #fff; padding: 6px 18px; border-radius: 6px 6px 0 0; }
+.tabs .on { background: #f3f5f4; color: var(--x); font-weight: 700; }
+.rib { display: flex; flex-wrap: wrap; gap: 8px; background: #f3f5f4; padding: 10px; min-height: 112px; }
+.rib button { background: #fff; border: 2px solid transparent; border-radius: 7px; min-width: 92px; padding: 8px 10px; font-size: 15px; line-height: 1.25; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.rib button:hover { border-color: #a9cdb9; }
+.rib button.on { border-color: var(--a); background: #fff3ec; }
+.rib i { font-style: normal; font-size: 24px; font-weight: 700; color: var(--x); height: 36px; display: grid; place-items: center; }
+.pickline { margin: 12px 0 0; min-height: 1.5em; }
+.sheet { border-collapse: collapse; background: #fff; user-select: none; -webkit-user-select: none; touch-action: none; }
+.sheet th { background: #eef0f2; color: #55606b; font-weight: 600; border: 1px solid #c8ccd0; padding: 5px 14px; }
+.sheet td { border: 1px solid #c8ccd0; padding: 5px 16px; min-width: 110px; }
+.sheet.pick td { cursor: cell; }
+.sheet .in { background: #dcefe4; box-shadow: inset 0 0 0 1px var(--x); }
+.still { margin-bottom: 16px; }
+.pv { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+.pv .box { border: 2px dashed #a9b3ba; border-radius: 10px; padding: 10px; min-height: 120px; background: #fff; text-align: left; }
+.pv .box b { display: block; margin-bottom: 8px; }
+.pv .box.to { cursor: pointer; border-color: var(--x); background: #f2f9f5; }
+.chip { display: inline-block; background: #e3efe8; border: 2px solid #a9cdb9; border-radius: 8px; padding: 6px 14px; margin: 0 6px 6px 0; font-weight: 600; }
+.chip.on { border-color: var(--a); background: #fff3ec; }
+/* result */
+#res { text-align: center; }
+#mark { font-size: 120px; line-height: 1.1; font-weight: 800; color: var(--a); margin: 6px 0; }
+#rname { font-size: 34px; font-weight: 700; }
+#facts { font-size: 20px; margin: 10px 0; }
+dialog { border: 0; border-radius: 14px; padding: 24px 28px; max-width: 460px; }
+dialog::backdrop { background: rgba(0,0,0,.45); }
+@media (max-width: 640px) { .card { padding: 18px 16px; } .pv, .pics { grid-template-columns: 1fr; } .tabs button { padding: 6px 10px; } .sheet td { min-width: 0; } #mark { font-size: 84px; } .sheet { font-size: 15px; } .sheet :is(th, td) { padding: 6px 7px; } #clock { font-size: 22px; } #bar .wrap { gap: 8px; } .ghost { padding: 9px 14px; } }
+</style>
+</head>
+<body>
+<main class="wrap" id="start">
+  <form class="card" id="form" autocomplete="off">
+    <h1>Quick Quiz · Excel</h1>
+    <p>10 questions, 5 minutes. The clock starts when you click <b>Start</b>.</p>
+    <p class="ar">10 أسئلة في 5 دقائق. يبدأ الوقت عندما تضغط Start.</p>
+    <label for="name">Your name · <span lang="ar">اسمك</span></label>
+    <input id="name" maxlength="60" required>
+    <label for="pass">Password from your teacher · <span lang="ar">كلمة السر من المدرّس</span></label>
+    <input id="pass" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+    <p class="err" id="err" role="alert"></p>
+    <button class="main" id="go">Start</button>
+    <p class="small" id="dl" hidden>For the teacher: <a href="excel-quiz.html" download>download this quiz</a> to copy it to the lab computers. It works without the Internet.</p>
+  </form>
+</main>
+<div id="quiz" hidden>
+  <div id="bar"><div class="wrap"><span id="who"></span><span id="clock" role="timer"></span><button class="ghost" id="end" type="button">Finish</button></div></div>
+  <main class="wrap"><nav id="dots" aria-label="Questions"></nav><div class="card" id="card"></div>
+  <div class="foot"><button class="ghost" id="back" type="button">◀ Back</button><button class="main" id="next" type="button">Next ▶</button></div></main>
+</div>
+<main class="wrap" id="res" hidden>
+  <div class="card">
+    <div id="rname"></div><div id="mark"></div><div id="facts"></div>
+    <p>Stay on this page. Your teacher writes your mark.</p>
+    <p class="ar" style="text-align:center">ابقَ على هذه الصفحة. المدرّس سيسجّل علامتك.</p>
+    <button class="ghost small" id="again" type="button">Another student</button>
+  </div>
+</main>
+<dialog id="ask"><p id="askt"></p><div class="foot"><button class="ghost" id="no" type="button">Go back</button><button class="main" id="yes" type="button">Yes</button></div></dialog>
+<script>
+const BOX = {"id":"digital-skills-quiz-01","minutes":5,"iter":3000000,"salt":"PLYmssXzrmOMMDFgHlU/Gw==","iv":"nII3dvJQMBz9jnEm","data":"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"};
+const $ = (i) => document.getElementById(i), KEY = "quiz:" + BOX.id, MIN = BOX.minutes;
+let Q = null, S = null, cur = 0, tick = 0;
+const load = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch (_) { return null; } };
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (_) {} };
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; if (t === "button") e.type = "button"; return e; };
+const show = (id) => { for (const x of ["start", "quiz", "res"]) $(x).hidden = x !== id; scrollTo(0, 0); };
+const bytes = (b) => Uint8Array.from(atob(b), (c) => c.charCodeAt(0));
+// Small letters and digits. Capital letters, spaces and an Arabic keyboard do
+// not matter: an Arabic letter becomes the English letter of the same key.
+const AR = Object.fromEntries([..."ضصثقفغعهخحشسيبلاتنمئءؤرىة"].map((k, n) => [k, "qwertyuiopasdfghjklzxcvnm"[n]]));
+const clean = (p) => p.toLowerCase().replace(/لا/g, "b").replace(/[\u0621-\u064a]/g, (k) => AR[k] || k).replace(/[٠-٩]/g, (d) => d.charCodeAt(0) - 0x660).replace(/[۰-۹]/g, (d) => d.charCodeAt(0) - 0x6f0).replace(/[^a-z0-9]/g, "");
+async function open(pass) {
+  const raw = await crypto.subtle.importKey("raw", new TextEncoder().encode(clean(pass)), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: bytes(BOX.salt), iterations: BOX.iter, hash: "SHA-256" }, raw, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: bytes(BOX.iv) }, key, bytes(BOX.data))));
+}
+const mix = (n) => { const a = [...Array(n).keys()]; for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const time = (t) => new Date(t).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
+const mmss = (ms) => { const s = Math.max(0, Math.ceil(ms / 1000)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+
+$("form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  if (!$("name").value.trim()) { $("err").textContent = "Type your name."; return; }
+  if (!window.crypto || !crypto.subtle) { $("err").textContent = "Open this file in Chrome or Edge."; return; }
+  $("go").disabled = true; $("err").textContent = ""; const go = $("go").textContent; $("go").textContent = "Opening…";
+  try { Q = await open($("pass").value); } catch (_) { Q = null; }
+  $("go").disabled = false; $("go").textContent = go;
+  if (!Q) { $("err").textContent = "Wrong password. Look at the board and type it again. · كلمة السر غير صحيحة"; $("pass").select(); return; }
+  if (!S || S.done || !S.start) {
+    S = { attempt: ((S && S.attempt) || 0) + 1, name: $("name").value.trim(), start: Date.now(), ans: {},
+      order: mix(Q.length), opts: Q.map((q) => q.options ? mix(q.options.length) : null) };
+    save();
+  }
+  cur = 0; $("pass").value = ""; $("who").textContent = S.name; show("quiz"); draw(); clock(); tick = setInterval(clock, 250);
+});
+function clock() {
+  const left = S.start + MIN * 60000 - Date.now();
+  $("clock").textContent = "⏱ " + mmss(left); $("clock").classList.toggle("low", left < 60000);
+  if (left <= 0) finish(true);
+}
+const filled = (i) => { const a = S.ans[i]; return Q[i].kind === "pivot" ? !!a && Object.keys(a).length > 0 : a != null; };
+function right(q, a) {
+  if (a == null) return false;
+  if (q.kind === "pivot") return Object.keys(q.answer).every((k) => a[k] === q.answer[k]) && Object.keys(a).length === Object.keys(q.answer).length;
+  return a === q.answer;
+}
+function set(i, v) { S.ans[i] = v; save(); draw(); }
+function draw() {
+  const i = S.order[cur], q = Q[i], c = $("card"), a = S.ans[i];
+  $("dots").replaceChildren(...S.order.map((k, n) => { const b = el("button", (filled(k) ? "has " : "") + (n === cur ? "now" : ""), n + 1); b.setAttribute("aria-label", "Question " + (n + 1) + (filled(k) ? ", answered" : "")); b.onclick = () => { cur = n; draw(); }; return b; }));
+  c.replaceChildren(el("p", "q", q.q)); const ar = el("p", "ar", q.ar); ar.lang = "ar"; c.append(ar);
+  if (q.sheet && q.kind !== "range") c.append(sheet(q.sheet, "still"));
+  ({ choice, picture, ribbon, range, pivot })[q.kind](c, q, i, a);
+  $("back").style.visibility = cur ? "" : "hidden"; $("next").textContent = cur === Q.length - 1 ? "Finish" : "Next ▶";
+}
+function choice(c, q, i, a) {
+  const o = el("div", "opts");
+  for (const k of S.opts[i]) { const b = el("button", "opt" + (a === k ? " on" : ""), q.options[k]); b.setAttribute("aria-pressed", a === k); b.onclick = () => set(i, k); o.append(b); }
+  c.append(o);
+}
+const PIC = {
+  column: '<rect x="20" y="50" width="28" height="60" fill="#1d7044"/><rect x="66" y="25" width="28" height="85" fill="#1d7044"/><rect x="112" y="70" width="28" height="40" fill="#1d7044"/><path d="M8 110H152" stroke="#55606b" stroke-width="2"/>',
+  pie: '<circle cx="80" cy="62" r="50" fill="#1d7044"/><path d="M80 62V12A50 50 0 0 1 123 87Z" fill="#f0a35e"/><path d="M80 62L123 87A50 50 0 0 1 55 105Z" fill="#5b8def"/>',
+  table: '<g fill="none" stroke="#55606b" stroke-width="2"><rect x="15" y="15" width="130" height="92"/><path d="M15 38H145M15 61H145M15 84H145M80 15V107"/></g><rect x="16" y="16" width="128" height="21" fill="#dcefe4"/>',
+};
+function picture(c, q, i, a) {
+  const o = el("div", "pics");
+  for (const k of S.opts[i]) { const b = el("button", "pic" + (a === k ? " on" : ""), `<svg viewBox="0 0 160 120" aria-hidden="true">${PIC[q.options[k]]}</svg>`); b.setAttribute("aria-label", q.options[k]); b.setAttribute("aria-pressed", a === k); b.onclick = () => set(i, k); o.append(b); }
+  c.append(o);
+}
+const RIB = {
+  Home: [["Bold", "<b>B</b>"], ["Italic", "<em>I</em>"], ["Fill Color", "🪣"], ["Percent Style", "%"], ["Conditional Formatting", '<svg width="34" height="32"><rect x="1" y="1" width="32" height="30" fill="#fff" stroke="#55606b"/><rect x="3" y="4" width="28" height="7" fill="#e5534b"/><rect x="3" y="13" width="18" height="7" fill="#5b8def"/><rect x="3" y="22" width="24" height="7" fill="#e5534b"/></svg>'], ["AutoSum", "Σ"]],
+  Insert: [["PivotTable", "▦"], ["Pictures", "🖼"], ["Column Chart", '<svg width="34" height="32"><path d="M4 30V14h6v16zM14 30V4h6v26zM24 30V20h6v10z" fill="#1d7044"/></svg>'], ["Pie Chart", '<svg width="34" height="32"><circle cx="17" cy="16" r="14" fill="#1d7044"/><path d="M17 16V2a14 14 0 0 1 14 14z" fill="#f0a35e"/></svg>'], ["Link", "🔗"]],
+  Data: [["Sort A→Z", "A↓Z"], ["Sort Z→A", "Z↓A"], ["Filter", '<svg width="34" height="32"><path d="M3 3h28L20 16v13l-6-4v-9z" fill="none" stroke="#1d7044" stroke-width="3"/></svg>'], ["Clear", "✖"], ["Remove Duplicates", "⧉"]],
+};
+let tab = {};
+function ribbon(c, q, i, a) {
+  const t = tab[i] || (a && Object.keys(RIB).find((k) => RIB[k].some((b) => b[0] === a))) || q.tab || "Home", x = el("div", "xl"), ts = el("div", "tabs"), r = el("div", "rib");
+  for (const k of Object.keys(RIB)) { const b = el("button", k === t ? "on" : "", k); b.setAttribute("aria-pressed", k === t); b.onclick = () => { tab[i] = k; draw(); }; ts.append(b); }
+  for (const [n, ic] of RIB[t]) { const b = el("button", a === n ? "on" : "", `<i aria-hidden="true">${ic}</i>${n}`); b.setAttribute("aria-pressed", a === n); b.onclick = () => set(i, n); r.append(b); }
+  x.append(ts, r); c.append(x, el("p", "pickline", a ? `Your button: <b>${a}</b>` : "Click a tab, then a button."));
+}
+const ref = (r, k) => "ABCDEFG"[k] + (r + 1);
+function sheet(rows, cls) {
+  const t = el("table", "sheet " + (cls || "")), h = el("tr"); h.append(el("th"));
+  rows[0].forEach((_, k) => h.append(el("th", "", "ABCDEFG"[k]))); t.append(h);
+  rows.forEach((row, r) => { const tr = el("tr"); tr.append(el("th", "", r + 1)); row.forEach((v, k) => { const d = el("td", "", r ? v : "<b>" + v + "</b>"); d.dataset.r = r; d.dataset.k = k; tr.append(d); }); t.append(tr); });
+  return t;
+}
+function range(c, q, i, a) {
+  const t = sheet(q.sheet, "pick"), line = el("p", "pickline"); let from = null, val = a;
+  const paint = () => {
+    const m = val && val.match(/^([A-G])(\d):([A-G])(\d)$/);
+    t.querySelectorAll("td").forEach((d) => { const k = "ABCDEFG"[d.dataset.k], r = +d.dataset.r + 1; d.classList.toggle("in", !!m && k >= m[1] && k <= m[3] && r >= +m[2] && r <= +m[4]); });
+    line.innerHTML = val ? `Selected: <b>${val}</b>` : "Press the first cell and drag to the last cell.";
+  };
+  const at = (e) => { const d = document.elementFromPoint(e.clientX, e.clientY); return d && d.closest && d.closest("td") && t.contains(d) ? d.closest("td") : null; };
+  const upto = (d) => { const r = [+from.dataset.r, +d.dataset.r].sort((x, y) => x - y), k = [+from.dataset.k, +d.dataset.k].sort((x, y) => x - y); val = ref(r[0], k[0]) + ":" + ref(r[1], k[1]); paint(); };
+  t.onpointerdown = (e) => { const d = at(e); if (!d) return; e.preventDefault(); if (e.shiftKey && from) { upto(d); } else { from = d; upto(d); }
+    const mv = (ev) => { const x = at(ev); if (x) upto(x); }, up = () => { removeEventListener("pointermove", mv); removeEventListener("pointerup", up); removeEventListener("pointercancel", up); S.ans[i] = val; save(); $("dots").children[cur].classList.add("has"); };
+    addEventListener("pointermove", mv); addEventListener("pointerup", up); addEventListener("pointercancel", up); };
+  c.append(t, line); paint();
+}
+let chip = null;
+function pivot(c, q, i, a) {
+  a = a || {}; const p = el("div", "pv");
+  const mk = (title, where) => {
+    const b = el("div", "box", `<b>${title}</b>`);
+    q.fields.filter((f) => (a[f] || "") === where).forEach((f) => { const s = el("button", "chip" + (chip === f ? " on" : ""), f); s.draggable = true; s.ondragstart = (e) => { chip = f; e.dataTransfer.setData("text", f); }; s.onclick = (e) => { e.stopPropagation(); chip = chip === f ? null : f; draw(); }; b.append(s); });
+    const put = () => { if (!chip) return; const n = { ...a }; if (where) n[chip] = where; else delete n[chip]; chip = null; set(i, n); };
+    if (chip) b.classList.add("to"); b.onclick = put; b.ondragover = (e) => e.preventDefault(); b.ondrop = (e) => { e.preventDefault(); put(); };
+    return b;
+  };
+  p.append(mk("Fields", ""), mk("Rows", "Rows"), mk("Values", "Values")); c.append(p, el("p", "pickline", chip ? `Now click a box for <b>${chip}</b>.` : "Click a field, then click its box (or drag it)."));
+}
+$("back").onclick = () => { if (cur) { cur--; chip = null; draw(); } };
+$("next").onclick = () => { if (cur < Q.length - 1) { cur++; chip = null; draw(); } else ask(); };
+$("end").onclick = () => ask();
+let onyes = null;
+function dialog(t, f) { $("askt").innerHTML = t; onyes = f; $("ask").showModal(); }
+$("no").onclick = () => $("ask").close();
+$("yes").onclick = () => { $("ask").close(); onyes(); };
+function ask() {
+  const n = Q.filter((_, i) => !filled(i)).length;
+  dialog((n ? `<b>${n}</b> question${n > 1 ? "s have" : " has"} no answer. ` : "") + "Finish the quiz now?<br><span lang='ar'>هل تريد إنهاء الامتحان الآن؟</span>", () => finish(false));
+}
+function finish(up) {
+  if (S.done) return;
+  clearInterval(tick); if ($("ask").open) $("ask").close();
+  S.done = { score: Q.filter((q, i) => right(q, S.ans[i])).length, of: Q.length, end: Math.min(Date.now(), S.start + MIN * 60000), up }; save(); result();
+}
+function result() {
+  const d = S.done; $("rname").textContent = S.name; $("mark").textContent = d.score + " / " + d.of;
+  $("facts").textContent = `Started ${time(S.start)} · ${d.up ? "time is up" : "finished " + time(d.end) + " (" + mmss(d.end - S.start) + ")"} · Attempt ${S.attempt} on this computer`;
+  show("res");
+}
+$("again").onclick = () => dialog("Start again for another student? The teacher sees <b>Attempt " + (S.attempt + 1) + "</b>.", () => { S = { attempt: S.attempt, done: S.done }; $("name").value = ""; $("name").readOnly = false; show("start"); });
+S = load();
+if (location.protocol.startsWith("http")) $("dl").hidden = false;
+if (S && S.done && S.start) result(); else if (S && S.start) { $("name").value = S.name; $("name").readOnly = true; $("go").textContent = "Continue"; }
+</script>
+</body>
+</html>

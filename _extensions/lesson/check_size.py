@@ -230,6 +230,18 @@ LIGHT_STEPS = (2, 4)
 LIGHT_QUESTIONS = (5, 8)
 LIGHT_PAGES = 12
 LIGHT_PRODUCT_RE = re.compile(r"screenshot|\.(?:docx|xlsx|pptx|png|jpg)\b|\*Submit:\*|\bsave (?:it|the file) as\b", re.I)
+# No arithmetic in the tasks (the teacher's request of 2026-12-24): a question
+# asks for a computer skill (a button, a formula, a filter, a chart), never for
+# a sum, a count or the biggest of given numbers.
+ARITHMETIC_RE = re.compile(r"\bhow\s+many\b|\bwhat\s+is\s+the\s+(?:\w+\s+)?total\b|\btotal\s+of\s+\w+\s+in\s+JD\b|\bin\s+JD\s*\?|"
+                           r"\bwhich\s+\w+\s+(?:brought|sold|has|is)\s+the\s+(?:most|biggest|highest|largest|smallest|lowest)\b", re.I)
+# Online activities sent to the students before that rule: take a file out of
+# this set when it is next rewritten.
+BEFORE_NO_ARITHMETIC = {
+    "courses/digital-skills/week-06/online-05.qmd",
+    "courses/digital-skills/week-07/online-06.qmd",
+    "courses/digital-skills/week-08/online-07.qmd",
+}
 # Screens of every app step (AUTHORING.md, "Blended courses", the teacher's
 # request of 2026-11-10): a Step that has the student tap, click or press in
 # an app shows the screens of that app (::: {.screens}, tools/phone_screens.py).
@@ -1261,6 +1273,11 @@ def light_warnings(body, steps, fm, rel):
         out.append("%s: Tasks to submit: %d questions to tap and %d to type; a light online activity has %d–%d, "
                    "at least 2 of each kind" % ((rel, picks, typed) + LIGHT_QUESTIONS))
     with_product = [t for t in re.split(r"^(?=### )", tasks, flags=re.M) if LIGHT_PRODUCT_RE.search(t)]
+    if rel.replace(os.sep, "/") not in BEFORE_NO_ARITHMETIC:
+        for m in ARITHMETIC_RE.finditer(tasks.replace("**", "")):
+            out.append('%s: Tasks to submit: "%s" asks for arithmetic with given numbers; ask for the computer skill '
+                       '(the button, the formula, the filter, the chart; NOTES.md, "The light online activity")'
+                       % (rel, " ".join(m.group(0).split())))
     allowed = 1 if re.search(r"^project:\s*true\b", fm, re.M) else 0
     if len(with_product) > allowed:
         found = sorted(set(m for t in with_product for m in LIGHT_PRODUCT_RE.findall(t)))

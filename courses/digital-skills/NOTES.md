@@ -196,7 +196,15 @@ style" of 2026-11-20.
   (the numbers of the model). No file, no screenshot, no real app. The
   course project keeps one file (`project: true`, Online activity 12).
   "How to submit" is one line: answer in the PDF, save it, upload it.
-- The tasks PDF fits on one A4 page.
+- **The tasks test the computer skill, never arithmetic** (the teacher's
+  request of 2026-12-24). No question gives numbers and asks for their
+  total, a count, a difference or the biggest one: that is primary-school
+  mathematics. Ask what to click, which cells to select, which formula to
+  type, what a filter does to the other rows, which chart fits. Not "Paper
+  206, Drinks 71, Bags 78: what is the total?" but "Type the formula that
+  adds the totals in column C." `check_size.py` warns (`ARITHMETIC_RE`).
+- The tasks PDF fits on one A4 page. A small sheet that the questions are
+  about goes in `::: {.mini-sheet}` (Online activity 8).
 - The simulators: Word Lab (`week-04/sims/word-lab.js`: also `toc`,
   `header` and `pdf` on a short report), Excel Lab, PowerPoint Lab, Access
   Shop, Forms Lab, Sites Lab and Tutu Lab, each with its own data
@@ -359,6 +367,16 @@ every calendar week, by hand, with the university's template.
   (`moodle/digital-skills-weeks.md`).
 
 ## Lessons learned
+
+- 2026-12-24 (the teacher's request, at Unit 7): the tasks of Online
+  activity 8 asked for the sum of given prices and for the biggest number,
+  which tests no digital skill. Its tasks are now about Excel: a filter, the
+  fields of a PivotTable, the cells and the type of a chart, a formula and
+  conditional formatting, on one small list. The one or two questions of the
+  same kind in Online activities 9–12 were replaced too. Online activities
+  5–7 were already given and keep their tasks this semester
+  (`BEFORE_NO_ARITHMETIC` in `check_size.py`). Rule above ("The
+  light online activity").
 
 - 2026-11-24 (the teacher's request, while preparing the video of Online
   activity 4): the online activity had 17 pages, a CV and a cover letter

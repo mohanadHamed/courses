@@ -573,6 +573,12 @@ section.summary h2, section.summary strong { color: var(--accent-ink); }
 section.challenge h2::before { content: "🎮 "; }
 section.summary h2::before { content: "⭐ "; }
 
+/* A small sheet with its column letters and row numbers, for the tasks of an
+   online activity (::: {.mini-sheet}); compact, so the tasks stay on one A4. */
+.mini-sheet table { width: auto; border-collapse: collapse; }
+main .mini-sheet table :is(th, td) { border: 1px solid #c8ccd0; padding: .12rem .9rem; line-height: 1.35; }
+main .mini-sheet table:not(.word-grid table) :is(thead th, tbody td:first-child) { background: #eef0f2; color: #55606b; text-align: center; font-weight: 600; }
+
 /* ---------- Figures, tables, code ---------- */
 main figure img, main .quarto-figure img {
   border-radius: 14px;

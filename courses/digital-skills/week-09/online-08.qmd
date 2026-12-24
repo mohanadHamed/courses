@@ -20,7 +20,7 @@ format: lesson-html   # online activity: the tasks PDF is made by printing this 
 
 ## Key terms {.study}
 
-{{< glossary pivottable row-field value-field chart data-insight >}}
+{{< glossary filter-data conditional-formatting pivottable row-field value-field chart data-insight >}}
 
 ## Step 1 · The total of each group: a PivotTable {.study}
 
@@ -64,53 +64,74 @@ Only look and try here: the tasks do not need AI.
 
 ## Tasks to submit {.tasks}
 
+Rana's list in Excel (Lecture 7 and Steps 1 and 2 show how):
+
+::: {.mini-sheet}
+|   | A | B | C |
+|---|---|---|---|
+| **1** | **Item** | **Type** | **Total** |
+| **2** | Notebook | Paper | 48 |
+| **3** | Juice | Drinks | 24 |
+| **4** | Bag | Bags | 45 |
+| **5** | Water | Drinks | 20 |
+:::
+
 ### Task 1 · Tap the answer
 
 ::: {.pick}
-**a)** In **PivotTable Fields** you tick **Type** (text). Where does it go?
+**a)** Rana wants to see **only the Drinks**. What does she do?
 
-- Rows
-- Values
-- Filters
+- **Data › Z→A**
+- **Data › Filter**, then only Drinks in **Type**
+- delete the other rows
 :::
 
 ::: {.pick}
-**b)** Rana's sales: Paper 206, Drinks 71, Bags 78 JD. Which type brought
-the **most** money?
+**b)** After the **filter**, where are the rows of Paper and Bags?
 
-- Drinks
-- Paper
-- Bags
+- hidden: **Data › Clear** shows them again
+- deleted from the sheet
+- in a new sheet
 :::
 
 ::: {.pick}
-**c)** In a **column chart**, which column is the **biggest** group?
+**c)** A **PivotTable** must show the total of each type. Where do the
+fields go?
 
-- the tallest
-- the first
-- the last
+- **Total** in Rows, **Type** in Values
+- both in Values
+- **Type** in Rows, **Total** in Values
 :::
 
 ::: {.pick}
-**d)** In Step 3, what does the AI add at the end of the sheet?
+**d)** You make a **column chart** of the PivotTable totals. What do you
+select first?
 
-- a chart
-- a new item
-- a **Total** row
+- the types and their totals, **without** the Grand Total
+- the Grand Total only
+- all the cells
+:::
+
+::: {.pick}
+**e)** The chart must show each type as a **part of the whole**. Which
+chart?
+
+- a column chart
+- a pie chart
 :::
 
 ### Task 2 · Type the answer
 
-**a)** Paper 206, Drinks 71, Bags 78 JD. What is the **Grand Total** in JD?
+**a)** Type the **formula** that adds the totals in column C.
 
 {{< answer-space lines=1 >}}
 
-**b)** Which **tab** has the button **PivotTable**? Type its name.
+**b)** Which **tab** has the buttons **PivotTable** and **Column** (chart)?
 
 {{< answer-space lines=1 >}}
 
-**c)** Drinks: Juice 24, Water 20, Coffee 27 JD. What is the **total of
-Drinks** in JD?
+**c)** Every total above 40 must turn red **by itself**. Which button on the
+**Home** tab?
 
 {{< answer-space lines=1 >}}
 

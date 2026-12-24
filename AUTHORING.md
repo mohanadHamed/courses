@@ -771,7 +771,9 @@ adds nothing new:
   the page is shown like slides; and the tasks are **only questions** in
   the tasks PDF: "Tap the answer" (`{.pick}`) and "Type the answer" (one
   word, one number, a name or a formula in `{{< answer-space lines=1 >}}`),
-  5–8 questions, at least two of each kind, all answered on the page. No
+  5–8 questions, at least two of each kind, all answered on the page. Each
+  one tests a computer skill, never arithmetic: no sum, count or biggest of
+  given numbers (the teacher's request of 2026-12-24). No
   file, no screenshot, no AI in a task (the course project keeps one file
   task: `project: true`). Its Steps are done on the simulators, so they
   need no screens of the real app (below). `check_size.py` checks it

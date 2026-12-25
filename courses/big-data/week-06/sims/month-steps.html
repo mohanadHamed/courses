@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Code Steps: substr and a total for each month</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    .cs-wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+    .cs-wrap > div { min-width: 0; }
+    .cs-wrap > div:last-child { overflow-x: auto; }
+    @media (max-width: 700px) { .cs-wrap { grid-template-columns: 1fr; } }
+    .cs-code { background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 6px 0; font-size: 0.86rem; overflow-x: auto; }
+    .cs-line { display: flex; gap: 10px; padding: 3px 10px; cursor: pointer; white-space: pre; }
+    .cs-line:hover { background: #eef2f6; }
+    .cs-line.on { background: #ffe8cc; box-shadow: inset 4px 0 0 #d9480f; font-weight: 700; }
+    .cs-n { color: #9aa0a6; min-width: 1.2em; text-align: right; }
+    .cs-line code { font-family: Consolas, Menlo, monospace; background: none; color: #3c4043; padding: 0; }
+    .cs-title { font-weight: 800; color: var(--sim-accent); margin: 10px 0 4px; font-size: 1.02rem; }
+    .cs-text { font-size: 0.95rem; line-height: 1.5; }
+    .cs-text code { background: #fff3e6; color: #a3360b; padding: 0 4px; border-radius: 4px; }
+    .cs-table { border-collapse: collapse; font-size: 0.84rem; margin-top: 4px; }
+    .cs-table th, .cs-table td { border: 1px solid #dee2e6; padding: 3px 9px; text-align: left; white-space: nowrap; }
+    .cs-table th { background: #f1f3f5; }
+    .cs-table .mk { outline: 2px solid #d9480f; outline-offset: -2px; font-weight: 700; }
+    .cs-rows { font-size: 0.8rem; color: #666; margin-top: 3px; }
+    .cs-nav { display: flex; gap: 8px; margin: 10px 0 0; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Code Steps: substr and a total for each month</h1>
+  <p class="hint">The code of Task 3, on the same <b>6 rows</b>: cut the month out of the date, then the same tapply with another group.</p>
+  <div class="cs-wrap">
+    <div>
+      <div class="cs-code" id="code"></div>
+      <div class="cs-title" id="title"></div>
+      <div class="cs-text" id="text"></div>
+      <div class="cs-nav"><button id="back" type="button" class="ghost">◀ Back</button><button id="next" type="button">Next step ▶</button></div>
+    </div>
+    <div>
+      <b>What R has after this step</b>
+      <table class="cs-table" id="table"></table>
+      <div class="cs-rows" id="rows"></div>
+    </div>
+  </div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script>
+(() => {
+  // 6 real rows of the clean table (online_retail_2010.csv), with the columns that we need.
+  const R = [["United Kingdom", "2009-12-01 10:18:00", "162.72"], ["EIRE", "2009-12-07 09:42:00", "45.95"], ["Germany", "2009-12-01 11:50:00", "108.00"],
+    ["United Kingdom", "2010-11-01 08:56:00", "67.50"], ["France", "2010-01-08 13:19:00", "54.75"], ["United Kingdom", "2010-11-01 10:51:00", "30.00"]];
+  const M = (r) => r[1].slice(0, 7);
+  window.CODE_STEPS = {
+    lines: ["clean$Month <- substr(clean$InvoiceDate, 1, 7)", "months <- tapply(clean$Revenue, clean$Month, sum)", "months", "barplot(months, main = \"Revenue by month\", col = \"steelblue\", las = 2)"],
+    steps: [
+      { lines: [0], title: "InvoiceDate: too long for a group", text: "The date has the year, the month, the day <b>and</b> the time. Almost every row has another one: no good groups.",
+        head: ["InvoiceDate", "Revenue"], rows: R.map((r) => [r[1], r[2]]), mark: 0 },
+      { lines: [0], title: "substr(…, 1, 7): letters 1 to 7", text: "<code>substr</code> cuts a part out of a text: from letter <b>1</b> to letter <b>7</b>. 2, 0, 1, 0, -, 1, 1: <b>2010-11</b>.",
+        head: ["1", "2", "3", "4", "5", "6", "7", "the rest"], rows: [["2", "0", "1", "0", "-", "1", "1", "-01 08:56:00"]] },
+      { lines: [0], title: "clean$Month: a new column", text: "The answer goes into a new column, <b>Month</b>, for every row (as Revenue in Lab 5).",
+        head: ["InvoiceDate", "Revenue", "Month"], rows: R.map((r) => [r[1], r[2], M(r)]), mark: 2, groups: R.map((r) => ["2009-12", "2010-01", "2010-11"].indexOf(M(r))) },
+      { lines: [1, 2], title: "tapply again: a total for each month", text: "The <b>same</b> tapply; only the group is new: <code>clean$Month</code>. Here 3 months, in the lab 13.",
+        head: ["months", "total"], rows: [["2009-12", "316.67"], ["2010-01", "54.75"], ["2010-11", "97.50"]], mark: 1, groups: [0, 1, 2] },
+      { lines: [3], title: "las = 2: turn the names", text: "13 names do not fit side by side. <code>las = 2</code> turns them, so every bar has its month.",
+        head: ["In the lab", "£"], rows: [["2010-09", "32433.25"], ["2010-10", "43486.19"], ["2010-11 (the best)", "54594.89"], ["2010-12 (9 days only)", "11672.22"]] },
+    ],
+    done: "All the lines are explained: substr cuts the month out of the date, and the same tapply gives a total for each month.",
+  };
+})();
+</script>
+<script src="../../../../shared/sims/code-steps.js"></script>
+</body>
+</html>

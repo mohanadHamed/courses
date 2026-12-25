@@ -1,0 +1,171 @@
+---
+title: "Explore and Visualize: Charts in R"
+description: "Worksheet · In RStudio: a total for each country and for each month, two bar charts saved as pictures, and what they tell a manager."
+lesson: 6
+ilos: [C3]
+# The lab model for business students (courses/big-data/NOTES.md), in the real
+# RStudio of the lab computers (Windows; on every computer since Lab 5). The lab
+# stands alone; the student hands in the project folder lab6_<ID> on the Desktop
+# (lab6.R, countries.png, months.png). The worksheet shows no marks; the teacher
+# marks with the private guide. The pictures are drawn after RStudio
+# (tools/bq_sim_shots.sh, the orange numbers). Base R, no package.
+lab: true
+lab-app: "RStudio on the lab computer"
+format: lesson-typst
+---
+
+```{=typst}
+// Straight quotes: code copied from the PDF must run ("clean_sales.csv", not curly quotes).
+#set smartquote(enabled: false)
+#let mk(n) = box(baseline: 22%, circle(radius: 5.8pt, fill: rgb("#d9480f"), stroke: none, inset: 0pt)[#set align(center + horizon); #text(fill: white, weight: "bold", size: 8pt)[#n]])
+#let tick = box(baseline: 12%, width: 10pt, height: 10pt, stroke: 0.9pt + luma(70), radius: 2pt)
+#let shot(path, w: 100%) = block(breakable: false, stroke: 0.8pt + luma(150), radius: 6pt, clip: true, image(path, width: w))
+#let typebox(body) = block(width: 100%, breakable: false, fill: rgb("#f1f3f4"), stroke: 0.8pt + rgb("#1a73e8"), radius: 5pt, inset: (x: 12pt, y: 9pt), body)
+// R code as plain strings (no markup inside: // and _ are code, not a comment or emphasis), one string a line.
+#let rcode(..lines) = typebox[#set text(font: "DejaVu Sans Mono", size: 9.5pt); #set par(justify: false, leading: 0.55em); #raw(lines.pos().join("\n"), block: true)]
+#let key(k) = box(inset: (x: 3pt, y: 1pt), stroke: 0.6pt + luma(120), radius: 2pt, text(size: 8.5pt, k))
+// What each line of the code does: (code, meaning) pairs, under the code box.
+#let explain(..pairs) = block(width: 100%, breakable: false, above: 6pt, table(columns: (auto, 1fr), inset: (x: 7pt, y: 4.5pt), stroke: 0.5pt + luma(190),
+  fill: (x, y) => if y == 0 { luma(240) },
+  [*Line*], [*What it does*],
+  ..pairs.pos().map(((c, m)) => (text(font: "DejaVu Sans Mono", size: 8.5pt, c), text(size: 9.5pt, m))).flatten()))
+#let tip(body) = block(width: 100%, breakable: false, fill: rgb("#fff4e6"), stroke: (left: 3pt + rgb("#d9480f")), inset: (x: 10pt, y: 7pt), radius: 3pt, body)
+#let handin(body) = block(width: 100%, breakable: false, fill: rgb("#ebfbee"), stroke: 1pt + rgb("#2f9e44"), inset: (x: 12pt, y: 9pt), radius: 5pt, body)
+// One step: the box to tick, its number and what to do on the left; its screen on the right.
+#let step(n, body, img: none, w: 100%, left: 40%, after: none) = block(breakable: false, above: 9pt, below: 9pt, width: 100%)[
+  #set par(justify: false, leading: 0.62em)
+  #let words = grid(columns: (auto, 1fr), column-gutter: 6pt, [#tick #h(1pt) *#n.*], body)
+  #if img == none { words } else {
+    grid(columns: (left, 1fr), column-gutter: 12pt, align: (top, top), words, align(center, shot(img, w: w)))
+  }
+  #if after != none { v(4pt); after }
+]
+```
+
+::: {.lead}
+**Today's activity:** a manager of the online shop asks **who** brings the
+money and **when**. You answer with **two charts** in **RStudio**. Lab 6
+**stands alone**: you need nothing from Lab 5. Do the three tasks in order.
+The **orange numbers** show where to click. Tick the box `#tick`{=typst}
+after each step. Stuck? Raise your hand.
+:::
+
+- **You need:** **RStudio** on the lab computer, and Chrome with the course
+  site (the page of **Lab 6**). No account, no package.
+- **Hand in:** at the end, your project folder on the Desktop.
+- **RStudio does not work on your computer?** Tell your teacher: the page of
+  Lab 6, section **6.5**, has a simulator that takes the same code.
+
+## Task 1 · Get the data ready
+
+```{=typst}
+#step(1, [Open *RStudio*. Click *File*, *New Project…*, *New Directory*, *New Project*. Type *lab6\_* and your student ID #mk(1). Click *Browse…*, *Desktop*, *Select Folder*: the project goes on the Desktop #mk(2). Click *Create Project* #mk(3).], img: "images/r6-wizard-3.png", w: 100%, left: 46%)
+#step(2, [Click *File*, *New File*, *R Script*.])
+```
+
+Type these six lines, with **your** name and ID in line 1. [**Copy the long
+lines from the page of Lab 6, section 6.2** (the copy button of the code),
+then paste them in the script.]{.pdf-only}[Click **Copy** at the right of the
+lines, paste them in the script (**Ctrl + V**), then write **your** name and
+ID in line 1.]{.html-only}
+
+```{=typst}
+#rcode(
+  "# Lab 6 · Name: Ahmad Ali · ID: 20231234",
+  "download.file(\"https://mohanadhamed.github.io/courses/courses/big-data/week-04/files/online_retail_2010.csv\", \"online_retail_2010.csv\")",
+  "sales <- read.csv(\"online_retail_2010.csv\")",
+  "clean <- subset(sales, !is.na(Customer.ID) & Quantity > 0 & Price > 0)",
+  "clean$Revenue <- clean$Quantity * clean$Price",
+  "sum(clean$Revenue)",
+)
+#explain(
+  ("# Lab 6 · Name: … · ID: …", [A comment, for your teacher: R skips it.]),
+  ("download.file(\"https://…\", \"online_retail_2010.csv\")", [Copy the file from this address into the project.]),
+  ("sales <- read.csv(\"online_retail_2010.csv\")", [Read the file into the table *sales*.]),
+  ("clean <- subset(sales, !is.na(Customer.ID) & …)", [Keep the good rows: a customer, a quantity and a price above 0.]),
+  ("clean$Revenue <- clean$Quantity * clean$Price", [A new column: the money of each row.]),
+  ("sum(clean$Revenue)", [The total: *362394.2* means that your data is ready.]),
+)
+#step(3, [Line 1 #mk(1): your name and your ID, after *\#*.], img: "images/r6-idline.png", w: 100%, left: 46%)
+#step(4, [Cursor on the line *download.file*. Click *Run* #mk(2), then *Run* again for each line. At the last line #mk(1): *clean: 16251 obs. of 9 variables* #mk(3), and the Console says *[1] 362394.2* #mk(4).], img: "images/r6-ready.png", w: 100%, left: 46%)
+```
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## Task 2 · Who? Revenue by country
+
+Type four more lines under the others.
+
+```{=typst}
+#rcode(
+  "countries <- tapply(clean$Revenue, clean$Country, sum)",
+  "top5 <- head(sort(countries, decreasing = TRUE), 5)",
+  "top5",
+  "barplot(top5, main = \"Revenue by country\", col = \"steelblue\")",
+)
+#explain(
+  ("countries <- tapply(clean$Revenue, clean$Country, sum)", [For each Country, add up the Revenue: one total for each of the 37 countries.]),
+  ("top5 <- head(sort(countries, decreasing = TRUE), 5)", [sort: the biggest first (decreasing = TRUE). head: keep the first 5.]),
+  ("top5", [Show the five totals in the Console.]),
+  ("barplot(top5, main = \"…\", col = \"steelblue\")", [Draw one bar for each total; main = the title, col = the colour.]),
+)
+#step(1, [*Run* the first three lines #mk(1). The Environment: *countries* #mk(2); the Console: the five biggest countries #mk(3). *EIRE* is Ireland.], img: "images/r6-top5.png", w: 100%, left: 46%)
+#step(2, [Cursor on *barplot* #mk(1). *Run* #mk(2). The chart is in *Plots* #mk(3).], img: "images/r6-chart1.png", w: 100%, left: 46%)
+#tip[*Error: figure margins too large?* The Plots pane is too small. Drag its border with the mouse to make it bigger, then *Run* the line again.]
+#step(3, [In *Plots*, click *Export* #mk(1), then *Save as Image…* #mk(2).], img: "images/r6-export.png", w: 100%, left: 46%)
+#step(4, [In *File name* #mk(1), type *countries*. Click *Save* #mk(2).], img: "images/r6-image.png", w: 100%, left: 46%)
+#step(5, [Click *Files*: *countries.png* is there #mk(2). Which country brings the most? Write it in the script #mk(1): *\# Top country:* and its name.], img: "images/r6-answer1.png", w: 100%, left: 46%)
+```
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## Task 3 · When? Revenue by month
+
+Type four more lines.
+
+```{=typst}
+#rcode(
+  "clean$Month <- substr(clean$InvoiceDate, 1, 7)",
+  "months <- tapply(clean$Revenue, clean$Month, sum)",
+  "months",
+  "barplot(months, main = \"Revenue by month\", col = \"steelblue\", las = 2)",
+)
+#explain(
+  ("clean$Month <- substr(clean$InvoiceDate, 1, 7)", [Letters 1 to 7 of the date (2010-11 from 2010-11-01 08:56:00), in a new column.]),
+  ("months <- tapply(clean$Revenue, clean$Month, sum)", [For each Month, add up the Revenue: 13 totals.]),
+  ("months", [Show them in the Console.]),
+  ("barplot(months, …, las = 2)", [Draw them; las = 2 turns the names, so every month fits.]),
+)
+#step(1, [*Run* the first three lines #mk(1). *clean* has *10 variables* now #mk(2); the Console shows 13 totals #mk(3).], img: "images/r6-months.png", w: 100%, left: 46%)
+#step(2, [*Run* the line *barplot* #mk(1): the chart #mk(2). Click *Export* #mk(3), *Save as Image…*, type *months*, *Save*.], img: "images/r6-chart2.png", w: 100%, left: 46%)
+#step(3, [Which month is the best? Write it in the script: *\# Best month:* and the month, as in the chart.])
+#step(4, [Click *File*, then *Save*. In *File name* #mk(1), type *lab6*. Click *Save* #mk(2).], img: "images/r6-save.png", w: 100%, left: 46%)
+#step(5, [The tab #mk(1) and *Files* show *lab6.R* #mk(2), *countries.png* #mk(3) and *months.png* #mk(4).], img: "images/r6-saved.png", w: 100%, left: 46%)
+#tip[*Look again at December 2010.* The bar is short, but the shop did not lose its customers: the file ends on *9 December*. Before you explain a strange number, ask: is the data complete?]
+```
+
+## Hand in
+
+```{=typst}
+#handin[
+  #set par(spacing: 0.9em, justify: false)
+  Your files are already on the Desktop, in the folder *lab6\_your ID*. Check: \
+  #tick #h(4pt) *lab6.R*: your name and ID in line 1, the code, and your two answers (saved: no red \* on the tab). \
+  #tick #h(4pt) *countries.png* and *months.png*: each chart has its title. \
+  #v(3pt)
+  *Raise your hand:* your teacher collects your folder.
+]
+#v(8pt)
+#tip[*Finished early?* The United Kingdom hides the others. Draw them without it, and export the chart as *others*:
+  #rcode(
+  "barplot(tail(top5, 4), main = \"Without the United Kingdom\", col = \"orange\")",
+)
+  #explain(
+    ("tail(top5, 4)", [Keep the last 4 of the five: all but the United Kingdom.]),
+  )
+]
+```

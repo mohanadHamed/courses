@@ -1,5 +1,5 @@
 #!/bin/sh
-# The screens of the Big Data worksheets (Labs 2-5): each one is a
+# The screens of the Big Data worksheets (Labs 2-6): each one is a
 # simulator of the page itself (<sim>.html?shot=<name>), with its orange
 # numbers, taken with headless Chrome. Labs 2-3 are done on these
 # simulators (no Google account), so their pictures match them exactly.
@@ -10,7 +10,8 @@
 #   sh tools/bq_sim_shots.sh                           # every screen
 #   sh tools/bq_sim_shots.sh bq2-count                 # one screen
 set -e
-CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+CHROME="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"   # on Linux: CHROME=<path of Chromium>
+[ "$(uname)" = Linux ] && LINUX="--no-sandbox" || LINUX=""
 BASE="${BASE:-http://127.0.0.1:8765}/courses/big-data"
 # picture:week/simulator:shot:height (the width is 1000)
 SHOTS="
@@ -30,13 +31,16 @@ r5-file-menu:week-05/r-lab:file-menu:430 r5-wizard-1:week-05/r-lab:wizard-1:700 
 r5-wizard-3:week-05/r-lab:wizard-3:700 r5-browse:week-05/r-lab:browse:700 r5-create:week-05/r-lab:create:700 r5-project:week-05/r-lab:project:700
 r5-new-script:week-05/r-lab:new-script:430 r5-idline:week-05/r-lab:idline:700 r5-read:week-05/r-lab:read:700 r5-problems:week-05/r-lab:problems:700
 r5-clean:week-05/r-lab:clean:700 r5-revenue:week-05/r-lab:revenue:700 r5-write:week-05/r-lab:write:700 r5-save:week-05/r-lab:save:700 r5-saved:week-05/r-lab:saved:700
+r6-wizard-3:week-06/r-lab:wizard-3:700 r6-idline:week-06/r-lab:idline:700 r6-ready:week-06/r-lab:ready:700 r6-top5:week-06/r-lab:top5:700
+r6-chart1:week-06/r-lab:chart1:700 r6-export:week-06/r-lab:export:700 r6-image:week-06/r-lab:image:700 r6-answer1:week-06/r-lab:answer1:700
+r6-months:week-06/r-lab:months:700 r6-chart2:week-06/r-lab:chart2:700 r6-save:week-06/r-lab:save:700 r6-saved:week-06/r-lab:saved:700
 "
 PROFILE=$(mktemp -d)
 for s in $SHOTS; do
   pic=${s%%:*}; rest=${s#*:}; sim=${rest%%:*}; rest=${rest#*:}; name=${rest%%:*}; h=${rest##*:}
   [ -n "$1" ] && [ "$1" != "$pic" ] && continue
   week=${sim%%/*}
-  "$CHROME" --headless=new --user-data-dir="$PROFILE" --hide-scrollbars --force-device-scale-factor=1.5 \
+  "$CHROME" --headless=new $LINUX --user-data-dir="$PROFILE" --hide-scrollbars --force-device-scale-factor=1.5 \
     --window-size=1000,"$h" --virtual-time-budget=8000 --screenshot="courses/big-data/$week/images/$pic.png" "$BASE/$week/sims/${sim#*/}.html?shot=$name" 2>/dev/null
   echo "courses/big-data/$week/images/$pic.png"
 done

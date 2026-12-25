@@ -208,7 +208,8 @@
     if (window.showSaveFilePicker) {
       try {
         const types = kind === "xlsx" ? [{ description: "Excel workbook", accept: { "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": [".xlsx"] } }]
-          : kind === "r" ? [{ description: "R script", accept: { "text/plain": [".R"] } }] : [{ description: "CSV file", accept: { "text/csv": [".csv"] } }];
+          : kind === "r" ? [{ description: "R script", accept: { "text/plain": [".R"] } }] : kind === "png" ? [{ description: "Picture", accept: { "image/png": [".png"] } }]
+          : [{ description: "CSV file", accept: { "text/csv": [".csv"] } }];
         const h = await window.showSaveFilePicker({ suggestedName: name, startIn: "desktop", types });
         const w = await h.createWritable(); await w.write(blob); await w.close();
         return "picked";

@@ -193,25 +193,27 @@ VIDEO.scenes = [
     text(g, 935, 660, "Export › Save as Image… › countries", { size: 21, anchor: "middle", weight: 800, o: show(k, 3, p) });
     note(g, 66, 620, "# Top country: …", { size: 28, mono: true, w: 440, o: show(k, 4, p) });
   },
-  // 10. The month: substr. (5)
+  // 10. The month: substr. (6)
   (g, k, p) => {
     head(g, "Task 3 · When? Revenue by month", { o: show(k, 0, p) });
     const L = "2010-11-01 08:56:00".split("");
-    L.forEach((c, i) => { const gg = group(g, { o: show(k, 1, p) }), on = k >= 2 && i < 7;
-      rect(gg, 60 + i * 60, 160, 54, 76, { fill: on ? "#FFE8CC" : "#fff", stroke: on ? "#E8590C" : C.line, sw: on ? 3 : 1, r: 8 }); text(gg, 87 + i * 60, 212, c, { size: 36, mono: true, weight: 800, anchor: "middle", fill: k >= 2 && i >= 7 ? "#CED4DA" : C.ink });
+    L.forEach((c, i) => { const gg = group(g, { o: show(k, 1, p) }), on = k >= 3 && i < 7;
+      rect(gg, 60 + i * 60, 160, 54, 76, { fill: on ? "#FFE8CC" : "#fff", stroke: on ? "#E8590C" : C.line, sw: on ? 3 : 1, r: 8 }); text(gg, 87 + i * 60, 212, c, { size: 36, mono: true, weight: 800, anchor: "middle", fill: k >= 3 && i >= 7 ? "#CED4DA" : C.ink });
       if (on) text(gg, 87 + i * 60, 262, String(i + 1), { size: 18, anchor: "middle", fill: "#E8590C", weight: 800 }); });
     code(g, 60, 300, ["clean$Month <- substr(clean$InvoiceDate, 1, 7)"], { size: 32, w: 1160, hl: [0], o: show(k, 2, p) });
-    good(g, 60, 410, "2010-11  =  November 2010", { size: 32, mono: true, o: show(k, 3, p) });
-    tbl(g, 60, 510, ["InvoiceDate", "Revenue", "Month"], [["2010-11-01 08:56:00", "67.50", "2010-11"], ["2009-12-07 09:42:00", "45.95", "2009-12"]], [280, 140, 150], { size: 22, mark: 2, o: show(k, 4, p) });
+    note(g, 720, 410, "substr = substring: a part of a text", { size: 26, w: 500, o: show(k, 2, p) });
+    good(g, 60, 410, "2010-11  =  November 2010", { size: 32, mono: true, o: show(k, 4, p) });
+    tbl(g, 60, 510, ["InvoiceDate", "Revenue", "Month"], [["2010-11-01 08:56:00", "67.50", "2010-11"], ["2009-12-07 09:42:00", "45.95", "2009-12"]], [280, 140, 150], { size: 22, mark: 2, o: show(k, 5, p) });
   },
-  // 11. tapply again; barplot with las = 2; export. (5)
+  // 11. tapply again; barplot with las = 2; export. (7)
   (g, k, p) => {
     head(g, "The same tapply, another group", { o: show(k, 0, p) });
-    code(g, 60, 140, ["months <- tapply(clean$Revenue, clean$Month, sum)", 'barplot(months, main = "Revenue by month", col = "steelblue", las = 2)'], { size: 25, w: 1160, hl: k <= 1 ? [0] : [1], o: show(k, 0, p) });
+    code(g, 60, 140, ["months <- tapply(clean$Revenue, clean$Month, sum)", 'barplot(months, main = "Revenue by month", col = "steelblue", las = 2)'], { size: 25, w: 1160, hl: k <= 2 ? [0] : [1], o: show(k, 0, p) });
     good(g, 60, 280, "13 months: 13 totals", { size: 28, w: 430, o: show(k, 1, p) });
-    note(g, 60, 370, "las = 2: turn the names", { size: 28, w: 430, o: show(k, 2, p) });
+    note(g, 60, 360, "tapply: make groups, then", { size: 26, w: 450, o: show(k, 2, p) }); note(g, 60, 420, "sum each group", { size: 26, w: 450, o: show(k, 2, p) });
+    note(g, 60, 500, "las = label style", { size: 26, w: 450, o: show(k, 4, p) }); note(g, 60, 560, "2 = upright names", { size: 26, w: 450, o: show(k, 4, p) });
     image(g, IMG("r6-chart2.png"), 560, 265, 600, 420, { o: show(k, 3, p) });
-    note(g, 60, 460, "Export › the name months", { size: 28, w: 430, o: show(k, 4, p) });
+    good(g, 60, 640, "Export › the name months", { size: 26, w: 450, o: show(k, 6, p) });
   },
   // 12. The best month; December is not complete. (5)
   (g, k, p) => {

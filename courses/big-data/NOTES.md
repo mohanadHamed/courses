@@ -376,6 +376,12 @@ absent students study with it.
   Never publish the page with the silent draft. The reading sheet and the
   grading guide of Lab 6 are in `courses-private/courses/big-data/week-06/`
   (Typst); one recording for each scene: `scene-01.m4a` … `scene-14.m4a`.
+  With the recordings: listen to them first (a speech recogniser: Whisper in
+  sherpa-onnx, from its GitHub releases), cut the words said twice and the
+  sound of the stop button, and **change the script to the words that the
+  teacher really said** (added explanations too): the captions and the
+  transcript are the script. When a caption starts at the wrong sentence,
+  `lines.json` in the recordings folder gives the times of the lines.
 - **On the page:** the first section, `## Before the lab: the video`, a
   `::: {.prep-video}` box with `{{< watch file=… captions=… poster=…
   script=… length=… lang="ar" >}}` (Arabic captions in CC, the script as a

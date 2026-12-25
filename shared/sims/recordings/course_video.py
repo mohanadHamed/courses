@@ -10,7 +10,9 @@ longer than MAX_PAUSE (0.8 s) is shortened to it; the times of the lines come
 from the pauses of the speaker; a recording of ONE scene is never cut. The voice
 is twice as loud (LOUDER, +6 dB) and never clipped. A scene without a recording
 is silent for about the time that its text needs (a draft: there is no Arabic
-voice here). SCENE_SHOTS=<dir> also saves the last picture of every scene.
+voice here). A file lines.json in the recordings dir gives the pauses between the
+lines of a scene ({"6": [[8.2, 8.9], …]}, seconds in its recording), when the
+pauses alone put a caption at the wrong sentence. SCENE_SHOTS=<dir> also saves the last picture of every scene.
 Needs: ffmpeg, numpy, node with playwright.
 """
 import json, os, re, subprocess, sys, tempfile
@@ -164,6 +166,10 @@ def main():
         upto = min(starts[j + 1] - 1, len(scenes)) if j + 1 < len(starts) else len(scenes)
         for o, part in enumerate(split_scenes(read_audio(recs[s]), recs[s].name, scenes[s - 1:upto], upto > s and upto < len(scenes))):
             parts[s + o] = part
+    exact = Path(sys.argv[3]) / "lines.json" if len(sys.argv) == 4 else None
+    for s, cuts in (json.loads(exact.read_text()) if exact and exact.exists() else {}).items():
+        if int(s) in parts and len(cuts) == len(scenes[int(s) - 1]) - 1:
+            parts[int(s)]["cuts"] = [tuple(c) for c in cuts]
     voice, t, end, n, timing, vtt = [], LEAD, 0.0, 0, [], "WEBVTT\n"  # voice: (start, samples)
     for i, scene in enumerate(scenes):
         if i:
@@ -221,8 +227,8 @@ def main():
         subprocess.run(["node", str(Path(__file__).with_name("record-frames.js")), str(folder / (name + ".html")), str(tmp / "timing.json"), str(tmp / "frames"), str(FPS), str(folder / (name + ".png"))], check=True)
         gain = os.environ.get("LOUDER", "+6") if parts else "+0"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "frames" / "list.txt"), "-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", str(tmp / "voice.f32"),
-                        "-af", "volume=%sdB,alimiter=limit=0.891:level=false" % gain.lstrip("+"), "-c:a", "aac", "-b:a", "48k", "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-tune", "stillimage", "-pix_fmt", "yuv420p",
-                        "-r", str(FPS), "-t", "%.3f" % total, "-movflags", "+faststart", str(folder / (name + ".mp4"))], check=True)
+                        "-af", "volume=%sdB,alimiter=limit=0.7:level=false" % gain.lstrip("+"), "-c:a", "aac", "-b:a", "48k", "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-tune", "stillimage", "-pix_fmt", "yuv420p",
+                        "-vf", "fps=%d,tpad=stop_mode=clone:stop_duration=30" % FPS, "-r", str(FPS), "-t", "%.3f" % total, "-movflags", "+faststart", str(folder / (name + ".mp4"))], check=True)
     print("course_video: %d lines in %d scenes (%d recorded), %d:%02d" % (n, len(scenes), len(parts), total // 60, total % 60))
     for i, s in enumerate(timing):
         print("  scene %2d: %5.1f s  %s" % (i + 1, s["lines"][-1]["end"] - s["start"], parts[i + 1]["name"] if i + 1 in parts else "(silent draft)"))

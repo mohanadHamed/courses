@@ -13,9 +13,12 @@
 # scene: courses/big-data/NOTES.md, "The prep video"), the voice is the
 # teacher's (twice as loud: LOUDER); a scene without a recording is spoken by `say` (a draft).
 # SCENE_SHOTS=<dir> also saves the end of every scene (scene-01.png …).
-# Needs: macOS (say, Swift), Google Chrome and Quarto's Deno.
+# Needs: macOS (say, Swift), Google Chrome and Quarto's Deno. On Linux it runs
+# course_video.py (ffmpeg, Playwright): the same rules, but a scene without a
+# recording is silent.
 set -e
 cd "$(dirname "$0")/../../.."
+[ "$(uname)" = Linux ] && exec python3 shared/sims/recordings/course_video.py "$@"
 DIR="$1"; NAME="$2"; VOICE_DIR="$3"; FPS="${FPS:-30}"
 DENO="${DENO:-$(dirname "$(readlink -f "$(command -v quarto)")")/tools/$(uname -m | sed 's/arm64/aarch64/')/deno}"
 TMP="${TMPDIR:-/tmp}/course-video-$NAME"

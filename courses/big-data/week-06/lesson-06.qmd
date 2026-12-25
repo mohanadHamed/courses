@@ -1,0 +1,234 @@
+---
+title: "Explore and Visualize: Charts in R"
+description: "Lab 6 turns 16,251 sales into two charts that a manager understands: which country brings the money, and in which month. In RStudio on the lab computer, with R itself (tapply, sort, barplot), no package. The big picture first, then step by step; the student hands in the script and two pictures."
+lesson: 6
+ilos: [C3]
+# The lab model for business students (courses/big-data/NOTES.md). RStudio is on
+# every lab computer (the teacher, 2026-12-25): the worksheet and the page are for
+# the real RStudio; the R Lab of the page is the way out when RStudio has a problem
+# on a computer, and the practice at home. Base R only (no ggplot2: no package to
+# install in the lab). The lab stands alone and is marked from the files.
+lab: true
+lab-app: "RStudio on the lab computer"
+format: lesson-html
+---
+
+## Before the lab: the video
+
+::: {.prep-video}
+Watch it **before the lab**: the two questions of today, the code, and how
+to read the two charts. In Arabic, with the words of the lab in English.
+
+{{< watch file="videos/lab6-intro.mp4" captions="videos/lab6-intro.vtt" poster="videos/lab6-intro.png" script="videos/lab6-intro-script.txt" title="Lab 6 before the lab: two questions, two charts" length="7:54" lang="ar" >}}
+:::
+
+## Today in the lab
+
+::: {.lab-plan}
+1. **The big picture**: **who** pays, and **when**?
+2. **Step by step** in RStudio.
+3. **Hand in** the script and **two charts**. No file, no marks.
+:::
+
+![Today: a chart for a report.](images/r6-chart1.png){width=60%}
+
+## Key terms
+
+{{< glossary group-total bar-chart-r export-plot partial-period >}}
+
+## 6.1 The big picture
+
+### On the simulator
+
+Click the three steps.
+
+::: {.sim-part}
+{{< sim file="sims/big-picture.html" poster="sims/big-picture.png" title="Lab 6 in three clicks: ready, who, when" height="860" >}}
+:::
+
+## 6.2 Get the data ready
+
+### The idea
+
+- A new project, **lab6_** and your ID, on the **Desktop**.
+- Five lines you know: read, clean, **Revenue**.
+
+### The code, line by line
+
+```r
+# Lab 6 · Name: Ahmad Ali · ID: 20231234
+download.file("https://mohanadhamed.github.io/courses/courses/big-data/week-04/files/online_retail_2010.csv", "online_retail_2010.csv")
+sales <- read.csv("online_retail_2010.csv")
+clean <- subset(sales, !is.na(Customer.ID) & Quantity > 0 & Price > 0)
+clean$Revenue <- clean$Quantity * clean$Price
+sum(clean$Revenue)
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `# Lab 6 · …` | Your name and ID. |
+| `download.file(…)` | Get the file. |
+| `sales <- read.csv(…)` | Read it as **sales**. |
+| `clean <- subset(sales, …)` | Keep the good rows. |
+| `clean$Revenue <- …` | Quantity × Price. |
+| `sum(clean$Revenue)` | `[1] 362394.2`: ready. |
+:::
+
+### Task 1, screen by screen
+
+:::: {.word-part data-app="RStudio"}
+::: {.screens}
+![**File, New Project…, New Directory, New Project**. [1]{.step-n} **lab6_** and your ID. [2]{.step-n} **Browse…**: the **Desktop**. [3]{.step-n} **Create Project**.](images/r6-wizard-3.png)
+
+![**File, New File, R Script**. [1]{.step-n} Line 1: your name and ID.](images/r6-idline.png)
+
+![[1]{.step-n} The cursor in the first line, then [2]{.step-n} **Run** for each line. [3]{.step-n} **clean**: 16251 obs. of 9 variables. [4]{.step-n} `[1] 362394.2`.](images/r6-ready.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 1 · Is my data ready?"}
+Choose the right answer.
+
+::: {.match extra="the file is too big|the title of the chart is missing"}
+sum(clean$Revenue) gives another number, not 362394.2. What do you check first?
+:   the line of subset
+
+    Why: another total means other rows: one of the three conditions (!is.na, Quantity > 0, Price > 0) is missing or different.
+:::
+:::
+
+## 6.3 Who? A total for each country
+
+### The idea
+
+- **tapply**(what, which group, how): a total for **each group**.
+- **sort**, **head**: the biggest. **barplot**: draw.
+
+### The code, line by line
+
+```r
+countries <- tapply(clean$Revenue, clean$Country, sum)
+top5 <- head(sort(countries, decreasing = TRUE), 5)
+top5
+barplot(top5, main = "Revenue by country", col = "steelblue")
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `countries <- tapply(…)` | A total for each Country: 37. |
+| `top5 <- head(sort(…), 5)` | The biggest first; keep five. |
+| `top5` | Show them. |
+| `barplot(top5, …)` | Draw them: `main` title, `col` colour. |
+:::
+
+::: {.sim-part}
+{{< sim file="sims/country-steps.html" poster="sims/country-steps.png" title="Code Steps: tapply, sort, head, barplot" height="700" >}}
+:::
+
+### Task 2, screen by screen
+
+:::: {.word-part data-app="RStudio"}
+::: {.screens}
+![[1]{.step-n} **Run** the first three lines. [2]{.step-n} **countries**: 37 totals. [3]{.step-n} The five biggest.](images/r6-top5.png)
+
+![[1]{.step-n} **barplot**, then [2]{.step-n} **Run**. [3]{.step-n} The chart is in **Plots**.](images/r6-chart1.png)
+
+![[1]{.step-n} **Export**, [2]{.step-n} **Save as Image…**](images/r6-export.png)
+
+![[1]{.step-n} **File name**: **countries**. [2]{.step-n} **Save**.](images/r6-image.png)
+
+![[1]{.step-n} Write the answer in the script. [2]{.step-n} **countries.png** is in **Files**.](images/r6-answer1.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 2 · Read the chart"}
+Choose the right answer.
+
+::: {.match extra="The five countries buy about the same|France is the best market"}
+What does the first chart tell the manager?
+:   The shop depends on one market
+
+    Why: one bar is far above the others: the United Kingdom brings 84% of the revenue. A bad year there is a bad year for the shop.
+:::
+:::
+
+## 6.4 When? A total for each month
+
+### The idea
+
+- **substr** cuts **2010-11** out of a date.
+- The **same tapply**: the month.
+
+### The code, line by line
+
+```r
+clean$Month <- substr(clean$InvoiceDate, 1, 7)
+months <- tapply(clean$Revenue, clean$Month, sum)
+months
+barplot(months, main = "Revenue by month", col = "steelblue", las = 2)
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `clean$Month <- substr(…, 1, 7)` | Letters 1 to 7 of the date. |
+| `months <- tapply(…)` | A total for each Month: 13. |
+| `months` | Show them. |
+| `barplot(…, las = 2)` | Draw; turn the names. |
+:::
+
+::: {.sim-part}
+{{< sim file="sims/month-steps.html" poster="sims/month-steps.png" title="Code Steps: substr and a total for each month" height="700" >}}
+:::
+
+### Task 3, screen by screen
+
+:::: {.word-part data-app="RStudio"}
+::: {.screens}
+![[1]{.step-n} **Run** the first three lines. [2]{.step-n} **clean**: 10 variables. [3]{.step-n} 13 totals.](images/r6-months.png)
+
+![[1]{.step-n} **barplot** with **las = 2**. [2]{.step-n} The chart. [3]{.step-n} **Export**: the name **months**.](images/r6-chart2.png)
+
+![**File, Save**: [1]{.step-n} **lab6**, [2]{.step-n} **Save**.](images/r6-save.png)
+
+![[1]{.step-n} **lab6.R** [2]{.step-n} is in Files, with [3]{.step-n} **countries.png** and [4]{.step-n} **months.png**.](images/r6-saved.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 3 · December 2010"}
+Choose the right answer.
+
+::: {.match extra="The customers left the shop|The prices were too high"}
+The bar of December 2010 is very short. Why?
+:   The file ends on 9 December
+
+    Why: the month has only 9 days of data, so it is not complete. Before you explain a strange number, ask: is the data complete?
+:::
+:::
+
+## 6.5 Do it in RStudio, then hand in
+
+**Hand in:** the folder **lab6_*ID***: **lab6.R**, **countries.png**,
+**months.png**.
+
+**A problem with RStudio?** The **R Lab**
+([full page](sims/r-lab.html){target="_blank" rel="noopener"}).
+
+::: {.sim-part}
+{{< sim file="sims/r-lab.html" poster="sims/r-lab.png" title="R Lab 6: revenue by country and by month" height="1500" >}}
+:::
+
+## Summary {.summary}
+
+- Thousands of rows say nothing to a manager: first add them up by group, then draw.
+- tapply(what, by which group, how) gives one answer for each group: 37 countries, 13 months.
+- sort(…, decreasing = TRUE) puts the biggest first, and head(…, 5) keeps five.
+- barplot draws one bar for each total; main is the title, col the colour, las = 2 turns the names.
+- In RStudio: Plots, Export, Save as Image: a picture for a report.
+- The United Kingdom brings 84% of the revenue; November 2010 is the best month; December 2010 is not complete.
+
+::: {.lab-score}
+Your score in this lab appears here: open the page in a browser.
+:::

@@ -239,8 +239,8 @@ plan of 2026-12-11):
   with the answers and the messages of R 4.6 (checked against real R): the
   arrow, `$`, comparisons, `&`, `|`, `subset` (with its warning for one
   `=`), `head`, `tail`, `summary`, `View` and a few more; a function of a
-  later lab or a package says so in a grey note. Labs 6–7 (charts, a
-  model) need more: test **webR** (R in the browser) before them.
+  later lab or a package says so in a grey note. Lab 7 (a model) needs
+  more: test **webR** (R in the browser) before it.
 - **The data:** the same sample as Labs 2–3 (1 row in every 25, 21,019
   rows), downloaded with `download.file` from
   `week-04/files/online_retail_2010.csv` on the course site, so RStudio
@@ -259,6 +259,23 @@ plan of 2026-12-11):
   come without tidyverse). The real answers: no customer 4350, returns 514,
   price 0 154, clean 16251 rows, `sum(clean$Revenue)` 362394.2, `big`
   (Revenue >= 1000) 16 rows.
+
+- **RStudio is on every lab computer** (the teacher, 2026-12-25, after Lab 5).
+  From Lab 6 the page and the **worksheet are for the real RStudio only**;
+  the R Lab stays on the page as the way out when RStudio has a problem on a
+  computer, and for practice at home (one line on the worksheet, one short
+  part in section N.5). Its *Hand in* box still saves real files.
+- **Lab 6** (`week-06/sims/r-lab.html`, `rlab6.js`; "Explore and visualize"):
+  **base R, not ggplot2** (no package to install on the lab computers, and one
+  short line for a chart): `tapply` (a total for each group), `sort`, `head`,
+  `barplot` (`main`, `col`, `las`), `substr`. The R Lab got the **Plots** pane
+  (drawn like base R: `pretty` axes, the margins, names left out when there is
+  no room), **Export › Save as Image…** and Zoom. The student hands in
+  `lab6.R` (with two answers as comments), `countries.png` and `months.png`.
+  The real answers: 37 countries; UK 305191.75 (84.2%), EIRE 16022.29,
+  Netherlands 10720.83, Germany 8690.88, France 4938.83; 13 months, the best
+  2010-11 (54594.89); **2010-12 has only 9 days** (11672.22). The engine was
+  compared with real R 4.3 (102 answers at three widths).
 
 ## The marked labs: real files, out of 10 (from Lab 5, 2026-12-18)
 
@@ -352,6 +369,13 @@ absent students study with it.
   is cut, and the time of every line is found from the pauses of the
   speaker. `SCENE_SHOTS=<dir>` saves the last picture of every scene for
   the reading sheet.
+- **On Linux (a cloud session, since Lab 6)** the same command runs
+  `course_video.py` (ffmpeg, numpy, Playwright) with the same rules for the
+  recordings. There is no Arabic voice there, so a scene without a recording
+  is **silent** for about the time of its text: a draft to check the pictures.
+  Never publish the page with the silent draft. The reading sheet and the
+  grading guide of Lab 6 are in `courses-private/courses/big-data/week-06/`
+  (Typst); one recording for each scene: `scene-01.m4a` … `scene-14.m4a`.
 - **On the page:** the first section, `## Before the lab: the video`, a
   `::: {.prep-video}` box with `{{< watch file=… captions=… poster=…
   script=… length=… lang="ar" >}}` (Arabic captions in CC, the script as a

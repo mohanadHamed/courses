@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prep video: Lab 6, charts of the shop data in R</title>
+<!-- The pictures of the prep video of Big Data Lab 6 (courses/big-data/NOTES.md,
+     "The prep video"). One scene for each scene of lab6-intro-script.txt
+     (Arabic, read by the teacher; one picture step for each line); the words on
+     screen are in English, the words of the lab. The pictures of RStudio are the
+     R Lab simulator (../images/r6-*.png). make-course-video.sh makes the video. -->
+</head>
+<body>
+<script>
+window.VIDEO = { label: "Big Data · Lab 6", title: "Explore and visualize in R", captions: false,
+  colors: { accent: "#C92A2A", accent2: "#FFA8A8", soft: "#FFF0F0", page: "#FFFAFA", line: "#F1D3D3", ink: "#2B1E1E", grey: "#6F6262" },
+  scenes: [] };
+</script>
+<script src="../../../../shared/sims/recordings/video-kit.js"></script>
+<script>
+const { C, text, spans, rect, pill, arrow, show, group, el, image, code } = VK;
+const IMG = (n) => "../images/" + n;
+const SIM = (n) => "../sims/" + n;
+const GREEN = "#2F9E44", BLUE = "#1971C2", ORANGE = "#E8590C";
+
+function head(g, s, o = {}) { return text(g, 60, o.y || 110, s, { size: o.size || 44, weight: 800, fill: C.accent, o: o.o }); }
+// A note: one line of text in a soft box.
+function note(g, x, y, s, o = {}) {
+  const size = o.size || 28, w = o.w || s.length * size * (o.mono ? 0.62 : 0.52) + 44;
+  const gg = group(g, o);
+  rect(gg, x, y, w, size + 30, { fill: o.fill || C.soft, stroke: "none", r: 14 });
+  rect(gg, x, y, 8, size + 30, { fill: o.barColor || C.accent, r: 4 });
+  text(gg, x + 26, y + size + 7, s, { size, weight: o.weight || 700, mono: o.mono, fill: C.ink });
+  return gg;
+}
+const good = (g, x, y, s, o = {}) => note(g, x, y, s, Object.assign({ fill: "#EBFBEE", barColor: GREEN }, o));
+// A small table: head, rows, widths; o.mark: a column to light; o.bad: rows to cross out.
+function tbl(g, x, y, headRow, rows, widths, o = {}) {
+  const gg = group(g, o), rh = o.rh || 38, size = o.size || 20;
+  let cx = x;
+  headRow.forEach((h, c) => { rect(gg, cx, y, widths[c], rh, { fill: "#F1F3F5", stroke: "#DEE2E6", sw: 1, r: 0 });
+    text(gg, cx + 10, y + rh * 0.68, h, { size: size * 0.9, weight: 800, mono: true }); cx += widths[c]; });
+  rows.forEach((r, i) => {
+    cx = x;
+    const bad = (o.bad || []).includes(i);
+    r.forEach((v, c) => {
+      rect(gg, cx, y + rh * (i + 1), widths[c], rh, { fill: bad ? "#FFF5F5" : "#fff", stroke: "#DEE2E6", sw: 1, r: 0 });
+      text(gg, cx + 10, y + rh * (i + 1) + rh * 0.68, v, { size, weight: c === o.mark ? 800 : 600, mono: true,
+        fill: v === "null" ? "#ADB5BD" : c === o.mark ? C.accent : bad ? "#C92A2A" : C.ink });
+      cx += widths[c];
+    });
+    if (bad) rect(gg, x, y + rh * (i + 1) + rh / 2 - 1.5, widths.reduce((a, b) => a + b, 0), 3, { fill: "#C92A2A", r: 1 });
+  });
+  return gg;
+}
+function card(g, x, y, w, h, title, lines, o = {}) {
+  const gg = group(g, o);
+  rect(gg, x, y, w, h, { fill: C.paper, stroke: C.line, r: 16 });
+  pill(gg, x + 18, y + 18, title, { size: 22, fill: o.fill || C.accent, ink: "#fff" });
+  lines.forEach((s, i) => text(gg, x + 22, y + 100 + i * 34, s, { size: 23 }));
+  return gg;
+}
+
+// The link of the page of Lab 6: the student opens it to try the R Lab.
+const LINK = "mohanadhamed.github.io/courses/courses/big-data/week-06/lesson-06.html";
+function linkBar(g, x, y, w, o = {}) {
+  const gg = group(g, o), h = o.h || 52;
+  rect(gg, x, y, w, h, { fill: C.accent, r: 14 });
+  text(gg, x + 22, y + h * 0.66, o.label || "Do it yourself:", { size: o.size || 24, weight: 800, fill: "#fff" });
+  text(gg, x + (o.pad || 230), y + h * 0.66, LINK, { size: o.size || 24, weight: 700, mono: true, fill: "#fff" });
+  return gg;
+}
+// A bar of a chart: a label, a bar as long as the value, the value.
+function bar(g, x, y, label, v, max, w, color, o = {}) {
+  const gg = group(g, o);
+  text(gg, x, y + 26, label, { size: o.size || 24, weight: 700 });
+  rect(gg, x + (o.lw || 260), y, Math.max(6, w * v / max), 36, { fill: color, r: 6 });
+  text(gg, x + (o.lw || 260) + Math.max(6, w * v / max) + 14, y + 27, o.show || v.toLocaleString("en-US"), { size: o.size || 24, weight: 800, mono: true });
+  return gg;
+}
+// A file on the Desktop: an icon and its name.
+function fileCard(g, x, y, name, sub, color, o = {}) {
+  const gg = group(g, o);
+  rect(gg, x, y, 360, 96, { fill: "#fff", stroke: color, sw: 3, r: 14 });
+  rect(gg, x + 18, y + 20, 44, 56, { fill: color, r: 6 });
+  text(gg, x + 80, y + 44, name, { size: 24, weight: 800, mono: true });
+  text(gg, x + 80, y + 76, sub, { size: 19, fill: C.grey });
+  return gg;
+}
+
+// A bar chart of the lab: the totals, one bar lit, one bar drawn as incomplete.
+const TOP = [["United Kingdom", 305191.75], ["EIRE", 16022.29], ["Netherlands", 10720.83], ["Germany", 8690.88], ["France", 4938.83]];
+const MONTHS = [["2009-12", 31442], ["2010-01", 22430], ["2010-02", 19142], ["2010-03", 25697], ["2010-04", 21772], ["2010-05", 24575], ["2010-06", 22750], ["2010-07", 27304], ["2010-08", 25096], ["2010-09", 32433], ["2010-10", 43486], ["2010-11", 54595], ["2010-12", 11672]];
+function columns(g, x, y, w, h, data, title, o = {}) {
+  const gg = group(g, o), max = Math.max(...data.map((d) => d[1])), step = w / data.length, bw = step * 0.8;
+  rect(gg, x - 24, y - 60, w + 48, h + (o.turn ? 160 : 112), { fill: "#fff", stroke: C.line, r: 14 });
+  text(gg, x + w / 2, y - 24, title, { size: 26, weight: 800, anchor: "middle" });
+  data.forEach(([n, v], i) => {
+    const bh = Math.max(3, (h - 20) * v / max), bx = x + i * step + (step - bw) / 2;
+    rect(gg, bx, y + h - bh, bw, bh, { fill: i === o.hot ? C.accent : i === o.part ? "#CED4DA" : "#4682B4", stroke: "#1D3B53", sw: 1.5, r: 0 });
+    if (o.values) text(gg, bx + bw / 2, y + h - bh - 8, Math.round(v / 1000) + "k", { size: 18, weight: 800, anchor: "middle" });
+    if (o.turn) { const t = el("text", { transform: `translate(${bx + bw / 2 + 6} ${y + h + 10}) rotate(-90)`, "text-anchor": "end", "font-size": 19, "font-weight": 700, fill: C.ink }, gg); t.textContent = n; }
+    else text(gg, bx + bw / 2, y + h + 32, n, { size: 19, weight: 700, anchor: "middle" });
+  });
+  return gg;
+}
+
+VIDEO.scenes = [
+  // 1. Title. (4 lines)
+  (g, k, p) => {
+    rect(g, 60, 80, 1160, 200, { fill: C.paper, stroke: C.line, r: 26, o: show(k, 0, p) });
+    rect(g, 60, 80, 16, 200, { fill: C.accent, r: 8, o: show(k, 0, p) });
+    text(g, 120, 160, "Lab 6 · Explore and visualize in R", { size: 50, weight: 800, fill: C.accent, o: show(k, 0, p) });
+    text(g, 120, 228, "Big Data and Data Analysis", { size: 32, o: show(k, 0, p) });
+    note(g, 90, 320, "Lab 5: clean data, and the Revenue of each sale", { size: 30, o: show(k, 1, p) });
+    note(g, 90, 410, "Today: explore and visualize", { size: 30, o: show(k, 2, p) });
+    good(g, 90, 500, "At the end: two real charts for a report", { size: 30, o: show(k, 3, p) });
+    linkBar(g, 60, 640, 1160, { o: show(k, 0, p), size: 22, pad: 215 });
+  },
+  // 2. Why draw: 16,251 rows; two questions. (5)
+  (g, k, p) => {
+    head(g, "Why do we draw the data?", { o: show(k, 0, p) });
+    tbl(g, 60, 150, ["Country", "InvoiceDate", "Revenue"], [["United Kingdom", "2009-12-01", "162.72"], ["EIRE", "2009-12-07", "45.95"], ["Germany", "2009-12-01", "108.00"], ["France", "2010-01-08", "54.75"], ["… 16,251 rows", "", ""]], [230, 190, 140], { size: 20, o: show(k, 1, p) });
+    note(g, 700, 170, "1 · Add up (a summary)", { size: 28, o: show(k, 2, p) });
+    note(g, 700, 250, "2 · Draw the summary", { size: 28, o: show(k, 2, p) });
+    pill(g, 60, 430, "The manager asks", { size: 26, fill: C.accent, ink: "#fff", o: show(k, 3, p) });
+    good(g, 60, 500, "Who brings the money?", { size: 32, w: 480, o: show(k, 3, p) }); good(g, 60, 590, "When does it come?", { size: 32, w: 480, o: show(k, 3, p) });
+    text(g, 580, 540, "→  a chart by country", { size: 32, weight: 800, o: show(k, 4, p) }); text(g, 580, 630, "→  a chart by month", { size: 32, weight: 800, o: show(k, 4, p) });
+  },
+  // 3. RStudio; the R Lab as a way out. (4)
+  (g, k, p) => {
+    head(g, "Where do you work? In RStudio", { o: show(k, 0, p) });
+    image(g, IMG("r6-chart1.png"), 60, 140, 620, 434, { o: show(k, 0, p) });
+    good(g, 720, 160, "It stands alone: nothing from Lab 5", { size: 26, w: 500, o: show(k, 1, p) });
+    note(g, 720, 270, "A problem with RStudio?", { size: 26, w: 500, o: show(k, 2, p) });
+    text(g, 740, 360, "The R Lab, on the page of Lab 6", { size: 26, weight: 800, o: show(k, 2, p) });
+    text(g, 740, 410, "the same code, the same answers", { size: 24, o: show(k, 3, p) });
+    text(g, 740, 450, "good for practice at home", { size: 24, o: show(k, 3, p) });
+  },
+  // 4. Task 1: the project and line 1. (4)
+  (g, k, p) => {
+    head(g, "Task 1 · Get the data ready", { o: show(k, 0, p) });
+    image(g, IMG("r6-wizard-3.png"), 60, 140, 560, 392, { o: show(k, 1, p) });
+    text(g, 340, 565, "File › New Project… · on the Desktop", { size: 22, anchor: "middle", weight: 800, o: show(k, 1, p) });
+    note(g, 60, 600, "lab6_20231234", { size: 30, mono: true, w: 560, o: show(k, 2, p) });
+    image(g, IMG("r6-idline.png"), 660, 140, 560, 392, { o: show(k, 3, p) });
+    text(g, 940, 565, "Line 1: your name and your ID", { size: 22, anchor: "middle", weight: 800, o: show(k, 3, p) });
+  },
+  // 5. The five known lines; 362394.2. (5)
+  (g, k, p) => {
+    head(g, "Five lines that you know", { o: show(k, 0, p) });
+    code(g, 60, 150, ['download.file("https://…/online_retail_2010.csv", …)', 'sales <- read.csv("online_retail_2010.csv")', "clean <- subset(sales, !is.na(Customer.ID) & Quantity > 0 & Price > 0)", "clean$Revenue <- clean$Quantity * clean$Price", "sum(clean$Revenue)"],
+      { size: 24, w: 1160, hl: k === 1 ? [0, 1] : k === 2 ? [2, 3] : k >= 3 ? [4] : [], o: show(k, 0, p) });
+    good(g, 60, 430, "[1] 362394.2", { size: 38, mono: true, o: show(k, 3, p) });
+    note(g, 60, 540, "You see this number? Your data is ready.", { size: 30, o: show(k, 4, p) });
+  },
+  // 6. tapply: what, by which group, how. (6)
+  (g, k, p) => {
+    head(g, "Task 2 · Who? Revenue by country", { o: show(k, 0, p) });
+    pill(g, 60, 140, "New: tapply", { size: 30, mono: true, fill: C.accent, ink: "#fff", o: show(k, 1, p) });
+    code(g, 60, 220, ["countries <- tapply(clean$Revenue, clean$Country, sum)"], { size: 32, w: 1160, hl: [0], o: show(k, 1, p) });
+    [["what", "clean$Revenue"], ["by which group", "clean$Country"], ["how", "sum"]].forEach(([a, b], i) => { const x = 60 + i * 395, gg = group(g, { o: show(k, 2, p) });
+      rect(gg, x, 310, 370, 90, { fill: k === 3 ? "#FFE8CC" : C.paper, stroke: C.line, r: 14 }); text(gg, x + 20, 346, a, { size: 22, fill: C.grey, weight: 800 }); text(gg, x + 20, 382, b, { size: 26, mono: true, weight: 800 }); });
+    tbl(g, 60, 430, ["Country", "Revenue"], [["United Kingdom", "162.72"], ["United Kingdom", "67.50"], ["EIRE", "45.95"], ["Germany", "108.00"]], [230, 140], { size: 20, o: show(k, 4, p) });
+    text(g, 470, 540, "→", { size: 50, weight: 800, fill: C.accent, o: show(k, 4, p) });
+    tbl(g, 560, 430, ["countries", "sum"], [["United Kingdom", "230.22"], ["EIRE", "45.95"], ["Germany", "108.00"]], [230, 140], { size: 20, mark: 1, o: show(k, 4, p) });
+    good(g, 960, 500, "37 totals", { size: 32, o: show(k, 5, p) });
+  },
+  // 7. sort and head. (4)
+  (g, k, p) => {
+    head(g, "Only the five biggest", { o: show(k, 0, p) });
+    code(g, 60, 150, ["top5 <- head(sort(countries, decreasing = TRUE), 5)", "top5"], { size: 30, w: 1160, hl: k === 1 || k === 2 ? [0] : k === 3 ? [1] : [], o: show(k, 0, p) });
+    note(g, 60, 300, "sort(…, decreasing = TRUE): the biggest first", { size: 28, o: show(k, 1, p) });
+    note(g, 60, 390, "head(…, 5): keep the first five", { size: 28, o: show(k, 2, p) });
+    tbl(g, 800, 300, ["top5", "£"], TOP.map(([n, v]) => [n === "EIRE" ? "EIRE (Ireland)" : n, v.toFixed(2)]), [240, 170], { size: 22, rh: 46, mark: 1, o: show(k, 3, p) });
+  },
+  // 8. barplot; the Plots pane; the margins error. (5)
+  (g, k, p) => {
+    head(g, "Draw: barplot", { o: show(k, 0, p) });
+    code(g, 60, 140, ['barplot(top5, main = "Revenue by country", col = "steelblue")'], { size: 28, w: 1160, hl: [0], o: show(k, 0, p) });
+    note(g, 60, 240, "main = the title", { size: 26, w: 420, o: show(k, 1, p) }); note(g, 60, 315, "col = the colour", { size: 26, w: 420, o: show(k, 1, p) });
+    image(g, IMG("r6-chart1.png"), 620, 230, 600, 420, { o: show(k, 2, p) });
+    text(g, 920, 685, "Plots: at the bottom right", { size: 22, anchor: "middle", weight: 800, o: show(k, 2, p) });
+    note(g, 60, 430, "Error: figure margins too large", { size: 24, w: 520, mono: true, o: show(k, 3, p) });
+    good(g, 60, 520, "Make the Plots pane bigger, then Run", { size: 25, w: 520, o: show(k, 4, p) });
+  },
+  // 9. Read the chart; export it; the answer. (5)
+  (g, k, p) => {
+    head(g, "What does the chart say?", { o: show(k, 0, p) });
+    columns(g, 90, 210, 560, 300, TOP, "Revenue by country", { hot: k >= 1 ? 0 : -1, values: true, o: show(k, 0, p) });
+    good(g, 720, 150, "United Kingdom: 84%", { size: 32, w: 500, o: show(k, 1, p) });
+    note(g, 720, 240, "The shop depends on one market", { size: 26, w: 500, o: show(k, 2, p) });
+    image(g, IMG("r6-image.png"), 720, 325, 430, 301, { o: show(k, 3, p) });
+    text(g, 935, 660, "Export › Save as Image… › countries", { size: 21, anchor: "middle", weight: 800, o: show(k, 3, p) });
+    note(g, 66, 620, "# Top country: …", { size: 28, mono: true, w: 440, o: show(k, 4, p) });
+  },
+  // 10. The month: substr. (5)
+  (g, k, p) => {
+    head(g, "Task 3 · When? Revenue by month", { o: show(k, 0, p) });
+    const L = "2010-11-01 08:56:00".split("");
+    L.forEach((c, i) => { const gg = group(g, { o: show(k, 1, p) }), on = k >= 2 && i < 7;
+      rect(gg, 60 + i * 60, 160, 54, 76, { fill: on ? "#FFE8CC" : "#fff", stroke: on ? "#E8590C" : C.line, sw: on ? 3 : 1, r: 8 }); text(gg, 87 + i * 60, 212, c, { size: 36, mono: true, weight: 800, anchor: "middle", fill: k >= 2 && i >= 7 ? "#CED4DA" : C.ink });
+      if (on) text(gg, 87 + i * 60, 262, String(i + 1), { size: 18, anchor: "middle", fill: "#E8590C", weight: 800 }); });
+    code(g, 60, 300, ["clean$Month <- substr(clean$InvoiceDate, 1, 7)"], { size: 32, w: 1160, hl: [0], o: show(k, 2, p) });
+    good(g, 60, 410, "2010-11  =  November 2010", { size: 32, mono: true, o: show(k, 3, p) });
+    tbl(g, 60, 510, ["InvoiceDate", "Revenue", "Month"], [["2010-11-01 08:56:00", "67.50", "2010-11"], ["2009-12-07 09:42:00", "45.95", "2009-12"]], [280, 140, 150], { size: 22, mark: 2, o: show(k, 4, p) });
+  },
+  // 11. tapply again; barplot with las = 2; export. (5)
+  (g, k, p) => {
+    head(g, "The same tapply, another group", { o: show(k, 0, p) });
+    code(g, 60, 140, ["months <- tapply(clean$Revenue, clean$Month, sum)", 'barplot(months, main = "Revenue by month", col = "steelblue", las = 2)'], { size: 25, w: 1160, hl: k <= 1 ? [0] : [1], o: show(k, 0, p) });
+    good(g, 60, 280, "13 months: 13 totals", { size: 28, w: 430, o: show(k, 1, p) });
+    note(g, 60, 370, "las = 2: turn the names", { size: 28, w: 430, o: show(k, 2, p) });
+    image(g, IMG("r6-chart2.png"), 560, 265, 600, 420, { o: show(k, 3, p) });
+    note(g, 60, 460, "Export › the name months", { size: 28, w: 430, o: show(k, 4, p) });
+  },
+  // 12. The best month; December is not complete. (5)
+  (g, k, p) => {
+    head(g, "Which month is the best?", { o: show(k, 0, p) });
+    columns(g, 90, 210, 700, 280, MONTHS, "Revenue by month", { hot: k >= 1 ? 11 : -1, part: k >= 3 ? 12 : -1, values: true, turn: true, o: show(k, 0, p) });
+    good(g, 850, 160, "2010-11: £54,595", { size: 30, w: 370, mono: true, o: show(k, 1, p) });
+    note(g, 850, 270, "2010-12: so short?", { size: 28, w: 370, o: show(k, 2, p) });
+    note(g, 850, 360, "Only 9 days of data", { size: 28, w: 370, o: show(k, 3, p) });
+    good(g, 850, 470, "Ask first: is the", { size: 28, w: 370, o: show(k, 4, p) }); good(g, 850, 535, "data complete?", { size: 28, w: 370, o: show(k, 4, p) });
+  },
+  // 13. Hand in; the mark. (4)
+  (g, k, p) => {
+    head(g, "Hand in: your project folder", { o: show(k, 0, p) });
+    rect(g, 60, 150, 620, 400, { fill: "#FFF9DB", stroke: "#F59F00", sw: 3, r: 16, o: show(k, 0, p) });
+    text(g, 90, 200, "📁 Desktop › lab6_20231234", { size: 28, weight: 800, o: show(k, 0, p) });
+    fileCard(g, 90, 225, "lab6.R", "the script", BLUE, { o: show(k, 1, p) }); fileCard(g, 90, 330, "countries.png", "who?", GREEN, { o: show(k, 1, p) }); fileCard(g, 90, 435, "months.png", "when?", GREEN, { o: show(k, 1, p) });
+    note(g, 720, 170, "In the script:", { size: 26, w: 500, o: show(k, 2, p) });
+    ["your name and ID", "the code", "# Top country: …", "# Best month: …"].forEach((t, i) => text(g, 750, 270 + i * 44, "✓ " + t, { size: 26, weight: 700, mono: i > 1, o: show(k, 2, p) }));
+    good(g, 720, 470, "10 marks, from the files", { size: 30, w: 500, o: show(k, 3, p) });
+    note(g, 60, 600, "No file, no marks", { size: 30, o: show(k, 3, p) });
+  },
+  // 14. In the lab. (4)
+  (g, k, p) => {
+    head(g, "In the lab, together with your teacher", { o: show(k, 0, p) });
+    ["Ready", "Who?", "When?"].forEach((t, i) => pill(g, 60 + i * 260, 150, (i + 1) + " · " + t, { size: 26, fill: C.soft, o: show(k, 0, p) }));
+    card(g, 60, 230, 360, 160, "Task 1", ["the data is ready:", "362394.2"], { o: show(k, 0, p) });
+    card(g, 460, 230, 360, 160, "Task 2", ["Revenue by country:", "countries.png"], { o: show(k, 0, p) });
+    card(g, 860, 230, 360, 160, "Task 3", ["Revenue by month:", "months.png"], { o: show(k, 0, p), fill: GREEN });
+    note(g, 60, 420, "Finished early? The chart without the United Kingdom", { size: 26, o: show(k, 1, p) });
+    note(g, 60, 510, "Barplot  ≠  barplot : capital and small letters", { size: 26, mono: true, w: 900, o: show(k, 2, p) });
+    linkBar(g, 60, 620, 1160, { o: show(k, 3, p), size: 20, pad: 245, label: "Before the lab, try it:" });
+  },
+];
+</script>
+</body>
+</html>

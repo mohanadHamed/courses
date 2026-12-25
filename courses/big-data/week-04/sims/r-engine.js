@@ -1,4 +1,4 @@
-// R engine of the R Labs (Big Data Labs 4 and 5): a small R that runs the R of the
+// R engine of the R Labs (Big Data Labs 4 to 6): a small R that runs the R of the
 // labs exactly as R 4.6 does, with the same printing and the same messages
 // (checked against Rscript on the same file), so that the R Lab can take the
 // place of RStudio when it is not on the lab computers.
@@ -9,7 +9,8 @@
 // summary (of numbers), subset, length, sum, mean, median, min, max, round,
 // is.na, c, class, getwd, ls, rm; from Lab 5 a new column (sales$Revenue <- …)
 // and write.csv (the file is kept with its text, as R writes it, so the R Lab
-// can save it on the student's computer). A known R function that this lab does not
+// can save it on the student's computer); from Lab 6 tapply (a total for each group),
+// sort, substr and barplot (an event "plot": the R Lab draws it). A known R function that this lab does not
 // need says so in a grey note (never a made-up R message); an unknown name
 // gives R's own error. The files are a small folder tree (~ = Documents).
 //
@@ -89,21 +90,18 @@
     const s = shown.t === "chr" ? shown.v.map((e) => (isNA(e) ? "NA" : quote(e))) : shown.t === "lgl" ? fmtLgl(shown.v) : fmtNum(shown);
     const out = [];
     if (shown.names) {   // a named vector: the names above, the values under them
-      const w = s.map((e, i) => Math.max(e.length, shown.names[i].length));
-      let a = "", b = "", used = 0;
-      s.forEach((e, i) => {
-        const cw = w[i] + 1;
-        if (used && used + cw > width) { out.push(a, b); a = ""; b = ""; used = 0; }
-        a += padL(shown.names[i], w[i]) + " "; b += padL(e, w[i]) + " "; used += cw;
-      });
-      out.push(a, b);
+      const w = s.reduce((m, e, i) => Math.max(m, e.length, shown.names[i].length), 0);   // R: one width for all
+      const per = Math.max(1, Math.floor(width / (w + 1)));
+      for (let i = 0; i < s.length; i += per) {
+        out.push(shown.names.slice(i, i + per).map((e) => padL(e, w) + " ").join(""), s.slice(i, i + per).map((e) => padL(e, w) + " ").join(""));
+      }
     } else {
       const w = s.reduce((m, e) => Math.max(m, e.length), 0);
       const lw = ("[" + n + "]").length;
       const per = Math.max(1, Math.floor((width - lw) / (w + 1)));
       for (let i = 0; i < s.length; i += per) {
         const items = s.slice(i, i + per).map((e) => (shown.t === "chr" ? padR(e, w) : padL(e, w)));
-        out.push(padL("[" + (i + 1) + "]", lw) + " " + items.join(" ").replace(/\s+$/, shown.t === "chr" && i + per < s.length ? " " : ""));
+        out.push(padL("[" + (i + 1) + "]", lw) + " " + (shown.t === "chr" ? items.join(" ") : items.join(" ").replace(/\s+$/, "")));
       }
     }
     if (cut) out.push({ note: "… and " + cut.toLocaleString("en-US") + " more values. (RStudio prints them all: a long list.)" });
@@ -296,15 +294,18 @@
   // ---------- Known R functions that the lab does not need ----------
   // DOLLAR: " and $ makes a column" from Lab 5 (the lab that makes a column with $).
   const DPLYR = "filter(), select(), mutate() and arrange() are in the package dplyr, for a later lab: today subset() keeps the rowsDOLLAR.";
+  const GROUPS = "group_by() and summarise() are in the package dplyr. These labs need no package: tapply() gives the total of each group (Lab 6).";
   const LATER = {
     filter: DPLYR, select: DPLYR, mutate: DPLYR, arrange: DPLYR,
-    group_by: "group_by() and summarise() are in the package dplyr: Lab 6.", summarise: "group_by() and summarise() are in the package dplyr: Lab 6.",
-    summarize: "group_by() and summarise() are in the package dplyr: Lab 6.", ggplot: "ggplot() draws charts: Lab 6.",
+    group_by: GROUPS, summarise: GROUPS, summarize: GROUPS, ggplot: "ggplot() is in the package ggplot2. These labs need no package: barplot() draws the charts (Lab 6).",
     library: "LAB needs no package: everything today is in R itself.", require: "LAB needs no package: everything today is in R itself.",
     "install.packages": "LAB needs no package: everything today is in R itself.",
     setwd: "The project sets the folder for you: no setwd() needed.", q: "Not in the R Lab: close the tab instead.", quit: "Not in the R Lab: close the tab instead.",
   };
-  const KNOWN = "str table plot hist barplot aggregate unique sort order rev paste paste0 seq rep sapply lapply apply which factor as.numeric as.character as.integer as.Date nchar toupper tolower read.table data.frame list matrix cat format colMeans rowSums colSums quantile sd var cor lm merge rbind cbind ifelse Sys.time Sys.Date typeof levels any all abs sqrt exp log glimpse rownames prop.table cumsum range table tapply with within transform order sample set.seed head.matrix duplicated complete.cases na.omit help example print.data.frame file.exists list.files dir readLines writeLines source save load readRDS saveRDS".split(" ");
+  const KNOWN = "str table plot hist barplot aggregate unique sort order rev paste paste0 seq rep sapply lapply apply which factor as.numeric as.character as.integer as.Date nchar toupper tolower read.table data.frame list matrix cat format colMeans rowSums colSums quantile sd var cor lm merge rbind cbind ifelse Sys.time Sys.Date typeof levels any all abs sqrt exp log glimpse rownames prop.table cumsum range table tapply with within transform order sample set.seed head.matrix duplicated complete.cases na.omit help example print.data.frame file.exists list.files dir readLines writeLines source save load readRDS saveRDS png jpeg pdf dev.off par legend text abline lines points axis title pie boxplot colors months weekdays strftime".split(" ");
+
+  // The colours of R by name (colors() without the numbered ones): barplot(col = "steelblue").
+  const R_COLORS = Object.fromEntries("white:FFFFFF aliceblue:F0F8FF antiquewhite:FAEBD7 aquamarine:7FFFD4 azure:F0FFFF beige:F5F5DC bisque:FFE4C4 black:000000 blanchedalmond:FFEBCD blue:0000FF blueviolet:8A2BE2 brown:A52A2A burlywood:DEB887 cadetblue:5F9EA0 chartreuse:7FFF00 chocolate:D2691E coral:FF7F50 cornflowerblue:6495ED cornsilk:FFF8DC cyan:00FFFF darkblue:00008B darkcyan:008B8B darkgoldenrod:B8860B darkgray:A9A9A9 darkgreen:006400 darkkhaki:BDB76B darkmagenta:8B008B darkolivegreen:556B2F darkorange:FF8C00 darkorchid:9932CC darkred:8B0000 darksalmon:E9967A darkseagreen:8FBC8F darkslateblue:483D8B darkslategray:2F4F4F darkturquoise:00CED1 darkviolet:9400D3 deeppink:FF1493 deepskyblue:00BFFF dimgray:696969 dodgerblue:1E90FF firebrick:B22222 floralwhite:FFFAF0 forestgreen:228B22 gainsboro:DCDCDC ghostwhite:F8F8FF gold:FFD700 goldenrod:DAA520 gray:BEBEBE green:00FF00 greenyellow:ADFF2F honeydew:F0FFF0 hotpink:FF69B4 indianred:CD5C5C ivory:FFFFF0 khaki:F0E68C lavender:E6E6FA lavenderblush:FFF0F5 lawngreen:7CFC00 lemonchiffon:FFFACD lightblue:ADD8E6 lightcoral:F08080 lightcyan:E0FFFF lightgoldenrod:EEDD82 lightgoldenrodyellow:FAFAD2 lightgray:D3D3D3 lightgreen:90EE90 lightpink:FFB6C1 lightsalmon:FFA07A lightseagreen:20B2AA lightskyblue:87CEFA lightslateblue:8470FF lightslategray:778899 lightsteelblue:B0C4DE lightyellow:FFFFE0 limegreen:32CD32 linen:FAF0E6 magenta:FF00FF maroon:B03060 mediumaquamarine:66CDAA mediumblue:0000CD mediumorchid:BA55D3 mediumpurple:9370DB mediumseagreen:3CB371 mediumslateblue:7B68EE mediumspringgreen:00FA9A mediumturquoise:48D1CC mediumvioletred:C71585 midnightblue:191970 mintcream:F5FFFA mistyrose:FFE4E1 moccasin:FFE4B5 navajowhite:FFDEAD navy:000080 navyblue:000080 oldlace:FDF5E6 olivedrab:6B8E23 orange:FFA500 orangered:FF4500 orchid:DA70D6 palegoldenrod:EEE8AA palegreen:98FB98 paleturquoise:AFEEEE palevioletred:DB7093 papayawhip:FFEFD5 peachpuff:FFDAB9 peru:CD853F pink:FFC0CB plum:DDA0DD powderblue:B0E0E6 purple:A020F0 red:FF0000 rosybrown:BC8F8F royalblue:4169E1 saddlebrown:8B4513 salmon:FA8072 sandybrown:F4A460 seagreen:2E8B57 seashell:FFF5EE sienna:A0522D skyblue:87CEEB slateblue:6A5ACD slategray:708090 snow:FFFAFA springgreen:00FF7F steelblue:4682B4 tan:D2B48C thistle:D8BFD8 tomato:FF6347 turquoise:40E0D0 violet:EE82EE violetred:D02090 wheat:F5DEB3 whitesmoke:F5F5F5 yellow:FFFF00 yellowgreen:9ACD32".split(" ").map((c) => c.split(":")));
 
   // ---------- The engine ----------
   function create(opts) {
@@ -440,7 +441,9 @@
       const f = { "+": (x, y) => x + y, "-": (x, y) => x - y, "*": (x, y) => x * y, "/": (x, y) => x / y, "^": (x, y) => x ** y }[e.op];
       if (e.op === ":") { const s = xa[0], t = xb[0], out = []; for (let v = s; s <= t ? v <= t : v >= t; v += s <= t ? 1 : -1) out.push(v); return NUM(out, true); }
       const int = a.int && b.int && e.op !== "/" && e.op !== "^";
-      return NUM(Array.from({ length: n }, (_, i) => { const x = xa[i % xa.length], y = xb[i % xb.length]; return isNA(x) || isNA(y) ? null : f(x, y); }), int);
+      const nm = a.names && a.v.length === n ? a : b.names && b.v.length === n ? b : null;   // the names of the groups stay
+      const keepNames = (x) => (nm ? Object.assign(x, { names: nm.names, d1: nm.d1 }) : x);
+      return keepNames(NUM(Array.from({ length: n }, (_, i) => { const x = xa[i % xa.length], y = xb[i % xb.length]; return isNA(x) || isNA(y) ? null : f(x, y); }), int));
     }
     const len = (x) => (x.t === "df" ? x.names.length : x.t === "null" ? 0 : x.v.length);
     // sales$Revenue <- sales$Quantity * sales$Price: a new column (or a new value of a column), as R does.
@@ -609,7 +612,7 @@
       max: (args, scope, ct) => agg(args, scope, ct, "max"),
       round: (args, scope, ct) => { const m = match(args, ["x", "digits"]); const x = ev(need(m, "x", "", ct), scope), d = num1(m.digits && ev(m.digits, scope), 0);
         if (x.t !== "num") throw new RError("non-numeric argument to mathematical function", ct);
-        return NUM(x.v.map((v) => (isNA(v) ? null : Math.round(v * 10 ** d) / 10 ** d)), x.int); },
+        return Object.assign(NUM(x.v.map((v) => (isNA(v) ? null : Math.round(v * 10 ** d) / 10 ** d)), x.int, x.names), { d1: x.d1 }); },
       "is.na": (args, scope, ct) => { const x = ev(need(match(args, ["x"]), "x", "", ct), scope); if (x.t === "df") throw note("is.na() of one column in this lab, for example is.na(Customer.ID) inside subset()."); return LGL((x.v || []).map(isNA)); },
       c: (args, scope) => {
         const parts = args.map((a) => ev(a.e, scope)).filter((x) => x.t !== "null");
@@ -625,6 +628,72 @@
       ls: () => CHR([...env.keys()].sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()))),
       rm: (args) => { for (const a of args) if (a.e && a.e.k === "id") { if (!env.has(a.e.v)) warnings.push("In rm(" + a.e.v + ") : object '" + a.e.v + "' not found"); env.delete(a.e.v); events.push({ removed: a.e.v }); } return { invisible: true, value: NULLV }; },
     };
+    // ---------- Lab 6: a value for each group, sort, a part of a text, a bar chart ----------
+    const alpha = new Intl.Collator("en").compare;
+    const FUN6 = {
+      tapply: (args, scope, ct) => {
+        const m = match(args, ["X", "INDEX", "FUN", "..."]);
+        const x = ev(need(m, "X", "", ct), scope), g = ev(need(m, "INDEX", "", ct), scope);
+        if (x.t === "df" || g.t === "df") throw note("tapply() needs two columns, for example tapply(clean$Revenue, clean$Country, sum).");
+        if (!m.FUN) throw note("tapply() needs a third part: what to do with each group, for example sum.");
+        if (len(x) !== len(g)) throw new RError("arguments must have same length", ct);
+        const f = m.FUN.k === "id" ? m.FUN.v : m.FUN.k === "str" ? m.FUN.v : "";
+        if (!["sum", "mean", "median", "min", "max", "length"].includes(f)) {
+          if (f && !FUN[f] && !LATER[f] && !KNOWN.includes(f)) throw new RError("object '" + f + "' not found", null);
+          throw note("In the R Lab the third part of tapply() is sum, mean, median, min, max or length.");
+        }
+        if (x.t === "chr" && f !== "length") throw new RError("invalid 'type' (character) of argument", "FUN(X[[i]], ...)");
+        const groups = new Map();
+        g.v.forEach((k, i) => { if (isNA(k)) return; const key = g.t === "lgl" ? (k ? "TRUE" : "FALSE") : String(k); if (!groups.has(key)) groups.set(key, []); groups.get(key).push(x.v[i]); });
+        const keys = [...groups.keys()].sort(g.t === "num" ? (a, b) => Number(a) - Number(b) : alpha);
+        const one = (v) => {
+          if (f === "length") return v.length;
+          if (v.some(isNA)) return null;
+          if (f === "sum" || f === "mean") { const s = v.reduce((a, b) => a + Number(b), 0); return f === "sum" ? s : s / v.length; }
+          if (f === "median") { const q = v.map(Number).sort((a, b) => a - b), h = (q.length - 1) / 2; return (q[Math.floor(h)] + q[Math.ceil(h)]) / 2; }
+          return v.reduce((a, b) => (f === "min" ? Math.min(a, b) : Math.max(a, b)));
+        };
+        return Object.assign(NUM(keys.map((k) => one(groups.get(k))), f === "length" || (!!x.int && f !== "mean" && f !== "median"), keys), { d1: true });
+      },
+      sort: (args, scope, ct) => {
+        const m = match(args, ["x", "decreasing", "..."]);
+        const x = ev(need(m, "x", "", ct), scope);
+        if (x.t === "df") throw note("sort() puts a list of values in order, for example sort(countries, decreasing = TRUE), not a whole table.");
+        if (x.t === "null") return NULLV;
+        const down = m.decreasing ? ev(m.decreasing, scope).v[0] === true : false;
+        const idx = x.v.map((_, i) => i).filter((i) => !isNA(x.v[i]));
+        const cmp = x.t === "chr" ? (a, b) => alpha(x.v[a], x.v[b]) : (a, b) => Number(x.v[a]) - Number(x.v[b]);
+        idx.sort((a, b) => (down ? cmp(b, a) : cmp(a, b)) || a - b);
+        return Object.assign({}, x, { v: idx.map((i) => x.v[i]), names: x.names && idx.map((i) => x.names[i]) });
+      },
+      substr: (args, scope, ct) => {
+        const m = match(args, ["x", "start", "stop"]);
+        const x = ev(need(m, "x", "", ct), scope), a = num1(ev(need(m, "start", "", ct), scope), 1), b = num1(ev(need(m, "stop", "", ct), scope), 1);
+        if (x.t === "df") throw note("substr() takes a part of one column of text, for example substr(clean$InvoiceDate, 1, 7).");
+        if (x.t === "null") return CHR([]);
+        const t = x.t === "chr" ? x.v : (x.t === "lgl" ? fmtLgl(x.v) : x.v.map((v) => (isNA(v) ? null : String(v))));
+        return CHR(t.map((s) => (isNA(s) ? null : s.slice(Math.max(0, a - 1), Math.max(0, b)))));
+      },
+      barplot: (args, scope, ct) => {
+        const m = match(args, ["height", "names.arg", "main", "col", "las", "xlab", "ylab", "border", "ylim", "..."]);
+        if (!m.height) throw new RError('argument "height" is missing, with no default', "barplot.default()");
+        const h = ev(m.height, scope);
+        if (h.t === "df") throw new RError("'height' must be a vector or a matrix", "barplot.default(" + args.map((a) => (a.name ? a.name + " = " : "") + deparse(a.e)).join(", ") + ")");
+        if (h.t !== "num" && h.t !== "lgl") throw note("barplot() needs numbers, for example the totals: barplot(top5).");
+        for (const a of m["..."]) if (a.name) throw note(a.name + " = … is not in " + LAB + ": today main (the title), col (the colour) and las = 2 (upright names). In RStudio it works.");
+        if (!h.v.length) throw note("There is nothing to draw: this list is empty.");
+        const word = (e) => { if (!e) return ""; const v = ev(e, scope); return v.t === "null" || !v.v.length ? "" : String(v.v[0]); };
+        const hex = (c) => { if (isNA(c)) return "none"; if (typeof c === "number") return ["#000000", "#DF536B", "#61D04F", "#2297E6", "#28E2E5", "#CD0BBC", "#F5C710", "#9E9E9E"][(c - 1) % 8] || "none";
+          if (/^#[0-9A-Fa-f]{6}$/.test(c)) return c; if (R_COLORS[c.toLowerCase()]) return "#" + R_COLORS[c.toLowerCase()];
+          if (/^[a-z]+\d+$/i.test(c)) throw note("The R Lab does not have the colour \"" + c + "\". Try steelblue, orange, tomato or darkgreen."); throw new RError("invalid color name '" + c + "'", "rect(y1, x1, y2, x2, ...)"); };
+        const col = m.col ? ev(m.col, scope).v.map(hex) : ["#BEBEBE"];
+        const names = m["names.arg"] ? ev(m["names.arg"], scope).v.map(String) : h.names ? h.names.slice() : null;
+        if (names && names.length !== h.v.length) throw new RError("incorrect number of names", "barplot.default(" + args.map((a) => (a.name ? a.name + " = " : "") + deparse(a.e)).join(", ") + ")");
+        events.push({ plot: { v: h.v.map(Number), names, main: word(m.main), xlab: word(m.xlab), ylab: word(m.ylab), col, las: m.las ? num1(ev(m.las, scope), 0) : 0 } });
+        return { invisible: true, value: NUM(h.v.map((_, i) => 0.7 + 1.2 * i)) };
+      },
+    };
+    if ((opts.lab || 4) >= 6) Object.assign(FUN, FUN6);
     function readTable() {
       const df = toDf(csv);
       events.push({ read: true });
@@ -718,6 +787,7 @@
       if (v.t === "chr") return v.v.length === 1 ? quote(v.v[0]) : "chr [1:" + v.v.length + "] " + v.v.slice(0, 3).map((s) => (isNA(s) ? "NA" : quote(s))).join(" ") + (v.v.length > 3 ? " ..." : "");
       if (v.t === "lgl") return v.v.length === 1 ? fmtLgl(v.v)[0] : "logi [1:" + v.v.length + "] " + fmtLgl(v.v.slice(0, 5)).join(" ") + (v.v.length > 5 ? " ..." : "");
       if (v.v.length === 1) return v.int ? (isNA(v.v[0]) ? "NA" : v.v[0] + "L") : fmtNum(v)[0];
+      if (v.d1) { const k = v.int ? 10 : 5; return (v.int ? "int" : "num") + " [1:" + v.v.length + "(1d)] " + fmtNum(Object.assign({}, v, { v: v.v.slice(0, k).map((x) => (isNA(x) || v.int ? x : x * (1 + 1e-12))) }), 3).join(" ") + (v.v.length > k ? " ..." : ""); }
       return (v.int ? "int" : "num") + " [1:" + v.v.length + "] " + fmtNum(Object.assign({}, v, { v: v.v.slice(0, 5) })).join(" ") + (v.v.length > 5 ? " ..." : "");
     }
 

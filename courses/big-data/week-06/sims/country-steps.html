@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Code Steps: tapply, sort, head, barplot</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    .cs-wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+    .cs-wrap > div { min-width: 0; }
+    .cs-wrap > div:last-child { overflow-x: auto; }
+    @media (max-width: 700px) { .cs-wrap { grid-template-columns: 1fr; } }
+    .cs-code { background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 6px 0; font-size: 0.86rem; overflow-x: auto; }
+    .cs-line { display: flex; gap: 10px; padding: 3px 10px; cursor: pointer; white-space: pre; }
+    .cs-line:hover { background: #eef2f6; }
+    .cs-line.on { background: #ffe8cc; box-shadow: inset 4px 0 0 #d9480f; font-weight: 700; }
+    .cs-n { color: #9aa0a6; min-width: 1.2em; text-align: right; }
+    .cs-line code { font-family: Consolas, Menlo, monospace; background: none; color: #3c4043; padding: 0; }
+    .cs-title { font-weight: 800; color: var(--sim-accent); margin: 10px 0 4px; font-size: 1.02rem; }
+    .cs-text { font-size: 0.95rem; line-height: 1.5; }
+    .cs-text code { background: #fff3e6; color: #a3360b; padding: 0 4px; border-radius: 4px; }
+    .cs-table { border-collapse: collapse; font-size: 0.84rem; margin-top: 4px; }
+    .cs-table th, .cs-table td { border: 1px solid #dee2e6; padding: 3px 9px; text-align: left; white-space: nowrap; }
+    .cs-table th { background: #f1f3f5; }
+    .cs-table .mk { outline: 2px solid #d9480f; outline-offset: -2px; font-weight: 700; }
+    .cs-rows { font-size: 0.8rem; color: #666; margin-top: 3px; }
+    .cs-nav { display: flex; gap: 8px; margin: 10px 0 0; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Code Steps: tapply, sort, head, barplot</h1>
+  <p class="hint">The code of Task 2, on <b>6 real rows</b>: put the rows of each country together, add up, keep the biggest, draw.</p>
+  <div class="cs-wrap">
+    <div>
+      <div class="cs-code" id="code"></div>
+      <div class="cs-title" id="title"></div>
+      <div class="cs-text" id="text"></div>
+      <div class="cs-nav"><button id="back" type="button" class="ghost">◀ Back</button><button id="next" type="button">Next step ▶</button></div>
+    </div>
+    <div>
+      <b>What R has after this step</b>
+      <table class="cs-table" id="table"></table>
+      <div class="cs-rows" id="rows"></div>
+    </div>
+  </div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script>
+(() => {
+  // 6 real rows of the clean table (online_retail_2010.csv), with the columns that we need.
+  const R = [["United Kingdom", "2009-12-01 10:18:00", "162.72"], ["EIRE", "2009-12-07 09:42:00", "45.95"], ["Germany", "2009-12-01 11:50:00", "108.00"],
+    ["United Kingdom", "2010-11-01 08:56:00", "67.50"], ["France", "2010-01-08 13:19:00", "54.75"], ["United Kingdom", "2010-11-01 10:51:00", "30.00"]];
+  const by = [["United Kingdom", 0], ["United Kingdom", 0], ["United Kingdom", 0], ["EIRE", 1], ["France", 2], ["Germany", 3]];
+  const T = [["EIRE", "45.95"], ["France", "54.75"], ["Germany", "108.00"], ["United Kingdom", "260.22"]];
+  window.CODE_STEPS = {
+    lines: ["countries <- tapply(clean$Revenue, clean$Country, sum)", "top5 <- head(sort(countries, decreasing = TRUE), 5)", "top5", "barplot(top5, main = \"Revenue by country\", col = \"steelblue\")"],
+    steps: [
+      { lines: [0], title: "clean$Revenue, clean$Country: two columns", text: "tapply needs three things. <b>What</b> to add up: <code>clean$Revenue</code>. <b>By</b> which groups: <code>clean$Country</code>.",
+        head: ["Country", "Revenue"], rows: R.map((r) => [r[0], r[2]]) },
+      { lines: [0], title: "The rows of each country together", text: "R puts the rows with the same country in one group: here 4 groups, one colour each. In the lab: 37 countries.",
+        head: ["Country", "Revenue"], rows: [["United Kingdom", "162.72"], ["United Kingdom", "67.50"], ["United Kingdom", "30.00"], ["EIRE", "45.95"], ["France", "54.75"], ["Germany", "108.00"]], groups: by.map((x) => x[1]) },
+      { lines: [0], title: "sum: one total for each group", text: "<b>How</b>: <code>sum</code> adds up each group. 162.72 + 67.50 + 30.00 = 260.22 for the United Kingdom. The arrow keeps the totals as <b>countries</b>, in the order of the alphabet.",
+        head: ["countries", "total"], rows: T, mark: 1, groups: [1, 2, 3, 0] },
+      { lines: [1], title: "sort(…, decreasing = TRUE): the biggest first", text: "<code>sort</code> puts the totals in order. <code>decreasing = TRUE</code>: from big to small (without it, from small to big).",
+        head: ["sorted", "total"], rows: [T[3], T[2], T[1], T[0]], mark: 1 },
+      { lines: [1, 2], title: "head(…, 5): keep the first five", text: "<code>head(…, 5)</code> keeps the first 5 (here there are only 4). The line <code>top5</code> alone shows them in the Console.",
+        head: ["top5 in the lab", "£"], rows: [["United Kingdom", "305191.75"], ["EIRE", "16022.29"], ["Netherlands", "10720.83"], ["Germany", "8690.88"], ["France", "4938.83"]] },
+      { lines: [3], title: "barplot: one bar for each total", text: "<code>barplot(top5, …)</code> draws the totals: the longer the bar, the more money. <code>main</code> = the title, <code>col</code> = the colour. The chart opens in the <b>Plots</b> pane.",
+        head: ["Bar", "Height (£)"], rows: [["United Kingdom", "\u2588".repeat(20) + " 305191.75"], ["EIRE", "\u2588 16022.29"], ["Netherlands", "\u258A 10720.83"], ["Germany", "\u258C 8690.88"], ["France", "\u258E 4938.83"]] },
+    ],
+    done: "All the lines are explained: tapply gives one total for each group, sort and head keep the biggest, barplot draws them.",
+  };
+})();
+</script>
+<script src="../../../../shared/sims/code-steps.js"></script>
+</body>
+</html>

@@ -85,6 +85,11 @@ Lecture length does not change (90 min Game Math, 60 min the others).
   ("Unit 3") and the practice weeks ("Practice week", tagged Flexible), each
   with its sessions and, for a unit, its homework.
 - **Exams are not on the site.** The university sets them in its own week.
+  A quick quiz in the lab (since 2026-12-24) is on the site only as one
+  encrypted HTML file (`week-WW/sims/*-quiz.html`): its questions, answers
+  and password stay in `courses-private` (`tools/quiz/`), and are never
+  written in a file, a commit or a pull request here. Do not edit the built
+  file; build it again.
   A revision session is a practice session ("Revision of Lectures 1–7").
 - **Homework U** belongs to unit U, practises Lecture U only (never a
   seminar or a practice session), and is due "before lecture N" (the next

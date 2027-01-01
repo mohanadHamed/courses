@@ -167,14 +167,16 @@ VIDEO.scenes = [
     note(g, 60, 560, "head: the first 2,000", { size: 27, w: 420, o: show(k, 2, p) }); note(g, 60, 635, "tail: the last 623", { size: 27, w: 420, o: show(k, 3, p) });
     image(g, IMG("r7-ready.png"), 700, 375, 470, 329, { o: show(k, 4, p) });
   },
-  // 7. Task 2: library, rpart, the tilde. (6)
-  (g, k, p) => {
+  // 7. Task 2: library, rpart, the tilde (spelled, then where it is), the columns. (8)
+  (g, line, p) => {
+    const k = [0, 1, 2, 3, 4, 4.5, 4.7, 5][line];
     head(g, "Task 2 · Train the tree", { o: show(k, 0, p) });
     code(g, 60, 140, ["library(rpart)", "tree <- rpart(BuyAgain ~ Orders + Days + Revenue, data = train)"], { size: 28, w: 1160, hl: k === 0 ? [] : k <= 2 ? [0] : [1], o: show(k, 0, p) });
     note(g, 60, 275, "library: open a package", { size: 28, w: 560, o: show(k, 1, p) });
     good(g, 660, 275, "rpart comes with R: no install", { size: 28, w: 560, o: show(k, 2, p) });
+    const hot = k === 3 || k === 4 || k === 4.7 ? 1 : k === 4.5 ? 2 : -1;
     [["the answer to guess", "BuyAgain", 60, 330], ["from", "~", 420, 130], ["the columns that help", "Orders + Days + Revenue", 580, 640]].forEach(([a, b, x, w], i) => { const gg = group(g, { o: show(k, 3, p) });
-      rect(gg, x, 375, w, 110, { fill: k === 4 && i === 1 ? "#FFE8CC" : C.paper, stroke: k === 4 && i === 1 ? ORANGE : C.line, r: 14 }); text(gg, x + w / 2, 412, a, { size: 22, fill: C.grey, weight: 800, anchor: "middle" }); text(gg, x + w / 2, 460, b, { size: i === 1 ? 44 : 30, mono: true, weight: 800, anchor: "middle" }); });
+      rect(gg, x, 375, w, 110, { fill: i === hot ? "#FFE8CC" : C.paper, stroke: i === hot ? ORANGE : C.line, r: 14 }); text(gg, x + w / 2, 412, a, { size: 22, fill: C.grey, weight: 800, anchor: "middle" }); text(gg, x + w / 2, 460, b, { size: i === 1 ? 44 : 30, mono: true, weight: 800, anchor: "middle" }); });
     note(g, 60, 520, "~  tilde:  Shift + the key left of 1", { size: 30, w: 700, o: show(k, 4, p) });
     good(g, 60, 610, "data = train: learn from the 2,000 only", { size: 30, w: 700, o: show(k, 5, p) });
   },
@@ -208,8 +210,9 @@ VIDEO.scenes = [
       text(gg, 770, y + 30, a, { size: 25 }); pill(gg, 1120, y, b, { size: 24, w: 100, fill: b === "yes" ? "#D3F9D8" : "#FFE3E3" }); });
     note(g, 760, 590, "# First question: Orders", { size: 27, mono: true, w: 460, o: show(k, 5, p) });
   },
-  // 11. Task 3: predict. (5)
-  (g, k, p) => {
+  // 11. Task 3: predict. (4)
+  (g, line, p) => {
+    const k = line + 1;
     head(g, "Task 3 · The exam", { o: show(k, 0, p) });
     code(g, 60, 140, ['guess <- predict(tree, test, type = "class")', "real <- test$BuyAgain"], { size: 30, w: 1160, hl: k === 1 || k === 2 ? [0] : k === 3 ? [0, 1] : [], o: show(k, 0, p) });
     pill(g, 60, 310, "test: 623", { size: 30, fill: "#FFE8CC", o: show(k, 1, p) }); arrow(g, 290, 336, 370, 336, { o: show(k, 1, p) });

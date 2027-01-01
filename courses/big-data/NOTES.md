@@ -399,6 +399,10 @@ absent students study with it.
   teacher really said** (added explanations too): the captions and the
   transcript are the script. When a caption starts at the wrong sentence,
   `lines.json` in the recordings folder gives the times of the lines.
+  Look at the first two seconds of every recording too: the click of the
+  record button (a burst at full volume before the first word, six scenes of
+  Lab 7) is taken for speech and clips the sound of the video; cut it, and
+  check that the finished video never goes above 1.0.
 - **On the page:** the first section, `## Before the lab: the video`, a
   `::: {.prep-video}` box with `{{< watch file=… captions=… poster=…
   script=… length=… lang="ar" >}}` (Arabic captions in CC, the script as a

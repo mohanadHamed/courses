@@ -1,0 +1,174 @@
+---
+title: "Will the Customer Buy Again? A Decision Tree, Trained and Tested"
+description: "Worksheet · In RStudio: learn from 2,000 customers who buys again, draw the rules as a tree, and test them on 623 new customers."
+lesson: 7
+ilos: [C3]
+# The lab model for business students (courses/big-data/NOTES.md), in the real
+# RStudio of the lab computers (Windows). The lab stands alone; the student hands in
+# the project folder lab7_<ID> on the Desktop (lab7.R, tree.png). The worksheet shows
+# no marks; the teacher marks with the private guide. The pictures are drawn after
+# RStudio (tools/bq_sim_shots.sh, the orange numbers). rpart comes with R.
+lab: true
+lab-app: "RStudio on the lab computer"
+format: lesson-typst
+---
+
+```{=typst}
+// Straight quotes: code copied from the PDF must run ("clean_sales.csv", not curly quotes).
+#set smartquote(enabled: false)
+#let mk(n) = box(baseline: 22%, circle(radius: 5.8pt, fill: rgb("#d9480f"), stroke: none, inset: 0pt)[#set align(center + horizon); #text(fill: white, weight: "bold", size: 8pt)[#n]])
+#let tick = box(baseline: 12%, width: 10pt, height: 10pt, stroke: 0.9pt + luma(70), radius: 2pt)
+#let shot(path, w: 100%) = block(breakable: false, stroke: 0.8pt + luma(150), radius: 6pt, clip: true, image(path, width: w))
+#let typebox(body) = block(width: 100%, breakable: false, fill: rgb("#f1f3f4"), stroke: 0.8pt + rgb("#1a73e8"), radius: 5pt, inset: (x: 12pt, y: 9pt), body)
+// R code as plain strings (no markup inside: // and _ are code, not a comment or emphasis), one string a line.
+#let rcode(..lines) = typebox[#set text(font: "DejaVu Sans Mono", size: 9.5pt); #set par(justify: false, leading: 0.55em); #raw(lines.pos().join("\n"), block: true)]
+#let key(k) = box(inset: (x: 3pt, y: 1pt), stroke: 0.6pt + luma(120), radius: 2pt, text(size: 8.5pt, k))
+// What each line of the code does: (code, meaning) pairs, under the code box.
+#let explain(..pairs) = block(width: 100%, breakable: false, above: 6pt, table(columns: (auto, 1fr), inset: (x: 7pt, y: 4.5pt), stroke: 0.5pt + luma(190),
+  fill: (x, y) => if y == 0 { luma(240) },
+  [*Line*], [*What it does*],
+  ..pairs.pos().map(((c, m)) => (text(font: "DejaVu Sans Mono", size: 8.5pt, c), text(size: 9.5pt, m))).flatten()))
+#let tip(body) = block(width: 100%, breakable: false, fill: rgb("#fff4e6"), stroke: (left: 3pt + rgb("#d9480f")), inset: (x: 10pt, y: 7pt), radius: 3pt, body)
+#let handin(body) = block(width: 100%, breakable: false, fill: rgb("#ebfbee"), stroke: 1pt + rgb("#2f9e44"), inset: (x: 12pt, y: 9pt), radius: 5pt, body)
+// One step: the box to tick, its number and what to do on the left; its screen on the right.
+#let step(n, body, img: none, w: 100%, left: 40%, after: none) = block(breakable: false, above: 9pt, below: 9pt, width: 100%)[
+  #set par(justify: false, leading: 0.62em)
+  #let words = grid(columns: (auto, 1fr), column-gutter: 6pt, [#tick #h(1pt) *#n.*], body)
+  #if img == none { words } else {
+    grid(columns: (left, 1fr), column-gutter: 12pt, align: (top, top), words, align(center, shot(img, w: w)))
+  }
+  #if after != none { v(4pt); after }
+]
+```
+
+::: {.lead}
+**Today's activity:** the shop wants to send an offer to the customers who may
+not come back. **Will a customer buy again?** In **RStudio**, R learns the
+answer from old customers, draws its rules as a **tree**, and takes an exam.
+Lab 7 **stands alone**: you need nothing from Lab 6. Do the three tasks in
+order. The **orange numbers** show where to click. Tick the box
+`#tick`{=typst} after each step. Stuck? Raise your hand.
+:::
+
+- **You need:** **RStudio** on the lab computer, and Chrome with the course
+  site (the page of **Lab 7**). No account, nothing to install.
+- **Hand in:** at the end, your project folder on the Desktop.
+- **RStudio does not work on your computer?** Tell your teacher: the page of
+  Lab 7, section **7.5**, has a simulator that takes the same code.
+
+## Task 1 · Get the data ready
+
+```{=typst}
+#step(1, [Open *RStudio*. Click *File*, *New Project…*, *New Directory*, *New Project*. Type *lab7\_* and your student ID #mk(1). Click *Browse…*, *Desktop*, *Select Folder*: the project goes on the Desktop #mk(2). Click *Create Project* #mk(3).], img: "images/r7-wizard-3.png", w: 100%, left: 46%)
+#step(2, [Click *File*, *New File*, *R Script*.])
+```
+
+Type these six lines, with **your** name and ID in line 1. [**Copy the long
+lines from the page of Lab 7, section 7.2** (the copy button of the code),
+then paste them in the script.]{.pdf-only}[Click **Copy** at the right of the
+lines, paste them in the script (**Ctrl + V**), then write **your** name and
+ID in line 1.]{.html-only}
+
+```{=typst}
+#rcode(
+  "# Lab 7 · Name: Ahmad Ali · ID: 20231234",
+  "download.file(\"https://mohanadhamed.github.io/courses/courses/big-data/week-07/files/customers.csv\", \"customers.csv\")",
+  "customers <- read.csv(\"customers.csv\")",
+  "table(customers$BuyAgain)",
+  "train <- head(customers, 2000)",
+  "test <- tail(customers, 623)",
+)
+#explain(
+  ("# Lab 7 · Name: … · ID: …", [A comment, for your teacher: R skips it.]),
+  ("download.file(\"https://…\", \"customers.csv\")", [Copy the file from this address into the project.]),
+  ("customers <- read.csv(\"customers.csv\")", [Read the file into the table *customers*: one row for each customer.]),
+  ("table(customers$BuyAgain)", [Count: how many *no*, how many *yes*.]),
+  ("train <- head(customers, 2000)", [The first 2,000 customers: the tree learns from them.]),
+  ("test <- tail(customers, 623)", [The last 623 customers: the exam of the tree.]),
+)
+#tip[*The columns.* *Orders*: how many orders. *Revenue*: the money (£). *Days*: the days since the last order. *BuyAgain*: did the customer buy again after 1 September 2010?]
+#step(3, [Line 1 #mk(1): your name and your ID, after *\#*.], img: "images/r7-idline.png", w: 100%, left: 46%)
+#step(4, [Cursor on the line *download.file*. Click *Run* #mk(2), then *Run* again for each line, to the last one #mk(1). The Console counts *1195* no and *1428* yes #mk(3). *train* has 2000 obs. #mk(4), *test* has 623 #mk(5).], img: "images/r7-ready.png", w: 100%, left: 46%)
+```
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## Task 2 · Train the tree
+
+Type four more lines under the others.
+
+```{=typst}
+#rcode(
+  "library(rpart)",
+  "tree <- rpart(BuyAgain ~ Orders + Days + Revenue, data = train)",
+  "plot(tree, uniform = TRUE, margin = 0.1, main = \"Will the customer buy again?\")",
+  "text(tree)",
+)
+#explain(
+  ("library(rpart)", [Open the package rpart (extra functions). It comes with R.]),
+  ("tree <- rpart(BuyAgain ~ …, data = train)", [Learn from *train*: guess BuyAgain *from* Orders, Days and Revenue. The sign \~ means "from".]),
+  ("plot(tree, uniform = TRUE, margin = 0.1, …)", [Draw the branches: equal spaces, room around, main = the title.]),
+  ("text(tree)", [Write the questions and the answers on the branches.]),
+)
+#step(1, [*Run* the lines *library* and *rpart* #mk(1) #mk(2). R prints nothing: that is good. The Environment shows *tree* #mk(3).], img: "images/r7-tree.png", w: 100%, left: 46%)
+#tip[*The sign \~* is on the key to the left of *1*, with *Shift* (the keyboard in English).]
+#step(2, [*Run* the line *plot*, then the line *text* #mk(1) #mk(2). The tree is in *Plots* #mk(3).], img: "images/r7-plot.png", w: 100%, left: 46%)
+#tip[*Read the tree from the top.* The answer is yes? Go *left*. No? Go *right*. _Orders< 2.5_ means: fewer than 3 orders?]
+#step(3, [In *Plots*, click *Export* #mk(1), then *Save as Image…* #mk(2).], img: "images/r7-export.png", w: 100%, left: 46%)
+#step(4, [In *File name* #mk(1), type *tree*. Click *Save* #mk(2).], img: "images/r7-image.png", w: 100%, left: 46%)
+#step(5, [Click *Files*: *tree.png* is there #mk(2). Which column does the first question ask about? Write it in the script #mk(1): *\# First question:* and the name of the column.], img: "images/r7-answer1.png", w: 100%, left: 46%)
+```
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## Task 3 · Test the tree
+
+Type four more lines.
+
+```{=typst}
+#rcode(
+  "guess <- predict(tree, test, type = \"class\")",
+  "real <- test$BuyAgain",
+  "table(guess, real)",
+  "mean(guess == real)",
+)
+#explain(
+  ("guess <- predict(tree, test, type = \"class\")", [The tree guesses for each test customer: the word yes or no.]),
+  ("real <- test$BuyAgain", [What these customers really did.]),
+  ("table(guess, real)", [Count the pairs: the same word twice is right.]),
+  ("mean(guess == real)", [The part of the guesses that is right: the accuracy.]),
+)
+#step(1, [*Run* the first three lines #mk(1) #mk(2). The Console shows four numbers #mk(3). Right: *195* (no, no) and *214* (yes, yes). Wrong: *141* and *73*.], img: "images/r7-table.png", w: 100%, left: 46%)
+#step(2, [*Run* the line *mean* #mk(2). 0.50 is 50%. What is the accuracy? Write it in the script #mk(1): *\# Accuracy:* and the number with %.], img: "images/r7-accuracy.png", w: 100%, left: 46%)
+#step(3, [Click *File*, then *Save*. In *File name* #mk(1), type *lab7*. Click *Save* #mk(2).], img: "images/r7-save.png", w: 100%, left: 46%)
+#step(4, [The tab #mk(1) and *Files* show *lab7.R* #mk(2) and *tree.png* #mk(3).], img: "images/r7-saved.png", w: 100%, left: 46%)
+#tip[*Is it good?* A lazy guess, "always yes", is right for 57 of 100 test customers. The tree is better, but it is wrong for 1 customer in 3. Use it to choose who gets an offer first, not to be sure about one customer.]
+```
+
+## Hand in
+
+```{=typst}
+#handin[
+  #set par(spacing: 0.9em, justify: false)
+  Your files are already on the Desktop, in the folder *lab7\_your ID*. Check: \
+  #tick #h(4pt) *lab7.R*: your name and ID in line 1, the code, and your two answers (saved: no red \* on the tab). \
+  #tick #h(4pt) *tree.png*: the tree with its title and its words. \
+  #v(3pt)
+  *Raise your hand:* your teacher collects your folder.
+]
+#v(8pt)
+#tip[*Finished early?* Ask the tree about a new customer: 1 order, 200 days ago, £50. Then change the numbers and run both lines again.
+  #rcode(
+  "new <- data.frame(Orders = 1, Days = 200, Revenue = 50)",
+  "predict(tree, new, type = \"class\")",
+)
+  #explain(
+    ("new <- data.frame(…)", [Make a small table with one customer.]),
+    ("predict(tree, new, type = \"class\")", [The guess of the tree for this customer.]),
+  )
+]
+```

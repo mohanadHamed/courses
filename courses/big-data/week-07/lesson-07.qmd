@@ -1,0 +1,243 @@
+---
+title: "Will the Customer Buy Again? A Decision Tree, Trained and Tested"
+description: "Lab 7 looks forward: R learns from 2,000 customers of the shop who buys again, draws its rules as a tree, and takes an exam with 623 customers it never saw. In RStudio on the lab computer, with rpart, which comes with R. The big picture first, then step by step; the student hands in the script and the picture of the tree."
+lesson: 7
+ilos: [C3]
+# The lab model for business students (courses/big-data/NOTES.md), in the real
+# RStudio of the lab computers; the R Lab of the page is the way out when RStudio
+# has a problem, and the practice at home. The data is ready, one row for each
+# customer (week-07/files/customers.csv, made by make_customers.R), so the hour is
+# for the three ideas: learn, draw, test. rpart comes with R: nothing to install.
+# The lab stands alone and is marked from the files.
+lab: true
+lab-app: "RStudio on the lab computer"
+format: lesson-html
+---
+
+## Before the lab: the video
+
+::: {.prep-video}
+Watch it **before the lab**: how R learns from old customers, how to read the
+tree, and how to test it. In Arabic, with the words of the lab in English.
+
+{{< watch file="videos/lab7-intro.mp4" captions="videos/lab7-intro.vtt" poster="videos/lab7-intro.png" script="videos/lab7-intro-script.txt" title="Lab 7 before the lab: will the customer buy again?" length="7:51" lang="ar" >}}
+:::
+
+## Today in the lab
+
+::: {.lab-plan}
+1. **The big picture** in three clicks.
+2. **Step by step** in RStudio.
+3. **Hand in** the script and **the tree**. No file, no marks.
+:::
+
+![Today: R finds the rules and draws them.](images/r7-plot.png){width=60%}
+
+## Key terms
+
+{{< glossary decision-tree train-test r-package model-accuracy >}}
+
+## 7.1 The big picture
+
+### On the simulator
+
+Click the three steps.
+
+::: {.sim-part}
+{{< sim file="sims/big-picture.html" poster="sims/big-picture.png" title="Lab 7 in three clicks: customers, train, test" height="860" >}}
+:::
+
+## 7.2 Get the data ready
+
+### The idea
+
+- One row for each **customer**. **BuyAgain**: back after 1 September?
+- **train**: to learn. **test**: the exam.
+
+### The code, line by line
+
+```r
+# Lab 7 · Name: Ahmad Ali · ID: 20231234
+download.file("https://mohanadhamed.github.io/courses/courses/big-data/week-07/files/customers.csv", "customers.csv")
+customers <- read.csv("customers.csv")
+table(customers$BuyAgain)
+train <- head(customers, 2000)
+test <- tail(customers, 623)
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `# Lab 7 · …` | Your name and ID. |
+| `download.file(…)` | Get it. |
+| `customers <- read.csv(…)` | Read it: 2,623 customers. |
+| `table(customers$BuyAgain)` | Count: 1195 no, 1428 yes. |
+| `train <- head(customers, 2000)` | The first 2,000. |
+| `test <- tail(customers, 623)` | The last 623. |
+:::
+
+### Task 1, screen by screen
+
+:::: {.word-part data-app="RStudio"}
+::: {.screens}
+![**File, New Project…, New Directory, New Project**. [1]{.step-n} **lab7_** and your ID. [2]{.step-n} **Browse…**: the **Desktop**. [3]{.step-n} **Create Project**.](images/r7-wizard-3.png)
+
+![**File, New File, R Script**. [1]{.step-n} Line 1: your name and ID.](images/r7-idline.png)
+
+![[1]{.step-n} The cursor in the first line, then [2]{.step-n} **Run** for each line. [3]{.step-n} The count. [4]{.step-n} **train**: 2000 obs. [5]{.step-n} **test**: 623 obs.](images/r7-ready.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 1 · Two groups"}
+Choose the right answer.
+
+::: {.match extra="The file is too big for R|The 623 customers have no answers"}
+Why do we keep 623 customers away from the training?
+:   To test the tree on customers it never saw
+
+    Why: on the customers it learned from, the tree already saw the answers. Only new customers show if it learned a rule that works.
+:::
+:::
+
+## 7.3 Train the tree
+
+### The idea
+
+- R finds the best yes/no questions: a **decision tree**.
+- The sign **~** means **from**.
+- **Yes: go left. No: go right.**
+
+### The code, line by line
+
+```r
+library(rpart)
+tree <- rpart(BuyAgain ~ Orders + Days + Revenue, data = train)
+plot(tree, uniform = TRUE, margin = 0.1, main = "Will the customer buy again?")
+text(tree)
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `library(rpart)` | Open the package. |
+| `tree <- rpart(… ~ …, data = train)` | Learn from **train**. |
+| `plot(tree, …)` | Draw the branches. |
+| `text(tree)` | Write the words. |
+:::
+
+::: {.sim-part}
+{{< sim file="sims/train-steps.html" poster="sims/train-steps.png" title="Code Steps: rpart, plot, text" height="700" >}}
+:::
+
+### Task 2, screen by screen
+
+:::: {.word-part data-app="RStudio"}
+::: {.screens}
+![[1]{.step-n} **library**, then **rpart**. [2]{.step-n} **Run**. [3]{.step-n} **tree** is ready.](images/r7-tree.png)
+
+![[1]{.step-n} **plot**, then **text**. [2]{.step-n} **Run**. [3]{.step-n} The tree is in **Plots**.](images/r7-plot.png)
+
+![[1]{.step-n} **Export**, [2]{.step-n} **Save as Image…**](images/r7-export.png)
+
+![[1]{.step-n} **File name**: **tree**. [2]{.step-n} **Save**.](images/r7-image.png)
+
+![[1]{.step-n} Write the answer in the script. [2]{.step-n} **tree.png** is in **Files**.](images/r7-answer1.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 2 · Read the tree"}
+Choose the right answer.
+
+::: {.match extra="no, because 200 days is a long time|The tree cannot say"}
+A customer has 5 orders; the last one was 200 days ago. What does the tree guess?
+:   yes, because 5 orders are more than 2
+
+    Why: the first question is Orders< 2.5. For 5 orders the answer is no, so go right: yes. The tree asks about the days only for 2 orders.
+:::
+:::
+
+## 7.4 Test the tree
+
+### The idea
+
+- The tree **guesses**; we compare with the **real** answers.
+- **Accuracy**: how many are right.
+
+### The code, line by line
+
+```r
+guess <- predict(tree, test, type = "class")
+real <- test$BuyAgain
+table(guess, real)
+mean(guess == real)
+```
+
+::: {.code-explain}
+| Line | What it does |
+|------|-------------------------------|
+| `guess <- predict(…)` | The guesses. |
+| `real <- test$BuyAgain` | The true answers. |
+| `table(guess, real)` | Right and wrong. |
+| `mean(guess == real)` | The accuracy: 0.66. |
+:::
+
+::: {.sim-part}
+{{< sim file="sims/test-steps.html" poster="sims/test-steps.png" title="Code Steps: predict, table, mean" height="700" >}}
+:::
+
+### Task 3, screen by screen
+
+:::: {.word-part data-app="RStudio"}
+::: {.screens}
+![[1]{.step-n} The first three lines. [2]{.step-n} **Run**. [3]{.step-n} Right: 195 and 214. Wrong: 141 and 73.](images/r7-table.png)
+
+![**Run** the line **mean**. [1]{.step-n} Write the answer in the script. [2]{.step-n} `[1] 0.6565008`: about 66%.](images/r7-accuracy.png)
+
+![**File, Save**: [1]{.step-n} **lab7**, [2]{.step-n} **Save**.](images/r7-save.png)
+
+![[1]{.step-n} **lab7.R** [2]{.step-n} is in Files, with [3]{.step-n} **tree.png**.](images/r7-saved.png)
+:::
+::::
+
+::: {.callout-tip title="Try it 3 · Is 66% good?"}
+Choose the right answer.
+
+::: {.match extra="No: a model must be right every time|Yes: it is sure about every customer"}
+"Always say yes" is right for 57 of 100 test customers; the tree for 66. What do you tell the manager?
+:   Use it to choose who gets an offer first
+
+    Why: the tree is better than the lazy guess, so it helps to choose. But it is wrong for 1 customer in 3, so it is never the truth about one customer.
+:::
+:::
+
+## 7.5 Do it in RStudio, then hand in
+
+**Hand in:** the folder **lab7_*ID***: **lab7.R** and **tree.png**.
+
+**A problem with RStudio?** The **R Lab**
+([full page](sims/r-lab.html){target="_blank" rel="noopener"}).
+
+::: {.sim-part}
+{{< sim file="sims/r-lab.html" poster="sims/r-lab.png" title="R Lab 7: will the customer buy again?" height="1500" >}}
+:::
+
+## Extra · Be the tree
+
+At home, or when time is left: take four real customers down the tree.
+
+::: {.sim-part}
+{{< sim file="sims/tree-walk.html" poster="sims/tree-walk.png" title="Be the tree: four customers, yes or no" height="860" >}}
+:::
+
+## Summary {.summary}
+
+- A model learns from old customers, then guesses for new ones.
+- Keep two groups: train to learn, test for the exam.
+- rpart(BuyAgain ~ Orders + Days + Revenue, data = train) finds the best yes/no questions; plot and text draw them.
+- Yes: go left. No: go right. Customers with 3 orders or more come back.
+- predict guesses, table counts right and wrong, mean(guess == real) gives the accuracy.
+- The tree is right for 66 of 100 new customers; "always yes" for 57. Good for choosing who gets an offer first, not for being sure.
+
+::: {.lab-score}
+Your score in this lab appears here: open the page in a browser.
+:::

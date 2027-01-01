@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Code Steps: rpart, plot, text</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    .cs-wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+    .cs-wrap > div { min-width: 0; }
+    .cs-wrap > div:last-child { overflow-x: auto; }
+    @media (max-width: 700px) { .cs-wrap { grid-template-columns: 1fr; } }
+    .cs-code { background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 6px 0; font-size: 0.86rem; overflow-x: auto; }
+    .cs-line { display: flex; gap: 10px; padding: 3px 10px; cursor: pointer; white-space: pre; }
+    .cs-line:hover { background: #eef2f6; }
+    .cs-line.on { background: #ffe8cc; box-shadow: inset 4px 0 0 #d9480f; font-weight: 700; }
+    .cs-n { color: #9aa0a6; min-width: 1.2em; text-align: right; }
+    .cs-line code { font-family: Consolas, Menlo, monospace; background: none; color: #3c4043; padding: 0; }
+    .cs-title { font-weight: 800; color: var(--sim-accent); margin: 10px 0 4px; font-size: 1.02rem; }
+    .cs-text { font-size: 0.95rem; line-height: 1.5; }
+    .cs-text code { background: #fff3e6; color: #a3360b; padding: 0 4px; border-radius: 4px; }
+    .cs-table { border-collapse: collapse; font-size: 0.84rem; margin-top: 4px; }
+    .cs-table th, .cs-table td { border: 1px solid #dee2e6; padding: 3px 9px; text-align: left; white-space: nowrap; }
+    .cs-table th { background: #f1f3f5; }
+    .cs-table .mk { outline: 2px solid #d9480f; outline-offset: -2px; font-weight: 700; }
+    .cs-rows { font-size: 0.8rem; color: #666; margin-top: 3px; }
+    .cs-nav { display: flex; gap: 8px; margin: 10px 0 0; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Code Steps: rpart, plot, text</h1>
+  <p class="hint">The code of Task 2, on <b>8 real customers</b>: open the package, find the best question, ask again, draw.</p>
+  <div class="cs-wrap">
+    <div>
+      <div class="cs-code" id="code"></div>
+      <div class="cs-title" id="title"></div>
+      <div class="cs-text" id="text"></div>
+      <div class="cs-nav"><button id="back" type="button" class="ghost">◀ Back</button><button id="next" type="button">Next step ▶</button></div>
+    </div>
+    <div>
+      <b>What R has after this step</b>
+      <table class="cs-table" id="table"></table>
+      <div class="cs-rows" id="rows"></div>
+    </div>
+  </div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script>
+(() => {
+  // 8 real rows of customers.csv; the counts of the steps are the real ones of the 2,000 training customers.
+  const R = [["14258", "7", "7", "822.50", "yes"], ["14421", "3", "48", "51.40", "no"], ["14282", "2", "65", "27.25", "yes"], ["17454", "2", "29", "31.10", "no"],
+    ["16499", "1", "82", "15.30", "yes"], ["15166", "1", "3", "14.85", "no"], ["15823", "1", "267", "125.52", "no"], ["13286", "1", "136", "34.90", "no"]];
+  window.CODE_STEPS = {
+    lines: ["library(rpart)", "tree <- rpart(BuyAgain ~ Orders + Days + Revenue, data = train)", "plot(tree, uniform = TRUE, margin = 0.1, main = \"Will the customer buy again?\")", "text(tree)"],
+    steps: [
+      { lines: [0], title: "library: open the package", text: "A <b>package</b> is a box of extra functions. <code>library(rpart)</code> opens it. It comes with R: nothing to install. R prints nothing.",
+        head: ["Package", "What it gives"], rows: [["rpart", "the function rpart: a decision tree"]] },
+      { lines: [1], title: "BuyAgain ~ …: what to guess, from what", text: "Before the sign <code>~</code>: the answer to guess, <b>BuyAgain</b>. After it: the columns that help, <b>Orders</b>, <b>Days</b> and <b>Revenue</b>. Read <code>~</code> as \"from\".",
+        head: ["Customer.ID", "Orders", "Days", "Revenue", "BuyAgain"], rows: R, mark: 4 },
+      { lines: [1], title: "The best first question", text: "R tries every question on the 2,000 customers, and keeps the one that separates <b>yes</b> and <b>no</b> best: <code>Orders &lt; 2.5</code>, fewer than 3 orders?",
+        head: ["Fewer than 3 orders?", "Customers", "Came back"], rows: [["yes (left)", "1402", "43 of 100"], ["no (right)", "598", "79 of 100"]], groups: [3, 1] },
+      { lines: [1], title: "Ask again in the group", text: "In the left group R looks for the next best question, then the next. It stops when a new question does not help enough. <b>Revenue</b> never helped enough: it is not in the tree.",
+        head: ["Leaf", "Customers", "Came back", "Guess"], rows: [["1 order", "970", "37 of 100", "no"], ["2 orders, 126 days or more", "120", "46 of 100", "no"], ["2 orders, fewer days", "312", "60 of 100", "yes"], ["3 orders or more", "598", "79 of 100", "yes"]], mark: 3, groups: [3, 3, 1, 1] },
+      { lines: [2], title: "plot: the branches", text: "<code>plot(tree, …)</code> draws the lines. <code>uniform = TRUE</code>: the same space between the levels. <code>margin = 0.1</code>: room for the words. <code>main</code>: the title.",
+        head: ["Part", "What it does"], rows: [["uniform = TRUE", "the same space for every level"], ["margin = 0.1", "room around the tree"], ["main = \"…\"", "the title"]] },
+      { lines: [3], title: "text: the words", text: "<code>text(tree)</code> writes the questions and the answers on the branches. Is the answer to the question yes? Go <b>left</b>. No? Go <b>right</b>.",
+        head: ["On the tree", "Read it as"], rows: [["Orders< 2.5", "fewer than 3 orders?"], ["Orders< 1.5", "only 1 order?"], ["Days>=125.5", "126 days ago or more?"]] },
+    ],
+    done: "All the lines are explained: rpart finds the questions, plot draws the branches, text writes the words.",
+  };
+})();
+</script>
+<script src="../../../../shared/sims/code-steps.js"></script>
+</body>
+</html>

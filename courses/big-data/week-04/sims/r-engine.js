@@ -1,4 +1,4 @@
-// R engine of the R Labs (Big Data Labs 4 to 6): a small R that runs the R of the
+// R engine of the R Labs (Big Data Labs 4 to 7): a small R that runs the R of the
 // labs exactly as R 4.6 does, with the same printing and the same messages
 // (checked against Rscript on the same file), so that the R Lab can take the
 // place of RStudio when it is not on the lab computers.
@@ -10,7 +10,9 @@
 // is.na, c, class, getwd, ls, rm; from Lab 5 a new column (sales$Revenue <- …)
 // and write.csv (the file is kept with its text, as R writes it, so the R Lab
 // can save it on the student's computer); from Lab 6 tapply (a total for each group),
-// sort, substr and barplot (an event "plot": the R Lab draws it). A known R function that this lab does not
+// sort, substr and barplot (an event "plot": the R Lab draws it); from Lab 7 library(rpart),
+// rpart (a classification tree, the algorithm of the package), plot and text of a tree,
+// predict, table and data.frame. A known R function that this lab does not
 // need says so in a grey note (never a made-up R message); an unknown name
 // gives R's own error. The files are a small folder tree (~ = Documents).
 //
@@ -84,10 +86,14 @@
 
   function printVector(x, width) {
     const n = x.v.length;
+    if (x.t === "fac") {   // a factor: its words without quotes, then the levels
+      const out = printVector({ t: "raw", v: x.v, names: x.names }, width);
+      return (n ? out : ["factor(0)"]).concat(["Levels: " + x.levels.join(" ")]);
+    }
     if (!n) return [x.t === "chr" ? "character(0)" : x.t === "lgl" ? "logical(0)" : x.int ? "integer(0)" : "numeric(0)"];
     let shown = x, cut = 0;
     if (n > MAX_SHOWN) { cut = n - MAX_SHOWN; shown = Object.assign({}, x, { v: x.v.slice(0, MAX_SHOWN), names: x.names && x.names.slice(0, MAX_SHOWN) }); }
-    const s = shown.t === "chr" ? shown.v.map((e) => (isNA(e) ? "NA" : quote(e))) : shown.t === "lgl" ? fmtLgl(shown.v) : fmtNum(shown);
+    const s = shown.t === "chr" ? shown.v.map((e) => (isNA(e) ? "NA" : quote(e))) : shown.t === "raw" ? shown.v.map((e) => (isNA(e) ? "<NA>" : e)) : shown.t === "lgl" ? fmtLgl(shown.v) : fmtNum(shown);
     const out = [];
     if (shown.names) {   // a named vector: the names above, the values under them
       const w = s.reduce((m, e, i) => Math.max(m, e.length, shown.names[i].length), 0);   // R: one width for all
@@ -96,12 +102,12 @@
         out.push(shown.names.slice(i, i + per).map((e) => padL(e, w) + " ").join(""), s.slice(i, i + per).map((e) => padL(e, w) + " ").join(""));
       }
     } else {
-      const w = s.reduce((m, e) => Math.max(m, e.length), 0);
+      const w = s.reduce((m, e) => Math.max(m, e.length), 0), left = shown.t === "chr" || shown.t === "raw";
       const lw = ("[" + n + "]").length;
       const per = Math.max(1, Math.floor((width - lw) / (w + 1)));
       for (let i = 0; i < s.length; i += per) {
-        const items = s.slice(i, i + per).map((e) => (shown.t === "chr" ? padR(e, w) : padL(e, w)));
-        out.push(padL("[" + (i + 1) + "]", lw) + " " + (shown.t === "chr" ? items.join(" ") : items.join(" ").replace(/\s+$/, "")));
+        const items = s.slice(i, i + per).map((e) => (left ? padR(e, w) : padL(e, w)));
+        out.push(padL("[" + (i + 1) + "]", lw) + " " + (left ? items.join(" ") : items.join(" ").replace(/\s+$/, "")));
       }
     }
     if (cut) out.push({ note: "… and " + cut.toLocaleString("en-US") + " more values. (RStudio prints them all: a long list.)" });
@@ -137,7 +143,91 @@
   function printValue(x, width) {
     if (x.t === "null") return ["NULL"];
     if (x.t === "df") return printDf(x, width);
+    if (x.t === "tree") return printTree(x);
+    if (x.t === "tab") return printTable(x, width);
+    if (x.t === "mat") return printMat(x);
+    if (x.t === "formula") return [x.text];
     return printVector(x, width);
+  }
+
+  // ---------- Lab 7: a table of counts, a table of chances, a tree ----------
+  function printTable(x, width) {
+    if (x.dims.length === 1) {   // one variable: its name, the words, the counts
+      if (!x.v.length) return ["< table of extent 0 >"];
+      return [x.dn[0] || ""].concat(printVector(NUM(x.v, true, x.dims[0]), width));
+    }
+    const [rows, cols] = x.dims, n = rows.length, rw = Math.max((x.dn[0] || "").length, ...rows.map((r) => r.length + 2));
+    const cell = (i, j) => String(x.v[i + j * n]), w = cols.map((c, j) => Math.max(c.length, ...rows.map((_, i) => cell(i, j).length)));
+    return [" ".repeat(rw) + (x.dn[1] || ""), padR(x.dn[0] || "", rw) + cols.map((c, j) => " " + padL(c, w[j])).join("")]
+      .concat(rows.map((r, i) => padR("  " + r, rw) + cols.map((_, j) => " " + padL(cell(i, j), w[j])).join("")));
+  }
+  function printMat(x) {
+    const cut = Math.max(0, x.rn.length - MAX_SHOWN), rn = x.rn.slice(0, MAX_SHOWN);
+    const cells = x.cols.map((c) => fmtNum(NUM(c.slice(0, MAX_SHOWN)))), w = cells.map((c, j) => Math.max(x.cn[j].length, ...c.map((e) => e.length)));
+    const rw = rn.reduce((m, r) => Math.max(m, r.length), 0);
+    const out = [" ".repeat(rw) + x.cn.map((c, j) => " " + padL(c, w[j])).join("")].concat(rn.map((r, i) => padR(r, rw) + cells.map((c, j) => " " + padL(c[i], w[j])).join("")));
+    if (cut) out.push({ note: "… and " + cut.toLocaleString("en-US") + " more rows. Use head() to see the first ones." });
+    return out;
+  }
+  const sig = (x, d) => String(Number(x.toPrecision(d)));
+  const question = (s, d, right) => s.name + ((s.less !== !!right) ? "< " : ">=") + sig(s.cut, d);   // the label of a branch, as rpart writes it
+  function printTree(x) {
+    const nodes = x.nodes, nw = Math.max(...nodes.map((n) => String(n.id).length)), dw = Math.max(...nodes.map((n) => String(n.loss).length));
+    const probs = [].concat(...nodes.map((n) => n.counts.map((c) => c / n.n))), dec = Math.max(7, ...probs.map((v) => decimals(v, 7)));
+    const byId = new Map(nodes.map((n) => [n.id, n]));
+    return ["n= " + nodes[0].n + " ", "", "node), split, n, loss, yval, (yprob)", "      * denotes terminal node", ""].concat(nodes.map((n) => {
+      const depth = Math.floor(Math.log2(n.id)), up = byId.get(n.id >> 1);
+      return "  ".repeat(depth) + padL(String(n.id), nw) + ") " + (up ? question(up.split, 7, n.id % 2 === 1) : "root") + " " + n.n + " " + padL(String(n.loss), dw) + " " + x.levels[n.yval] +
+        " (" + n.counts.map((c) => (c / n.n).toFixed(dec)).join(" ") + ") " + (n.split ? " " : "*");
+    }));
+  }
+  // rpart() for a class (method = "class"), as the package grows it: the Gini index, minsplit 20,
+  // minbucket 7, and a branch stays only when it makes the errors fewer by cp (0.01) of the root.
+  function growTree(vars, y, levels, o) {
+    const K = levels.length, edge = o.minbucket;
+    const info = (idx) => { const counts = new Array(K).fill(0); idx.forEach((i) => { counts[y[i]]++; }); let yval = 0; counts.forEach((c, k) => { if (c > counts[yval]) yval = k; }); return { n: idx.length, counts, yval, loss: idx.length - counts[yval] }; };
+    const imp = (c, n) => c.reduce((s, v) => s + (v / n) * (1 - v / n), 0) * n;
+    function best(idx) {
+      let top = null;
+      for (const v of vars) {
+        const s = idx.slice().sort((a, b) => v.x[a] - v.x[b]), left = new Array(K).fill(0), right = new Array(K).fill(0), n = s.length;
+        s.forEach((i) => { right[y[i]]++; });
+        const total = imp(right, n); let low = total, hit = null;
+        for (let i = 0; n - i > edge; i++) {
+          right[y[s[i]]]--; left[y[s[i]]]++;
+          const nl = i + 1, nr = n - nl;
+          if (nr < edge) break;
+          if (nl >= edge && v.x[s[i + 1]] !== v.x[s[i]]) {
+            const t = imp(left, nl) + imp(right, nr);
+            if (t < low - 1e-11) { low = t; const mean = (c, m) => c.reduce((a, q, k) => a + q * k, 0) / m; hit = { name: v.name, cut: (v.x[s[i]] + v.x[s[i + 1]]) / 2, less: mean(left, nl) < mean(right, nr) }; }
+          }
+        }
+        if (hit && (!top || total - low > top.gain + 1e-11)) top = Object.assign(hit, { gain: total - low, x: v.x });
+      }
+      return top;
+    }
+    const root = info(y.map((_, i) => i)), alpha = o.cp * root.loss;
+    function part(me, id, idx) {   // returns [the risk of the branch, its splits]
+      const give = Math.min(me.loss, me.cp);
+      const leaf = () => { me.cp = alpha; me.split = null; me.kids = null; return [me.loss, 0]; };
+      if (idx.length < o.minsplit || give <= alpha || id >= 2 ** o.maxdepth) return leaf();
+      const s = best(idx); if (!s) return leaf();
+      const goes = (i) => (s.less ? s.x[i] < s.cut : s.x[i] >= s.cut), li = idx.filter(goes), ri = idx.filter((i) => !goes(i));
+      const L = info(li), R = info(ri);
+      L.cp = give - alpha; let [lr, ls] = part(L, 2 * id, li);
+      R.cp = Math.min(Math.max((me.loss - lr) / (ls + 1), me.loss - L.loss), me.cp) - alpha; let [rr, rs] = part(R, 2 * id + 1, ri);
+      const cp = () => (me.loss - (lr + rr)) / (ls + rs + 1);
+      if (R.cp > L.cp) { if (cp() > L.cp) { lr = L.loss; ls = 0; if (cp() > R.cp) { rr = R.loss; rs = 0; } } }
+      else if (cp() > R.cp) { rr = R.loss; rs = 0; if (cp() > L.cp) { lr = L.loss; ls = 0; } }
+      me.cp = cp();
+      if (me.cp <= alpha) return leaf();
+      me.split = { name: s.name, cut: s.cut, less: s.less }; me.kids = [L, R];
+      return [lr + rr, ls + rs + 1];
+    }
+    root.cp = root.loss; part(root, 1, y.map((_, i) => i));
+    const nodes = [];
+    (function walk(n, id, top) { const cp = Math.min(n.cp, top), open = n.kids && cp > alpha; nodes.push({ id, n: n.n, counts: n.counts, yval: n.yval, loss: n.loss, split: open ? n.split : null }); if (open) { walk(n.kids[0], 2 * id, cp); walk(n.kids[1], 2 * id + 1, cp); } })(root, 1, Infinity);
+    return { t: "tree", nodes, levels, vars: vars.map((v) => v.name) };
   }
 
   // ---------- Tokens ----------
@@ -222,7 +312,7 @@
     }
     const BIN = {
       "=": { p: 1, right: true }, "<-": { p: 2, right: true }, "<<-": { p: 2, right: true }, "->": { p: 2 },
-      "||": { p: 4 }, "|": { p: 4 }, "&&": { p: 5 }, "&": { p: 5 },
+      "~": { p: 3 }, "||": { p: 4 }, "|": { p: 4 }, "&&": { p: 5 }, "&": { p: 5 },
       "==": { p: 7 }, "!=": { p: 7 }, "<": { p: 7 }, ">": { p: 7 }, "<=": { p: 7 }, ">=": { p: 7 },
       "+": { p: 8 }, "-": { p: 8 }, "*": { p: 9 }, "/": { p: 9 }, ":": { p: 11 }, "^": { p: 13, right: true },
     };
@@ -315,6 +405,7 @@
     const env = new Map();
     const fileName = opts.fileName, url = opts.url, csv = opts.csv;
     const LAB = "Lab " + (opts.lab || 4);
+    const attached = new Set(); let canvas = null;   // the packages of library(); the last drawing (text() writes on it)
     const csvSize = new Blob([csv]).size;
     let lines, warnings, view, width, ok, events;
 
@@ -363,6 +454,7 @@
         case "dollar": {
           const x = evalIn(e.a, scope);
           if (x.t === "null") return NULLV;
+          if (x.t === "tree") throw note("The parts of a tree are not in the R Lab: type its name, tree, to read it.");
           if (x.t !== "df") throw new RError("$ operator is invalid for atomic vectors", deparse(e));
           const j = x.names.indexOf(e.name);
           if (j < 0) { const pm = x.names.filter((n) => n.startsWith(e.name)); return pm.length === 1 ? x.cols[x.names.indexOf(pm[0])] : NULLV; }
@@ -408,7 +500,9 @@
         events.push({ assign: target.v });
         return { invisible: true, value: v };
       }
-      const a = evalIn(e.a, scope), b = evalIn(e.b, scope);
+      if (e.op === "~") { if ((opts.lab || 4) < 7) throw note("A formula (~) is not in " + LAB + "."); return { t: "formula", e, text: deparse(e) }; }
+      const a = plain(evalIn(e.a, scope)), b = plain(evalIn(e.b, scope));
+      if ([a, b].some((x) => ["tree", "tab", "mat", "formula"].includes(x.t))) throw note("This needs lists of values, for example guess == real.");
       const n = Math.max(len(a), len(b));
       const at = (x, i) => x.v[i % x.v.length];
       if (a.t === "df" || b.t === "df") throw note("A whole table cannot go into a comparison here: name a column, for example Quantity < 0 inside subset().");
@@ -445,7 +539,9 @@
       const keepNames = (x) => (nm ? Object.assign(x, { names: nm.names, d1: nm.d1 }) : x);
       return keepNames(NUM(Array.from({ length: n }, (_, i) => { const x = xa[i % xa.length], y = xb[i % xb.length]; return isNA(x) || isNA(y) ? null : f(x, y); }), int));
     }
-    const len = (x) => (x.t === "df" ? x.names.length : x.t === "null" ? 0 : x.v.length);
+    // A factor compares by its words, as in R.
+    const plain = (x) => (x.t === "fac" ? CHR(x.v) : x);
+    const len = (x) => (x.t === "tree" ? 14 : x.t === "mat" ? x.cols.length * x.rn.length : x.t === "df" ? x.names.length : x.t === "null" ? 0 : x.v.length);
     // sales$Revenue <- sales$Quantity * sales$Price: a new column (or a new value of a column), as R does.
     function setColumn(target, value, scope) {
       if (target.a.k !== "id") throw note("In " + LAB + ", a new column goes into a table by its name, for example clean$Revenue <- clean$Quantity * clean$Price.");
@@ -494,13 +590,15 @@
       if (env.has(name) && env.get(name).t !== "fn") {
         if (!FUN[name]) throw new RError('could not find function "' + name + '"', ct);
       }
-      if (LATER[name]) throw note(LATER[name].replace("LAB", LAB).replace("DOLLAR", (opts.lab || 4) >= 5 ? " and $ makes a column" : ""));
+      if (LATER[name] && !(FUN[name] && (opts.lab || 4) >= 7)) throw note(LATER[name].replace("LAB", LAB).replace("DOLLAR", (opts.lab || 4) >= 5 ? " and $ makes a column" : ""));
+      if (RPART[name] && (opts.lab || 4) >= 7 && !attached.has("rpart")) throw new RError('could not find function "' + name + '"', ct);
       if (!FUN[name]) {
         if (KNOWN.includes(name)) throw note(name + "() is a real R function, but the R Lab runs only the R of " + LAB + ". In RStudio it works.");
         throw new RError('could not find function "' + name + '"', ct);
       }
       return FUN[name](e.args, scope, ct, e);
     }
+    const RPART = { rpart: true };   // the functions of a package: only after library()
     const need = (m, arg, fn, ct) => { if (!m[arg]) throw new RError('argument "' + arg + '" is missing, with no default', ct); return m[arg]; };
     const ev = (x, scope) => evalIn(x, scope);
     const str1 = (v, what, ct) => { if (v.t !== "chr" || v.v.length !== 1) throw new RError("invalid '" + what + "' argument", ct); return v.v[0]; };
@@ -623,7 +721,7 @@
         return NUM([].concat(...parts.map((x) => x.v.map((v) => (typeof v === "boolean" ? Number(v) : v)))), parts.every((x) => x.int || x.t === "lgl"));
       },
       class: (args, scope, ct) => { const x = ev(need(match(args, ["x"]), "x", "", ct), scope);
-        return CHR([x.t === "df" ? "data.frame" : x.t === "chr" ? "character" : x.t === "lgl" ? "logical" : x.t === "null" ? "NULL" : x.t === "fn" ? "function" : x.int ? "integer" : "numeric"]); },
+        return CHR([x.t === "df" ? "data.frame" : x.t === "chr" ? "character" : x.t === "lgl" ? "logical" : x.t === "null" ? "NULL" : x.t === "fn" ? "function" : x.t === "fac" ? "factor" : x.t === "tree" ? "rpart" : x.t === "tab" ? "table" : x.t === "formula" ? "formula" : x.int ? "integer" : "numeric"]); },
       getwd: () => CHR([cwd.replace(/^~/, opts.homePath || "C:/Users/student/Documents")]),
       ls: () => CHR([...env.keys()].sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()))),
       rm: (args) => { for (const a of args) if (a.e && a.e.k === "id") { if (!env.has(a.e.v)) warnings.push("In rm(" + a.e.v + ") : object '" + a.e.v + "' not found"); env.delete(a.e.v); events.push({ removed: a.e.v }); } return { invisible: true, value: NULLV }; },
@@ -694,6 +792,86 @@
       },
     };
     if ((opts.lab || 4) >= 6) Object.assign(FUN, FUN6);
+    // ---------- Lab 7: a decision tree, its drawing, its guesses, a table of counts ----------
+    const treeOnly = (x, fn) => { if (x.t !== "tree") throw note(fn + "() is for the tree in this lab, for example " + fn + "(tree)."); return x; };
+    const flag = (e, scope) => { if (!e) return false; const v = ev(e, scope); return v.v && v.v[0] === true; };
+    const attach = (args, scope, ct) => {
+      const a = args[0] && args[0].e; if (!a) throw note("Write the name of the package: library(rpart).");
+      const n = a.k === "id" || a.k === "str" ? a.v : "";
+      if (n !== "rpart" && !/^(stats|graphics|utils|base|methods|datasets|grDevices)$/.test(n)) {
+        if (/^(ggplot2|dplyr|tidyverse|readr|rpart\.plot|caret|randomForest|party|tree)$/.test(n)) throw note("The package " + n + " is not in the R Lab. Today needs only library(rpart), which comes with R.");
+        throw new RError("there is no package called ‘" + n + "’", ct);
+      }
+      attached.add(n); events.push({ library: n }); return { invisible: true, value: NULLV };
+    };
+    const FUN7 = {
+      library: attach, require: attach,
+      rpart: (args, scope, ct) => {
+        const m = match(args, ["formula", "data", "weights", "subset", "na.action", "method", "..."]);
+        const f = ev(need(m, "formula", "", ct), scope);
+        if (f.t !== "formula") throw note("rpart() starts with a formula: BuyAgain ~ Orders + Days + Revenue.");
+        if (!m.data) throw note("rpart() needs the table to learn from: data = train.");
+        const d = dfOnly(ev(m.data, scope), "rpart"), o = { cp: 0.01, minsplit: 20, maxdepth: 30 };
+        for (const a of m["..."]) { if (!a.name || !(a.name in o) && a.name !== "minbucket") throw note("This part of rpart() is not in the R Lab. Today: the formula and data = train."); o[a.name] = num1(ev(a.e, scope), o[a.name]); }
+        if (o.minbucket === undefined) o.minbucket = Math.round(o.minsplit / 3);
+        const col = (e) => { if (e.k !== "id") throw note("In this lab the formula holds names of columns: BuyAgain ~ Orders + Days + Revenue."); const j = d.names.indexOf(e.v); if (j >= 0) return d.cols[j]; if (env.has(e.v)) return env.get(e.v); throw new RError("object '" + e.v + "' not found", "eval(predvars, data, env)"); };
+        const y = col(f.e.a), xs = [], add = (e) => {
+          if (e.k === "paren") return add(e.a);
+          if (e.k === "bin" && e.op === "+") { add(e.a); return add(e.b); }
+          if (e.k === "id" && e.v === ".") return d.names.forEach((n) => { if (n !== f.e.a.v) add({ k: "id", v: n }); });
+          const c = col(e); if (c.t !== "num") throw note("In the R Lab the questions of the tree are about numbers: Orders, Days, Revenue."); if (!xs.some((v) => v.name === e.v)) xs.push({ name: e.v, x: c.v }); };
+        add(f.e.b);
+        if (y.t !== "chr" && y.t !== "fac") throw note("In this lab the tree guesses a word, yes or no: BuyAgain goes before the sign ~.");
+        const levels = y.t === "fac" ? y.levels : [...new Set(y.v)].sort(alpha);
+        return growTree(xs, y.v.map((v) => levels.indexOf(v)), levels, o);
+      },
+      plot: (args, scope, ct) => {
+        const m = match(args, ["x", "uniform", "branch", "compress", "nspace", "margin", "minbranch", "main", "..."]);
+        const x = treeOnly(ev(need(m, "x", "", ct), scope), "plot");
+        if (x.nodes.length < 2) throw new RError("fit is not a tree, just a root", "plot.rpart(" + args.map((a) => (a.name ? a.name + " = " : "") + deparse(a.e)).join(", ") + ")");
+        for (const a of ["branch", "compress", "nspace", "minbranch"]) if (m[a]) throw note(a + " = … is not in the R Lab: today uniform, margin and main.");
+        if (m["..."].length) throw note("The R Lab draws the tree with uniform, margin and main (the title).");
+        canvas = { tree: x, uniform: flag(m.uniform, scope), margin: m.margin ? num1(ev(m.margin, scope), 0) : 0, main: m.main ? String(ev(m.main, scope).v[0]) : "", words: null };
+        events.push({ plot: canvas }); return { invisible: true, value: NULLV };
+      },
+      text: (args, scope, ct) => {
+        const m = match(args, ["x", "splits", "label", "FUN", "all", "pretty", "digits", "use.n", "..."]);
+        const x = treeOnly(ev(need(m, "x", "", ct), scope), "text");
+        if (!canvas || !canvas.tree) throw new RError("no information available on parameters from previous call to plot()", "rpartco(x)");
+        canvas = Object.assign({}, canvas, { words: { tree: x, n: flag(m["use.n"], scope) } });
+        events.push({ text: canvas }); return { invisible: true, value: NULLV };
+      },
+      predict: (args, scope, ct) => {
+        const m = match(args, ["object", "newdata", "type", "..."]);
+        const x = treeOnly(ev(need(m, "object", "", ct), scope), "predict");
+        if (!m.newdata) throw note("predict() needs the customers to guess: predict(tree, test, type = \"class\").");
+        const d = dfOnly(ev(m.newdata, scope), "predict"), type = m.type ? str1(ev(m.type, scope), "type", ct) : "prob";
+        if (type !== "class" && type !== "prob") throw note("In this lab type = \"class\": the word, yes or no.");
+        for (const v of x.vars) if (!d.names.includes(v)) throw new RError("object '" + v + "' not found", "eval(predvars, data, env)");
+        const byId = new Map(x.nodes.map((n) => [n.id, n]));
+        const end = d.rn.map((_, i) => { let n = x.nodes[0]; while (n.split) { const v = d.cols[d.names.indexOf(n.split.name)].v[i], l = n.split.less ? v < n.split.cut : v >= n.split.cut; n = byId.get(2 * n.id + (l ? 0 : 1)); } return n; });
+        if (type === "class") return { t: "fac", v: end.map((n) => x.levels[n.yval]), levels: x.levels, names: d.rn.slice() };
+        return { t: "mat", rn: d.rn.slice(), cn: x.levels, cols: x.levels.map((_, k) => end.map((n) => n.counts[k] / n.n)) };
+      },
+      table: (args, scope, ct) => {
+        const parts = args.filter((a) => a.e).map((a) => ({ n: a.name || (a.e.k === "id" ? a.e.v : ""), x: ev(a.e, scope) }));
+        if (!parts.length) throw new RError("nothing to tabulate", ct);
+        if (parts.some((p) => !["chr", "num", "lgl", "fac"].includes(p.x.t)) || parts.length > 2) throw note("table() counts one or two lists of values in this lab, for example table(guess, real).");
+        if (parts.length === 2 && len(parts[0].x) !== len(parts[1].x)) throw new RError("all arguments must have the same length", ct);
+        const word = (x, v) => (isNA(v) ? null : x.t === "lgl" ? (v ? "TRUE" : "FALSE") : String(v));
+        const dims = parts.map(({ x }) => x.levels || [...new Set(x.v.filter((v) => !isNA(v)).map((v) => word(x, v)))].sort(x.t === "num" ? (a, b) => a - b : alpha));
+        const n = dims[0].length, v = new Array(n * (dims[1] ? dims[1].length : 1)).fill(0);
+        parts[0].x.v.forEach((_, i) => { const a = dims[0].indexOf(word(parts[0].x, parts[0].x.v[i])), b = parts[1] ? dims[1].indexOf(word(parts[1].x, parts[1].x.v[i])) : 0; if (a >= 0 && b >= 0) v[a + b * n]++; });
+        return { t: "tab", dims, dn: parts.map((p) => p.n), v };
+      },
+      "data.frame": (args, scope, ct) => {
+        const cols = args.map((a) => { const x = ev(a.e, scope); if (!a.name || !["num", "chr", "lgl", "fac"].includes(x.t)) throw note("In this lab: data.frame(Orders = 1, Days = 200, Revenue = 50)."); return plain(x); });
+        const n = Math.max(0, ...cols.map(len));
+        if (cols.some((c) => !len(c) || n % len(c))) throw new RError("arguments imply differing number of rows: " + [...new Set(cols.map(len))].join(", "), ct);
+        return { t: "df", names: args.map((a) => a.name), cols: cols.map((c) => Object.assign({}, c, { v: Array.from({ length: n }, (_, i) => c.v[i % len(c)]), names: undefined })), rn: Array.from({ length: n }, (_, i) => String(i + 1)), nrow: n };
+      },
+    };
+    if ((opts.lab || 4) >= 7) Object.assign(FUN, FUN7);
     function readTable() {
       const df = toDf(csv);
       events.push({ read: true });
@@ -703,12 +881,14 @@
       const m = match(args, ["x", "n", "..."]);
       const x = ev(need(m, "x", "", ct), scope);
       let n = Math.trunc(num1(m.n && ev(m.n, scope), 6));
-      const total = x.t === "df" ? x.nrow : len(x);
+      const total = x.t === "df" ? x.nrow : x.t === "mat" ? x.rn.length : len(x);
       if (n < 0) n = Math.max(0, total + n);
       n = Math.min(n, total);
       const idx = isHead ? Array.from({ length: n }, (_, i) => i) : Array.from({ length: n }, (_, i) => total - n + i);
       if (x.t === "df") return dfRows(x, idx);
       if (x.t === "null") return NULLV;
+      if (x.t === "mat") return Object.assign({}, x, { rn: idx.map((i) => x.rn[i]), cols: x.cols.map((c) => idx.map((i) => c[i])) });
+      if (x.t === "tree" || x.t === "tab" || x.t === "formula") throw note("head() and tail() are for a table or a list of values, for example head(customers).");
       return Object.assign({}, x, { v: idx.map((i) => x.v[i]), names: x.names && idx.map((i) => x.names[i]) });
     }
     function agg(args, scope, ct, f) {
@@ -717,6 +897,9 @@
       const narm = m["na.rm"] ? ev(m["na.rm"], scope).v[0] === true : false;
       let vals = [];
       for (const x of parts) {
+        if (x.t === "fac" && f === "mean") { warnings.push("In mean.default(" + deparse(m.x) + ") :\n  argument is not numeric or logical: returning NA"); return NUM([null]); }
+        if (["fac", "tree", "tab", "mat", "formula"].includes(x.t)) throw note(f + "() needs numbers, or TRUE and FALSE: for example mean(guess == real).");
+        if (x.t === "chr" && f === "mean") { warnings.push("In mean.default(" + deparse(m.x) + ") :\n  argument is not numeric or logical: returning NA"); return NUM([null]); }
         if (x.t === "df") throw note(f + "() of one column in this lab, for example " + f + "(sales$Quantity).");
         if (x.t === "chr") { if (f === "min" || f === "max") throw note(f + "() of text is not in " + LAB + "."); throw new RError("invalid 'type' (character) of argument", ct); }
         vals = vals.concat(x.v.map((v) => (typeof v === "boolean" ? Number(v) : v)));
@@ -784,6 +967,11 @@
     function describe(v) {
       if (v.t === "df") return v.nrow + " obs. of " + v.names.length + " variable" + (v.names.length === 1 ? "" : "s");
       if (v.t === "null") return "NULL";
+      if (v.t === "tree") return "List of 14";
+      if (v.t === "formula") return v.text;
+      if (v.t === "tab") return "'table' int [1:" + v.dims.map((d) => d.length).join(", 1:") + (v.dims.length === 1 ? "(1d)" : "") + "] " + v.v.slice(0, 10).join(" ");
+      if (v.t === "mat") return "num [1:" + v.rn.length + ", 1:" + v.cols.length + "] " + fmtNum(NUM(v.cols[0].slice(0, 5)), 3).join(" ") + " ...";
+      if (v.t === "fac") return "Factor w/ " + v.levels.length + " level" + (v.levels.length === 1 ? "" : "s") + " " + v.levels.slice(0, 5).map(quote).join(",") + ": " + v.v.slice(0, 10).map((x) => v.levels.indexOf(x) + 1).join(" ") + (v.v.length > 10 ? " ..." : "");
       if (v.t === "chr") return v.v.length === 1 ? quote(v.v[0]) : "chr [1:" + v.v.length + "] " + v.v.slice(0, 3).map((s) => (isNA(s) ? "NA" : quote(s))).join(" ") + (v.v.length > 3 ? " ..." : "");
       if (v.t === "lgl") return v.v.length === 1 ? fmtLgl(v.v)[0] : "logi [1:" + v.v.length + "] " + fmtLgl(v.v.slice(0, 5)).join(" ") + (v.v.length > 5 ? " ..." : "");
       if (v.v.length === 1) return v.int ? (isNA(v.v[0]) ? "NA" : v.v[0] + "L") : fmtNum(v)[0];
@@ -793,7 +981,7 @@
 
     return {
       run,
-      env: () => [...env.entries()].sort((a, b) => a[0].toLowerCase().localeCompare(b[0].toLowerCase())).map(([name, v]) => ({ name, v, df: v.t === "df", text: describe(v) })),
+      env: () => [...env.entries()].sort((a, b) => a[0].toLowerCase().localeCompare(b[0].toLowerCase())).map(([name, v]) => ({ name, v, df: v.t === "df", list: v.t === "tree", text: describe(v) })),
       get: (n) => env.get(n),
       has: (n) => env.has(n),
       files: (d = cwd) => [...folder(d).entries()].map(([name, f]) => ({ name, size: f.size, when: f.when, text: f.text, rows: f.rows })),
@@ -803,11 +991,11 @@
       mkdir: (d) => folder(d),
       cd: (d) => { cwd = d; folder(d); },
       cwd: () => cwd,
-      clearEnv: () => env.clear(),
+      clearEnv: () => { env.clear(); attached.clear(); canvas = null; },
       printDf: (df, w) => printDf(df, w),
       dfRows,
       toDf,
     };
   }
-  window.RLab = { create, toDf, parseCsv };
+  window.RLab = { create, toDf, parseCsv, treeQuestion: question };
 })();

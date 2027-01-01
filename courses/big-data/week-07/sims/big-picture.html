@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Lab 7 in three clicks: customers, train, test</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    /* The big picture of Lab 7, for the teacher on the smart screen: big
+       words, one click for each idea, the data and the questions ready. */
+    .bp-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 6px 0 12px; }
+    .sim button.bp-step { box-shadow: none; transform: none; } .sim button.bp-step:hover { background: #fff8f8; }
+    .sim button.bp-step { border: 2px solid #f1d3d3; border-radius: 14px; padding: 10px 12px; background: #fff; text-align: left; cursor: pointer; font: inherit; color: #2b1e1e; }
+    .bp-step b { display: block; font-size: 1.15rem; color: #c92a2a; }
+    .bp-step span { font-size: 0.88rem; color: #6f6262; }
+    .sim button.bp-step.on { border-color: #c92a2a; background: #fff0f0; box-shadow: 0 0 0 3px #ffa8a8; }
+    .bp-step.done b::after { content: " ✓"; color: #2f9e44; }
+    .sim button.bp-step:disabled { opacity: 0.45; cursor: default; }
+    @media (max-width: 640px) { .bp-flow { grid-template-columns: 1fr; } }
+    .bp-stage { border: 1px solid #dee2e6; border-radius: 12px; padding: 14px; background: #fffafa; min-height: 300px; }
+    .bp-say { font-size: 1.15rem; font-weight: 700; margin: 0 0 10px; }
+    .bp-say small { display: block; font-weight: 500; color: #6f6262; font-size: 0.92rem; margin-top: 3px; }
+    .bp-file { font-family: Consolas, Menlo, monospace; font-size: 0.86rem; background: #fff; border: 1px solid #ced4da; border-radius: 8px; padding: 8px 10px; overflow-x: auto; white-space: pre; line-height: 1.6; }
+    .bp-file .h { color: #c92a2a; font-weight: 800; }
+    .bp-file .c { color: #d9480f; font-weight: 800; }
+    .bp-scroll { overflow-x: auto; }
+    table.bp-t { border-collapse: collapse; font-size: 0.86rem; background: #fff; }
+    table.bp-t th, table.bp-t td { border: 1px solid #dee2e6; padding: 4px 8px; text-align: left; white-space: nowrap; }
+    table.bp-t th { background: #f1f3f5; }
+    table.bp-t th small { display: block; color: #1971c2; font-family: Consolas, Menlo, monospace; font-weight: 700; }
+    table.bp-t td.nul { color: #adb5bd; font-style: italic; }
+    .bp-count { font-size: 1.6rem; font-weight: 800; color: #2f9e44; margin: 8px 0 0; }
+    .bp-qs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .bp-qs button.on { background: #c92a2a; color: #fff; }
+    .bp-sql { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; align-items: baseline; background: #f8f9fa; border: 1px solid #dadce0; border-radius: 8px; padding: 8px 12px; margin-bottom: 10px; }
+    .bp-sql code { font-family: Consolas, Menlo, monospace; font-size: 0.95rem; font-weight: 700; color: #3c4043; background: none; padding: 0; white-space: pre; }
+    .bp-sql span { color: #6f6262; font-size: 0.92rem; }
+    .bp-wait { color: #6f6262; font-style: italic; }
+      .bp-bars { display: grid; gap: 8px; margin: 10px 0; max-width: 640px; }
+    .bp-bar { display: grid; grid-template-columns: 220px 1fr 70px; align-items: center; gap: 10px; font-size: 0.95rem; }
+    .bp-bar i { display: block; height: 22px; border-radius: 6px; background: #e8590c; transition: width .8s; }
+    .bp-bar i.ok { background: #2f9e44; } .bp-bar i.all { background: #1971c2; }
+    .bp-bar b { text-align: right; font-variant-numeric: tabular-nums; }
+    .bp-files { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
+    .bp-files div { border: 2px solid #2f9e44; border-radius: 10px; padding: 8px 12px; background: #fff; font-weight: 700; }
+    .bp-files small { display: block; font-weight: 500; color: #6f6262; }
+    .bp-chart { display: flex; align-items: flex-end; gap: 8px; height: 250px; margin: 10px 0 4px; max-width: 760px; }
+    .bp-chart div { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; font-size: 0.8rem; text-align: center; }
+    .bp-chart i { display: block; width: 100%; height: 0; background: #4682b4; border: 1px solid #1d3b53; transition: height .9s; }
+    .bp-chart .hot i { background: #c92a2a; } .bp-chart .part i { background: repeating-linear-gradient(45deg, #adb5bd 0 6px, #dee2e6 6px 12px); }
+    .bp-chart b { font-variant-numeric: tabular-nums; } .bp-chart span { line-height: 1.2; min-height: 2.4em; padding-top: 3px; }
+    @media (max-width: 640px) { .bp-chart { gap: 3px; } .bp-chart div { font-size: 0.6rem; } }
+    .dt { display: block; width: 100%; max-width: 760px; height: auto; }
+    .dt .br { fill: none; stroke: #adb5bd; stroke-width: 3; } .dt .br.on { stroke: #e8590c; stroke-width: 6; }
+    .dt .q rect { fill: #fff; stroke: #1971c2; stroke-width: 2.5; } .dt .q.on rect { fill: #fff3bf; stroke: #e8590c; stroke-width: 4; }
+    .dt .a.no rect { fill: #ffe3e3; stroke: #c92a2a; stroke-width: 2.5; } .dt .a.yes rect { fill: #d3f9d8; stroke: #2f9e44; stroke-width: 2.5; } .dt .a.on rect { stroke-width: 5; stroke: #e8590c; }
+    .dt text { font-family: inherit; font-weight: 700; text-anchor: middle; fill: #2b1e1e; } .dt .sm { font-size: 15px; font-weight: 600; fill: #6f6262; } .dt .big { font-size: 20px; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Lab 7 in three clicks: customers, train, test</h1>
+  <p class="hint">The whole lab in one picture, in <b>R</b>. The manager asks: <b>will this customer buy again?</b> Click the three steps in order.</p>
+  <div class="bp-flow">
+    <button class="bp-step" data-s="0" type="button"><b>1 · Customers</b><span>One row for each customer</span></button>
+    <button class="bp-step" data-s="1" type="button" disabled><b>2 · Train</b><span>The tree learns from 2,000</span></button>
+    <button class="bp-step" data-s="2" type="button" disabled><b>3 · Test</b><span>An exam: 623 new customers</span></button>
+  </div>
+  <div class="bp-stage" id="stage"><p class="bp-say">Click <b>1 · Customers</b>.<small>Every click shows one idea of today's lab.</small></p></div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <div class="row"><button id="reset" type="button" class="ghost">Start again</button></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script src="../../week-04/sims/r-engine.js"></script>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const FILE = "customers.csv", URL0 = "https://mohanadhamed.github.io/courses/courses/big-data/week-07/files/" + FILE;
+  let R, st;
+  const reset = () => { st = { s: -1, seen: new Set() }; };
+  const MISSIONS = [["<b>Customers</b>: 2,623 rows, and who bought again", () => st.seen.has(0)], ["<b>Train</b>: the tree finds its questions", () => st.seen.has(1)],
+    ["<b>Test</b>: right for 66 of 100 new customers", () => st.seen.has(2)]];
+  // The tree of the lab in everyday words; the numbers come from real R (rpart on the 2,000 training customers).
+  const NODES = { q1: [470, 40, "Fewer than 3 orders?", "Orders < 2.5"], q2: [270, 150, "Only 1 order?", "Orders < 1.5"], q3: [400, 260, "126 days or more ago?", "Days >= 125.5"],
+    l4: [650, 150, "yes", "79 of 100 came back"], l1: [120, 260, "no", "37 of 100 came back"], l2: [290, 370, "no", "46 of 100 came back"], l3: [520, 370, "yes", "60 of 100 came back"] };
+  const LINKS = [["q1", "q2", "yes"], ["q1", "l4", "no"], ["q2", "l1", "yes"], ["q2", "q3", "no"], ["q3", "l2", "yes"], ["q3", "l3", "no"]];
+  function treePic(path) {
+    const on = new Set(path || []);
+    let g = "";
+    LINKS.forEach(([a, b, w]) => { const A = NODES[a], C = NODES[b], lit = on.has(a) && on.has(b); g += '<path class="br' + (lit ? " on" : "") + '" d="M' + A[0] + " " + (A[1] + 30) + "V" + (A[1] + 46) + "H" + C[0] + "V" + (C[1] - 30) + '"/><text class="sm" x="' + (C[0] + (C[0] < A[0] ? 26 : 22)) + '" y="' + (C[1] - 42) + '">' + w + "</text>"; });
+    Object.entries(NODES).forEach(([k, [x, y, t, s]]) => { const q = k[0] === "q", w = q ? 256 : 176; g += '<g class="' + (q ? "q" : "a " + t) + (on.has(k) ? " on" : "") + '"><rect x="' + (x - w / 2) + '" y="' + (y - 30) + '" width="' + w + '" height="60" rx="' + (q ? 12 : 30) + '"/><text class="big" x="' + x + '" y="' + (y - 3) + '">' + (q ? t : "guess: " + t) + '</text><text class="sm" x="' + x + '" y="' + (y + 19) + '">' + s.replace("<", "&lt;").replace(">", "&gt;") + "</text></g>"; });
+    return '<svg class="dt" viewBox="0 0 760 410" role="img" aria-label="The decision tree: three questions, four answers">' + g + "</svg>";
+  }
+  function steps() {
+    const ol = $("#jobs"); ol.innerHTML = ""; let k = 0;
+    MISSIONS.forEach(([t, ok]) => { const li = document.createElement("li"); li.innerHTML = t; if (ok()) { li.className = "ok"; k++; } ol.appendChild(li); });
+    $("#progress").textContent = k + " of " + MISSIONS.length + " done";
+    document.querySelectorAll(".bp-step").forEach((b, i) => {
+      b.classList.toggle("on", i === st.s); b.classList.toggle("done", st.seen.has(i));
+      b.disabled = i > 0 && !st.seen.has(i - 1);
+    });
+    if (MISSIONS.every(([, ok]) => ok())) { $("#msg").className = "message good"; $("#msg").innerHTML = "<b>That is the whole lab: learn from old customers, then test on new ones.</b> Now we do the same steps, one by one, in RStudio."; }
+  }
+  const code = (lines) => '<div class="bp-sql">' + lines.map(([c, m]) => "<code>" + esc(c) + "</code><span>" + esc(m) + "</span>").join("") + "</div>";
+  const bar = (t, v, cls) => '<div class="bp-bar"><span>' + t + '</span><i class="' + cls + '" style="width:' + v + '%"></i><b>' + v + "%</b></div>";
+  function show(s) {
+    st.s = s; st.seen.add(s);
+    const stage = $("#stage");
+    if (s === 0) {
+      const d = R.get("customers");
+      stage.innerHTML = '<p class="bp-say">Lab 6 had one row for each <b>sale</b>. Today: one row for each <b>customer</b>.<small>Orders, Revenue and Days: what we knew on 1 September 2010. BuyAgain: what happened after it, until 9 December.</small></p>' +
+        '<div class="bp-scroll"><table class="bp-t"><tr>' + d.names.map((n) => "<th>" + n + "</th>").join("") + "</tr>" + [0, 1, 3, 5, 7].map((i) => "<tr>" + d.cols.map((c, j) => "<td" + (j === 4 ? ' style="font-weight:800;color:' + (c.v[i] === "yes" ? "#2f9e44" : "#c92a2a") + '"' : "") + ">" + (j === 2 ? c.v[i].toFixed(2) : c.v[i]) + "</td>").join("") + "</tr>").join("") + "</table></div>" +
+        '<div class="bp-count">2,623 customers: 1,428 yes, 1,195 no</div><p class="bp-say"><small>Customer 14258 has 7 orders, the last one 7 days ago, and came back. Customer 15823 has 1 order, 267 days ago, and did not.</small></p>';
+      say("<b>Customers:</b> can the computer find the rule by itself? Next: <b>2 · Train</b>.");
+    }
+    if (s === 1) {
+      stage.innerHTML = '<p class="bp-say"><b>Train:</b> the tree looks at 2,000 customers with their answers, and finds the best questions.<small>Yes: go left. No: go right.</small></p>' +
+        code([["train <- head(customers, 2000)", "the customers to learn from"], ["tree <- rpart(BuyAgain ~ Orders + Days + Revenue, data = train)", "guess BuyAgain from these three"]]) + treePic();
+      say("<b>Train:</b> three questions, four answers. The first question is about <b>Orders</b>: the customers with 3 orders or more come back. Next: <b>3 · Test</b>.");
+    }
+    if (s === 2) {
+      stage.innerHTML = '<p class="bp-say"><b>Test:</b> an exam with 623 customers that the tree never saw.<small>The tree guesses; then we look at the real answers.</small></p>' +
+        code([["guess <- predict(tree, test, type = \"class\")", "the guesses of the tree"], ["mean(guess == real)", "how often is it right?"]]) +
+        '<div class="bp-bars">' + bar("Always say yes", 57, "all") + bar("<b>The tree</b>", 66, "ok") + "</div>" +
+        '<div class="bp-count">409 right · 214 wrong</div><p class="bp-say"><small>Good enough to choose who gets an offer first. Not good enough to be sure about one customer.</small></p>';
+      say("<b>Test:</b> better than always yes (57%), far from perfect.");
+    }
+    steps();
+  }
+  function say(t) { const m = $("#msg"); m.className = "message"; m.innerHTML = t; }
+  document.querySelector(".bp-flow").addEventListener("click", (e) => { const b = e.target.closest(".bp-step"); if (b && !b.disabled && R) show(Number(b.dataset.s)); });
+  $("#reset").addEventListener("click", () => { reset(); $("#stage").innerHTML = '<p class="bp-say">Click <b>1 · Customers</b>.</p>'; say("Start: click <b>1 · Customers</b>."); steps(); });
+  reset(); steps(); say("Opening the data…");
+  (async () => {
+    const csv = await (await fetch("../files/" + FILE)).text();
+    R = window.RLab.create({ csv, fileName: FILE, url: URL0, home: "~", lab: 7 });
+    R.run('download.file("' + URL0 + '", "' + FILE + '")'); R.run('customers <- read.csv("' + FILE + '")');
+    say("Start: click <b>1 · Customers</b>.");
+    if (/demo/.test(location.search)) { show(0); show(1); }
+  })().catch((e) => say("The simulator could not start: " + esc(e.message) + ". Reload the page."));
+})();
+</script>
+</body>
+</html>

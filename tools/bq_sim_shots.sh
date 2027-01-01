@@ -1,5 +1,5 @@
 #!/bin/sh
-# The screens of the Big Data worksheets (Labs 2-6): each one is a
+# The screens of the Big Data worksheets (Labs 2-7): each one is a
 # simulator of the page itself (<sim>.html?shot=<name>), with its orange
 # numbers, taken with headless Chrome. Labs 2-3 are done on these
 # simulators (no Google account), so their pictures match them exactly.
@@ -34,6 +34,9 @@ r5-clean:week-05/r-lab:clean:700 r5-revenue:week-05/r-lab:revenue:700 r5-write:w
 r6-wizard-3:week-06/r-lab:wizard-3:700 r6-idline:week-06/r-lab:idline:700 r6-ready:week-06/r-lab:ready:700 r6-top5:week-06/r-lab:top5:700
 r6-chart1:week-06/r-lab:chart1:700 r6-export:week-06/r-lab:export:700 r6-image:week-06/r-lab:image:700 r6-answer1:week-06/r-lab:answer1:700
 r6-months:week-06/r-lab:months:700 r6-chart2:week-06/r-lab:chart2:700 r6-save:week-06/r-lab:save:700 r6-saved:week-06/r-lab:saved:700
+r7-wizard-3:week-07/r-lab:wizard-3:700 r7-idline:week-07/r-lab:idline:700 r7-ready:week-07/r-lab:ready:700 r7-tree:week-07/r-lab:tree:700
+r7-plot:week-07/r-lab:plot:700 r7-export:week-07/r-lab:export:700 r7-image:week-07/r-lab:image:700 r7-answer1:week-07/r-lab:answer1:700
+r7-table:week-07/r-lab:table:700 r7-accuracy:week-07/r-lab:accuracy:700 r7-save:week-07/r-lab:save:700 r7-saved:week-07/r-lab:saved:700
 "
 PROFILE=$(mktemp -d)
 for s in $SHOTS; do

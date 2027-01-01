@@ -409,7 +409,7 @@ def page_minutes(path, page_body):
     # The prep video of a Big Data lab is watched before the lab, not in it.
     body = re.sub(r"^::: *\{\.prep-video\}.*?^:::[ \t]*$", " ", body, flags=re.M | re.S)
     # The lab model: the Extra (AI on tutudocs.com) is shown when time is left.
-    body = re.sub(r"^## Extra\b.*?(?=^## |\Z)", " ", body, flags=re.M | re.S)
+    body = re.sub(r"^## Extra\b.*?(?=^## |\Z)", "", body, flags=re.M | re.S)
     # A Task with AI box is an extra, shown only when time is left.
     for head, text in boxes(body):
         if ".ai-task" in head or 'title="Task with AI' in head:

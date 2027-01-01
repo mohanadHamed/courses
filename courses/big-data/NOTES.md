@@ -239,8 +239,7 @@ plan of 2026-12-11):
   with the answers and the messages of R 4.6 (checked against real R): the
   arrow, `$`, comparisons, `&`, `|`, `subset` (with its warning for one
   `=`), `head`, `tail`, `summary`, `View` and a few more; a function of a
-  later lab or a package says so in a grey note. Lab 7 (a model) needs
-  more: test **webR** (R in the browser) before it.
+  later lab or a package says so in a grey note.
 - **The data:** the same sample as Labs 2–3 (1 row in every 25, 21,019
   rows), downloaded with `download.file` from
   `week-04/files/online_retail_2010.csv` on the course site, so RStudio
@@ -276,6 +275,24 @@ plan of 2026-12-11):
   Netherlands 10720.83, Germany 8690.88, France 4938.83; 13 months, the best
   2010-11 (54594.89); **2010-12 has only 9 days** (11672.22). The engine was
   compared with real R 4.3 (102 answers at three widths).
+
+- **Lab 7** (`week-07/sims/r-lab.html`, `rlab7.js`; "Will the customer buy
+  again?"): a **decision tree with rpart**, which comes with R on Windows
+  (`library(rpart)`, nothing to install). The data is a new, ready file,
+  `week-07/files/customers.csv`: one row for each of the 2,623 customers
+  before 1 September 2010 (Orders, Revenue, Days, BuyAgain), made from the
+  file of Labs 4–6 by `make_customers.R` (do not run it again without reason:
+  every number of the lab depends on it). The rows are mixed in the file, so
+  `head(customers, 2000)` and `tail(customers, 623)` are the training and the
+  test groups, with no random numbers in the lab. `plot` and `text` of rpart
+  draw the tree (`uniform = TRUE`: readable in a small pane). The student hands
+  in `lab7.R` (two answers as comments) and `tree.png`. The real answers: 1195 no,
+  1428 yes; the questions Orders< 2.5, Orders< 1.5, Days>=125.5 (Revenue is not
+  used); the table 195, 73, 141, 214; accuracy 0.6565008, "always yes" 0.57.
+  The R engine grows the tree itself (no webR): compared with rpart in real R
+  4.3 on 63 commands at three widths, the same trees and answers.
+- **Lab 7 page:** *Be the tree* (`tree-walk.html`) is in `## Extra`: at home, or
+  when time is left.
 
 ## The marked labs: real files, out of 10 (from Lab 5, 2026-12-18)
 

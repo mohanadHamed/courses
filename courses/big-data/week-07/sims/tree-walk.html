@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator: Be the tree: four customers, yes or no</title>
+  <link rel="stylesheet" href="../../../../shared/sims/sim-base.css">
+  <link rel="stylesheet" href="../../../../shared/sims/office-lab.css">
+  <style>
+    .dt { display: block; width: 100%; max-width: 760px; height: auto; }
+    .dt .br { fill: none; stroke: #adb5bd; stroke-width: 3; } .dt .br.on { stroke: #e8590c; stroke-width: 6; }
+    .dt .q rect { fill: #fff; stroke: #1971c2; stroke-width: 2.5; } .dt .q.on rect { fill: #fff3bf; stroke: #e8590c; stroke-width: 4; }
+    .dt .a.no rect { fill: #ffe3e3; stroke: #c92a2a; stroke-width: 2.5; } .dt .a.yes rect { fill: #d3f9d8; stroke: #2f9e44; stroke-width: 2.5; } .dt .a.on rect { stroke-width: 5; stroke: #e8590c; }
+    .dt text { font-family: inherit; font-weight: 700; text-anchor: middle; fill: #2b1e1e; } .dt .sm { font-size: 15px; font-weight: 600; fill: #6f6262; } .dt .big { font-size: 20px; }
+    .tw-c { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; border: 2px solid #f1d3d3; border-radius: 12px; background: #fff; padding: 8px 14px; margin-bottom: 8px; font-size: 1.05rem; }
+    .tw-c b { color: #c92a2a; } .tw-c span.v { font-weight: 800; }
+    .tw-ask { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; min-height: 46px; margin: 6px 0; font-size: 1.1rem; font-weight: 700; }
+  </style>
+</head>
+<body class="theme-ledger">
+<main class="sim">
+  <h1>Be the tree: four customers, yes or no</h1>
+  <p class="hint">These are four real customers of the <b>test</b> group. Ask the questions of the tree, from the top. <b>Yes</b>: go left. <b>No</b>: go right. Then see what the customer really did.</p>
+  <div class="tw-c" id="cust"></div>
+  <div class="tw-ask" id="ask"></div>
+  <div id="pic"></div>
+  <div class="jobs"><b class="t">Steps</b> · <span id="progress"></span><ol id="jobs"></ol></div>
+  <div class="row"><button id="reset" type="button" class="ghost">Start again</button></div>
+  <p id="msg" class="message"></p>
+</main>
+<script src="../../../../shared/sims/sim-base.js"></script>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  // The tree of the lab in everyday words; the numbers come from real R (rpart on the 2,000 training customers).
+  const NODES = { q1: [470, 40, "Fewer than 3 orders?", "Orders < 2.5"], q2: [270, 150, "Only 1 order?", "Orders < 1.5"], q3: [400, 260, "126 days or more ago?", "Days >= 125.5"],
+    l4: [650, 150, "yes", "79 of 100 came back"], l1: [120, 260, "no", "37 of 100 came back"], l2: [290, 370, "no", "46 of 100 came back"], l3: [520, 370, "yes", "60 of 100 came back"] };
+  const LINKS = [["q1", "q2", "yes"], ["q1", "l4", "no"], ["q2", "l1", "yes"], ["q2", "q3", "no"], ["q3", "l2", "yes"], ["q3", "l3", "no"]];
+  function treePic(path) {
+    const on = new Set(path || []);
+    let g = "";
+    LINKS.forEach(([a, b, w]) => { const A = NODES[a], C = NODES[b], lit = on.has(a) && on.has(b); g += '<path class="br' + (lit ? " on" : "") + '" d="M' + A[0] + " " + (A[1] + 30) + "V" + (A[1] + 46) + "H" + C[0] + "V" + (C[1] - 30) + '"/><text class="sm" x="' + (C[0] + (C[0] < A[0] ? 26 : 22)) + '" y="' + (C[1] - 42) + '">' + w + "</text>"; });
+    Object.entries(NODES).forEach(([k, [x, y, t, s]]) => { const q = k[0] === "q", w = q ? 256 : 176; g += '<g class="' + (q ? "q" : "a " + t) + (on.has(k) ? " on" : "") + '"><rect x="' + (x - w / 2) + '" y="' + (y - 30) + '" width="' + w + '" height="60" rx="' + (q ? 12 : 30) + '"/><text class="big" x="' + x + '" y="' + (y - 3) + '">' + (q ? t : "guess: " + t) + '</text><text class="sm" x="' + x + '" y="' + (y + 19) + '">' + s.replace("<", "&lt;").replace(">", "&gt;") + "</text></g>"; });
+    return '<svg class="dt" viewBox="0 0 760 410" role="img" aria-label="The decision tree: three questions, four answers">' + g + "</svg>";
+  }
+  // Four rows of the test group (customers.csv), one for each leaf.
+  const PEOPLE = [{ id: 15856, o: 8, d: 26, r: "341.40", real: "yes" }, { id: 15549, o: 1, d: 160, r: "2.55", real: "no" },
+    { id: 14583, o: 2, d: 69, r: "35.40", real: "yes" }, { id: 14481, o: 2, d: 148, r: "26.90", real: "yes" }];
+  const ASK = { q1: ["Fewer than 3 orders?", (c) => c.o < 3, (c) => c.o + (c.o === 1 ? " order" : " orders"), "q2", "l4"], q2: ["Only 1 order?", (c) => c.o < 2, (c) => c.o + (c.o === 1 ? " order" : " orders"), "l1", "q3"],
+    q3: ["Was the last order 126 days ago or more?", (c) => c.d >= 126, (c) => c.d + " days", "l2", "l3"] };
+  let k, path, done;
+  const say = (t, cls) => { const m = $("#msg"); m.className = "message" + (cls || ""); m.innerHTML = t; };
+  function draw() {
+    const c = PEOPLE[k], at = path[path.length - 1], leaf = at[0] === "l";
+    $("#cust").innerHTML = "<b>Customer " + c.id + "</b><span>Orders: <span class=\"v\">" + c.o + "</span></span><span>Last order: <span class=\"v\">" + c.d + " days</span> ago</span><span>Revenue: <span class=\"v\">£" + c.r + "</span></span>";
+    $("#pic").innerHTML = treePic(path);
+    $("#ask").innerHTML = leaf ? (k < 3 ? '<button type="button" data-go="next">Next customer ▶</button>' : "") : "<span>" + ASK[at][0] + '</span><button type="button" data-a="1">◀ Yes</button><button type="button" data-a="0">No ▶</button>';
+    const ol = $("#jobs"); ol.innerHTML = "";
+    PEOPLE.forEach((x, i) => { const li = document.createElement("li"); li.textContent = "Customer " + x.id + (done.has(i) ? ": guess " + NODES[done.get(i)][2] + ", real " + x.real + (NODES[done.get(i)][2] === x.real ? " (right)" : " (wrong)") : ""); if (done.has(i)) li.className = "ok"; ol.appendChild(li); });
+    $("#progress").textContent = done.size + " of " + PEOPLE.length + " done";
+  }
+  $("#ask").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.go) { k++; path = ["q1"]; draw(); return say("A new customer: start at the top."); }
+    const c = PEOPLE[k], q = ASK[path[path.length - 1]], yes = q[1](c);
+    if ((b.dataset.a === "1") !== yes) return say("Look again: this customer has <b>" + q[2](c) + "</b>. " + q[0] + " The answer is <b>" + (yes ? "yes" : "no") + "</b>.", " bad");
+    path.push(yes ? q[3] : q[4]);
+    const at = path[path.length - 1];
+    if (at[0] === "q") { draw(); return say((yes ? "Yes: go left. " : "No: go right. ") + "The next question."); }
+    const g = NODES[at][2]; done.set(k, at); draw();
+    const t = "The tree guesses <b>" + g + "</b>. The customer really did: <b>" + c.real + "</b>. " + (g === c.real ? "Right!" : "<b>Wrong:</b> the tree is not always right.");
+    say(done.size === PEOPLE.length ? t + "<br><b>3 of 4 right = 75%.</b> In the lab R does the same for 623 customers: 409 right = 66%." : t, done.size === PEOPLE.length ? " good" : "");
+  });
+  function start() { k = 0; path = ["q1"]; done = new Map(); draw(); say("Start at the top of the tree: answer the question about this customer."); }
+  $("#reset").addEventListener("click", start);
+  start();
+  if (/demo/.test(location.search)) { k = 2; path = ["q1", "q2", "q3"]; done.set(0, "l4"); done.set(1, "l1"); draw(); }
+})();
+</script>
+</body>
+</html>

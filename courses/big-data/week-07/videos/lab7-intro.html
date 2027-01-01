@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prep video: Lab 7, a decision tree in R</title>
+<!-- The pictures of the prep video of Big Data Lab 7 (courses/big-data/NOTES.md,
+     "The prep video"). One scene for each scene of lab7-intro-script.txt
+     (Arabic, read by the teacher; one picture step for each line); the words on
+     screen are in English, the words of the lab. The pictures of RStudio are the
+     R Lab simulator (../images/r7-*.png). make-course-video.sh makes the video. -->
+</head>
+<body>
+<script>
+window.VIDEO = { label: "Big Data · Lab 7", title: "Will the customer buy again?", captions: false,
+  colors: { accent: "#C92A2A", accent2: "#FFA8A8", soft: "#FFF0F0", page: "#FFFAFA", line: "#F1D3D3", ink: "#2B1E1E", grey: "#6F6262" },
+  scenes: [] };
+</script>
+<script src="../../../../shared/sims/recordings/video-kit.js"></script>
+<script>
+const { C, text, spans, rect, pill, arrow, show, group, el, image, code } = VK;
+const IMG = (n) => "../images/" + n;
+const SIM = (n) => "../sims/" + n;
+const GREEN = "#2F9E44", BLUE = "#1971C2", ORANGE = "#E8590C";
+
+function head(g, s, o = {}) { return text(g, 60, o.y || 110, s, { size: o.size || 44, weight: 800, fill: C.accent, o: o.o }); }
+// A note: one line of text in a soft box.
+function note(g, x, y, s, o = {}) {
+  const size = o.size || 28, w = o.w || s.length * size * (o.mono ? 0.62 : 0.52) + 44;
+  const gg = group(g, o);
+  rect(gg, x, y, w, size + 30, { fill: o.fill || C.soft, stroke: "none", r: 14 });
+  rect(gg, x, y, 8, size + 30, { fill: o.barColor || C.accent, r: 4 });
+  text(gg, x + 26, y + size + 7, s, { size, weight: o.weight || 700, mono: o.mono, fill: C.ink });
+  return gg;
+}
+const good = (g, x, y, s, o = {}) => note(g, x, y, s, Object.assign({ fill: "#EBFBEE", barColor: GREEN }, o));
+// A small table: head, rows, widths; o.mark: a column to light; o.bad: rows to cross out.
+function tbl(g, x, y, headRow, rows, widths, o = {}) {
+  const gg = group(g, o), rh = o.rh || 38, size = o.size || 20;
+  let cx = x;
+  headRow.forEach((h, c) => { rect(gg, cx, y, widths[c], rh, { fill: "#F1F3F5", stroke: "#DEE2E6", sw: 1, r: 0 });
+    text(gg, cx + 10, y + rh * 0.68, h, { size: size * 0.9, weight: 800, mono: true }); cx += widths[c]; });
+  rows.forEach((r, i) => {
+    cx = x;
+    const bad = (o.bad || []).includes(i);
+    r.forEach((v, c) => {
+      rect(gg, cx, y + rh * (i + 1), widths[c], rh, { fill: bad ? "#FFF5F5" : "#fff", stroke: "#DEE2E6", sw: 1, r: 0 });
+      text(gg, cx + 10, y + rh * (i + 1) + rh * 0.68, v, { size, weight: c === o.mark ? 800 : 600, mono: true,
+        fill: v === "null" ? "#ADB5BD" : c === o.mark ? C.accent : bad ? "#C92A2A" : C.ink });
+      cx += widths[c];
+    });
+    if (bad) rect(gg, x, y + rh * (i + 1) + rh / 2 - 1.5, widths.reduce((a, b) => a + b, 0), 3, { fill: "#C92A2A", r: 1 });
+  });
+  return gg;
+}
+function card(g, x, y, w, h, title, lines, o = {}) {
+  const gg = group(g, o);
+  rect(gg, x, y, w, h, { fill: C.paper, stroke: C.line, r: 16 });
+  pill(gg, x + 18, y + 18, title, { size: 22, fill: o.fill || C.accent, ink: "#fff" });
+  lines.forEach((s, i) => text(gg, x + 22, y + 100 + i * 34, s, { size: 23 }));
+  return gg;
+}
+
+// The link of the page of Lab 7: the student opens it to try the R Lab.
+const LINK = "mohanadhamed.github.io/courses/courses/big-data/week-07/lesson-07.html";
+function linkBar(g, x, y, w, o = {}) {
+  const gg = group(g, o), h = o.h || 52;
+  rect(gg, x, y, w, h, { fill: C.accent, r: 14 });
+  text(gg, x + 22, y + h * 0.66, o.label || "Do it yourself:", { size: o.size || 24, weight: 800, fill: "#fff" });
+  text(gg, x + (o.pad || 230), y + h * 0.66, LINK, { size: o.size || 24, weight: 700, mono: true, fill: "#fff" });
+  return gg;
+}
+// A bar of a chart: a label, a bar as long as the value, the value.
+function bar(g, x, y, label, v, max, w, color, o = {}) {
+  const gg = group(g, o);
+  text(gg, x, y + 26, label, { size: o.size || 24, weight: 700 });
+  rect(gg, x + (o.lw || 260), y, Math.max(6, w * v / max), 36, { fill: color, r: 6 });
+  text(gg, x + (o.lw || 260) + Math.max(6, w * v / max) + 14, y + 27, o.show || v.toLocaleString("en-US"), { size: o.size || 24, weight: 800, mono: true });
+  return gg;
+}
+// A file on the Desktop: an icon and its name.
+function fileCard(g, x, y, name, sub, color, o = {}) {
+  const gg = group(g, o);
+  rect(gg, x, y, 360, 96, { fill: "#fff", stroke: color, sw: 3, r: 14 });
+  rect(gg, x + 18, y + 20, 44, 56, { fill: color, r: 6 });
+  text(gg, x + 80, y + 44, name, { size: 24, weight: 800, mono: true });
+  text(gg, x + 80, y + 76, sub, { size: 19, fill: C.grey });
+  return gg;
+}
+
+// The tree of the lab in everyday words; path: the boxes to light; upto: how many levels to draw.
+const NODES = { q1: [330, 40, "Fewer than 3 orders?", "Orders< 2.5", 0], q2: [190, 150, "Only 1 order?", "Orders< 1.5", 1], l4: [480, 150, "yes", "", 1],
+  l1: [80, 260, "no", "", 2], q3: [310, 260, "126 days or more?", "Days>=125.5", 2], l2: [215, 370, "no", "", 3], l3: [405, 370, "yes", "", 3] };
+const LINKS = [["q1", "q2", "yes"], ["q1", "l4", "no"], ["q2", "l1", "yes"], ["q2", "q3", "no"], ["q3", "l2", "yes"], ["q3", "l3", "no"]];
+function tree(g, x, y, s, o = {}) {
+  const gg = el("g", { opacity: o.o ?? 1, transform: `translate(${x} ${y}) scale(${s})` }, g), on = new Set(o.path || []), upto = o.upto ?? 3;
+  LINKS.forEach(([a, b, w]) => { const A = NODES[a], Z = NODES[b]; if (Z[4] > upto) return; const lit = on.has(a) && on.has(b);
+    el("path", { d: `M${A[0]} ${A[1] + 30}V${A[1] + 46}H${Z[0]}V${Z[1] - 30}`, fill: "none", stroke: lit ? ORANGE : "#ADB5BD", "stroke-width": lit ? 7 : 3 }, gg);
+    text(gg, Z[0] + 12, Z[1] - 40, w, { size: 18, fill: lit ? ORANGE : C.grey, weight: 800 }); });
+  Object.entries(NODES).forEach(([k, [cx, cy, t, r, d]]) => { if (d > upto) return; const q = k[0] === "q", w = q ? 230 : 110, lit = on.has(k);
+    rect(gg, cx - w / 2, cy - 30, w, 60, { fill: q ? (lit ? "#FFF3BF" : "#fff") : t === "yes" ? "#D3F9D8" : "#FFE3E3", stroke: lit ? ORANGE : q ? BLUE : t === "yes" ? GREEN : C.accent, sw: lit ? 5 : 2.5, r: q ? 12 : 30 });
+    text(gg, cx, q ? cy - 3 : cy + 9, t, { size: q ? 21 : 27, weight: 800, anchor: "middle" }); if (q) text(gg, cx, cy + 20, r, { size: 16, mono: true, fill: C.grey, anchor: "middle" }); });
+  return gg;
+}
+// A bar of parts in 100.
+const pct = (g, x, y, label, v, w, color, o = {}) => bar(g, x, y, label, v, 100, w, color, Object.assign({ show: v + "%", lw: 250, size: 28 }, o));
+// Small people in rows: a group of customers.
+function crowd(g, x, y, cols, rows, color, o = {}) { const gg = group(g, o); for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { const px = x + c * 34, py = y + r * 44; el("circle", { cx: px + 10, cy: py + 8, r: 7, fill: color }, gg); el("path", { d: `M${px} ${py + 34}v-8q0 -9 10 -9q10 0 10 9v8z`, fill: color }, gg); } return gg; }
+const CUST = [["14282", "2", "27.25", "65", "yes"], ["17454", "2", "31.10", "29", "no"], ["15823", "1", "125.52", "267", "no"], ["14258", "7", "822.50", "7", "yes"]];
+
+VIDEO.scenes = [
+  // 1. Title. (4 lines)
+  (g, k, p) => {
+    rect(g, 60, 80, 1160, 200, { fill: C.paper, stroke: C.line, r: 26, o: show(k, 0, p) });
+    rect(g, 60, 80, 16, 200, { fill: C.accent, r: 8, o: show(k, 0, p) });
+    text(g, 120, 160, "Lab 7 · Will the customer buy again?", { size: 50, weight: 800, fill: C.accent, o: show(k, 0, p) });
+    text(g, 120, 228, "Big Data and Data Analysis", { size: 32, o: show(k, 0, p) });
+    note(g, 90, 320, "Lab 6: what happened? Revenue by country, by month", { size: 30, o: show(k, 1, p) });
+    note(g, 90, 410, "Today: what will happen next?", { size: 30, o: show(k, 2, p) });
+    good(g, 90, 500, "At the end: a decision tree, and how often it is right", { size: 30, o: show(k, 3, p) });
+    linkBar(g, 60, 640, 1160, { o: show(k, 0, p), size: 22, pad: 215 });
+  },
+  // 2. Why the question. (4)
+  (g, k, p) => {
+    head(g, "Why does the manager ask?", { o: show(k, 0, p) });
+    note(g, 60, 150, "Will this customer buy again?", { size: 34, w: 620, o: show(k, 0, p) });
+    good(g, 60, 250, "No? Send a special offer", { size: 34, w: 620, o: show(k, 1, p) });
+    crowd(g, 760, 150, 13, 5, "#ADB5BD", { o: show(k, 2, p) });
+    text(g, 980, 410, "thousands of customers", { size: 26, anchor: "middle", weight: 800, o: show(k, 2, p) });
+    pill(g, 60, 480, "old customers", { size: 30, o: show(k, 3, p) }); arrow(g, 330, 506, 430, 506, { o: show(k, 3, p) });
+    pill(g, 450, 480, "R learns", { size: 30, fill: C.accent, ink: "#fff", o: show(k, 3, p) }); arrow(g, 645, 506, 745, 506, { o: show(k, 3, p) });
+    pill(g, 765, 480, "a guess for new customers", { size: 30, o: show(k, 3, p) });
+  },
+  // 3. The table customers. (5)
+  (g, k, p) => {
+    head(g, "The file customers.csv", { o: show(k, 0, p) });
+    tbl(g, 60, 150, ["Customer.ID", "Orders", "Revenue", "Days", "BuyAgain"], CUST, [190, 130, 150, 120, 160], { size: 24, rh: 50, mark: k >= 3 ? 4 : -1, o: show(k, 0, p) });
+    good(g, 850, 150, "1 row = 1 customer", { size: 28, w: 370, o: show(k, 1, p) });
+    [["Orders", "how many orders"], ["Revenue", "the money (£)"], ["Days", "since the last order"]].forEach(([a, b], i) => { const gg = group(g, { o: show(k, 2, p) }); text(gg, 850, 270 + i * 46, a, { size: 25, mono: true, weight: 800, fill: BLUE }); text(gg, 985, 270 + i * 46, b, { size: 23 }); });
+    note(g, 60, 450, "BuyAgain: did the customer buy again after 1 September?", { size: 28, w: 1160, o: show(k, 3, p) });
+    good(g, 60, 540, "2,623 customers:  1,428 yes  ·  1,195 no", { size: 32, w: 1160, o: show(k, 4, p) });
+  },
+  // 4. Train and test. (5)
+  (g, k, p) => {
+    head(g, "Train and test", { o: show(k, 0, p) });
+    note(g, 60, 145, "A student: practice first, then an exam with new questions", { size: 28, w: 1160, o: show(k, 1, p) });
+    rect(g, 60, 240, 740, 290, { fill: "#E7F5FF", stroke: BLUE, r: 16, o: show(k, 2, p) }); crowd(g, 90, 265, 20, 4, BLUE, { o: show(k, 2, p) });
+    text(g, 90, 495, "train: 2,000 customers, with the answers", { size: 27, weight: 800, fill: BLUE, o: show(k, 2, p) });
+    rect(g, 840, 240, 380, 290, { fill: "#FFF4E6", stroke: ORANGE, r: 16, o: show(k, 3, p) }); crowd(g, 875, 265, 9, 3, ORANGE, { o: show(k, 3, p) });
+    text(g, 865, 450, "test: 623 customers", { size: 27, weight: 800, fill: ORANGE, o: show(k, 3, p) }); text(g, 865, 495, "never seen before", { size: 25, fill: ORANGE, o: show(k, 3, p) });
+    note(g, 60, 575, "Test on train?  =  an exam with the homework questions", { size: 28, w: 1160, o: show(k, 4, p) });
+  },
+  // 5. Task 1: the project, line 1. (4)
+  (g, k, p) => {
+    head(g, "Task 1 · Get the data ready", { o: show(k, 0, p) });
+    image(g, IMG("r7-wizard-3.png"), 60, 140, 560, 392, { o: show(k, 1, p) });
+    note(g, 60, 560, "lab7_20231234", { size: 30, mono: true, w: 560, o: show(k, 1, p) });
+    image(g, IMG("r7-idline.png"), 660, 140, 560, 392, { o: show(k, 2, p) });
+    text(g, 940, 590, "Line 1: your name and your ID", { size: 24, anchor: "middle", weight: 800, o: show(k, 2, p) });
+    good(g, 660, 625, "It stands alone: no old files", { size: 26, w: 560, o: show(k, 3, p) });
+  },
+  // 6. Task 1: five lines. (5)
+  (g, k, p) => {
+    head(g, "Read, count, split", { o: show(k, 0, p) });
+    code(g, 60, 140, ['download.file("https://…/customers.csv", "customers.csv")', 'customers <- read.csv("customers.csv")', "table(customers$BuyAgain)", "train <- head(customers, 2000)", "test <- tail(customers, 623)"],
+      { size: 25, w: 1160, hl: k === 0 ? [0, 1] : k <= 3 ? [k + 1] : [], o: show(k, 0, p) });
+    tbl(g, 60, 400, ["no", "yes"], [["1195", "1428"]], [150, 150], { size: 28, rh: 54, o: show(k, 1, p) });
+    note(g, 60, 560, "head: the first 2,000", { size: 27, w: 420, o: show(k, 2, p) }); note(g, 60, 635, "tail: the last 623", { size: 27, w: 420, o: show(k, 3, p) });
+    image(g, IMG("r7-ready.png"), 700, 375, 470, 329, { o: show(k, 4, p) });
+  },
+  // 7. Task 2: library, rpart, the tilde. (6)
+  (g, k, p) => {
+    head(g, "Task 2 · Train the tree", { o: show(k, 0, p) });
+    code(g, 60, 140, ["library(rpart)", "tree <- rpart(BuyAgain ~ Orders + Days + Revenue, data = train)"], { size: 28, w: 1160, hl: k === 0 ? [] : k <= 2 ? [0] : [1], o: show(k, 0, p) });
+    note(g, 60, 275, "library: open a package", { size: 28, w: 560, o: show(k, 1, p) });
+    good(g, 660, 275, "rpart comes with R: no install", { size: 28, w: 560, o: show(k, 2, p) });
+    [["the answer to guess", "BuyAgain", 60, 330], ["from", "~", 420, 130], ["the columns that help", "Orders + Days + Revenue", 580, 640]].forEach(([a, b, x, w], i) => { const gg = group(g, { o: show(k, 3, p) });
+      rect(gg, x, 375, w, 110, { fill: k === 4 && i === 1 ? "#FFE8CC" : C.paper, stroke: k === 4 && i === 1 ? ORANGE : C.line, r: 14 }); text(gg, x + w / 2, 412, a, { size: 22, fill: C.grey, weight: 800, anchor: "middle" }); text(gg, x + w / 2, 460, b, { size: i === 1 ? 44 : 30, mono: true, weight: 800, anchor: "middle" }); });
+    note(g, 60, 520, "~  tilde:  Shift + the key left of 1", { size: 30, w: 700, o: show(k, 4, p) });
+    good(g, 60, 610, "data = train: learn from the 2,000 only", { size: 30, w: 700, o: show(k, 5, p) });
+  },
+  // 8. How the tree learns. (5)
+  (g, k, p) => {
+    head(g, "How does the tree learn?", { o: show(k, 0, p) });
+    tree(g, 620, 130, 1.08, { o: show(k, 1, p), upto: k <= 1 ? 1 : 3, path: k === 1 ? ["q1"] : k === 2 ? ["q2", "q3"] : [] });
+    note(g, 60, 150, "1 · Try many questions", { size: 28, w: 520, o: show(k, 1, p) }); note(g, 60, 225, "2 · Keep the best one", { size: 28, w: 520, o: show(k, 1, p) });
+    note(g, 60, 320, "3 · Again in each group", { size: 28, w: 520, o: show(k, 2, p) });
+    note(g, 60, 415, "4 · Stop: no more help", { size: 28, w: 520, o: show(k, 3, p) });
+    good(g, 60, 540, "We wrote no rule: R found them", { size: 29, w: 520, o: show(k, 4, p) });
+  },
+  // 9. plot and text; export. (5)
+  (g, k, p) => {
+    head(g, "Draw the tree: plot, then text", { o: show(k, 0, p) });
+    code(g, 60, 140, ['plot(tree, uniform = TRUE, margin = 0.1, main = "Will the customer buy again?")', "text(tree)"], { size: 23, w: 1160, hl: k === 0 ? [0, 1] : k <= 2 ? [0] : k === 4 ? [1] : [], o: show(k, 0, p) });
+    note(g, 60, 265, "uniform = TRUE: equal spaces", { size: 25, w: 500, o: show(k, 1, p) });
+    note(g, 60, 340, "margin: the room around", { size: 25, w: 500, o: show(k, 2, p) }); note(g, 60, 415, "main: the title", { size: 25, w: 500, o: show(k, 2, p) });
+    image(g, IMG(k >= 3 ? "r7-image.png" : "r7-plot.png"), 600, 255, 620, 434, { o: show(k, 0, p) });
+    good(g, 60, 505, "Export › Save as Image… › tree", { size: 25, w: 500, o: show(k, 3, p) });
+    note(g, 60, 600, "No words? Run text(tree)", { size: 25, w: 500, o: show(k, 4, p) });
+  },
+  // 10. Read the tree. (6)
+  (g, k, p) => {
+    head(g, "Read the tree from the top", { o: show(k, 0, p) });
+    const path = [[], ["q1"], ["q1", "l4"], ["q1", "q2", "l1"], ["q1", "q2", "q3", "l2", "l3"], ["q1"]][k] || [];
+    tree(g, 30, 130, 1.2, { o: show(k, 0, p), path });
+    good(g, 760, 140, "yes: left  ·  no: right", { size: 27, w: 460, o: show(k, 0, p) });
+    note(g, 760, 225, "Orders< 2.5 = fewer than 3", { size: 26, w: 460, o: show(k, 1, p) });
+    [["3 orders or more", "yes", 2], ["1 order", "no", 3], ["2 orders, 126 days or more", "no", 4], ["2 orders, fewer days", "yes", 4]].forEach(([a, b, n], i) => { const gg = group(g, { o: show(k, n, p) }), y = 315 + i * 60;
+      text(gg, 770, y + 30, a, { size: 25 }); pill(gg, 1120, y, b, { size: 24, w: 100, fill: b === "yes" ? "#D3F9D8" : "#FFE3E3" }); });
+    note(g, 760, 590, "# First question: Orders", { size: 27, mono: true, w: 460, o: show(k, 5, p) });
+  },
+  // 11. Task 3: predict. (5)
+  (g, k, p) => {
+    head(g, "Task 3 · The exam", { o: show(k, 0, p) });
+    code(g, 60, 140, ['guess <- predict(tree, test, type = "class")', "real <- test$BuyAgain"], { size: 30, w: 1160, hl: k === 1 || k === 2 ? [0] : k === 3 ? [0, 1] : [], o: show(k, 0, p) });
+    pill(g, 60, 310, "test: 623", { size: 30, fill: "#FFE8CC", o: show(k, 1, p) }); arrow(g, 290, 336, 370, 336, { o: show(k, 1, p) });
+    pill(g, 390, 310, "the tree", { size: 30, fill: C.accent, ink: "#fff", o: show(k, 1, p) }); arrow(g, 590, 336, 670, 336, { o: show(k, 1, p) }); pill(g, 690, 310, "guess", { size: 30, fill: "#FFF3BF", o: show(k, 1, p) });
+    note(g, 60, 420, 'type = "class": the word, yes or no', { size: 28, w: 600, o: show(k, 2, p) });
+    tbl(g, 760, 410, ["guess", "real"], [["yes", "yes"], ["no", "no"], ["no", "yes"], ["yes", "yes"]], [180, 180], { size: 26, rh: 50, o: show(k, 3, p) });
+    good(g, 60, 540, "The tree never saw real: now compare", { size: 28, w: 600, o: show(k, 4, p) });
+  },
+  // 12. table and mean. (6)
+  (g, k, p) => {
+    head(g, "Count right and wrong", { o: show(k, 0, p) });
+    code(g, 60, 140, ["table(guess, real)", "mean(guess == real)"], { size: 30, w: 620, hl: k <= 2 ? [0] : [1], o: show(k, 0, p) });
+    const gg = group(g, { o: show(k, 0, p) }), cell = (x, y, s, right) => { const lit = right ? k >= 1 : k >= 2; rect(gg, x, y, 170, 90, { fill: !lit ? "#fff" : right ? "#D3F9D8" : "#FFE3E3", stroke: !lit ? C.line : right ? GREEN : C.accent, sw: 3, r: 10 }); text(gg, x + 85, y + 58, s, { size: 38, mono: true, weight: 800, anchor: "middle" }); };
+    text(gg, 975, 155, "real", { size: 26, weight: 800, anchor: "middle", fill: C.grey }); text(gg, 885, 195, "no", { size: 28, weight: 800, anchor: "middle" }); text(gg, 1070, 195, "yes", { size: 28, weight: 800, anchor: "middle" });
+    text(gg, 785, 265, "no", { size: 28, weight: 800, anchor: "end" }); text(gg, 785, 365, "yes", { size: 28, weight: 800, anchor: "end" }); text(gg, 725, 195, "guess", { size: 26, weight: 800, fill: C.grey });
+    cell(800, 210, "195", true); cell(985, 210, "141", false); cell(800, 310, "73", false); cell(985, 310, "214", true);
+    good(g, 60, 300, "right: 195 + 214 = 409", { size: 28, w: 560, o: show(k, 1, p) }); note(g, 60, 375, "wrong: 141 + 73 = 214", { size: 28, w: 560, o: show(k, 2, p) });
+    note(g, 60, 470, "== : are they the same?", { size: 28, w: 560, o: show(k, 3, p) });
+    good(g, 660, 470, "[1] 0.6565008  →  66%", { size: 32, w: 560, mono: true, o: show(k, 4, p) }); text(g, 690, 575, "accuracy = the part that is right", { size: 26, o: show(k, 4, p) });
+    note(g, 60, 600, "# Accuracy: 66%", { size: 30, w: 560, mono: true, o: show(k, 5, p) });
+  },
+  // 13. Is 66% good? (5)
+  (g, k, p) => {
+    head(g, "Is 66% good?", { o: show(k, 0, p) });
+    pct(g, 60, 160, "The tree", 66, 700, GREEN, { o: show(k, 0, p) }); pct(g, 60, 230, "Always say yes", 57, 700, "#ADB5BD", { o: show(k, 1, p) });
+    note(g, 60, 320, "It learned something, but 1 guess in 3 is wrong", { size: 30, w: 900, o: show(k, 2, p) });
+    good(g, 60, 415, "Use it: who gets the offer first?", { size: 30, w: 900, o: show(k, 3, p) });
+    note(g, 60, 500, "Not: the truth about one customer", { size: 30, w: 900, o: show(k, 3, p) });
+    rect(g, 60, 595, 1160, 76, { fill: C.accent, r: 16, o: show(k, 4, p) }); text(g, 640, 644, "Never trust a model before you test it on new data", { size: 32, weight: 800, fill: "#fff", anchor: "middle", o: show(k, 4, p) });
+  },
+  // 14. Hand in; in the lab. (6)
+  (g, k, p) => {
+    head(g, "Hand in, and before the lab", { o: show(k, 0, p) });
+    rect(g, 60, 140, 560, 290, { fill: "#FFF9DB", stroke: "#F59F00", sw: 3, r: 16, o: show(k, 0, p) });
+    text(g, 90, 188, "📁 Desktop › lab7_20231234", { size: 28, weight: 800, o: show(k, 0, p) });
+    fileCard(g, 90, 210, "lab7.R", "the script", BLUE, { o: show(k, 0, p) }); fileCard(g, 90, 318, "tree.png", "the tree", GREEN, { o: show(k, 0, p) });
+    ["your name and ID", "the code", "# First question: …", "# Accuracy: …"].forEach((t, i) => text(g, 670, 180 + i * 46, "✓ " + t, { size: 27, weight: 700, mono: i > 1, o: show(k, 1, p) }));
+    good(g, 660, 360, "10 marks, from the files", { size: 28, w: 560, o: show(k, 1, p) });
+    ["1 · Customers", "2 · Train", "3 · Test"].forEach((t, i) => pill(g, 60 + i * 250, 460, t, { size: 25, w: 230, o: show(k, 2, p) }));
+    note(g, 60, 540, "Finished early? Ask about a new customer", { size: 25, w: 620, o: show(k, 3, p) });
+    note(g, 710, 540, "A problem? The R Lab", { size: 25, w: 510, o: show(k, 4, p) });
+    linkBar(g, 60, 630, 1160, { o: show(k, 5, p), size: 20, pad: 245, label: "Play Be the tree:" });
+  },
+];
+</script>
+</body>
+</html>
